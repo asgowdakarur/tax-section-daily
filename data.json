@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-27",
+ "lastUpdated": "2026-11-28",
  "entries": [
   {
    "id": "gst-16",
@@ -4946,6 +4946,1066 @@
      "url": "https://www.legalauthority.in/judgement/rampur-distillery-and-chemicals-co-ltd-vs-commissioner-of-income-tax-lucknow-29043"
     }
    ]
+  },
+  {
+   "id": "gst-12-13",
+   "date": "2026-11-28",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "12–13",
+   "title": "Time of supply of goods (s.12) and of services (s.13)",
+   "chapter": "Chapter IV — Time and Value of Supply",
+   "tags": [
+    "Time of supply",
+    "Advance",
+    "Reverse charge",
+    "Continuous supply",
+    "Vouchers omitted",
+    "Rule 47",
+    "Rule 47A",
+    "Interest s.50"
+   ],
+   "summary": "Sections 12 and 13 fix the tax point — the moment when liability to pay GST arises. For goods it is the earlier of the invoice (or the last date for issuing it) and receipt of payment; for services it is the earlier of the invoice or payment if the invoice is issued on time, otherwise the earlier of provision of service or payment. Reverse-charge supplies have their own rules (30 days for goods, 60 days for services from the supplier's invoice, and, from 1 Nov 2024, the recipient's self-invoice date). The voucher rules in ss.12(4) and 13(4) were omitted from 1 Oct 2025. Advances for goods are relieved by Notification 66/2017-CT; advances for services are not.",
+   "glance": [
+    {
+     "k": "Goods — forward charge (s.12(2))",
+     "v": "Earlier of: invoice date or last date to issue it under s.31; or date of receipt of payment. Advances for goods exempted from the payment trigger by Notf. 66/2017-CT (except composition dealers and specified actionable claims)"
+    },
+    {
+     "k": "Services — forward charge (s.13(2))",
+     "v": "Invoice issued within s.31 / Rule 47 time (30 days; 45 for banks, NBFCs, insurers): earlier of invoice or payment. Invoice late: earlier of provision of service or payment. Otherwise: entry in recipient's books"
+    },
+    {
+     "k": "Reverse charge",
+     "v": "Goods: earliest of receipt, payment, or 31st day after supplier's invoice (s.12(3)). Services: earlier of payment or 61st day after supplier's invoice, or the recipient's self-invoice date (s.13(3)); associated enterprise abroad: earlier of book entry or payment"
+    },
+    {
+     "k": "2025 change",
+     "v": "Voucher time-of-supply rules (ss.12(4), 13(4)) omitted from 1 Oct 2025 — Finance Act, 2025 ss.122–123, Notf. 16/2025-CT"
+    },
+    {
+     "k": "Interest, late fee, penalty for delayed payment",
+     "v": "Tax point is the date the supplier receives the addition (ss.12(6), 13(6))"
+    },
+    {
+     "k": "Read with",
+     "v": "ss.2(32)–(33), 14, 15, 31, 34, 50, 142(11); Rules 35, 46–50, 47A; Notf. 66/2017-CT"
+    }
+   ],
+   "text": [
+    {
+     "sub": "12(1)",
+     "t": "The liability to pay tax on goods shall arise at the time of supply, as determined in accordance with the provisions of this section."
+    },
+    {
+     "sub": "12(2)",
+     "t": "The time of supply of goods shall be the earlier of the following dates, namely:— (a) the date of issue of invoice by the supplier or the last date on which he is required, under section 31, to issue the invoice with respect to the supply; or (b) the date on which the supplier receives the payment with respect to the supply. [Proviso, condensed: where the supplier receives up to ₹1,000 in excess of the invoice amount, the time of supply for the excess may, at his option, be the date of the invoice for it. Explanation 1: the supply is deemed made to the extent covered by the invoice or payment. Explanation 2: 'date on which the supplier receives the payment' is the earlier of the date of entry in his books and the date the payment is credited to his bank account.]"
+    },
+    {
+     "sub": "12(3)",
+     "t": "[In substance] For supplies on which tax is paid or liable to be paid on reverse charge, the time of supply is the earliest of — (a) the date of receipt of the goods; (b) the date of payment as entered in the books of the recipient or the date on which it is debited in his bank account, whichever is earlier; or (c) the date immediately after thirty days from the date of issue of an invoice or other document by the supplier. Where none of these can be determined, it is the date of entry in the recipient's books of account."
+    },
+    {
+     "sub": "12(4)",
+     "t": "[Omitted with effect from 1 October 2025 by s.122 of the Finance Act, 2025 (Notification 16/2025-Central Tax). It fixed the time of supply of vouchers — date of issue if the supply was identifiable, otherwise date of redemption.]"
+    },
+    {
+     "sub": "12(5)–(6)",
+     "t": "[In substance] Where the time of supply cannot be determined under the earlier sub-sections, it is the date on which a periodical return is to be filed, or, in any other case, the date on which the tax is paid (s.12(5)). The time of supply to the extent it relates to an addition in value by way of interest, late fee or penalty for delayed payment of consideration is the date on which the supplier receives the addition (s.12(6))."
+    },
+    {
+     "sub": "13(1)–(2)",
+     "t": "[In substance] The liability to pay tax on services arises at the time of supply, which is the earliest of — (a) the date of issue of invoice by the supplier, if the invoice is issued within the period prescribed under section 31, or the date of receipt of payment, whichever is earlier; or (b) the date of provision of service, if the invoice is not issued within that period, or the date of receipt of payment, whichever is earlier; or (c) the date on which the recipient shows the receipt of services in his books of account, where (a) or (b) do not apply. [The ₹1,000 excess-payment proviso and the two Explanations mirror s.12(2).]"
+    },
+    {
+     "sub": "13(3)",
+     "t": "[In substance] For services on which tax is paid or liable to be paid on reverse charge, the time of supply is the earlier of — (a) the date of payment as entered in the books of the recipient or debited in his bank account, whichever is earlier; (b) the date immediately after sixty days from the date of issue of the invoice or other document by the supplier, where the invoice is required to be issued by the supplier; or (c) the date of issue of invoice by the recipient, where the invoice is to be issued by the recipient. Where these cannot be determined, it is the date of entry in the recipient's books. Where the supplier is an associated enterprise located outside India, it is the date of entry in the recipient's books or the date of payment, whichever is earlier. [Clause (c) and the 'supplier-issued invoice' words in clause (b) inserted by s.117 of the Finance (No. 2) Act, 2024, from 1 November 2024.]"
+    },
+    {
+     "sub": "13(4)–(6)",
+     "t": "[Condensed] Sub-section (4) (vouchers) omitted with effect from 1 October 2025 by s.123 of the Finance Act, 2025. Sub-sections (5) and (6) mirror ss.12(5) and 12(6): residual tax point at the return due date or date of payment, and tax point for interest, late fee or penalty on delayed consideration at the date of its receipt."
+    }
+   ],
+   "textNote": "Sub-sections 12(1) and 12(2)(a)–(b) follow the official text; the rest is given in substance or condensed from the CBIC Taxinformation version and the amendment notes cited in Sources (CGST (Amendment) Act, 2018 for s.12(2)(a); Finance (No. 2) Act, 2024 for s.13(3); Finance Act, 2025 for the omission of ss.12(4) and 13(4)). The official CBIC page could not be loaded during this run — confirm the exact wording there before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: the tax point, not the taxable event",
+     "p": [
+      "Supply under s.7 is the taxable event; ss.12 and 13 decide <i>when</i> the liability to pay arises, and therefore the return period in which tax is reported and the date from which interest under s.50 runs if it is not paid. The pre-GST distinction between taxable event and point of collection, familiar from excise and the Point of Taxation Rules, carries over: the tax point can precede the supply (an advance) or follow it (a late invoice).",
+      "The Calcutta HC applied that logic at the transition in <i>Goutam Engineering Concern v. WBSEDCL</i> (14 Sep 2026): works completed in 2015 stayed under service tax even though the employer approved them in 2018 and the bill was raised in 2019; post-facto approval did not move the tax point into GST, and s.142(11)(b) kept the old law in force for those services."
+     ]
+    },
+    {
+     "h": "2. Goods: invoice or payment, and the relief for advances",
+     "p": [
+      "For goods, the invoice trigger is tied to s.31(1): the invoice must be issued before or at the time of removal (or delivery where no movement is involved), so in most cases the tax point is the date of removal even if the invoice is issued late. For continuous supply of goods (s.2(32)), s.31(4) lets the invoice be issued with each statement or payment.",
+      "<b>Advances.</b> Read literally, s.12(2)(b) taxes every advance for goods on receipt. Notification 66/2017-Central Tax (15 Nov 2017), issued under s.148, removes that: registered persons other than composition dealers (and, since 2023, suppliers of specified actionable claims) pay tax on goods only when the invoice is issued or due. Advances for <i>services</i> have no such relief, which is why advance rulings in Gujarat (AAAR, 30 Dec 2024) and West Bengal (Siemens, 2019) held mobilisation advances under works and EPC contracts taxable on receipt. Tax on an advance received without GST is worked out on a tax-inclusive basis under Rule 35, and a receipt voucher, not a tax invoice, is issued (s.31(3)(d), Rule 50)."
+     ]
+    },
+    {
+     "h": "3. Services: why the invoice deadline matters",
+     "p": [
+      "Section 13(2) rewards timely invoicing. If the invoice is issued within the Rule 47 window — 30 days from supply, or 45 days for banks, NBFCs and insurers — the tax point is the earlier of invoice and payment. If not, the tax point moves back to the date of provision of service. So a late invoice does not postpone tax; it exposes the supplier to interest from the earlier date.",
+      "<b>Continuous supply and long contracts.</b> Where the contract has periodic payment obligations, s.31(5) ties the invoice to the due date of each payment or milestone. The Madras HC (<i>KNR Srirangam Infra</i>, 2024) and the Andhra Pradesh HC (<i>APCO Arasavalli Expressway</i>, 11 Sep 2024) applied this to hybrid-annuity road projects: tax on annuities is due when the invoice is raised or the annuity is received, not on the full contract value when construction ends. Circular 221/15/2024-GST (26 Jun 2024) had taken the same view for HAM contracts, treating them as a continuous supply of services. Commentators stress that regular invoicing alone does not make a supply 'continuous'; the contract must satisfy all limbs of s.2(33) (see Articles)."
+     ]
+    },
+    {
+     "h": "4. Reverse charge: 30 days, 60 days and the self-invoice",
+     "p": [
+      "Under reverse charge the recipient pays, so the trigger shifts to the recipient's side: receipt of goods, payment, or the 31st day after the supplier's invoice for goods (s.12(3)); payment or the 61st day after the supplier's invoice for services (s.13(3)). For imports of services from an <b>associated enterprise</b> abroad, the tax point is the earlier of the book entry and payment — so a year-end provision for a group cross-charge can trigger liability.",
+      "<b>Since 1 November 2024</b>, where the supplier is unregistered and the recipient must self-invoice under s.31(3)(f), the tax point for services is the date of the recipient's invoice (s.13(3)(c)), and Rule 47A requires that invoice within 30 days of receipt. This closes the gap where no supplier invoice existed to start the 60-day clock. A GSTN advisory of 17 Nov 2026 (as reported) opens e-invoicing for RCM self-invoices on a voluntary basis from 15 Dec 2026 and makes it mandatory from 1 Jan 2027 for eligible taxpayers — <i>verify the scope before advising</i>."
+     ]
+    },
+    {
+     "h": "5. Vouchers: rules removed from 1 October 2025",
+     "p": [
+      "Sections 12(4) and 13(4) had set the tax point for vouchers at issue (if the underlying supply was identifiable) or redemption. Advance rulings such as <i>Payline Technology</i> (UP AAAR, 23 Sep 2024) relied on them to treat vouchers as goods. The Karnataka and Madras High Courts (2023) disagreed, and Circular 243/37/2024-GST (31 Dec 2024) accepted that dealing in vouchers is not a supply. The Finance Act, 2025 then omitted both sub-sections from 1 Oct 2025. Now tax arises only on the underlying supply when the voucher is redeemed, and on commission or service fees under the normal rules. For periods before 1 Oct 2025, the old sub-sections remain on the books, but the circular and the High Court rulings should be pleaded."
+     ]
+    },
+    {
+     "h": "6. Residual rule, interest additions and interaction",
+     "p": [
+      "Sections 12(5) and 13(5) are fallbacks — the return due date, or the date tax is paid — and rarely apply. Sections 12(6) and 13(6) are more practical: interest, late fee or penalty charged to a customer for delayed payment is part of value under s.15(2)(d), but its tax point is the date it is actually received, so it is not taxed on accrual.",
+      "Read with s.14 (where the rate changes, the time-of-supply events are compared across the change date), s.31 (invoice timing, which drives s.13(2)), s.34 (credit and debit notes), s.50 (interest from the date tax should have been paid) and s.16(2)(b) (the recipient's ITC still waits for actual receipt even if the supplier paid tax on an advance)."
+     ]
+    },
+    {
+     "h": "7. Practical risk map",
+     "p": [
+      "Common exposures: (i) service advances and mobilisation advances not offered to tax in the month of receipt; (ii) service invoices issued after the Rule 47 window, so interest runs from the date of service; (iii) RCM on imports from group entities not paid on the date of the year-end book provision; (iv) self-invoices under s.31(3)(f) issued after 30 days, and e-invoicing of RCM self-invoices from 2027; (v) milestone and annuity contracts taxed on the full value up front, contrary to <i>APCO Arasavalli</i> and <i>KNR Srirangam</i>; and (vi) voucher programmes still taxed on issue after 1 Oct 2025. Keep a contract register showing payment terms, invoice due dates and the RCM status of each vendor."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Time of supply under forward charge: goods vs services",
+    "left": {
+     "h": "Goods — s.12(2)",
+     "items": [
+      "Trigger 1: invoice date, or last date to issue it under s.31(1) (removal or delivery)",
+      "Trigger 2: receipt of payment — but advances relieved by Notf. 66/2017-CT (not for composition dealers)",
+      "Late invoice: tax point is still the last date the invoice was due",
+      "Continuous supply of goods: invoice with each statement or payment (s.31(4))",
+      "Reverse charge: receipt, payment or 31st day after supplier's invoice (s.12(3))"
+     ]
+    },
+    "right": {
+     "h": "Services — s.13(2)",
+     "items": [
+      "Invoice within Rule 47 period (30 / 45 days): earlier of invoice or payment",
+      "Invoice late: earlier of date of provision of service or payment",
+      "Neither applies: date recipient books the service",
+      "Advances taxable on receipt — no notification relief; Rule 35 cum-tax value",
+      "Reverse charge: payment, 61st day after supplier's invoice, or recipient's self-invoice date (s.13(3))"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Statutory windows that drive the time of supply",
+     "unit": "days",
+     "data": [
+      {
+       "label": "RCM goods: supplier invoice → tax point",
+       "value": 30
+      },
+      {
+       "label": "RCM services: supplier invoice → tax point",
+       "value": 60
+      },
+      {
+       "label": "Service invoice (Rule 47)",
+       "value": 30
+      },
+      {
+       "label": "Banks, NBFCs, insurers (Rule 47)",
+       "value": 45
+      },
+      {
+       "label": "RCM self-invoice (Rule 47A)",
+       "value": 30
+      }
+     ],
+     "note": "Figures from ss.12(3)(c) and 13(3)(b) (tax point is the day after the period ends), Rule 47 and Rule 47A of the CGST Rules."
+    },
+    {
+     "type": "timeline",
+     "title": "How the time-of-supply rules have changed",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "CGST Act in force: ss.12–13 tax advances for goods and services on receipt",
+       "tone": "key"
+      },
+      {
+       "date": "15 Nov 2017",
+       "label": "Notf. 66/2017-CT: no tax on advances for goods for non-composition suppliers",
+       "tone": "good"
+      },
+      {
+       "date": "1 Feb 2019",
+       "label": "CGST (Amendment) Act, 2018: s.12(2)(a) linked to all of s.31, not only s.31(1)",
+       "tone": "warn"
+      },
+      {
+       "date": "26 Jun 2024",
+       "label": "Circular 221/15/2024-GST: HAM road contracts are continuous supply; annuities taxed on invoice or receipt",
+       "tone": "good"
+      },
+      {
+       "date": "Jul–Sep 2024",
+       "label": "KNR Srirangam (Mad HC) and APCO Arasavalli (AP HC): no tax on full contract value up front",
+       "tone": "good"
+      },
+      {
+       "date": "1 Nov 2024",
+       "label": "s.13(3)(c) and Rule 47A: RCM tax point at recipient's self-invoice, issued within 30 days",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Oct 2025",
+       "label": "Voucher rules in ss.12(4) and 13(4) omitted (Finance Act, 2025; Notf. 16/2025-CT)",
+       "tone": "good"
+      },
+      {
+       "date": "14 Sep 2026",
+       "label": "Goutam Engineering (Cal HC): post-GST approval or billing does not shift the tax point of pre-GST work",
+       "tone": "good"
+      },
+      {
+       "date": "1 Jan 2027",
+       "label": "E-invoicing of RCM self-invoices becomes mandatory (GSTN advisory, 17 Nov 2026, as reported)",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Tightens compliance"
+      ],
+      [
+       "warn",
+       "Procedural / context"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 47",
+     "title": "Time limit for issuing tax invoice for services",
+     "gist": "Within 30 days of supply; 45 days for insurers, banking companies, financial institutions and NBFCs. Missing it moves the s.13(2) tax point back to the date of service."
+    },
+    {
+     "ref": "Rule 47A",
+     "title": "Time limit for self-invoice under reverse charge",
+     "gist": "A recipient liable under s.9(3) or 9(4) must issue the s.31(3)(f) invoice within 30 days of receiving goods or services from an unregistered supplier (from 1 Nov 2024)."
+    },
+    {
+     "ref": "Rule 50",
+     "title": "Receipt voucher",
+     "gist": "Issued on receipt of an advance; it supports payment of tax on advances for services (and for goods where Notf. 66/2017-CT does not apply)."
+    },
+    {
+     "ref": "Rule 35",
+     "title": "Value inclusive of tax",
+     "gist": "Where the consideration (or advance) is inclusive of tax, tax is back-calculated: tax = value × rate ÷ (100 + rate)."
+    },
+    {
+     "ref": "Rules 46, 48, 49",
+     "title": "Invoice contents, manner of issue, bill of supply",
+     "gist": "Invoice details and timing feed the s.12/13 tax point; e-invoicing under Rule 48(4) applies to notified taxpayers."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 66/2017-Central Tax",
+     "date": "15.11.2017",
+     "gist": "Under s.148: registered persons (other than composition dealers) pay tax on goods at the time in s.12(2)(a) — invoice — not on receipt of advance. Later amended to exclude suppliers of specified actionable claims."
+    },
+    {
+     "ref": "Circular 221/15/2024-GST",
+     "date": "26.06.2024",
+     "gist": "Hybrid-annuity road contracts with NHAI are a continuous supply of services; tax on annuities (including interest) arises on the invoice or payment date under s.13(2).",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-221-15-2024.pdf"
+    },
+    {
+     "ref": "Finance (No. 2) Act, 2024, s.117 / Notification 17/2024-CT",
+     "date": "27.09.2024",
+     "gist": "Amended s.13(3) so that, where the recipient self-invoices, the tax point is the recipient's invoice date; in force from 1 Nov 2024 along with Rule 47A."
+    },
+    {
+     "ref": "Circular 243/37/2024-GST",
+     "date": "31.12.2024",
+     "gist": "Vouchers: dealing in vouchers is not a supply; tax on the underlying supply on redemption and on commissions or fees.",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2025-01/circular-no-243-2024.pdf"
+    },
+    {
+     "ref": "Notification 16/2025-Central Tax",
+     "date": "17.09.2025",
+     "gist": "Brought ss.121(ii)–(iii) and 122–134 of the Finance Act, 2025 into force from 1 Oct 2025, including the omission of ss.12(4) and 13(4).",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-amendments-finance-act-2025-effective-oct-1-2025-notified.html"
+    },
+    {
+     "ref": "GSTN advisory",
+     "date": "17.11.2026",
+     "gist": "As reported: e-invoicing for RCM self-invoices (domestic and import) available voluntarily from 15 Dec 2026 and mandatory from 1 Jan 2027 for documents dated on or after 15 Dec 2026. Verify on the GST portal.",
+     "url": "https://www.gst.gov.in/newsandupdates"
+    }
+   ],
+   "cases": [
+    {
+     "name": "M/s Goutam Engineering Concern v. West Bengal State Electricity Distribution Company Ltd.",
+     "court": "Calcutta HC",
+     "date": "14.09.2026",
+     "cite": "WPA 5150 of 2022; 2026 LLBiz HC (CAL) 227",
+     "held": "Services completed in 2015 were governed by service tax; post-facto approval in 2018 and billing in 2019 did not change the point of taxation or bring them into GST (s.142(11)(b)). Employer directed to pay the bill with 8% interest, net of pre-GST tax.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "S.P. Singla Construction Pvt. Ltd. (In re)",
+     "court": "Gujarat AAAR",
+     "date": "30.12.2024",
+     "cite": "(2025) 171 taxmann.com 156, as cited in commentary — verify name and citation",
+     "held": "Interest-bearing mobilisation advance (10% of contract price) under an EPC contract is an advance for construction services; time of supply is the date of receipt.",
+     "status": "Related"
+    },
+    {
+     "name": "M/s APCO Arasavalli Expressway Pvt. Ltd. v. Assistant Commissioner (ST)",
+     "court": "Andhra Pradesh HC",
+     "date": "11.09.2024",
+     "cite": "W.P. Nos. 17225, 30946 and 30956 of 2023",
+     "held": "For HAM annuities, GST is due at the earlier of invoice or receipt of each annuity, not at the start of the concession period; assessment and appellate orders quashed, tax to be collected as per the CBIC circular, recoveries refunded.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Payline Technology Pvt. Ltd. (In re)",
+     "court": "Uttar Pradesh AAAR",
+     "date": "23.09.2024",
+     "cite": "(2024) 168 taxmann.com 451, as cited in commentary",
+     "held": "Treated vouchers as goods and fixed their time of supply under s.12(4). Superseded by Circular 243/37/2024-GST and by the omission of s.12(4) from 1 Oct 2025.",
+     "status": "Overridden"
+    },
+    {
+     "name": "K N R Srirangam Infra Pvt. Ltd. v. State Tax Officer",
+     "court": "Madras HC",
+     "date": "2024 (reported Jul–Aug 2024)",
+     "cite": "Writ petition — number to be verified",
+     "held": "A concessionaire for an NHAI annuity project is liable only when it raises an invoice or receives the annuity; early completion through a sub-contractor does not make tax payable on the full contract value, nor bar ITC of the sub-contractor's tax.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Kalyan Jewellers India Ltd. v. Union of India",
+     "court": "Madras HC",
+     "date": "27.11.2023",
+     "cite": "W.P. No. 5130 of 2022",
+     "held": "Gift vouchers are instruments akin to actionable claims; tax arises only on the underlying supply of goods on redemption. Supports the post-2025 position on vouchers.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Siemens Ltd. (In re)",
+     "court": "West Bengal AAAR",
+     "date": "2019",
+     "cite": "2019 (12) TMI 1244, as cited in commentary",
+     "held": "Mobilisation advance is an advance for services; with no exemption available, tax is payable on the full amount on receipt.",
+     "status": "Related"
+    },
+    {
+     "name": "Tata Coffee Ltd. (In re)",
+     "court": "Karnataka AAR",
+     "date": "2019",
+     "cite": "2019 (10) TMI 943, as cited in commentary",
+     "held": "For a principal-to-agent supply, the time of supply under s.12(2) read with s.31(1) is when goods move from the principal to the agent; the agent's later sale does not change it.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Receipt voucher / refund voucher",
+     "use": "On receiving an advance (s.31(3)(d)) and on refunding it where no supply follows (s.31(3)(e))."
+    },
+    {
+     "form": "Self-invoice and payment voucher",
+     "use": "Recipient under reverse charge from an unregistered supplier (s.31(3)(f)–(g)); within 30 days under Rule 47A; e-invoicing from 2027 as reported."
+    },
+    {
+     "form": "GSTR-1 — Tables 11A / 11B",
+     "use": "Advances received and adjusted in the period; drives tax on advances for services."
+    },
+    {
+     "form": "GSTR-3B — Tables 3.1 and 3.1(d)",
+     "use": "Outward tax for the period in which the tax point falls; reverse-charge inward supplies by tax point."
+    },
+    {
+     "form": "GSTR-9 — Tables 4 and 10–11",
+     "use": "Annual reporting of advances and of supplies or tax relating to earlier periods."
+    }
+   ],
+   "articles": [
+    {
+     "title": "The Advance Paradox Under GST: Liability Today, Supply in The Distant Future",
+     "author": "CA Raj Jaggi and Adv. Kirti Jaggi",
+     "source": "CAclubindia",
+     "date": "26 Feb 2026",
+     "url": "https://www.caclubindia.com/articles/the-advance-paradox-under-gst-liability-today-supply-in-the-distant-future-54839.asp",
+     "gist": "Works through a long-term service contract to show why a mobilisation advance is taxed on receipt under s.13(2), and recommends a receipt voucher rather than an early tax invoice, with Rule 35 for tax-inclusive advances."
+    },
+    {
+     "title": "Post-Facto Approval Cannot Bring Pre-GST Services Within GST Regime: Calcutta High Court",
+     "author": "Manu Sharma",
+     "source": "LiveLaw Biz",
+     "date": "18 Sep 2026",
+     "url": "https://www.livelawbiz.com/gst/calcutta-high-court-post-completion-approval-work-does-not-attract-gst-550677",
+     "gist": "Report of Goutam Engineering: completion of work, not later approval or billing, fixed the point of taxation, so service tax applied."
+    },
+    {
+     "title": "Pre-GST Services Cannot Be Taxed Under GST Due to Post-GST Billing: Calcutta High Court",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "28 Sep 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/pre-gst-services-cannot-taxed-gst-due-post-gst-billing-calcutta-high-court.html",
+     "gist": "Case note linking the ruling to s.13 and the transition rule in s.142(11)(b)."
+    },
+    {
+     "title": "Finance Act, 2025 — Changes related to Vouchers",
+     "author": "CashFlo Team",
+     "source": "CashFlo",
+     "date": "4 Apr 2025",
+     "url": "https://www.cashflo.io/magazine/finance-act-2025-changes-related-to-vouchers",
+     "gist": "Explains the omission of the voucher time-of-supply rules in ss.12(4) and 13(4) and ties it to Circular 243/37/2024-GST."
+    },
+    {
+     "title": "GST Amendments Under Finance Act 2025 Effective Oct 1 2025 Notified",
+     "author": "editorial",
+     "source": "TaxGuru",
+     "date": "17 Sep 2025",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-amendments-finance-act-2025-effective-oct-1-2025-notified.html",
+     "gist": "Sets out Notification 16/2025-CT and the Finance Act, 2025 sections brought into force on 1 Oct 2025, including ss.122 and 123."
+    }
+   ],
+   "checklist": [
+    "Offer advances for services to tax in the month of receipt (receipt voucher, Rule 35 if tax-inclusive); check Notf. 66/2017-CT before taxing advances for goods.",
+    "Issue service invoices within the Rule 47 window (30 days; 45 for banks and NBFCs) — a late invoice pulls the tax point back to the date of service.",
+    "For milestone, annuity and HAM contracts, map each payment due date to the invoice date under s.31(5); do not tax the full contract value up front.",
+    "Pay RCM on imports from group entities on the earlier of book entry (including year-end provisions) and payment.",
+    "Track the 31st-day (goods) and 61st-day (services) RCM triggers from the supplier's invoice date in the payables system.",
+    "Issue RCM self-invoices within 30 days (Rule 47A) and prepare for e-invoicing of self-invoices from 1 Jan 2027.",
+    "Stop taxing voucher issues from 1 Oct 2025; tax the underlying supply on redemption and the commission or fee separately.",
+    "Tax interest or late fees on delayed payment only when received (ss.12(6), 13(6))."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information — CGST Act, s.12",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter4/section12_v1.00.html"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "GST Council — Circular 221/15/2024-GST (PDF)",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-221-15-2024.pdf"
+    },
+    {
+     "t": "GST Council — Circular 243/37/2024-GST (PDF)",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2025-01/circular-no-243-2024.pdf"
+    },
+    {
+     "t": "GST portal — news and updates (advisories)",
+     "url": "https://www.gst.gov.in/newsandupdates"
+    },
+    {
+     "t": "Calcutta HC — Goutam Engineering (PDF via LiveLaw Biz)",
+     "url": "https://www.livelawbiz.com/pdf_upload/2026/09/18/goutam-engineering-concerncalcutta-hc-700958.pdf"
+    },
+    {
+     "t": "Juris Hour — APCO Arasavalli Expressway (AP HC)",
+     "url": "https://www.jurishour.in/gst/gst-invoice-receipt-payments-annuity/"
+    }
+   ]
+  },
+  {
+   "id": "it-9",
+   "date": "2026-11-28",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "9",
+   "title": "Income deemed to accrue or arise in India",
+   "chapter": "Chapter II — Basis of charge",
+   "old1961": "Section 9 of the Income-tax Act, 1961 (income deemed to accrue or arise in India), with its Explanations on business connection, significant economic presence and indirect transfer, and s.9A (eligible investment funds)",
+   "tags": [
+    "Source rules",
+    "Business connection",
+    "SEP",
+    "Indirect transfer",
+    "Royalty",
+    "FTS",
+    "Interest",
+    "Non-resident",
+    "Tiger Global"
+   ],
+   "summary": "Section 9 is the source-rule provision. It deems specified income to accrue or arise in India — income through a business connection, property, asset or source in India, or from transfer of a capital asset in India; salaries for services in India; dividends of Indian companies; and interest, royalty and fees for technical services paid by specified payers — so that s.5 can tax non-residents on it. The 2025 Act keeps the 1961 rules but splits clauses (i)–(viii) and the Explanations into thirteen sub-sections: business connection and SEP in s.9(9), indirect transfer in s.9(10), and the old s.9A fund-manager safe harbour in s.9(12) with Schedule I. The 1961 case law carries over, including the Supreme Court's Tiger Global ruling (15 Jan 2026).",
+   "glance": [
+    {
+     "k": "Core rule — s.9(2)",
+     "v": "Income directly or indirectly through or from a business connection, property, asset or source in India, or transfer of a capital asset in India, is deemed to accrue or arise in India"
+    },
+    {
+     "k": "Specific heads — s.9(3)–(8)",
+     "v": "Salary for services in India (and Government salary of citizens abroad); dividend of an Indian company paid outside India; interest, royalty and FTS by payer and use; specified sums paid by residents to non-residents"
+    },
+    {
+     "k": "Business connection — s.9(9)",
+     "v": "Includes dependent agents, SEP (₹2 crore of payments or 3 lakh users — Rule 13 of the 2026 Rules, per commentary) and attribution only of income from Indian operations"
+    },
+    {
+     "k": "Indirect transfer — s.9(10)",
+     "v": "Foreign shares are Indian assets if Indian assets exceed ₹10 crore and form at least 50% of total assets; small-holder and FPI exemptions; reporting under s.506"
+    },
+    {
+     "k": "Latest at the SC",
+     "v": "Tiger Global (15 Jan 2026): Flipkart exit gains taxable as indirect transfer; TRC not conclusive; treaty grandfathering only for direct share transfers"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.9(1)(i) → 9(2), (9), (10), (13); 9(1)(ii)–(viii) → 9(3)–(8); Explanation to old 9(2) → 9(11); s.9A → 9(12) and Schedule I"
+    }
+   ],
+   "text": [
+    {
+     "sub": "9(1)",
+     "t": "The income referred to in sub-sections (2) to (8) shall be deemed to accrue or arise in India."
+    },
+    {
+     "sub": "9(2)",
+     "t": "[In substance] Any income accruing or arising, whether directly or indirectly, through or from (a) any asset or source of income in India; (b) any property in India; (c) any business connection in India; or (d) the transfer of a capital asset situated in India, shall be deemed to accrue or arise in India."
+    },
+    {
+     "sub": "9(3)–(4)",
+     "t": "[In substance] Income under the head 'Salaries' is deemed to accrue or arise in India if it is earned in India — for services rendered in India, including rest or leave periods preceded and followed by services in India and forming part of the service contract — and salary paid by the Government to an Indian citizen for services outside India is also covered (s.9(3)). Any dividend paid by an Indian company outside India is deemed to accrue or arise in India (s.9(4))."
+    },
+    {
+     "sub": "9(5)–(8)",
+     "t": "[Condensed] Interest (s.9(5)), royalty (s.9(6)) and fees for technical services (s.9(7)) are deemed to arise in India where payable by the Government; by a resident, except where used for a business or profession carried on, or for earning income from a source, outside India; or by a non-resident, where used for a business or profession carried on, or for earning income from a source, in India. s.9(5) also taxes interest paid by an Indian branch of a non-resident bank to its head office or other overseas units. s.9(6) and s.9(7) define royalty (including computer software) and FTS (excluding construction, assembly, mining or like projects and salary). s.9(8) covers specified sums of money paid by a resident to a non-resident or foreign company (the successor to old s.9(1)(viii))."
+    },
+    {
+     "sub": "9(9)",
+     "t": "[Condensed] Business connection: includes business activity through a person acting on behalf of the non-resident who habitually concludes or plays the principal role in concluding contracts, holds stock for delivery, or habitually secures orders (independent agents in the ordinary course excluded); includes significant economic presence — transactions with persons in India above the prescribed amount, or systematic and continuous soliciting of business from, or interaction with, the prescribed number of users in India; excludes operations confined to the purchase of goods in India for export out of India and certain news-agency, film-shooting and similar activities; and limits the deemed income to the part reasonably attributable to operations in India or to the SEP activities (including advertising targeted at Indian users and sale of data collected from India)."
+    },
+    {
+     "sub": "9(10)",
+     "t": "[Condensed] Indirect transfer: a share of, or interest in, a company or entity registered or incorporated outside India is deemed situated in India if it derives, directly or indirectly, its value substantially from assets in India — that is, the Indian assets exceed ₹10 crore and represent at least 50% of the value of all its assets on the specified date (generally the end of the preceding accounting period, or the transfer date if book value has risen by more than 15%). Gains are taxed only in proportion to the Indian assets; small shareholders without control or 5% interest, and specified investment vehicles including certain Category I FPIs, are excluded."
+    },
+    {
+     "sub": "9(11)–(13)",
+     "t": "[Condensed] Income of a non-resident under sub-sections (5), (6) and (7) is deemed to accrue or arise in India whether or not the non-resident has a residence, place of business or business connection in India, or has rendered services in India (s.9(11)). Fund management by an eligible fund manager in India does not by itself create a business connection for an eligible investment fund, nor make the fund resident, subject to the conditions in Schedule I (s.9(12)). 'Through' means 'by means of', 'in consequence of' or 'by reason of' (s.9(13))."
+    }
+   ],
+   "textNote": "Sub-sections (1), (4) and the operative words of (2), (3) and (11) follow the published text as reproduced by secondary sources (EZTax, Taxmann); the rest is given in substance or condensed because the section runs to several pages with long provisos and Explanations. The official section page on incometaxindia.gov.in could not be loaded during this run — confirm the exact wording and any Finance Act, 2026 change there before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: source rules for the non-resident charge",
+     "p": [
+      "Under s.5(2) a non-resident is taxed only on income received in India or accruing, or <i>deemed</i> to accrue, in India. Section 9 supplies that deeming: it does not create the charge, but it decides when income with a foreign flavour is still Indian-source. For residents, s.9 mainly matters for withholding under the TDS provisions (successor to old s.195) and for foreign tax credit, because a resident is taxed on worldwide income anyway.",
+      "<b>Old to new:</b> the 2025 Act splits the eight clauses of 1961-Act s.9(1) and its many Explanations into thirteen sub-sections. Commentators (Taxmann; TaxGuru, Nov 2026) describe the change as structural, with a few drafting points: the 'directly or indirectly' wording now visibly covers transfer of Indian capital assets; the export-purchase exclusion now refers to export 'out of India'; royalty refers to 'transfer or grant' of rights (the Ministry told the Select Committee this adds no new liability); and the 'deemed always to have meant' words on 'through' are not carried into s.9(13). Because the substance is the same, we carry over the 1961-Act case law below and say so for each case."
+     ]
+    },
+    {
+     "h": "2. Business connection and the PE question",
+     "p": [
+      "Business connection is wider than a treaty permanent establishment. In <i>Pride Foramer S.A. v. CIT</i> (SC, Oct 2025, 1961 Act, carried over) the Court held a non-resident with a business connection is taxable under domestic law without any PE or office in India; PE matters only for treaty relief. In <i>Hyatt International Southwest Asia</i> (SC, Jul 2025, carried over) strategic and operational control over Indian hotels through long-term agreements was held to give a fixed-place PE under the India–UAE treaty. Even then, only income reasonably attributable to Indian operations is deemed Indian-source (now s.9(9)), following the principle in <i>Ishikawajima-Harima</i> (SC, 2007) that offshore supplies lacking territorial nexus are not taxed merely because the project is in India.",
+      "<b>Payer alone is not enough.</b> The Delhi HC in <i>Teva Pharmaceuticals</i> (15 Sep 2026, 1961 Act, carried over; based on reports — verify) held that a payment by an Indian resident does not by itself make income accrue in India; the specific heads of s.9 must be satisfied."
+     ]
+    },
+    {
+     "h": "3. Significant economic presence",
+     "p": [
+      "SEP was added in 2018 and given effect from tax year 2021-22 (AY 2022-23) through thresholds of ₹2 crore of payments or 3 lakh users in India (old Rule 11UD). Under the 2025 Act it sits in s.9(9), and the thresholds are carried into Rule 13 of the Income-tax Rules, 2026, per commentary (India Briefing; TaxGuru) — <i>verify the rule number</i>. Either test alone creates a business connection, but only income attributable to the SEP activities is taxed. With the 6% equalisation levy on online advertising abolished from 1 Apr 2025, SEP is the main domestic tool for digital businesses, though most treaty partners' residents can still rely on the PE article, which SEP does not override."
+     ]
+    },
+    {
+     "h": "4. Indirect transfers after Tiger Global",
+     "p": [
+      "<i>Vodafone International Holdings v. Union of India</i> (SC, 20 Jan 2012) held that the offshore sale of a Cayman company owning Indian telecom assets was not taxable. Parliament reversed it retrospectively through Explanations 4 and 5 in 2012, and the Taxation Laws (Amendment) Act, 2021 then withdrew demands for transfers before 28 May 2012. The rules — ₹10 crore and 50% thresholds, proportionate taxation, small-holder exclusion — now sit in s.9(10).",
+      "<b>Latest position:</b> in <i>AAR v. Tiger Global International II Holdings</i> (SC, 15 Jan 2026, 1961 Act, carried over) the Court held gains from the 2018 sale of shares of Flipkart's Singapore holding company taxable in India: Flipkart derived substantial value from Indian assets; the India–Mauritius treaty's grandfathering in Article 13(3A) covers only direct transfers of Indian company shares; a tax residency certificate is an eligibility condition, not conclusive proof; and GAAR (with Rule 10U) can reach arrangements yielding tax benefits after 1 Apr 2017 whenever they were made. Offshore holding structures with Indian value should be re-tested on substance, not only on the TRC."
+     ]
+    },
+    {
+     "h": "5. Royalty, FTS and interest: the payer-and-use test",
+     "p": [
+      "Interest, royalty and FTS are taxed by reference to who pays and where the money or right is used, and s.9(11) removes any need for the non-resident to render services or have a presence in India (the old Explanation added in 2010 to undo the 'rendered in India' reading of <i>Ishikawajima-Harima</i>). Treaties then often narrow the definitions.",
+      "<b>Software and cloud.</b> <i>Engineering Analysis Centre of Excellence v. CIT</i> (SC, 2 Mar 2021, carried over) held that payments for end-user and distributor software licences are not royalty under the treaties, since no copyright is transferred, and that the 2012 retrospective widening of domestic royalty could not be read into treaties. High Courts continue to apply it: the Karnataka HC in <i>Solize Partners India</i> (reported 31 Aug 2026, AY 2010-11) held standard-software payments not royalty under domestic s.9(1)(vi), so no TDS; the Delhi HC in <i>CIT v. Amazon Web Services</i> (2025) held cloud-computing fees not royalty or fees for included services. On FTS, <i>GVK Industries v. ITO</i> (SC, 2015) treated a success fee for financial structuring advice as FTS deemed to arise in India. Under the 2025 Act the domestic definitions are in s.9(6) and s.9(7); the treaty analysis is unchanged."
+     ]
+    },
+    {
+     "h": "6. Interaction and transition",
+     "p": [
+      "Read s.9 with s.5 (scope), s.6 (residence), the treaty override provision (old s.90, now s.159 per commentary), GAAR, and the TDS provisions on payments to non-residents (s.393 per commentary). Deemed accrual is not the end of the inquiry: exemptions, computation rules and treaty relief still apply. Under s.536, income of FY 2025-26 and earlier is governed by 1961-Act s.9; transfers and payments on or after 1 Apr 2026 fall under the 2025 Act. For indirect transfers straddling the change, check the date of transfer and the specified date for valuation."
+     ]
+    },
+    {
+     "h": "7. Practical risk points",
+     "p": [
+      "Common errors: assuming no tax because the non-resident has no PE (domestic business connection may still exist); assuming no TDS because services were rendered abroad (s.9(11)); treating every software or SaaS payment as royalty, or none of it; ignoring SEP for digital vendors from non-treaty jurisdictions; and relying only on a TRC for an offshore exit after <i>Tiger Global</i>. For every cross-border payment, record the s.9 head, the treaty article, the TRC and Form 10F-type data, and the substance of the foreign entity; for share sales, run the ₹10 crore / 50% test on the specified date and file the s.506 report."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Is a non-resident's income deemed to accrue in India under s.9?",
+    "steps": [
+     {
+      "label": "Is it salary for services in India, or a dividend of an Indian company?",
+      "ref": "s.9(3) · s.9(4)",
+      "fail": "Yes → deemed Indian income; check treaty relief"
+     },
+     {
+      "label": "Is it interest, royalty or FTS paid by the Government, a resident, or a non-resident using it for Indian business?",
+      "ref": "s.9(5)–(7) · s.9(11)",
+      "fail": "Yes → deemed Indian income even with no presence or services in India; check treaty definitions"
+     },
+     {
+      "label": "Is there a business connection — agent, stock, orders or SEP?",
+      "ref": "s.9(9) · Rule 13 (2026 Rules, per commentary) · Pride Foramer",
+      "fail": "Yes → only income attributable to Indian operations or SEP is deemed Indian"
+     },
+     {
+      "label": "Is it from property, an asset or a source in India?",
+      "ref": "s.9(2)(a)–(b)",
+      "fail": "Yes → deemed Indian income"
+     },
+     {
+      "label": "Is it a gain on transfer of a capital asset in India, including foreign shares with substantial Indian value?",
+      "ref": "s.9(2)(d) · s.9(10) · Tiger Global (2026)",
+      "fail": "Indian assets > ₹10 crore and ≥ 50% → proportionate gain deemed Indian, unless an exclusion applies"
+     },
+     {
+      "label": "Does a treaty give relief (PE, royalty or FTS definition, capital gains article)?",
+      "ref": "Treaty override provision (old s.90) · TRC · GAAR",
+      "fail": "No treaty or relief denied → tax under domestic rates"
+     }
+    ],
+    "end": "Not deemed to accrue in India → outside s.5(2) unless received in India"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Source rules at the Supreme Court and in Parliament",
+     "events": [
+      {
+       "date": "2007",
+       "label": "Ishikawajima-Harima (SC) — offshore supplies lack territorial nexus; services must be rendered in India",
+       "tone": "good"
+      },
+      {
+       "date": "2010",
+       "label": "Explanation to s.9: interest, royalty and FTS taxable regardless of rendering services in India",
+       "tone": "bad"
+      },
+      {
+       "date": "20 Jan 2012",
+       "label": "Vodafone International (SC) — offshore share sale not taxable",
+       "tone": "good"
+      },
+      {
+       "date": "28 May 2012",
+       "label": "Finance Act, 2012 — indirect transfer (Explanations 4–5) and wider royalty, retrospectively",
+       "tone": "bad"
+      },
+      {
+       "date": "2018–2021",
+       "label": "SEP inserted (2018) and made operative with ₹2 crore / 3 lakh user thresholds (2021)",
+       "tone": "bad"
+      },
+      {
+       "date": "2 Mar 2021",
+       "label": "Engineering Analysis (SC) — software licence payments not royalty under treaties",
+       "tone": "good"
+      },
+      {
+       "date": "Aug 2021",
+       "label": "Taxation Laws (Amendment) Act, 2021 — retrospective indirect-transfer demands withdrawn",
+       "tone": "good"
+      },
+      {
+       "date": "Oct 2025",
+       "label": "Pride Foramer (SC) — business connection taxable without a PE",
+       "tone": "bad"
+      },
+      {
+       "date": "15 Jan 2026",
+       "label": "Tiger Global (SC) — Flipkart indirect-transfer gains taxable; TRC not conclusive",
+       "tone": "key"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 — s.9 recast into 13 sub-sections",
+       "tone": "key"
+      },
+      {
+       "date": "Aug–Sep 2026",
+       "label": "Solize Partners (Kar HC) and Teva (Del HC) — software not royalty; Indian payer alone not enough",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours assessee"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Which nexus triggers each head of s.9",
+     "cols": [
+      "Payer in India",
+      "Use or activity in India",
+      "Presence of payee needed"
+     ],
+     "rows": [
+      {
+       "label": "Business connection / SEP — s.9(2)(c), 9(9)",
+       "v": [
+        "—",
+        "yes",
+        "mid"
+       ]
+      },
+      {
+       "label": "Property, asset or source in India — s.9(2)(a)–(b)",
+       "v": [
+        "—",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Transfer of Indian capital asset / indirect transfer — s.9(2)(d), 9(10)",
+       "v": [
+        "—",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Salary — s.9(3)",
+       "v": [
+        "mid",
+        "yes",
+        "—"
+       ]
+      },
+      {
+       "label": "Dividend of Indian company — s.9(4)",
+       "v": [
+        "yes",
+        "—",
+        "no"
+       ]
+      },
+      {
+       "label": "Interest, royalty, FTS — s.9(5)–(7)",
+       "v": [
+        "yes",
+        "mid",
+        "no"
+       ]
+      }
+     ],
+     "note": "yes = ✔ the factor triggers the head; no = ✘ not needed; mid = depends (SEP needs no physical presence but a dependent agent or fixed activity does; salary of Government employees abroad is taxed by payer; for non-resident payers, use in an Indian business is what counts); — = not relevant. Simplified view of the statutory tests."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.9(1)(i) — business connection, property, asset, source, capital asset",
+     "new": "s.9(2)",
+     "note": "Main limb; 'directly or indirectly' now visibly covers transfer of capital assets"
+    },
+    {
+     "old": "Explanations 1–3A to s.9(1)(i) — attribution, agents, SEP",
+     "new": "s.9(9), s.9(13)",
+     "note": "Export-purchase exclusion now 'out of India'"
+    },
+    {
+     "old": "Explanations 4–7 to s.9(1)(i) — indirect transfer",
+     "new": "s.9(10)",
+     "note": "Same ₹10 crore / 50% thresholds; pre-2012 provisos not carried over"
+    },
+    {
+     "old": "s.9(1)(ii)–(iii) — salaries",
+     "new": "s.9(3)",
+     "note": "Same rule"
+    },
+    {
+     "old": "s.9(1)(iv) — dividend paid outside India",
+     "new": "s.9(4)",
+     "note": "Same rule"
+    },
+    {
+     "old": "s.9(1)(v)–(vii) — interest, royalty, FTS",
+     "new": "s.9(5)–(7)",
+     "note": "Royalty refers to 'transfer or grant' of rights"
+    },
+    {
+     "old": "s.9(1)(viii) — sums paid to non-residents",
+     "new": "s.9(8)",
+     "note": "Same rule"
+    },
+    {
+     "old": "Explanation after s.9(2) — no presence or services needed",
+     "new": "s.9(11)",
+     "note": "Now a sub-section"
+    },
+    {
+     "old": "s.9A — eligible investment funds",
+     "new": "s.9(12) and Schedule I",
+     "note": "Conditions moved to Schedule I"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026 — SEP thresholds (formerly Rule 11UD)",
+     "title": "Significant economic presence",
+     "gist": "₹2 crore of payments in a tax year, or 3 lakh users in India; commentary identifies the 2026 rule as Rule 13 — verify."
+    },
+    {
+     "ref": "Income-tax Rules, 2026 — indirect-transfer valuation and reporting (formerly Rules 11UB, 11UC, 114DB)",
+     "title": "Fair market value of Indian assets; reporting by Indian concern",
+     "gist": "Methods to value Indian and total assets for the 50% test and to compute the proportionate gain; the Indian entity reports the transfer (Form 163 under s.506, per commentary — verify)."
+    },
+    {
+     "ref": "Income-tax Rules, 2026 — attribution to operations in India",
+     "title": "Income attributable to business connection or SEP",
+     "gist": "Commentary points to Rule 9 of the 2026 Rules for methods of attribution — verify before citing."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 41/2021",
+     "date": "03.05.2021",
+     "gist": "Inserted Rule 11UD (1962 Rules): SEP thresholds of ₹2 crore and 3 lakh users, from AY 2022-23."
+    },
+    {
+     "ref": "Taxation Laws (Amendment) Act, 2021",
+     "date": "13.08.2021",
+     "gist": "No indirect-transfer tax demand for transfers before 28 May 2012; pending demands withdrawn subject to conditions."
+    },
+    {
+     "ref": "Finance Act, 2025",
+     "date": "w.e.f. 01.04.2025",
+     "gist": "Abolished the 6% equalisation levy on online advertising services, leaving SEP and treaty PE rules as the main tools for digital income."
+    },
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026, including the SEP thresholds and indirect-transfer valuation and reporting rules under the 2025 Act."
+    },
+    {
+     "ref": "Press Release, CBDT",
+     "date": "01.04.2026",
+     "gist": "Income-tax Act, 2025 in force; s.9 applies from tax year 2026-27."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Teva Pharmaceuticals USA Inc. v. Revenue (batch)",
+     "court": "Delhi HC",
+     "date": "15.09.2026",
+     "cite": "Writ petitions (reported)",
+     "held": "A payment by an Indian resident to a non-resident does not by itself make income accrue in India; the s.9 heads are specific; reassessment notices quashed. 1961 Act; carried over. Verify against the certified copy.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Solize Partners India Pvt. Ltd. v. ITO",
+     "court": "Karnataka HC",
+     "date": "2026 (reported 31.08.2026)",
+     "cite": "Appeal under s.260A, AY 2010-11; 2026 taxguru.in 12061",
+     "held": "Payments to non-resident owners for standardised software licences are not royalty under s.9(1)(vi); no withholding under s.195. 1961 Act; carried over to s.9(6).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Authority for Advance Rulings (Income Tax) v. Tiger Global International II Holdings",
+     "court": "Supreme Court",
+     "date": "15.01.2026",
+     "cite": "Civil appeal (judgment of Pardiwala and Mahadevan JJ.)",
+     "held": "Gains from the 2018 sale of shares of Flipkart's Singapore company taxable in India as an indirect transfer; India–Mauritius grandfathering covers only direct transfers; TRC not conclusive; AAR's prima facie conduit finding upheld; GAAR and Rule 10U can apply. 1961 Act; carried over to s.9(10).",
+     "status": "Binding"
+    },
+    {
+     "name": "Pride Foramer S.A. v. CIT",
+     "court": "Supreme Court",
+     "date": "Oct 2025",
+     "cite": "2025 LiveLaw (SC) 1015",
+     "held": "A non-resident with a business connection in India is taxable under ss.5(2) and 9(1)(i) without any PE or office in India; PE is relevant only for treaty relief. 1961 Act; carried over to s.9(2) and (9).",
+     "status": "Binding"
+    },
+    {
+     "name": "Hyatt International Southwest Asia Ltd. v. Additional Director of Income Tax",
+     "court": "Supreme Court",
+     "date": "Jul 2025",
+     "cite": "India–UAE DTAA",
+     "held": "Pervasive strategic and operational control over Indian hotels gave the UAE company a fixed-place PE; profits attributable to it taxable in India. Treaty ruling, relevant to attribution under s.9(9).",
+     "status": "Related"
+    },
+    {
+     "name": "CIT v. Amazon Web Services",
+     "court": "Delhi HC",
+     "date": "2025 (reported 16.06.2025)",
+     "cite": "India–US DTAA",
+     "held": "Cloud-computing fees paid by an Indian customer are not royalty or fees for included services; with no PE, not taxable in India. 1961 Act; carried over.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Engineering Analysis Centre of Excellence Pvt. Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "02.03.2021",
+     "cite": "(2021) 432 ITR 471",
+     "held": "Payments for end-user and distributor software licences are not royalty under the treaties; no copyright transferred; retrospective domestic widening does not alter treaty terms; no TDS. 1961 Act; carried over to s.9(6).",
+     "status": "Binding"
+    },
+    {
+     "name": "GVK Industries Ltd. v. ITO",
+     "court": "Supreme Court",
+     "date": "2015",
+     "cite": "(2015) 371 ITR 453",
+     "held": "Success fee to a non-resident for financial structuring consultancy is fees for technical services deemed to arise in India; tax to be withheld. 1961 Act; carried over to s.9(7).",
+     "status": "Binding"
+    },
+    {
+     "name": "Vodafone International Holdings B.V. v. Union of India",
+     "court": "Supreme Court",
+     "date": "20.01.2012",
+     "cite": "(2012) 341 ITR 1",
+     "held": "Offshore sale of a foreign company holding Indian assets is not a transfer of a capital asset in India. Overcome by the retrospective Explanations of 2012, now s.9(10).",
+     "status": "Overridden"
+    },
+    {
+     "name": "Ishikawajima-Harima Heavy Industries Ltd. v. DIT",
+     "court": "Supreme Court",
+     "date": "2007",
+     "cite": "(2007) 288 ITR 408",
+     "held": "Offshore supply and services for an Indian project did not accrue in India; territorial nexus needed. The 'services rendered in India' reading for FTS was overridden by the 2010 Explanation, now s.9(11); the attribution principle still applies.",
+     "status": "Overridden"
+    },
+    {
+     "name": "No reported ruling yet on s.9 of the 2025 Act",
+     "court": "—",
+     "date": "as of 28.11.2026",
+     "cite": "",
+     "held": "We found no reported judgment construing s.9 of the 2025 Act. Because the source rules match 1961-Act s.9 in substance, the rulings above should carry over.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Remittance forms for payments to non-residents (successors to Forms 15CA/15CB)",
+     "use": "Payer's and accountant's certification of the s.9 head, treaty article and withholding before a foreign remittance — verify the 2026 Rules form numbers."
+    },
+    {
+     "form": "Tax residency certificate and Form 10F-type declaration",
+     "use": "Needed for treaty relief; after Tiger Global, not conclusive by itself."
+    },
+    {
+     "form": "Form 163 (per commentary)",
+     "use": "Reporting by an Indian concern of an indirect transfer of its shares or assets under s.506 (formerly Form 49D) — verify."
+    },
+    {
+     "form": "ITR forms for tax year 2026-27",
+     "use": "Non-residents report Indian-source income under s.9 heads and treaty positions."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Section 9 of Income-tax Act, 2025: Income Deemed to Accrue or Arise in India",
+     "author": "MD Akil Ahmed, CA",
+     "source": "TaxGuru",
+     "date": "2 Nov 2026",
+     "url": "https://taxguru.in/?p=1097287",
+     "gist": "Walks through all thirteen sub-sections, the SEP and indirect-transfer thresholds and the TDS link, stressing that deemed accrual is only the first step before exemptions and treaties."
+    },
+    {
+     "title": "Section 9 – Income Deemed to Accrue in India | 1961 vs 2025 Act",
+     "author": "Taxmann editorial",
+     "source": "Taxmann",
+     "date": "27 Oct 2025 (updated 1 Sep 2026)",
+     "url": "https://www.taxmann.com/post/blog/section-9-income-deemed-to-accrue-in-india",
+     "gist": "Clause-by-clause mapping of old s.9 and s.9A to the new sub-sections, noting the drafting changes on export purchases, royalty and the meaning of 'through'."
+    },
+    {
+     "title": "Taxability of share sale under India–Mauritius DTAA: judgement summary",
+     "author": "editorial",
+     "source": "Supreme Court Observer",
+     "date": "2026",
+     "url": "https://www.scobserver.in/reports/taxability-of-share-sale-under-india-mauritius-dtaa-judgement-summary/",
+     "gist": "Summarises the Tiger Global holdings on TRCs, conduits, the limits of treaty grandfathering for indirect transfers, and GAAR."
+    },
+    {
+     "title": "Karnataka HC Holds Standard Software Payments Not Royalty u/s 9(1)(vi), No TDS",
+     "author": "CA Vijayakumar Shetty",
+     "source": "TaxGuru",
+     "date": "31 Aug 2026",
+     "url": "https://taxguru.in/income-tax/karnataka-hc-holds-standard-software-payments-not-royalty-9-1-vi-no-tds.html",
+     "gist": "Case note on Solize Partners applying the Engineering Analysis reasoning to domestic royalty for AY 2010-11."
+    },
+    {
+     "title": "No Royalty in the Clouds: Between Copyright and Consumption",
+     "author": "Rupam Dubey and Kartik Sharma",
+     "source": "SpicyIP",
+     "date": "16 Jun 2025",
+     "url": "https://spicyip.com/2025/06/no-royalty-in-the-clouds-between-copyright-and-consumption.html",
+     "gist": "Analyses the Delhi HC's AWS ruling on why cloud access is neither use of equipment nor a copyright licence, and its 'make available' reasoning."
+    }
+   ],
+   "checklist": [
+    "For every payment to a non-resident, record the s.9 head (2)–(8), the treaty article and the withholding rate before remitting.",
+    "Do not stop at 'no PE': test domestic business connection, including dependent agents and SEP (Pride Foramer, 2025).",
+    "Remember s.9(11): interest, royalty and FTS can be Indian-source even if services are rendered abroad and the payee has no presence in India.",
+    "Classify software, SaaS and cloud payments on their facts — Engineering Analysis and later HC rulings, not a blanket rule.",
+    "For digital vendors, check the ₹2 crore / 3 lakh user SEP thresholds and treaty protection.",
+    "For offshore share sales, run the ₹10 crore and 50% Indian-asset tests on the specified date and file the s.506 report.",
+    "After Tiger Global, support treaty claims with substance (board, staff, decision-making, funding), not only a TRC; check GAAR exposure.",
+    "When citing 1961-Act s.9 cases for tax year 2026-27 onwards, say expressly which 2025-Act sub-section they now support."
+   ],
+   "sources": [
+    {
+     "t": "Income-tax Act, 2025 — Section 9 (official)",
+     "url": "https://www.incometaxindia.gov.in/w/section-9-245"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://incometaxindia.gov.in/income-tax-act-2025"
+    },
+    {
+     "t": "CBDT utility: 1961 Act vs 2025 Act provisions",
+     "url": "https://incometaxindia.gov.in/utility-to-check-provisions-of-income-tax-act-1961-vis-a-vis-income-tax-act-2025"
+    },
+    {
+     "t": "Income-tax Rules, 2026",
+     "url": "https://incometaxindia.gov.in/income-tax-rule-2026"
+    },
+    {
+     "t": "Supreme Court Observer — Tiger Global judgment summary",
+     "url": "https://www.scobserver.in/reports/taxability-of-share-sale-under-india-mauritius-dtaa-judgement-summary/"
+    }
+   ]
   }
  ],
  "updates": [
@@ -5120,11 +6180,54 @@
      "url": "https://www.jurishour.in/case-compilation/tax-law-daily-bulletin-26-november-2026/"
     }
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "act": "GST",
+   "items": [
+    {
+     "t": "GSTN advisory (17 Nov 2026, as reported): e-invoicing for RCM self-invoices (domestic and import) opens voluntarily from 15 Dec 2026 and becomes mandatory from 1 Jan 2027 for documents dated on or after 15 Dec 2026.",
+     "url": "https://www.gst.gov.in/newsandupdates"
+    },
+    {
+     "t": "Revised refund application form RFD-01 from 1 Dec 2026: HSN columns and two new refund categories added; draft applications must be filed afresh.",
+     "url": "https://calcguru.in/tax-updates/gst-rfd-01-revised-refund-application-1-december-2026/"
+    },
+    {
+     "t": "Rajasthan HC (26 Nov 2026): an order merely uploaded to the GST portal is not 'communicated' for s.107(1), so the appeal limitation does not start from the upload.",
+     "url": "https://calcguru.in/tax-updates/rajasthan-hc-gst-order-portal-upload-not-communicated-appeal-limitation/"
+    },
+    {
+     "t": "GSTAT Agra (Trishul Asphalt, 27 Nov 2026): appeal under the amnesty window not to be rejected because the pre-deposit was paid from the credit ledger; 30 days allowed to pay the cash portion.",
+     "url": "https://calcguru.in/tax-updates/gstat-agra-trishul-asphalt-amnesty-appeal-pre-deposit-credit-ledger/"
+    },
+    {
+     "t": "Gujarat HC (Bhavani Tractor, as reported 27 Nov 2026): delayed set-off of FY 2019-20 liability despite an adequate credit-ledger balance was not wilful suppression; remitted for the s.128A interest and penalty waiver.",
+     "url": "https://calcguru.in/tax-updates/2026/11/27/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "act": "IT",
+   "items": [
+    {
+     "t": "ITAT Delhi (Sanjeev Kumar Sethi, 27 Nov 2026): s.153C assessment quashed — satisfaction recorded in 2022 for a January 2021 search, and that date treated as the deemed search date (1961 Act).",
+     "url": "https://calcguru.in/tax-updates/itat-delhi-sanjeev-kumar-sethi-section-153c-3-satisfaction-after-1-april-2021/"
+    },
+    {
+     "t": "Chhattisgarh HC (Rashmi Lakhotia, as reported 27 Nov 2026): faceless assessment of 29 Sep 2022 set aside because a requested personal hearing was not given; fresh order after hearing allowed.",
+     "url": "https://calcguru.in/tax-updates/2026/11/27/"
+    },
+    {
+     "t": "ITAT Delhi (ITA 5584/Del/2024, order 20 Nov 2026): interest under s.28 of the Land Acquisition Act, 1894 is part of enhanced compensation, not income from other sources.",
+     "url": "https://calcguru.in/tax-updates/2026/11/28/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "12–13",
    "15",
    "17",
    "18",
@@ -5165,7 +6268,6 @@
    "171"
   ],
   "IT": [
-   "9",
    "11",
    "13",
    "15–16",
