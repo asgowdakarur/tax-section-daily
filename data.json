@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-28",
+ "lastUpdated": "2026-11-30",
  "entries": [
   {
    "id": "gst-16",
@@ -6006,6 +6006,2039 @@
      "url": "https://www.scobserver.in/reports/taxability-of-share-sale-under-india-mauritius-dtaa-judgement-summary/"
     }
    ]
+  },
+  {
+   "id": "gst-15",
+   "date": "2026-11-29",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "15",
+   "title": "Value of taxable supply",
+   "chapter": "Chapter IV — Time and Value of Supply",
+   "tags": [
+    "Transaction value",
+    "Related person",
+    "Discounts",
+    "s.15(3)(b)",
+    "Subsidy",
+    "Rule 28(2)",
+    "Corporate guarantee",
+    "Pure agent",
+    "Rules 27–35"
+   ],
+   "summary": "Section 15 fixes the amount on which GST is charged. The default is transaction value — the price actually paid or payable — where the parties are not related and price is the sole consideration. Sub-section (2) adds amounts that must be included, sub-section (3) takes out permitted discounts, and sub-sections (4) and (5) send related-party, non-money and notified supplies to the valuation rules. From 1 November 2026 the Finance Act, 2026 rewrote the post-supply discount test: a section 34 credit note plus the recipient's ITC reversal is now enough, without a prior agreement linked to invoices. In 2026 courts also settled much of the corporate-guarantee valuation fight (Gujarat HC, Aug 2026; Delhi HC, Nov 2026) and the Supreme Court applied s.15(5) to online gaming in Gameskraft.",
+   "glance": [
+    {
+     "k": "Default rule — s.15(1)",
+     "v": "Transaction value: price actually paid or payable, where supplier and recipient are not related and price is the sole consideration"
+    },
+    {
+     "k": "Must be added — s.15(2)",
+     "v": "Non-GST taxes and levies charged by the supplier; supplier's liabilities paid by the recipient; incidental expenses and commission; interest or late fee for delayed payment; price-linked subsidies other than Government subsidies"
+    },
+    {
+     "k": "Discounts excluded — s.15(3)",
+     "v": "(a) shown on the invoice at or before supply; (b) after supply, from 1 Nov 2026, where a s.34 credit note is issued and the recipient reverses the related ITC"
+    },
+    {
+     "k": "When the rules apply — s.15(4)–(5)",
+     "v": "Related or distinct persons, non-money consideration, and notified supplies → Rules 27–35 (incl. 28(2) guarantees, 31A–31C lottery, gaming, casinos)"
+    },
+    {
+     "k": "Hot issues (2026)",
+     "v": "Corporate guarantees: Rule 28(2) upheld but 'whichever is higher' read down and pre-26 Oct 2023 levy barred (Guj HC, Torrent Power); 1% made rebuttable (Del HC, Sterlite Power). Gameskraft (SC): full stake value under Rule 31B"
+    },
+    {
+     "k": "Read with",
+     "v": "ss.2(31), 7, 12–13, 31, 34, 2(84) and Explanation to s.15; Rules 27–35; Circulars 251/08/2025 and 266/12/2026"
+    }
+   ],
+   "text": [
+    {
+     "sub": "15(1)",
+     "t": "The value of a supply of goods or services or both shall be the transaction value, which is the price actually paid or payable for the said supply of goods or services or both where the supplier and the recipient of the supply are not related and the price is the sole consideration for the supply."
+    },
+    {
+     "sub": "15(2)",
+     "t": "The value of supply shall include— (a) any taxes, duties, cesses, fees and charges levied under any law for the time being in force other than this Act, the State Goods and Services Tax Act, the Union Territory Goods and Services Tax Act and the Goods and Services Tax (Compensation to States) Act, if charged separately by the supplier; (b) any amount that the supplier is liable to pay in relation to such supply but which has been incurred by the recipient of the supply and not included in the price actually paid or payable for the goods or services or both; (c) incidental expenses, including commission and packing, charged by the supplier to the recipient of a supply and any amount charged for anything done by the supplier in respect of the supply of goods or services or both at the time of, or before delivery of goods or supply of services; (d) interest or late fee or penalty for delayed payment of any consideration for any supply; and (e) subsidies directly linked to the price excluding subsidies provided by the Central Government and State Governments. [Explanation: the amount of subsidy is included in the value of the supply of the supplier who receives it.]"
+    },
+    {
+     "sub": "15(3)(a)",
+     "t": "The value of the supply shall not include any discount which is given before or at the time of the supply if such discount has been duly recorded in the invoice issued in respect of such supply."
+    },
+    {
+     "sub": "15(3)(b)",
+     "t": "[In substance, from 1 November 2026] Any discount given after the supply has been effected is excluded if a credit note is issued for it under section 34 and input tax credit attributable to the discount, on the basis of that credit note, has been reversed by the recipient. [Before 1 November 2026 the clause also required the discount to be established under an agreement entered into at or before the supply and specifically linked to the relevant invoices. Substituted by s.153 of the Finance Act, 2026; Notification 03/2026-Central Tax.]"
+    },
+    {
+     "sub": "15(4)",
+     "t": "Where the value of the supply of goods or services or both cannot be determined under sub-section (1), the same shall be determined in such manner as may be prescribed."
+    },
+    {
+     "sub": "15(5)",
+     "t": "Notwithstanding anything contained in sub-section (1) or sub-section (4), the value of such supplies as may be notified by the Government on the recommendations of the Council shall be such as may be determined in the prescribed manner."
+    },
+    {
+     "sub": "Explanation",
+     "t": "[Condensed] Persons are 'related' if they are officers or directors of one another's businesses, legally recognised partners, employer and employee, where one holds 25% or more of the other's voting shares, one directly or indirectly controls the other, both are controlled by a third person, they together control a third person, or they are members of the same family. 'Person' includes legal persons, and persons associated in business as sole agent, distributor or concessionaire are related."
+    }
+   ],
+   "textNote": "Sub-sections (1), (2), (3)(a), (4) and (5) follow the CBIC text to the best of our verification. Clause (3)(b) is given in substance in its form from 1 November 2026, based on reports of s.153 of the Finance Act, 2026 and Notification 03/2026-Central Tax; the related-person Explanation is condensed. Confirm the exact wording on the CBIC Taxinformation portal before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: what number the rate is applied to",
+     "p": [
+      "Section 9 levies tax on the value 'determined under section 15', so s.15 is the measure of the levy. It is built on trust in the invoice: where independent parties agree a price and nothing else passes between them, that price is the value. Every other rule in the section deals with a reason to distrust or adjust the invoice — amounts kept off it (s.15(2)), reductions that genuinely lower it (s.15(3)), or relationships and non-money consideration that make it unreliable (s.15(4)–(5)).",
+      "<b>Two gateway conditions.</b> Transaction value applies only if (i) the supplier and recipient are not related, as defined in the Explanation, and (ii) price is the <i>sole</i> consideration. If either fails, value moves to Rules 27–31. Related persons include 25% shareholders, persons under common control, employer and employee, and sole agents or distributors — a wider net than the Companies Act definition."
+     ]
+    },
+    {
+     "h": "2. Section 15(2): what must be added",
+     "p": [
+      "<b>(a) Other taxes.</b> Non-GST levies charged separately by the supplier — for example State levies, TCS under other laws or municipal fees — form part of value; GST itself and compensation cess do not. <b>(b) Supplier's obligations met by the recipient.</b> If the contract makes the supplier liable for an expense and the recipient pays it instead, it is added. The test is whose liability it is. The Uttarakhand HC in <i>New Jai Hind Transport Service</i> (WPMS/646/2023, reported Jan 2025) held that fuel supplied free by the recipient to a transporter was not part of value, because there was no obligation on the supplier to buy it — <i>verify the judgment date before citing</i>. Under service tax, <i>Bhayana Builders</i> (SC, 2018) reached a similar result for free materials, but s.15(2)(b) is worded differently, so the contract must be read clause by clause.",
+      "<b>(c) Incidental expenses and pre-delivery charges</b> — packing, commission, freight or insurance charged up to delivery. Circular 266/12/2026-GST (28 Oct 2026, as reported) treats road tax, insurance and FASTag recoveries in vehicle leasing as part of the composite lease, illustrating the same principle. Reimbursements are excluded only where the supplier acts as a <i>pure agent</i> under Rule 33, meeting all of its conditions. <b>(d) Interest and late fees</b> are added, but their tax point is the date they are received (ss.12(6), 13(6), studied on 28 Nov 2026). <b>(e) Subsidies</b> directly linked to price are added unless paid by the Central or a State Government."
+     ]
+    },
+    {
+     "h": "3. Section 15(3): discounts — and the 1 November 2026 rewrite",
+     "p": [
+      "Pre-supply discounts are excluded if they are shown on the invoice. Post-supply discounts were, until 31 October 2026, excluded only if three conditions met: a prior agreement, a link to specific invoices, and ITC reversal by the recipient. Turnover and volume rebates calculated after the year often failed the first two, and the only other route was a 'financial' credit note without tax adjustment.",
+      "<b>From 1 November 2026</b> (s.153 of the Finance Act, 2026; Notification 03/2026-CT), the exclusion needs only a credit note under s.34 and reversal by the recipient of the ITC attributable to it. Section 34(1) now expressly lists such discounts as a ground for a credit note. The s.34(2) time limit is unchanged: the credit note must be declared by 30 November after the end of the financial year, or the annual return date if earlier — so for FY 2025-26 supplies the window closes on <b>30 November 2026</b>, the day after this entry. The change is reported to be prospective; for earlier periods, the old three-part test still governs.",
+      "<b>Circular 251/08/2025-GST</b> (12 Sep 2025) stays relevant: post-sale discounts from a manufacturer to a dealer are price reductions, not consideration for a separate promotional service by the dealer, and the dealer's own value is what its customer pays — unless the manufacturer has agreed a reduced price with the end customer, in which case the discount is an inducement included in the dealer's value. The Madras HC had reached the same result for dealers in <i>Supreme Paradise</i> (10 Jan 2024). Secondary (commercial) credit notes that do not reduce the supplier's tax need no ITC reversal by the recipient."
+     ]
+    },
+    {
+     "h": "4. Related persons, guarantees and Rule 28",
+     "p": [
+      "Rule 28 values supplies between related or distinct persons at open-market value, then like-kind value, then the cost or residual methods; its second proviso lets the invoice value be accepted where the recipient is eligible for full ITC (Circular 199/11/2023-GST; Circular 210/4/2024-GST for imports). Rule 28(2), inserted by Notification 52/2023-CT from 26 Oct 2023, values a corporate guarantee to a related person at 1% of the guaranteed amount a year, or the actual consideration, 'whichever is higher'.",
+      "<b>2026 position.</b> In <i>Torrent Power Ltd. v. Union of India</i> (Gujarat HC, 14 Aug 2026, batch) the Court upheld s.15(4) and Rule 28(2), distinguished the service-tax ruling in <i>Edelweiss</i>, read down 'whichever is higher' as arbitrary — so the actual commission is the value where one is charged — and held the 1% rule cannot reach periods before 26 Oct 2023. In <i>Sterlite Power Transmission</i> (Delhi HC, 17 Nov 2026, studied under s.7 on 25 Nov) the Court treated free group guarantees as supplies but made the 1% a rebuttable value. The two rulings point the same way: the deemed value is not a floor. Appeals are likely — <i>verify status</i>."
+     ]
+    },
+    {
+     "h": "5. Section 15(5): notified supplies and Gameskraft",
+     "p": [
+      "Sub-section (5) lets the Government override transaction value for notified supplies. Rules 31A (lottery, betting, gambling, horse racing), 31B (online gaming) and 31C (casinos) are the main uses; Rule 32 has special options for money changing, air travel agents, life insurance and second-hand goods. In <i>Skill Lotto Solutions</i> (SC, 3 Dec 2020) the Court refused to exclude prize money from the value of lottery. In <i>DGGI v. Gameskraft Technologies</i> (SC, 27 May 2026, 2026 INSC 595) it applied Rule 31B to tax online real-money gaming on the full amount deposited by players, not only on platform fees, and treated the 2023 amendments as clarificatory. Taxpayers had argued s.15(5) could not be used to depart from 'consideration' in s.2(31); that argument did not prevail."
+     ]
+    },
+    {
+     "h": "6. Interaction with other sections",
+     "p": [
+      "Read s.15 with s.7 (is there a supply and is there consideration?), s.2(31) (consideration, including deposits only when applied), ss.12–13 (when the value becomes taxable), s.31 (invoice contents), s.34 (credit and debit notes, now tied to s.15(3)(b)), s.16(2) proviso and Rule 37 (recipient's payment within 180 days), and Rule 35 (tax-inclusive value where tax was not charged separately). On imports, value for IGST follows the Customs Act, not s.15."
+     ]
+    },
+    {
+     "h": "7. Practical risk map",
+     "p": [
+      "Common exposures: (i) recoveries from customers for freight, insurance, road tax or levies left out of value; (ii) reimbursements claimed as pure-agent amounts without meeting Rule 33; (iii) volume rebates booked through financial credit notes — after 1 Nov 2026 re-test whether a tax credit note under s.34 is now possible, and watch the 30 Nov deadline; (iv) related-party and branch supplies valued at nil without checking the recipient's full ITC eligibility; (v) corporate guarantees valued at 1% where a lower actual commission is charged, or for periods before 26 Oct 2023; (vi) non-Government subsidies linked to price omitted from value. Keep the contract, the costing note and the credit-note trail together for each disputed item."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Working out the value under s.15",
+    "steps": [
+     {
+      "label": "Are supplier and recipient unrelated, and is price the sole consideration?",
+      "ref": "s.15(1) · Explanation (related persons)",
+      "fail": "No → value under Rules 27–31 (s.15(4))"
+     },
+     {
+      "label": "Is the supply notified for special valuation?",
+      "ref": "s.15(5) · Rules 31A–31C, 32 · Gameskraft (SC, 2026)",
+      "fail": "Yes → follow the notified rule, e.g. full stake value for online gaming"
+     },
+     {
+      "label": "Add the s.15(2) items not already in the price",
+      "ref": "s.15(2)(a)–(e)",
+      "fail": "Omitted levies, recipient-paid supplier costs, incidental charges, late fees or linked subsidies → short payment"
+     },
+     {
+      "label": "Exclude amounts received as pure agent",
+      "ref": "Rule 33",
+      "fail": "Any Rule 33 condition missing → reimbursement is part of value"
+     },
+     {
+      "label": "Exclude a pre-supply discount shown on the invoice",
+      "ref": "s.15(3)(a)",
+      "fail": "Not on the invoice → not excluded"
+     },
+     {
+      "label": "Exclude a post-supply discount with a s.34 credit note and recipient's ITC reversal",
+      "ref": "s.15(3)(b) (from 1 Nov 2026) · s.34",
+      "fail": "No tax credit note, or issued after the s.34(2) deadline → value not reduced"
+     }
+    ],
+    "end": "Taxable value — apply the notified rate under s.9 (back-calculate under Rule 35 if the price includes tax)"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "How valuation under s.15 has been tested and changed",
+     "events": [
+      {
+       "date": "7 Mar 2018",
+       "label": "Intercontinental Consultants (SC, service tax) — reimbursed expenses not part of value under the pre-2015 law",
+       "tone": "good"
+      },
+      {
+       "date": "3 Dec 2020",
+       "label": "Skill Lotto (SC) — prize money not deductible from value of lottery",
+       "tone": "bad"
+      },
+      {
+       "date": "26 Oct 2023",
+       "label": "Rule 28(2): related-party corporate guarantees valued at 1% a year (Notf. 52/2023-CT)",
+       "tone": "bad"
+      },
+      {
+       "date": "10 Jan 2024",
+       "label": "Supreme Paradise (Mad HC) — manufacturer's post-sale discount not added to dealer's value",
+       "tone": "good"
+      },
+      {
+       "date": "12 Sep 2025",
+       "label": "Circular 251/08/2025-GST — post-sale and secondary discounts clarified",
+       "tone": "good"
+      },
+      {
+       "date": "27 May 2026",
+       "label": "Gameskraft (SC) — Rule 31B full-deposit value upheld for online gaming",
+       "tone": "key"
+      },
+      {
+       "date": "14 Aug 2026",
+       "label": "Torrent Power (Guj HC) — Rule 28(2) valid; 'whichever is higher' read down; no levy before 26 Oct 2023",
+       "tone": "warn"
+      },
+      {
+       "date": "1 Nov 2026",
+       "label": "s.15(3)(b) and s.34(1) amended — credit note plus ITC reversal replaces prior-agreement test (Finance Act, 2026)",
+       "tone": "good"
+      },
+      {
+       "date": "17 Nov 2026",
+       "label": "Sterlite Power (Del HC) — 1% guarantee value made rebuttable",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "warn",
+       "Mixed"
+      ],
+      [
+       "key",
+       "Supreme Court milestone"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Does it go into the value of supply? (as of 29 Nov 2026)",
+     "cols": [
+      "Included?",
+      "Main authority"
+     ],
+     "rows": [
+      {
+       "label": "Non-GST levy charged separately on the invoice",
+       "v": [
+        "yes",
+        "s.15(2)(a)"
+       ]
+      },
+      {
+       "label": "Supplier's cost paid directly by the recipient",
+       "v": [
+        "yes",
+        "s.15(2)(b)"
+       ]
+      },
+      {
+       "label": "Free material supplied by recipient, no supplier obligation",
+       "v": [
+        "no",
+        "s.15(2)(b) · New Jai Hind (Uttarakhand HC)"
+       ]
+      },
+      {
+       "label": "Reimbursement as a pure agent",
+       "v": [
+        "no",
+        "Rule 33"
+       ]
+      },
+      {
+       "label": "Interest or late fee for delayed payment",
+       "v": [
+        "yes",
+        "s.15(2)(d) — taxed when received"
+       ]
+      },
+      {
+       "label": "Central or State Government subsidy",
+       "v": [
+        "no",
+        "s.15(2)(e)"
+       ]
+      },
+      {
+       "label": "Post-supply discount with s.34 credit note and ITC reversal",
+       "v": [
+        "no",
+        "s.15(3)(b) from 1 Nov 2026"
+       ]
+      },
+      {
+       "label": "Manufacturer's discount to dealer under an end-customer price deal",
+       "v": [
+        "yes",
+        "Circular 251/08/2025-GST"
+       ]
+      }
+     ],
+     "note": "yes = ✔ included in value, no = ✘ excluded. Simplified view; the facts and contract terms decide each case."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 27",
+     "title": "Consideration not wholly in money",
+     "gist": "Open-market value; then money plus money value of non-cash consideration; then value of like-kind supplies; then Rules 30 or 31."
+    },
+    {
+     "ref": "Rule 28",
+     "title": "Related or distinct persons",
+     "gist": "Open-market value, like-kind value, or 90% of price to unrelated customers where goods are resold; invoice value accepted where recipient has full ITC. Rule 28(2): corporate guarantees at 1% a year — read down by the Gujarat and Delhi High Courts in 2026."
+    },
+    {
+     "ref": "Rules 29–31",
+     "title": "Agent, cost and residual methods",
+     "gist": "Principal–agent supplies (Rule 29), 110% of cost (Rule 30) and a reasonable residual method consistent with s.15 (Rule 31)."
+    },
+    {
+     "ref": "Rules 31A–31C",
+     "title": "Lottery, betting, online gaming, casinos",
+     "gist": "Face value or notified price for lottery; full bet value for betting and racing; total deposits for online gaming and casino chips, without deducting winnings."
+    },
+    {
+     "ref": "Rule 32",
+     "title": "Special cases",
+     "gist": "Optional methods for money changing, air travel agents, life insurance, second-hand goods (margin scheme), token and vouchers (historic) and notified services."
+    },
+    {
+     "ref": "Rule 33",
+     "title": "Pure agent",
+     "gist": "Expenditure incurred as pure agent of the recipient is excluded only if all conditions are met: contract authority, separate invoicing, no title or use, and actual amount recovered."
+    },
+    {
+     "ref": "Rule 35",
+     "title": "Value inclusive of tax",
+     "gist": "Where the price includes tax, value = price × 100 ÷ (100 + rate)."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 52/2023-Central Tax",
+     "date": "26.10.2023",
+     "gist": "Inserted Rule 28(2) on valuation of corporate guarantees between related persons."
+    },
+    {
+     "ref": "Circular 204/16/2023-GST",
+     "date": "27.10.2023",
+     "gist": "Applied Rule 28(2) to guarantees by directors and holding companies."
+    },
+    {
+     "ref": "Circular 251/08/2025-GST",
+     "date": "12.09.2025",
+     "gist": "Post-sale and secondary discounts: price reductions, not consideration for dealer services; included in dealer's value only where tied to a manufacturer–end customer price deal.",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2025/09/cbic-clarifies-treatment-of-post-sale-and-secondary-discount-under-gst"
+    },
+    {
+     "ref": "Notification 03/2026-Central Tax",
+     "date": "26.10.2026",
+     "gist": "Brought ss.153–155 of the Finance Act, 2026 into force from 1 Nov 2026: new s.15(3)(b), s.34(1) discount credit notes, and refund changes in s.54(6) and 54(14).",
+     "url": "https://calcguru.in/?p=9897"
+    },
+    {
+     "ref": "Circular 266/12/2026-GST",
+     "date": "28.10.2026",
+     "gist": "Among six clarifications: road tax, insurance and FASTag recoveries in vehicle leasing are part of the composite lease supply (as reported).",
+     "url": "https://calcguru.in/?p=9939"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Sterlite Power Transmission Ltd. v. Union of India",
+     "court": "Delhi HC (Division Bench)",
+     "date": "17.11.2026",
+     "cite": "W.P.(C) 2966/2024 & connected",
+     "held": "Free corporate guarantee to a group company is a supply; Rule 28(2) 1% value read down so that a lower open-market value can be proved with evidence. Appeal likely — verify.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Torrent Power Ltd. v. Union of India (batch)",
+     "court": "Gujarat HC (Division Bench)",
+     "date": "14.08.2026",
+     "cite": "SCA No. 12175 of 2024 & connected",
+     "held": "s.15(4) and Rule 28(2) valid; 'whichever is higher' arbitrary and read down — actual commission is the value where charged; 1% rule cannot apply before 26 Oct 2023. Edelweiss (service tax) distinguished. Appeal likely — verify.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Directorate General of GST Intelligence v. Gameskraft Technologies Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "27.05.2026",
+     "cite": "2026 INSC 595",
+     "held": "Online gaming platforms supply actionable claims; value is the full amount deposited under Rule 31B read with s.15(5); 2023 amendments clarificatory.",
+     "status": "Binding"
+    },
+    {
+     "name": "New Jai Hind Transport Service v. Union of India",
+     "court": "Uttarakhand HC",
+     "date": "reported 03.01.2025",
+     "cite": "WPMS No. 646 of 2023",
+     "held": "Fuel supplied free by the recipient to a transport operator is not part of the value of the transport service under s.15; no consideration or supplier obligation. Verify the judgment date.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M/s Supreme Paradise v. Assistant Commissioner (ST)",
+     "court": "Madras HC",
+     "date": "10.01.2024",
+     "cite": "W.P. No. 13424 of 2023",
+     "held": "Post-supply discounts by a manufacturer to a dealer are not a subsidy to be added to the dealer's value; s.15(3)(b) concerns only the manufacturer's value.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Skill Lotto Solutions Pvt. Ltd. v. Union of India",
+     "court": "Supreme Court",
+     "date": "03.12.2020",
+     "cite": "W.P.(C) No. 961 of 2018",
+     "held": "Prize money cannot be deducted from the taxable value of lottery under s.15; valuation is a matter of statutory regulation.",
+     "status": "Binding"
+    },
+    {
+     "name": "Union of India v. Intercontinental Consultants & Technocrats Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "07.03.2018",
+     "cite": "Service tax, s.67 Finance Act, 1994",
+     "held": "Reimbursable expenses were not part of the value of taxable service before the 2015 amendment. Background to the pure-agent rule under GST.",
+     "status": "Related"
+    },
+    {
+     "name": "Commissioner of Service Tax v. Bhayana Builders Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "19.02.2018",
+     "cite": "Service tax",
+     "held": "Value of materials supplied free by the service recipient is not part of the gross amount charged. Useful by analogy; s.15(2)(b) uses different words.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Tax invoice (Rule 46)",
+     "use": "Shows taxable value, pre-supply discounts and separately charged levies."
+    },
+    {
+     "form": "Credit note under s.34",
+     "use": "From 1 Nov 2026, the document that excludes a post-supply discount from value; declare by 30 Nov after the FY or annual return date."
+    },
+    {
+     "form": "GSTR-1 — Table 9B / GSTR-3B — Table 3.1",
+     "use": "Report credit notes and the net taxable value."
+    },
+    {
+     "form": "GSTR-3B — Table 4(B)",
+     "use": "Recipient's reversal of ITC attributable to the discount credit note."
+    },
+    {
+     "form": "Valuation working paper / CA certificate",
+     "use": "Supports open-market, cost (110%) or guarantee values under Rules 28–31."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Gujarat HC upholds GST on corporate guarantees, strikes down 'whichever is higher' clause",
+     "author": "editorial",
+     "source": "A2Z Taxcorp LLP",
+     "date": "18 Aug 2026",
+     "url": "https://a2ztaxcorp.net/gujarat-hc-upholds-gst-on-corporate-guarantees-strikes-down-whichever-is-higher-clause/",
+     "gist": "Reports the Torrent Power batch: validity of s.15(4) and Rule 28(2) upheld, actual commission to prevail where charged, and no levy for periods before 26 Oct 2023."
+    },
+    {
+     "title": "Taxability of CGs upheld; 1% deemed valuation held prospective and 'whichever is higher' read down",
+     "author": "PwC India editorial",
+     "source": "PwC India Tax Insights",
+     "date": "17 Aug 2026",
+     "url": "https://www.pwc.in/assets/pdfs/news-alert/tax-insights/2026/pwc_india_indirect_tax_insights_17_august_2026_taxability_of_cgs_upheld_1__deemed_valuation_held_prospective_and_whichever_is_higher.pdf",
+     "gist": "Alert on the same Gujarat HC ruling, listing the connected petitions and the practical effect for group guarantees."
+    },
+    {
+     "title": "GST post-sale discount, credit note and refund changes in force from 1 Nov",
+     "author": "editorial",
+     "source": "CalcGuru",
+     "date": "28 Oct 2026",
+     "url": "https://calcguru.in/?p=9897",
+     "gist": "Explains Notification 03/2026-CT and the new s.15(3)(b): credit note plus ITC reversal replaces the prior-agreement test; s.34(2) deadline unchanged."
+    },
+    {
+     "title": "CBIC clarifies treatment of post-sale and secondary discount under GST",
+     "author": "EY editorial",
+     "source": "EY Tax Alert",
+     "date": "Sep 2025",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2025/09/cbic-clarifies-treatment-of-post-sale-and-secondary-discount-under-gst",
+     "gist": "Summarises Circular 251/08/2025-GST on dealer discounts, end-customer price deals and promotional services."
+    },
+    {
+     "title": "High Court overturned ruling requiring post-supply volume discounts to be added to value",
+     "author": "Team AMLEGALS",
+     "source": "AMLEGALS",
+     "date": "2 Jul 2024",
+     "url": "https://amlegals.com/overturned-ruling-taxes-on-post-supply/",
+     "gist": "Case note on Supreme Paradise (Mad HC): a manufacturer's discount to a dealer is not a subsidy in the dealer's value."
+    }
+   ],
+   "checklist": [
+    "For each customer contract, list every recovery (freight, insurance, levies, fuel, road tax) and test it against s.15(2)(a)–(e).",
+    "Claim pure-agent exclusion only where all Rule 33 conditions are documented; otherwise include the reimbursement.",
+    "Post-supply discounts on or after 1 Nov 2026: issue a tax credit note under s.34 and obtain the recipient's ITC reversal; diarise the 30 Nov / annual-return deadline.",
+    "For FY 2025-26 discounts, any s.34 credit note must be declared by 30 Nov 2026.",
+    "Dealer discounts: apply Circular 251/08/2025-GST — check whether any end-customer price deal makes the discount part of the dealer's value.",
+    "Related and distinct persons: confirm the recipient's full ITC eligibility before using invoice value under Rule 28.",
+    "Corporate guarantees: value at actual commission where charged (Torrent Power) and keep evidence for any value below 1% (Sterlite Power); no levy for periods before 26 Oct 2023.",
+    "Where GST was not charged separately, back-calculate under Rule 35 before computing short payment."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information — CGST Act, 2017",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "GST Council",
+     "url": "https://gstcouncil.gov.in/"
+    },
+    {
+     "t": "Supreme Court — Gameskraft judgment (PDF)",
+     "url": "https://api.sci.gov.in/supremecourt/2023/30797/30797_2023_7_1505_71652_Judgement_27-May-2026.pdf"
+    },
+    {
+     "t": "PwC India — Gujarat HC on corporate guarantees (PDF)",
+     "url": "https://www.pwc.in/assets/pdfs/news-alert/tax-insights/2026/pwc_india_indirect_tax_insights_17_august_2026_taxability_of_cgs_upheld_1__deemed_valuation_held_prospective_and_whichever_is_higher.pdf"
+    },
+    {
+     "t": "CalcGuru — Notification 03/2026-CT and s.15(3)(b)",
+     "url": "https://calcguru.in/?p=9897"
+    }
+   ]
+  },
+  {
+   "id": "it-11",
+   "date": "2026-11-29",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "11",
+   "title": "Income not forming part of total income (exemptions through Schedules II to VII)",
+   "chapter": "Chapter III — Incomes which do not form part of total income",
+   "old1961": "Section 10 of the Income-tax Act, 1961 (incomes not included in total income), including the exempt-entity clauses such as s.10(20), 10(23C) and 10(46). Not the same as 1961-Act s.11, which dealt with charitable trusts",
+   "tags": [
+    "Exempt income",
+    "Schedules II–VII",
+    "Agricultural income",
+    "s.10",
+    "10(23C)",
+    "10(46)",
+    "s.14 (old 14A)",
+    "Strict construction"
+   ],
+   "summary": "Section 11 is the gateway to every exemption in the new Act. Instead of the 1961 Act's long s.10 with dozens of clauses, it is a short five-sub-section provision that excludes from total income the incomes listed in Schedules II to VI and makes the persons listed in Schedule VII non-chargeable, in each case only if the conditions in the Schedule are met. If a condition fails in a tax year, the income becomes taxable for that year. Government may make rules and notifications for the Schedules. Because the exemptions themselves are carried from s.10, the 1961 case law carries over — including pending Supreme Court matters on agricultural income (Nuziveedu Seeds) and exempt bodies (Telangana Pollution Control Board).",
+   "glance": [
+    {
+     "k": "s.11(1)–(2) — exempt incomes",
+     "v": "Incomes in Schedules II to VI are excluded from total income, subject to their conditions; if conditions are not met, the income is taxed for that tax year"
+    },
+    {
+     "k": "s.11(3)–(4) — exempt persons",
+     "v": "Persons in Schedule VII are not chargeable on total income, subject to conditions; failure makes them taxable for that year"
+    },
+    {
+     "k": "s.11(5) — rules and notifications",
+     "v": "Central Government can prescribe conditions and notify entities under the Schedules (e.g. Notf. 150/2026, 152/2026)"
+    },
+    {
+     "k": "How the Schedules divide",
+     "v": "II general incomes (agriculture, insurance, PF, NPS); III individuals, HUFs, employees; IV non-residents; V business trusts and sovereign funds; VI IFSC; VII exempt persons"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.10 (all clauses) → s.11 + Schedules II–VII; s.14A → s.14. Do not confuse with old s.11 (charitable trusts)"
+    },
+    {
+     "k": "Read with",
+     "v": "s.14 (no deduction for expenditure on exempt income), s.536 (transition), Income-tax Rules, 2026"
+    }
+   ],
+   "text": [
+    {
+     "sub": "11(1)",
+     "t": "[In substance] In computing the total income of a person for a tax year, any income which falls within any of the classes enumerated in Schedules II, III, IV, V and VI shall not be included, subject to fulfilment of the conditions specified in those Schedules."
+    },
+    {
+     "sub": "11(2)",
+     "t": "[In substance] Where any income referred to in sub-section (1) does not fulfil the conditions specified in the relevant Schedule in any tax year, such income shall be charged to tax under this Act on the total income for that tax year."
+    },
+    {
+     "sub": "11(3)",
+     "t": "[In substance] A person specified in Schedule VII shall not be chargeable to tax on its total income for a tax year, subject to fulfilment of the conditions specified in that Schedule."
+    },
+    {
+     "sub": "11(4)",
+     "t": "[In substance] Where a person referred to in sub-section (3) does not fulfil the conditions specified in Schedule VII in any tax year, its income shall be charged to tax under this Act for that tax year."
+    },
+    {
+     "sub": "11(5)",
+     "t": "[In substance] The Central Government may, for the purposes of this section, make rules or issue notifications under Schedules II to VII."
+    }
+   ],
+   "textNote": "The five sub-sections are given in substance from secondary reproductions (EZTax, ClearTax, Upstox) and short published extracts, not verbatim; the official section page on incometaxindia.gov.in was not loaded during this run. The contents of each Schedule are summarised from commentary. Confirm the exact wording and any Finance Act, 2026 changes to the Schedules before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose and structure: a short gateway, long Schedules",
+     "p": [
+      "Under the 1961 Act, s.10 ran to more than fifty clauses with sub-clauses, provisos and Explanations, mixing exempt <i>incomes</i> with exempt <i>persons</i>. The 2025 Act separates the two. Section 11(1) points to five Schedules of incomes; s.11(3) points to Schedule VII for persons. The conditions now sit beside each entry in the Schedule, and s.11(2) and (4) state once, for all entries, the consequence of failing them: the income is taxed for that tax year.",
+      "<b>Numbering trap:</b> s.11 of the 2025 Act is the successor of 1961-Act <b>s.10</b>, not of old s.11. Charitable and religious trusts (old ss.11–13 and 12AB) are dealt with in the 2025 Act's separate regime for registered non-profit organisations — <i>verify the exact section numbers</i> before citing. A 1961 case on 's.11 income of a trust' does not support s.11 of the 2025 Act."
+     ]
+    },
+    {
+     "h": "2. What each Schedule covers",
+     "p": [
+      "<b>Schedule II</b> — incomes exempt for anyone who meets the conditions: agricultural income (old s.10(1)), life-insurance maturity sums within premium limits (old s.10(10D)), provident fund and Sukanya Samriddhi payments, NPS closure amounts, scholarships and similar items. <b>Schedule III</b> — exemptions tied to the kind of person: sums received by a member from an HUF and a partner's share of firm profit (old s.10(2), 10(2A)), employee allowances, gratuity and pensions, compensation on compulsory acquisition of agricultural land. <b>Schedule IV</b> — non-residents and foreign companies: NRE interest, salary of foreign officials, short-stay foreign employees and crew. <b>Schedule V</b> — business trusts and sovereign and pension funds investing in Indian infrastructure (old s.10(23FC)–(23FE)). <b>Schedule VI</b> — IFSC units and their investors. <b>Schedule VII</b> — exempt persons such as notified funds, local authorities, regulatory and welfare boards, and educational or medical institutions (old s.10(20), 10(23C), 10(46) and others).",
+      "This summary follows commentary (ClearTax; Upstox, Dec 2025). The Schedules are long; check the specific entry, its conditions and any Finance Act, 2026 change before advising."
+     ]
+    },
+    {
+     "h": "3. Reading exemptions: strict on eligibility, fair on application",
+     "p": [
+      "Exemptions are construed against the claimant where there is genuine ambiguity. The Constitution Bench in <i>Commissioner of Customs v. Dilip Kumar & Co.</i> (SC, 30 Jul 2018) held that the burden is on the person claiming an exemption to bring the case squarely within it, and that ambiguity in an exemption is resolved in favour of the Revenue. Courts still read conditions purposively once eligibility is shown. Because the Schedules reproduce the old s.10 conditions in substance, this 1961-Act approach carries over.",
+      "<b>Conditions now year-specific.</b> Section 11(2) and (4) make the tax consequence arise in the tax year in which the condition fails — for example, a policy whose premium exceeds the limit, or a notified body that stops meeting its objects. This is closer to the old withdrawal provisions in individual clauses than a new rule, but it is now general."
+     ]
+    },
+    {
+     "h": "4. Agricultural income — the live Supreme Court question",
+     "p": [
+      "Agricultural income is the largest exemption by value and carries over to Schedule II. The foundational test from <i>CIT v. Raja Benoy Kumar Sahas Roy</i> (SC, 1957, carried over) requires basic operations on land — tilling, sowing, planting — not merely activities connected with produce. In <i>Nuziveedu Seeds</i> the Revenue disputes an exemption of about ₹39.26 crore on seed income, arguing the company only processed seeds grown by contract farmers. The ITAT and the Telangana HC (8 Sep 2025) allowed the claim; the Supreme Court admitted the Revenue's appeal (reported 8 Aug 2026). <i>Status: Pending.</i> Until it is decided, seed, nursery and contract-farming businesses should keep evidence of their own operations on land."
+     ]
+    },
+    {
+     "h": "5. Exempt persons in Schedule VII — education and public bodies",
+     "p": [
+      "Schedule VII inherits the 1961 Act's entity exemptions. For educational institutions under old s.10(23C), <i>New Noble Educational Society v. CCIT</i> (SC, 19 Oct 2022, carried over) read 'solely' for education strictly — the institution must exist only for education, not for profit; the Court later clarified the timing of its effect (<i>verify</i>). In <i>CIT v. Deccan Education Society</i> (SC, reported 8 Nov 2026) the Court dismissed the Revenue's SLP against a Bombay HC ruling that the s.10(23C)(iiiab) exemption applies to the society as a whole — a non-speaking dismissal, so it does not lay down law but leaves the HC view standing.",
+      "<b>Regulators and boards:</b> the Telangana HC (26 Jul 2021) directed CBDT to decide the Telangana Pollution Control Board's request for notification under old s.10(46) rather than approval under s.10(23C)(iv); CBDT's appeal is pending in the Supreme Court (listed Feb 2026, as reported) — <i>verify status</i>. CBDT continues to issue entity notifications under the new Schedules — for example Notifications 150/2026 (Telangana construction workers' welfare board) and 152/2026 (Regional Air Connectivity Fund Trust, Schedule III Sl. No. 36 read with s.11)."
+     ]
+    },
+    {
+     "h": "6. Interaction: s.14, transition and returns",
+     "p": [
+      "Section 14 of the 2025 Act (old s.14A) bars deduction of expenditure incurred in relation to income that does not form part of total income. <i>Maxopp Investment v. CIT</i> (SC, 12 Feb 2018, carried over) held that the dominant purpose of an investment does not matter — expenditure related to exempt dividend income is disallowed. Tribunals continue to cap the disallowance at the exempt income actually earned; an ITAT Chennai order of 27 Nov 2026 (as reported) deleted Rule 8D disallowances where the assessee had already disallowed an amount equal to its exempt income.",
+      "Under s.536, exemptions for tax year 2025-26 and earlier are claimed under 1961-Act s.10; from tax year 2026-27, under s.11 and the Schedules. Approvals and notifications issued under s.10 should be checked for continuity under the savings clause, and returns must show exempt income in the correct schedule of the new ITR forms."
+     ]
+    },
+    {
+     "h": "7. Practical risk points",
+     "p": [
+      "Common errors: citing old s.10 clause numbers without mapping them to the new Schedule entry; assuming an old s.10 notification automatically continues; claiming agricultural income without proof of operations on land; insurance maturity claimed exempt despite premiums above the limit; ignoring s.14 disallowance for borrowed funds used for exempt investments; and treating a charitable trust's income under s.11 of the new Act. Build a mapping sheet for each client's exempt items — old clause, new Schedule entry, condition, evidence — and re-test it every tax year because s.11(2) and (4) apply year by year."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Is this income exempt under s.11?",
+    "steps": [
+     {
+      "label": "Is the claimant a person listed in Schedule VII?",
+      "ref": "s.11(3) · Schedule VII",
+      "fail": "No → test the income against Schedules II–VI"
+     },
+     {
+      "label": "Does the income fall in an entry of Schedules II–VI?",
+      "ref": "s.11(1)",
+      "fail": "No entry → income is part of total income"
+     },
+     {
+      "label": "Are all conditions of that entry met for this tax year?",
+      "ref": "s.11(2) / (4) · Dilip Kumar (SC, 2018)",
+      "fail": "Condition fails → taxable for that tax year"
+     },
+     {
+      "label": "Is a notification or approval required, and is it in force?",
+      "ref": "s.11(5) · s.536 for old notifications",
+      "fail": "Not notified or lapsed → no exemption"
+     },
+     {
+      "label": "Is the tax year 2026-27 or later?",
+      "ref": "s.536",
+      "fail": "Earlier year → claim under 1961-Act s.10"
+     },
+     {
+      "label": "Disallow related expenditure",
+      "ref": "s.14 (old s.14A) · Maxopp (SC, 2018)",
+      "fail": "Expenses on exempt income claimed → disallowance"
+     }
+    ],
+    "end": "Income excluded from total income (or person not chargeable); report it in the exempt-income schedule of the return"
+   },
+   "charts": [
+    {
+     "type": "matrix",
+     "title": "Where an exemption sits in the 2025 Act",
+     "cols": [
+      "Exempt income",
+      "Exempt person",
+      "Mainly for non-residents"
+     ],
+     "rows": [
+      {
+       "label": "Schedule II — agriculture, insurance, PF, NPS",
+       "v": [
+        "yes",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Schedule III — HUF, partner's share, employee allowances",
+       "v": [
+        "yes",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Schedule IV — NRE interest, foreign officials, crew",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Schedule V — business trusts, sovereign and pension funds",
+       "v": [
+        "yes",
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "Schedule VI — IFSC units and investors",
+       "v": [
+        "yes",
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "Schedule VII — funds, local authorities, boards, institutions",
+       "v": [
+        "no",
+        "yes",
+        "no"
+       ]
+      }
+     ],
+     "note": "yes = ✔, no = ✘, mid = partly (many beneficiaries are foreign funds or investors). Based on commentary summaries of the Schedules; check the specific entry."
+    },
+    {
+     "type": "timeline",
+     "title": "Exemption case law carried over to s.11",
+     "events": [
+      {
+       "date": "1957",
+       "label": "Raja Benoy Kumar Sahas Roy (SC) — agricultural income needs basic operations on land",
+       "tone": "key"
+      },
+      {
+       "date": "12 Feb 2018",
+       "label": "Maxopp Investment (SC) — expenditure on exempt income disallowed regardless of dominant purpose",
+       "tone": "bad"
+      },
+      {
+       "date": "30 Jul 2018",
+       "label": "Dilip Kumar (SC, Constitution Bench) — ambiguity in exemptions favours Revenue",
+       "tone": "bad"
+      },
+      {
+       "date": "26 Jul 2021",
+       "label": "Telangana HC directs CBDT to process s.10(46) notification for the Pollution Control Board",
+       "tone": "good"
+      },
+      {
+       "date": "19 Oct 2022",
+       "label": "New Noble Educational Society (SC) — 'solely' for education read strictly",
+       "tone": "bad"
+      },
+      {
+       "date": "8 Sep 2025",
+       "label": "Telangana HC allows agricultural-income exemption to Nuziveedu Seeds",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 — s.10 replaced by s.11 and Schedules II–VII",
+       "tone": "key"
+      },
+      {
+       "date": "Aug 2026",
+       "label": "SC admits Revenue's appeal in Nuziveedu Seeds",
+       "tone": "warn"
+      },
+      {
+       "date": "Nov 2026",
+       "label": "SC dismisses Revenue SLP in Deccan Education Society (s.10(23C)(iiiab))",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours assessee"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "warn",
+       "Pending"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.10 — opening words and all clauses",
+     "new": "s.11(1)–(2) with Schedules II–VI",
+     "note": "Incomes moved into Schedules with conditions alongside"
+    },
+    {
+     "old": "s.10(1) — agricultural income",
+     "new": "Schedule II",
+     "note": "Same exemption"
+    },
+    {
+     "old": "s.10(2), 10(2A) — HUF receipts, partner's share",
+     "new": "Schedule III",
+     "note": "Per commentary"
+    },
+    {
+     "old": "s.10(4)(ii), 10(6) etc. — non-resident items",
+     "new": "Schedule IV",
+     "note": "Per commentary"
+    },
+    {
+     "old": "s.10(23FC)–(23FE) — business trusts, sovereign funds",
+     "new": "Schedule V",
+     "note": "Per commentary"
+    },
+    {
+     "old": "s.10 IFSC clauses (e.g. 10(4D), 10(4E))",
+     "new": "Schedule VI",
+     "note": "Verify entry numbers"
+    },
+    {
+     "old": "s.10(20), 10(23C), 10(46) etc. — exempt persons",
+     "new": "s.11(3)–(4) with Schedule VII",
+     "note": "Persons, not incomes"
+    },
+    {
+     "old": "s.14A — expenditure on exempt income",
+     "new": "s.14",
+     "note": "Companion disallowance"
+    },
+    {
+     "old": "ss.11–13 — charitable and religious trusts",
+     "new": "Separate regime for registered non-profit organisations",
+     "note": "Not s.11 — verify section numbers"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026 — conditions under Schedules II–VII",
+     "title": "Rules made under s.11(5)",
+     "gist": "Prescribe conditions, forms and approvals for individual exemptions. The proposed Seventh Amendment (Oct 2026) would add Rule 281A and Form 173A for claiming exemption on interest and capital gains from Government securities — check whether finalised."
+    },
+    {
+     "ref": "Rule 288A / Form 180A (Notification 155/2026)",
+     "title": "Annual statement by the New Development Bank",
+     "gist": "Inserted by the Ninth Amendment Rules (27 Nov 2026, as reported): annual electronic statement of exempt income and interest paid in India."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 142/2026 and 143/2026",
+     "date": "16.11.2026",
+     "gist": "Joint Plant Committee: exemption for FYs 2022-23 to 2025-26 using the s.536(2) savings clause, and for tax year 2026-27 under the new Act."
+    },
+    {
+     "ref": "Notification 150/2026",
+     "date": "20.11.2026",
+     "gist": "Telangana Building and Other Construction Workers Welfare Board notified for conditional exemption, tax years 2026-27 and 2027-28.",
+     "url": "https://taxguru.in/income-tax/cbdt-notifies-tax-exemption-income-telangana-construction-workers-welfare-board.html"
+    },
+    {
+     "ref": "Notification 152/2026",
+     "date": "23.11.2026",
+     "gist": "Regional Air Connectivity Fund Trust notified under Schedule III Sl. No. 36 read with s.11, tax years 2026-27 to 2029-30.",
+     "url": "https://taxguru.in/income-tax/cbdt-notifies-regional-air-connectivity-fund-trust-conditional-income-tax-exemption.html"
+    },
+    {
+     "ref": "Notification 155/2026",
+     "date": "27.11.2026",
+     "gist": "Income-tax (Ninth Amendment) Rules, 2026: Rule 288A and Form 180A for the New Development Bank's exempt-income statement (as reported).",
+     "url": "https://calcguru.in/tax-updates/2026/11/29/"
+    },
+    {
+     "ref": "Press Release, CBDT",
+     "date": "01.04.2026",
+     "gist": "Income-tax Act, 2025 in force; exemptions claimed under s.11 and the Schedules from tax year 2026-27."
+    }
+   ],
+   "cases": [
+    {
+     "name": "CIT v. Deccan Education Society",
+     "court": "Supreme Court",
+     "date": "reported 08.11.2026",
+     "cite": "2026 taxguru.in 18330",
+     "held": "Revenue's SLP dismissed (after condoning delay) against the Bombay HC ruling that the s.10(23C)(iiiab) exemption applies to the society as a whole. Non-speaking order. 1961 Act; carried over to Schedule VII.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Income Tax Department v. Nuziveedu Seeds Ltd.",
+     "court": "Supreme Court",
+     "date": "admitted (reported 08.08.2026)",
+     "cite": "2026 TAXSCAN (SC) 227",
+     "held": "Revenue's appeal admitted against the Telangana HC (08.09.2025) allowing exemption under s.10(1) on seed income of about ₹39.26 crore; question is whether processed-seed income is agricultural or business income. 1961 Act; relevant to Schedule II.",
+     "status": "Pending"
+    },
+    {
+     "name": "CBDT v. Telangana State Pollution Control Board",
+     "court": "Supreme Court",
+     "date": "listed 04.02.2026 (as reported)",
+     "cite": "Appeal against Telangana HC, 26.07.2021",
+     "held": "HC had directed CBDT to process the Board's request for notification under s.10(46). Pending in the Supreme Court — verify status. Relevant to Schedule VII.",
+     "status": "Pending"
+    },
+    {
+     "name": "New Noble Educational Society v. Chief Commissioner of Income Tax",
+     "court": "Supreme Court",
+     "date": "19.10.2022",
+     "cite": "(2022) 448 ITR 594",
+     "held": "Under s.10(23C)(vi), an institution must exist 'solely' for education and not for profit; objects must be wholly educational. Later clarification on timing — verify. 1961 Act; carried over to Schedule VII.",
+     "status": "Binding"
+    },
+    {
+     "name": "Commissioner of Customs (Import) v. Dilip Kumar & Co.",
+     "court": "Supreme Court (Constitution Bench)",
+     "date": "30.07.2018",
+     "cite": "(2018) 9 SCC 1",
+     "held": "The claimant must bring the case squarely within an exemption; ambiguity in an exemption notification is resolved in favour of the Revenue. General rule of construction applied to tax exemptions.",
+     "status": "Binding"
+    },
+    {
+     "name": "Maxopp Investment Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "12.02.2018",
+     "cite": "(2018) 402 ITR 640",
+     "held": "Expenditure in relation to exempt dividend income is disallowed under s.14A whatever the dominant purpose of the investment. 1961 Act; carried over to s.14.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Raja Benoy Kumar Sahas Roy",
+     "court": "Supreme Court",
+     "date": "1957",
+     "cite": "(1957) 32 ITR 466",
+     "held": "Agricultural income requires basic operations on the land; subsequent operations alone on spontaneous growth are not enough. 1961 Act (and earlier); carried over to Schedule II.",
+     "status": "Binding"
+    },
+    {
+     "name": "No reported ruling yet on s.11 of the 2025 Act",
+     "court": "—",
+     "date": "as of 29.11.2026",
+     "cite": "",
+     "held": "We found no reported judgment construing s.11 of the 2025 Act. Because the Schedules carry over the s.10 exemptions in substance, the rulings above should apply. An ITAT Chennai order of 27.11.2026 on s.14A was reported without a case name — verify before citing.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "ITR forms for tax year 2026-27 — exempt-income schedule",
+     "use": "Report each exempt income with its Schedule entry; agricultural income above the threshold needs details of land."
+    },
+    {
+     "form": "Approval / notification applications under the 2026 Rules",
+     "use": "For Schedule VII persons and notified entities; check continuity of 1961-Act approvals under s.536."
+    },
+    {
+     "form": "Form 173A (proposed)",
+     "use": "Claim of exemption on interest and capital gains from Government securities under the proposed Rule 281A — check whether notified."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Supreme Court to decide if processed seed sale income is agricultural or business income",
+     "author": "Navasree A.M.",
+     "source": "Taxscan",
+     "date": "8 Aug 2026",
+     "url": "https://www.taxscan.in/top-stories/supreme-court-to-decide-if-processed-seed-sale-income-is-agricultural-or-business-income-for-tax-exemption-1449827",
+     "gist": "Reports the admission of the Revenue's appeal in Nuziveedu Seeds and the dispute over contract farming and seed processing."
+    },
+    {
+     "title": "Supreme Court upholds s.10(23C)(iiiab) relief for Deccan Education Society",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "8 Nov 2026",
+     "url": "https://taxguru.in/income-tax/supreme-court-upholds-section-10-23c-iiiab-relief-deccan-education-society.html",
+     "gist": "Notes the SLP dismissal and that the brief order does not examine the exemption on merits."
+    },
+    {
+     "title": "Income Tax Act 2025 section 11: exempted income list explained",
+     "author": "Sangeeta Ojha",
+     "source": "Upstox",
+     "date": "5 Dec 2025",
+     "url": "https://upstox.com/news/personal-finance/tax/income-tax-act-2025-section-11-exempted-income-list-explained/article-185675",
+     "gist": "Walks through the five sub-sections and gives examples of incomes in each Schedule, from agriculture and insurance to IFSC."
+    },
+    {
+     "title": "Section 11 Income Tax Act 2025 – exempt incomes explained",
+     "author": "editorial",
+     "source": "ClearTax",
+     "date": "undated",
+     "url": "https://cleartax.in/s/section-11-income-tax-act-2025",
+     "gist": "Explains why exemptions moved from s.10 to Schedules and outlines what each of Schedules II to VII covers."
+    },
+    {
+     "title": "Challenge on provision u/s 10(46): SC to hear CBDT's appeal against TPCB",
+     "author": "Yogitha S. Yogesh",
+     "source": "Taxscan",
+     "date": "14 Nov 2025",
+     "url": "https://www.taxscan.in/top-stories/challenge-on-provision-u-s-of-the-income-tax-act-sc-to-hear-cbdts-appeal-against-tpcb-1437169",
+     "gist": "Reports the pending appeal on whether CBDT must notify a State pollution board under s.10(46) rather than approve it under s.10(23C)."
+    }
+   ],
+   "checklist": [
+    "Map every exempt item claimed by the client from its old s.10 clause to the new Schedule entry, with the condition and evidence.",
+    "Re-test conditions every tax year — s.11(2) and (4) tax the income for the year in which a condition fails.",
+    "Check that notifications and approvals issued under s.10 continue under s.536, or obtain fresh ones under the 2026 Rules.",
+    "For agricultural income, keep evidence of operations on land (leases, cultivation costs, labour); watch the Nuziveedu Seeds appeal.",
+    "For educational and medical institutions, confirm 'solely' for the stated purpose and the correct Schedule VII entry.",
+    "Compute the s.14 disallowance for expenditure on exempt income; limit it to the exempt income earned where the facts support that.",
+    "Do not cite 1961-Act s.11 (charitable trusts) cases for s.11 of the 2025 Act; use the non-profit organisation provisions instead.",
+    "For tax year 2025-26 and earlier, claim exemptions under 1961-Act s.10."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://incometaxindia.gov.in/income-tax-act-2025"
+    },
+    {
+     "t": "CBDT utility: 1961 Act vs 2025 Act provisions",
+     "url": "https://incometaxindia.gov.in/utility-to-check-provisions-of-income-tax-act-1961-vis-a-vis-income-tax-act-2025"
+    },
+    {
+     "t": "Income-tax Rules, 2026",
+     "url": "https://incometaxindia.gov.in/income-tax-rule-2026"
+    },
+    {
+     "t": "e-Filing portal — latest news",
+     "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+     "t": "EZTax — Section 11, Income-tax Act, 2025",
+     "url": "https://eztax.in/income-tax-act-2025/section-11"
+    }
+   ]
+  },
+  {
+   "id": "gst-17",
+   "date": "2026-11-30",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "17",
+   "title": "Apportionment of credit and blocked credits",
+   "chapter": "Chapter V — Input Tax Credit",
+   "tags": [
+    "ITC",
+    "Blocked credit",
+    "17(5)(d)",
+    "Plant and machinery",
+    "Safari Retreats",
+    "Rule 42/43",
+    "Banks 50%"
+   ],
+   "summary": "Section 17 takes the credit that s.16 allows and trims it. Sub-sections (1)–(3) split credit between business and non-business use, and between taxable and exempt supplies. Sub-section (4) gives banks and NBFCs a 50% option. Sub-section (5) lists credits that are blocked outright. After the Supreme Court's 2024 ruling in Safari Retreats, Parliament amended s.17(5)(d) retrospectively in 2025. Tribunals are now applying the amended text strictly, while the courts are drawing limits on how far the block reaches.",
+   "glance": [
+    {
+     "k": "Who it applies to",
+     "v": "Every registered person whose inputs serve mixed uses, or who buys any item listed in s.17(5)"
+    },
+    {
+     "k": "Core rule",
+     "v": "Credit only for the business and taxable share (s.17(1)–(2)); blocked items get no credit at all, even if s.16 is met (s.17(5))"
+    },
+    {
+     "k": "Hot issue (2026)",
+     "v": "s.17(5)(d) after the retrospective 'plant and machinery' amendment: GSTAT Bengaluru denies credit on a resort building; Gujarat HC (Kor Chems) says the block needs a taxable supply first"
+    },
+    {
+     "k": "Banks / NBFCs",
+     "v": "Option of 50% of eligible ITC each month (s.17(4)); Circular 261/07/2026-GST (26 Oct 2026) on who may opt and GSTR-3B reporting"
+    },
+    {
+     "k": "Linked provisions",
+     "v": "ss.2(59), 2(119), 7, 16, 18, 49, 155; Sch. III; Rules 38, 42, 43"
+    },
+    {
+     "k": "Key forms",
+     "v": "GSTR-3B Table 4(B)(1)/(B)(2), GSTR-9 Tables 6–7, ITC-03"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Where the goods or services or both are used by the registered person partly for the purpose of any business and partly for other purposes, the amount of credit shall be restricted to so much of the input tax as is attributable to the purposes of his business."
+    },
+    {
+     "sub": "(2)",
+     "t": "Where the goods or services or both are used by the registered person partly for effecting taxable supplies including zero-rated supplies under this Act or under the IGST Act and partly for effecting exempt supplies under the said Acts, the amount of credit shall be restricted to so much of the input tax as is attributable to the said taxable supplies including zero-rated supplies."
+    },
+    {
+     "sub": "(3)",
+     "t": "The value of exempt supply under sub-section (2) shall be such as may be prescribed, and shall include supplies on which the recipient is liable to pay tax on reverse charge basis, transactions in securities, sale of land and, subject to clause (b) of paragraph 5 of Schedule II, sale of building. [Explanation: excludes the value of Schedule III activities, other than those in paragraph 5 and prescribed activities in paragraph 8(a) — as amended from 1 Oct 2023]"
+    },
+    {
+     "sub": "(4)",
+     "t": "A banking company or a financial institution including a non-banking financial company, engaged in supplying services by way of accepting deposits, extending loans or advances, shall have the option either to comply with sub-section (2), or to avail every month an amount equal to fifty per cent of the eligible input tax credit on inputs, capital goods and input services in that month and the rest shall lapse. [Provisos condensed: the option cannot be withdrawn during the financial year; the 50% restriction does not apply to tax paid on supplies from another registered person with the same PAN.]"
+    },
+    {
+     "sub": "(5) — opening",
+     "t": "Notwithstanding anything contained in sub-section (1) of section 16 and sub-section (1) of section 18, input tax credit shall not be available in respect of the following, namely:—"
+    },
+    {
+     "sub": "(5)(a)–(ab)",
+     "t": "Motor vehicles for transport of persons with seating capacity of not more than 13 (including the driver), vessels and aircraft — except when used for further supply of such vehicles, transport of passengers, imparting training, or (for vessels/aircraft) transport of goods; and general insurance, servicing, repair and maintenance of such vehicles, vessels and aircraft, subject to the same exceptions and to manufacturers and insurers. [Condensed]"
+    },
+    {
+     "sub": "(5)(b)",
+     "t": "Food and beverages, outdoor catering, beauty treatment, health services, cosmetic and plastic surgery, leasing or hiring of the above vehicles, vessels or aircraft, life and health insurance, membership of a club, health and fitness centre, and travel benefits to employees on vacation — except where an inward supply of the same category is used for an outward taxable supply of that category or as part of a composite or mixed supply, and except where the employer is obliged under any law to provide it. [Condensed]"
+    },
+    {
+     "sub": "(5)(c)",
+     "t": "Works contract services when supplied for construction of an immovable property (other than plant and machinery) except where it is an input service for further supply of works contract service."
+    },
+    {
+     "sub": "(5)(d)",
+     "t": "Goods or services or both received by a taxable person for construction of an immovable property (other than plant and machinery) on his own account including when such goods or services or both are used in the course or furtherance of business. [The words 'plant or machinery' were replaced by 'plant and machinery' by s.124 of the Finance Act, 2025, with effect from 1 July 2017.]"
+    },
+    {
+     "sub": "(5)(e)–(i)",
+     "t": "(e) goods or services on which tax has been paid under section 10 (composition); (f) goods or services received by a non-resident taxable person, except imported goods; (fa) goods or services used to meet corporate social responsibility obligations under s.135 of the Companies Act, 2013; (g) goods or services used for personal consumption; (h) goods lost, stolen, destroyed, written off or disposed of by way of gift or free samples; (i) any tax paid under section 74 (for periods up to FY 2023-24), or in accordance with ss.129 and 130. [Condensed]"
+    },
+    {
+     "sub": "(6)",
+     "t": "The Government may prescribe the manner in which the credit referred to in sub-sections (1) and (2) shall be attributed."
+    },
+    {
+     "sub": "Explanation",
+     "t": "'Construction' includes re-construction, renovation, additions, alterations or repairs, to the extent of capitalisation, to the said immovable property. 'Plant and machinery' means apparatus, equipment and machinery fixed to earth by foundation or structural support, used for making outward supply, and includes such foundation and structural supports, but excludes land, building or any other civil structures, telecommunication towers, and pipelines laid outside the factory premises."
+    }
+   ],
+   "textNote": "Sub-sections (1), (2), (5)(c), (5)(d) and (6) are given close to the enacted wording. The provisos to (4), clauses (5)(a), (aa), (ab), (b) and (e)–(i), and the Explanations are condensed. Always check the current text on the CBIC Tax Information portal before quoting it in a reply or appeal.",
+   "interpretation": [
+    {
+     "h": "1. What s.17 does that s.16 does not",
+     "p": [
+      "Section 16 asks whether the recipient is <i>eligible</i> for credit at all. Section 17 asks <i>how much</i> of that credit can be kept. It works in two ways. Sub-sections (1)–(3) <b>apportion</b> credit: only the share used for business, and for taxable or zero-rated supplies, survives. The working formula is in Rules 42 (inputs and input services) and 43 (capital goods). Sub-section (5) <b>blocks</b> credit: listed items get nothing, and the opening words override ss.16(1) and 18(1).",
+      "The burden is on the taxpayer. Under s.155, whoever claims credit must prove it is eligible. In practice, a s.17(5) dispute is usually won or lost on records: capitalisation entries, end-use evidence and contracts."
+     ]
+    },
+    {
+     "h": "2. Apportionment: exempt supplies and the Schedule III carve-out",
+     "p": [
+      "Section 17(3) widens 'exempt supply' to include reverse-charge outward supplies, transactions in securities, sale of land and sale of completed buildings. The Explanation, as amended from 1 October 2023, keeps most Schedule III activities out of the denominator. The exceptions are sale of land and buildings (para 5) and the prescribed para 8(a) warehouse transactions, which are counted. This matters for real-estate developers and holding companies, whose common credit can shrink sharply.",
+      "Rule 42 works out the reversal each month (D1 for exempt use, D2 for non-business use) and requires a <i>final</i> calculation for the year. Any shortfall is reversed with interest by the due date of the September return following year-end. Rule 43 spreads capital-goods credit over 60 months. A common error is to apply Rule 42 to capital goods, or to skip the annual true-up altogether."
+     ]
+    },
+    {
+     "h": "3. Banks and NBFCs: the s.17(4) option after Circular 261/07/2026-GST",
+     "p": [
+      "Deposit-taking and lending entities may either apportion under s.17(2) or take a flat 50% of eligible credit each month. The circular issued on 26 October 2026, after the 57th GST Council, clarifies four points. Only registrations engaged in deposits or lending may opt in. If one such registration opts in, all eligible registrations of that entity must follow. Full credit on supplies from a same-PAN unit applies only where that unit has also opted in. The circular also prescribes GSTR-3B reporting, with permanent reversal in Table 4(B)(1) and temporary reversal in 4(B)(2), both before and after the Invoice Management System.",
+      "Officers are told not to take an adverse view of a different <i>reporting</i> method used in earlier periods, provided the amount of credit matches these principles. That gives practical relief in pending audits. Commentators have noted that it does not settle how non-lending verticals within an opting registration should be treated."
+     ]
+    },
+    {
+     "h": "4. Section 17(5)(d): from Safari Retreats to the 2025 amendment",
+     "p": [
+      "In <i>Chief Commissioner of CGST v. Safari Retreats</i> (SC, 3 Oct 2024), the Court upheld clauses (c) and (d) as valid. It then held that 'plant <b>or</b> machinery' in clause (d) was wider than the defined term 'plant and machinery', so a building such as a mall or warehouse built for letting could be a 'plant' if it passed a <i>functionality test</i> on the facts. Parliament responded with s.124 of the Finance Act, 2025, which substituted 'plant and machinery' with effect from 1 July 2017 and brought in the definition that expressly excludes buildings and civil structures. Notification 16/2025-CT brought the change into force from 1 October 2025.",
+      "<b>How tribunals read it now:</b> the GSTAT Bengaluru bench (reported 1 Oct 2026) applied the amended wording to a resort's FY 2019-20 claim and denied credit on the building. It held that running a taxable hospitality business from the building does not lift the block, and that the appellant had not identified any movable items. The validity of the retrospective amendment was not challenged in that appeal. <b>What may still be argued:</b> in <i>Riveria Commercial Developers</i> (Del HC, 10 Aug 2026) the petitioners argued that parts of <i>Safari Retreats</i> survive the amendment, including its reading of 'on his own account'. The Court noted this, allowed them to apply to the adjudicating authority for past-period relief, and allowed exclusion of litigation time under s.14 of the Limitation Act. The question is open — verify before relying on it."
+     ]
+    },
+    {
+     "h": "5. The block needs a taxable inward supply",
+     "p": [
+      "In <i>Kor Chems</i> (Guj HC, reported 19 Sep 2026), a firm had taken credit of GST charged on the assignment of leasehold rights in an industrial plot, then reversed it with interest during an inspection. The High Court held that s.17(5)(d) presupposes a <i>taxable</i> inward supply. Where the transaction is not a supply under s.7 or not taxable under s.9 — following its earlier line on assignment of leasehold rights — the credit cannot be treated as blocked, and the reversal and interest had no legal basis. The ruling is narrow: it does not open the block for construction itself. It does show that the first question in a s.17(5) case is whether there was a taxable inward supply at all."
+     ]
+    },
+    {
+     "h": "6. Clause (b) and the employer exception",
+     "p": [
+      "Food, health insurance, club membership and similar supplies are blocked unless (i) they are used for an outward supply of the same category, or as part of a composite or mixed supply, or (ii) the employer is <i>obliged under any law</i> to provide them. Circular 172/04/2022-GST clarified that this 'obligatory under law' proviso applies to the whole of clause (b). So canteen services required under the Factories Act, or group health cover required by statute, qualify, but voluntary perks do not. Separately, perquisites given to employees under the employment contract are not a 'supply' under Schedule III and do not attract output tax. The two points are often confused in audits."
+     ]
+    },
+    {
+     "h": "7. Risk map for practitioners",
+     "p": [
+      "Most s.17 demands in 2025–26 come from: (i) credit on construction, renovation and repairs that were capitalised in the books (the Explanation applies to the extent of capitalisation, so the accounting entry is decisive); (ii) the annual Rule 42 true-up being skipped; (iii) motor vehicles and their insurance and repairs claimed without one of the statutory uses; (iv) free samples and write-offs (clause (h)) without a matching reversal; and (v) CSR spend (clause (fa)). Map each capital-expenditure ledger to clause (c) or (d) before filing GSTR-9, and keep fixed-asset registers that separate movable machinery from civil work."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Is this credit blocked or apportioned? — test in this order",
+    "steps": [
+     {
+      "label": "Was there a taxable inward supply?",
+      "ref": "ss.7, 9 · Kor Chems (Guj HC, 2026)",
+      "fail": "Not a taxable supply → s.17(5) block does not arise, and nor does credit"
+     },
+     {
+      "label": "Does the item fall in a s.17(5) clause?",
+      "ref": "s.17(5)(a)–(i)",
+      "fail": "Listed item → credit blocked unless a statutory exception applies"
+     },
+     {
+      "label": "Does a clause-specific exception apply?",
+      "ref": "e.g. further supply, same-category output, obligatory under law",
+      "fail": "No exception → reverse in GSTR-3B Table 4(B)(1)"
+     },
+     {
+      "label": "Construction: plant and machinery, or a building/civil structure?",
+      "ref": "s.17(5)(c)–(d) + Explanation · Finance Act 2025",
+      "fail": "Building, civil structure, tower, outside pipeline → blocked (to the extent capitalised)"
+     },
+     {
+      "label": "Used partly for non-business purposes?",
+      "ref": "s.17(1) · Rule 42 (D2) / Rule 43",
+      "fail": "Reverse the non-business share"
+     },
+     {
+      "label": "Used partly for exempt supplies?",
+      "ref": "s.17(2)–(3) · Rule 42 (D1) / Rule 43",
+      "fail": "Reverse the exempt share; annual true-up with interest"
+     },
+     {
+      "label": "Bank / NBFC that has opted for 50%?",
+      "ref": "s.17(4) · Rule 38 · Circular 261/07/2026",
+      "fail": "Take 50%; the rest lapses (same-PAN supplies excepted)"
+     }
+    ],
+    "end": "Net eligible credit stays in the electronic credit ledger"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "The s.17(5)(d) 'plant' question, 2019–2026",
+     "events": [
+      {
+       "date": "Apr 2019",
+       "label": "Safari Retreats (Orissa HC) — reads down s.17(5)(d) to allow credit on a mall built for letting",
+       "tone": "good"
+      },
+      {
+       "date": "3 Oct 2024",
+       "label": "Safari Retreats (SC) — clauses (c) and (d) valid; 'plant or machinery' open to a functionality test",
+       "tone": "key"
+      },
+      {
+       "date": "20 Nov 2024",
+       "label": "Bharti Airtel (SC, CENVAT) — mobile towers and prefabricated shelters are movable capital goods; under GST, towers stay excluded by definition",
+       "tone": "warn"
+      },
+      {
+       "date": "Mar 2025",
+       "label": "Finance Act, 2025, s.124 — 'plant or machinery' becomes 'plant and machinery' from 1 July 2017",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Oct 2025",
+       "label": "Amendment in force (Notification 16/2025-CT)",
+       "tone": "bad"
+      },
+      {
+       "date": "10 Aug 2026",
+       "label": "Riveria Commercial Developers (Del HC) — past-period relief left to the adjudicating authority; Limitation Act s.14 benefit allowed",
+       "tone": "warn"
+      },
+      {
+       "date": "Sep 2026",
+       "label": "Kor Chems (Guj HC) — no block where there is no taxable inward supply",
+       "tone": "good"
+      },
+      {
+       "date": "Oct 2026",
+       "label": "GSTAT Bengaluru — resort building is not plant and machinery; ₹9.32 lakh demand upheld",
+       "tone": "bad"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "warn",
+       "Balanced / procedural"
+      ],
+      [
+       "key",
+       "Supreme Court"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Common construction-related spends under s.17(5)(c)/(d) after the 2025 amendment",
+     "cols": [
+      "Credit blocked?",
+      "Main condition"
+     ],
+     "rows": [
+      {
+       "label": "Factory building, office, mall, hotel structure",
+       "v": [
+        "yes",
+        "—"
+       ]
+      },
+      {
+       "label": "Machinery fixed on foundation, and that foundation",
+       "v": [
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "Telecom towers; pipelines outside the factory",
+       "v": [
+        "yes",
+        "—"
+       ]
+      },
+      {
+       "label": "Repairs and renovation charged to P&L",
+       "v": [
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "Works contract for a building to be sold or let under a further works contract",
+       "v": [
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "Movable furniture and equipment in a building",
+       "v": [
+        "no",
+        "mid"
+       ]
+      }
+     ],
+     "note": "yes = blocked, no = not blocked, mid = conditions apply (used for outward supply; not capitalised to the building; a further works contract). Simplified study view of the statute and the rulings above; facts decide each case."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 38",
+     "title": "Claim of credit by a banking company or financial institution",
+     "gist": "How an entity opting for s.17(4) works out and reverses the 50% each month; read with Circular 261/07/2026-GST."
+    },
+    {
+     "ref": "Rule 42",
+     "title": "Reversal of ITC on inputs and input services",
+     "gist": "Monthly split of common credit between exempt (D1) and non-business (D2) use, with an annual final calculation. Any shortfall is reversed with interest; any excess may be re-claimed."
+    },
+    {
+     "ref": "Rule 43",
+     "title": "Reversal of ITC on capital goods",
+     "gist": "Common credit on capital goods is spread over 60 months, and the share attributable to exempt or non-business use is reversed each month."
+    },
+    {
+     "ref": "Rule 44",
+     "title": "Reversal on cancellation, composition or exemption",
+     "gist": "Works with s.18(4) and s.29(5); relevant where blocked or apportioned credit was already reflected in stock."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Circular 92/11/2019-GST",
+     "date": "07.03.2019",
+     "gist": "Free samples and gifts attract the s.17(5)(h) block; for buy-one-get-one offers, credit is not blocked because the item is not a free supply."
+    },
+    {
+     "ref": "Circular 172/04/2022-GST",
+     "date": "06.07.2022",
+     "gist": "The 'obligatory under any law' proviso applies to the whole of s.17(5)(b); perquisites under the employment contract are not a supply."
+    },
+    {
+     "ref": "Circular 219/13/2024-GST",
+     "date": "26.06.2024",
+     "gist": "Ducts and manholes in optical fibre networks are 'plant and machinery', so credit is not blocked by s.17(5)(c)/(d)."
+    },
+    {
+     "ref": "Circular 231/25/2024-GST",
+     "date": "10.09.2024",
+     "gist": "Demo vehicles used by dealers for further supply are not blocked under s.17(5)(a)."
+    },
+    {
+     "ref": "Notification 16/2025-CT",
+     "date": "17.09.2025",
+     "gist": "Brings Finance Act, 2025 amendments into force from 1 Oct 2025, including the retrospective 'plant and machinery' change in s.17(5)(d)."
+    },
+    {
+     "ref": "Circular 261/07/2026-GST",
+     "date": "26.10.2026",
+     "gist": "s.17(4) for banks and NBFCs: who may opt, same-PAN supplies, and GSTR-3B reporting before and after IMS; past reporting differences not to be treated adversely.",
+     "url": "https://www.caalley.com/gst26/Circular-No-261-07-2026.pdf"
+    },
+    {
+     "ref": "Circular 262/08/2026-GST",
+     "date": "26.10.2026",
+     "gist": "Clarifies ITC on demo vehicles in the dealer-agency model, read with s.17(5)(a)."
+    }
+   ],
+   "cases": [
+    {
+     "name": "GSTAT Bengaluru Bench — resort at Kaup, Udupi (party name not reported)",
+     "court": "GST Appellate Tribunal, Bengaluru",
+     "date": "reported 01.10.2026",
+     "cite": "FY 2019-20",
+     "held": "A resort building is not 'plant and machinery' under the amended s.17(5)(d); taxable use does not lift the block; the claimant bears the s.155 burden. ₹9.32 lakh demand upheld. Verify the order details before citing.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M/s Kor Chems v. Assistant Commissioner, CGST & Central Excise",
+     "court": "Gujarat HC",
+     "date": "reported 19.09.2026",
+     "cite": "(2026) 47 Centax 220",
+     "held": "s.17(5)(d) presupposes a taxable inward supply; where the assignment of leasehold rights is not a taxable supply, the credit cannot be blocked, and the reversal and interest have no basis.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Riveria Commercial Developers Ltd. v. Union of India",
+     "court": "Delhi HC",
+     "date": "10.08.2026",
+     "cite": "W.P.(C) 11633/2019 & 4683/2020",
+     "held": "Writs disposed of; petitioners may seek past-period ITC relief from the adjudicating authority, and time spent in bona fide litigation may be excluded under s.14 of the Limitation Act.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Chief Commissioner of CGST v. Safari Retreats Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "03.10.2024",
+     "cite": "2024 INSC 756; (2025) 2 SCC 523",
+     "held": "s.17(5)(c) and (d) are valid. 'Plant or machinery' differs from 'plant and machinery'; a building may be a plant under a functionality test. The test was overridden by the Finance Act, 2025 amendment; the validity holding stands.",
+     "status": "Overridden"
+    },
+    {
+     "name": "Bharti Airtel Ltd. v. Commissioner of Central Excise, Pune",
+     "court": "Supreme Court",
+     "date": "20.11.2024",
+     "cite": "2024 INSC 880 (CENVAT)",
+     "held": "Mobile towers and prefabricated buildings are movable and qualify as capital goods or inputs for CENVAT. Under GST, telecom towers are expressly excluded from 'plant and machinery'.",
+     "status": "Related"
+    },
+    {
+     "name": "Safari Retreats Pvt. Ltd. v. Chief Commissioner of CGST",
+     "court": "Orissa HC",
+     "date": "April 2019",
+     "cite": "",
+     "held": "Read down s.17(5)(d) to allow credit where the building is used for taxable letting; later modified by the Supreme Court, which remanded the matter on facts.",
+     "status": "Related"
+    },
+    {
+     "name": "Union of India v. Bharti Airtel Ltd.",
+     "court": "Supreme Court",
+     "date": "28.10.2021",
+     "cite": "GST",
+     "held": "ITC is a concession available only on the statute's terms — the starting point for reading s.17(5) strictly.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GSTR-3B — Table 4(B)(1)",
+     "use": "Permanent reversal: s.17(5) items, Rule 42/43 reversals, and the 50% lapse under s.17(4)."
+    },
+    {
+     "form": "GSTR-3B — Table 4(B)(2)",
+     "use": "Temporary reversal of credit that may become eligible later (re-claim in 4(A)(5) and report in 4(D)(1))."
+    },
+    {
+     "form": "GSTR-9 — Tables 6 and 7",
+     "use": "Annual break-up of ITC availed and reversed, including Rule 42/43 and s.17(5)."
+    },
+    {
+     "form": "ITC-03",
+     "use": "Reversal on opting for composition or when supplies become wholly exempt (s.18(4))."
+    }
+   ],
+   "articles": [
+    {
+     "title": "ITC on resort construction blocked despite taxable business use; ₹9.32 lakh demand upheld: GSTAT",
+     "author": "Nikhil Bhandari",
+     "source": "Juris Hour",
+     "date": "1 Oct 2026",
+     "url": "https://www.jurishour.in/gst/itc-resort-construction-blocked-despite-business-demand/",
+     "gist": "Case note on the Bengaluru bench's application of the amended s.17(5)(d) and its reasons for setting aside the functionality test."
+    },
+    {
+     "title": "Delhi HC allows Section 14 limitation benefit for past construction ITC claims",
+     "author": "Bimal Jain",
+     "source": "TaxGuru",
+     "date": "24 Sep 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/delhi-hc-section-14-limitation-benefit-construction-itc-claims.html",
+     "gist": "Explains the Riveria order and the argument that parts of Safari Retreats survive the 2025 amendment."
+    },
+    {
+     "title": "Blocking of ITC u/s 17(5) not applicable where no taxable supply exists: Gujarat HC",
+     "author": "Kalyani B. Nair",
+     "source": "Taxscan",
+     "date": "19 Sep 2026",
+     "url": "https://www.taxscan.in/top-stories/blocking-of-itc-us-175-of-cgst-act-not-applicable-where-no-taxable-supply-exists-gujarat-hc-read-order-1451587",
+     "gist": "Facts and holding in Kor Chems, where credit on leasehold assignment was reversed during an inspection."
+    },
+    {
+     "title": "CBIC clarifies 50% input tax credit option under section 17(4) for banks, financial institutions and NBFCs",
+     "author": "editorial",
+     "source": "A2Z Taxcorp LLP",
+     "date": "27 Oct 2026",
+     "url": "https://a2ztaxcorp.net/cbic-clarifies-50-input-tax-credit-option-under-section-174-for-banks-financial-institutions-and-nbfcs/",
+     "gist": "Issue-by-issue summary of Circular 261/07/2026-GST, including the GSTR-3B steps before and after IMS."
+    }
+   ],
+   "checklist": [
+    "Before claiming credit on any capital spend, decide whether it is a building or civil structure, or machinery on a foundation; record that decision in the fixed-asset register.",
+    "Repairs and renovation: check the accounting treatment — the s.17(5)(d) block applies only to the extent the cost is capitalised.",
+    "Run the Rule 42/43 annual final calculation and reverse any shortfall, with interest, by the September return.",
+    "Motor vehicles, their insurance and their repairs: keep evidence of the statutory use (further supply, passenger transport, training) or reverse the credit.",
+    "Employee costs under s.17(5)(b): claim only where a law makes the benefit obligatory, and keep the legal reference on file.",
+    "Free samples, gifts, write-offs and destroyed stock: reverse credit in the same period.",
+    "Banks and NBFCs: confirm that every eligible registration follows the same s.17(4) choice; align GSTR-3B reporting with Circular 261/07/2026-GST.",
+    "In a s.17(5)(d) notice for earlier years, first check whether there was a taxable inward supply (Kor Chems), then whether the item is plant and machinery under the amended definition."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information portal — CGST Act, Rules, Circulars",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "Supreme Court — Bharti Airtel v. CCE Pune, judgment of 20 Nov 2024 (PDF)",
+     "url": "https://api.sci.gov.in/supremecourt/2014/34856/34856_2014_8_1502_57325_Judgement_20-Nov-2024.pdf"
+    },
+    {
+     "t": "Circular 261/07/2026-GST (PDF copy)",
+     "url": "https://www.caalley.com/gst26/Circular-No-261-07-2026.pdf"
+    },
+    {
+     "t": "Vertari Legal — s.17 CGST Act commentary",
+     "url": "https://www.vertarilegal.com/commentary/central-goods-and-services-tax-act/section-17/"
+    },
+    {
+     "t": "Juris Hour — GSTAT Bengaluru resort ruling",
+     "url": "https://www.jurishour.in/gst/itc-resort-construction-blocked-despite-business-demand/"
+    }
+   ]
+  },
+  {
+   "id": "it-13",
+   "date": "2026-11-30",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "13",
+   "title": "Heads of income",
+   "chapter": "Chapter IV — Computation of Total Income",
+   "old1961": "Section 14 of the Income-tax Act, 1961 (heads of income). The case law below was decided under s.14 and the head-specific charging sections of the 1961 Act and is carried over because the wording is the same in substance.",
+   "tags": [
+    "Heads of income",
+    "Classification",
+    "House property vs business",
+    "Other sources",
+    "Mutually exclusive",
+    "s.14 (1961)"
+   ],
+   "summary": "Section 13 opens Chapter IV. It sorts every income into one of five heads — salaries, house property, business or profession, capital gains, and other sources — for both the charge of tax and the computation of total income. Nothing in it changed from 1961-Act s.14 except the numbering and the removal of the letters A–F. The settled 1961 rule still applies: the heads are mutually exclusive and the specific head comes first. The dispute that keeps arising in 2026 is rent: is it house property or business income?",
+   "glance": [
+    {
+     "k": "In force",
+     "v": "1 April 2026 — tax year 2026-27 onwards"
+    },
+    {
+     "k": "Core rule",
+     "v": "All income is classified under one of five heads, 'save as otherwise provided in this Act'"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.14 (heads A, C, D, E, F; head B 'interest on securities' omitted from 1 April 1989)"
+    },
+    {
+     "k": "Where each head sits",
+     "v": "Salaries ss.15–19 · House property ss.20–25 · Business ss.26–66 · Capital gains ss.67–91 · Other sources ss.92–95 (indicative mapping)"
+    },
+    {
+     "k": "Hot issue (2026)",
+     "v": "Rent from unsold stock or let-out property: house property unless letting is the business itself (Gujarat HC and ITAT Surat, 2026)"
+    },
+    {
+     "k": "Read with",
+     "v": "s.4 (charge), s.5 (scope), s.12 (total income), the head-specific computation rules, set-off and carry-forward"
+    }
+   ],
+   "text": [
+    {
+     "sub": "13",
+     "t": "Save as otherwise provided in this Act, all incomes shall, for the purposes of charge of income-tax and computation of total income, be classified under the following heads of income:— (a) Salaries; (b) Income from house property; (c) Profits and gains of business or profession; (d) Capital gains; (e) Income from other sources."
+    }
+   ],
+   "textNote": "Text as shown on the Income Tax Department's section page for the Income-tax Act, 2025. The section-range mapping in 'At a glance' comes from a published comparative study and is indicative, not official.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a sorting rule, not a charging rule",
+     "p": [
+      "Section 13 does not charge tax. The charge comes from s.4 on the <i>total income</i> of the tax year. Section 13 tells you how to build that total: put each receipt into its proper head, compute it under that head's own rules (deductions, allowances, valuation), and then aggregate the heads. The opening words <i>'Save as otherwise provided in this Act'</i> leave room for special regimes that tax certain income outside the normal computation, such as the deeming provisions for unexplained credits and the special-rate sections.",
+      "The 2025 Act keeps the same five heads as 1961-Act s.14. The letters A–F are gone, and so is the long-omitted head 'interest on securities'. The Department's material treats this as a change in numbering, not in substance, so 1961-Act case law on classification continues to apply. We have carried over the leading Supreme Court decisions on that basis."
+     ]
+    },
+    {
+     "h": "2. The heads are mutually exclusive, and the specific head prevails",
+     "p": [
+      "The foundational rule comes from <i>Nalinikant Ambalal Mody v. S.A.L. Narayan Row</i> (SC, 1966) and <i>United Commercial Bank v. CIT</i> (SC, 1999). Each head is a separate code. An income that falls under a specific head must be computed under that head, even if it could also be described as business income. An expense is deductible only under the head to which the income relates, so a deduction cannot be moved from one head to another.",
+      "<b>Practical effect:</b> the head decides which deductions are available (the 30% standard deduction for house property, versus actual expenses and depreciation for business), whether a loss can be set off or carried forward, and which rate applies (for example, special rates on certain capital gains). That is why classification is often the real dispute behind an addition."
+     ]
+    },
+    {
+     "h": "3. Rent: house property or business income?",
+     "p": [
+      "Income from letting property is <i>prima facie</i> house property income, because that head is specific (<i>East India Housing and Land Development Trust</i>, SC, 1961). It becomes business income only where the letting is itself the business. The Supreme Court allowed that in <i>Chennai Properties</i> (2015) and <i>Rayala Corporation</i> (2016), where letting was the company's main activity and its whole income came from it. In <i>Raj Dadarkar & Associates</i> (2017) it refused, holding that the objects clause is not decisive and that the assessee must show that letting is its principal business. <i>Sultan Brothers</i> (SC, 1964) covers composite lettings, where the building is let with machinery or furniture and the two cannot be separated.",
+      "<b>2026 position:</b> the Gujarat High Court (<i>Ambalal Sarabhai Enterprises</i>, reported March 2026) held that rent from unsold stock that is not a 'tool of the business' is house property income. ITAT Surat (<i>Fatehsinh Mohansinh Chauhan</i>, reported November 2026) reached the same result for a land dealer and builder that let industrial buildings held as stock. A builder that lets out its unsold inventory should therefore expect the house property head, not the business head."
+     ]
+    },
+    {
+     "h": "4. Business income or income from other sources?",
+     "p": [
+      "Interest earned before a business has commenced, on surplus borrowed funds, is income from other sources and cannot be set off against pre-operative interest cost (<i>Tuticorin Alkali Chemicals</i>, SC, 1997). Interest that is inextricably linked to setting up the plant can, however, reduce capital cost. 'Other sources' is the residuary head: it applies only where no other head fits. A receipt cannot be taxed there merely because the assessee has not proved that it belongs elsewhere."
+     ]
+    },
+    {
+     "h": "5. Salary or professional receipts?",
+     "p": [
+      "Salary requires an employer–employee relationship, and the test is the degree of control over <i>how</i> the work is done (<i>Ram Prashad v. CIT</i>, SC, 1972, on a managing director). Directors' fees, consultants' retainers and payments to doctors in hospitals are frequently disputed. The head also determines whether TDS should have been deducted as salary or as professional fees, which is where many demands start."
+     ]
+    },
+    {
+     "h": "6. Shares and securities: capital gains or business?",
+     "p": [
+      "Whether gains on shares are business income or capital gains depends on intention, frequency, holding period and treatment in the books. CBDT Circular 6/2016 (29 February 2016) lets the taxpayer choose to treat listed shares held for more than 12 months as investments. Once chosen, the treatment must stay the same in later years. Because the 2025 Act retains the same heads, that approach should continue — verify whether any fresh CBDT instruction has been issued under the new Act before relying on it."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Classification disputes are common in scrutiny assessments because the head drives the amount of tax. Typical examples are rent recast as business income to deny the 30% deduction, or the reverse to deny depreciation; interest income moved out of business; and share trading recast as business. When reviewing a return, check the facts that decide the head — the main activity, whether the property is a tool of the business, and how the asset sits in the books — and keep the evidence ready. A wrong head can also affect loss set-off and carry-forward."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Which head? — a working order of questions",
+    "steps": [
+     {
+      "label": "Is there an employer–employee relationship?",
+      "ref": "Salaries (ss.15–19) · Ram Prashad (SC 1972)",
+      "fail": "No → not salary; consider business/profession"
+     },
+     {
+      "label": "Is it rent from buildings or land appurtenant, owned by the assessee?",
+      "ref": "House property (ss.20–25) · East India Housing (SC 1961)",
+      "fail": "Not rent from owned property → go on"
+     },
+     {
+      "label": "Is letting itself the business, or the property a tool of the business?",
+      "ref": "Chennai Properties · Rayala · Raj Dadarkar (SC)",
+      "fail": "Not shown → stays house property"
+     },
+     {
+      "label": "Does it arise from a business or profession carried on?",
+      "ref": "Business (ss.26–66)",
+      "fail": "No → go on"
+     },
+     {
+      "label": "Does it arise from the transfer of a capital asset?",
+      "ref": "Capital gains (ss.67–91) · CBDT Circular 6/2016 for shares",
+      "fail": "No → go on"
+     },
+     {
+      "label": "Is it income not covered by any of the above?",
+      "ref": "Other sources (ss.92–95) · Tuticorin Alkali (SC 1997)",
+      "fail": "Residuary head; only if no other head applies"
+     }
+    ],
+    "end": "Compute under that head's rules, then aggregate into total income (s.12)"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "How many sections each head occupies in the Income-tax Act, 2025",
+     "unit": "sections",
+     "data": [
+      {
+       "label": "Salaries (15–19)",
+       "value": 5
+      },
+      {
+       "label": "House property (20–25)",
+       "value": 6
+      },
+      {
+       "label": "Business or profession (26–66)",
+       "value": 41
+      },
+      {
+       "label": "Capital gains (67–91)",
+       "value": 25
+      },
+      {
+       "label": "Other sources (92–95)",
+       "value": 4
+      }
+     ],
+     "note": "Counted from the section ranges in the 1961-to-2025 comparative mapping (TaxGuru, March 2026), which describes itself as indicative. Business income is by far the largest code."
+    },
+    {
+     "type": "timeline",
+     "title": "Rent from property: how the Supreme Court has drawn the line (1961 Act)",
+     "events": [
+      {
+       "date": "1961",
+       "label": "East India Housing — rent from shops by a land-development company is house property income",
+       "tone": "bad"
+      },
+      {
+       "date": "1964",
+       "label": "Sultan Brothers — objects clause not conclusive; inseparable composite letting falls outside house property",
+       "tone": "warn"
+      },
+      {
+       "date": "2015",
+       "label": "Chennai Properties — letting was the company's business; business income",
+       "tone": "good"
+      },
+      {
+       "date": "2016",
+       "label": "Rayala Corporation — follows Chennai Properties on similar facts",
+       "tone": "good"
+      },
+      {
+       "date": "9 May 2017",
+       "label": "Raj Dadarkar — letting not shown to be the principal business; house property income",
+       "tone": "key"
+      },
+      {
+       "date": "Mar 2026",
+       "label": "Ambalal Sarabhai Enterprises (Guj HC, as reported) — rent from unsold stock is house property income",
+       "tone": "warn"
+      },
+      {
+       "date": "Nov 2026",
+       "label": "Fatehsinh Mohansinh Chauhan (ITAT Surat, as reported) — same for a builder letting stock-in-trade",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Business income"
+      ],
+      [
+       "bad",
+       "House property"
+      ],
+      [
+       "warn",
+       "Fact-based / later rulings"
+      ],
+      [
+       "key",
+       "Leading test"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.14 — Heads of income (A to F)",
+     "new": "s.13 — Heads of income (a) to (e)",
+     "note": "Same five heads; letters and the omitted head 'interest on securities' dropped"
+    },
+    {
+     "old": "ss.15–17 — Salaries",
+     "new": "ss.15–19",
+     "note": "Salary exemptions moved to a Schedule"
+    },
+    {
+     "old": "ss.22–27 — House property",
+     "new": "ss.20–25",
+     "note": "Renumbered"
+    },
+    {
+     "old": "ss.28–44 — Business or profession",
+     "new": "ss.26–66",
+     "note": "Consolidated and renumbered"
+    },
+    {
+     "old": "ss.45–55A — Capital gains",
+     "new": "ss.67–91",
+     "note": "Renumbered"
+    },
+    {
+     "old": "ss.56–59 — Other sources",
+     "new": "ss.92–95",
+     "note": "Renumbered"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026",
+     "title": "No rule is made under s.13 itself",
+     "gist": "Classification is a matter of statute and case law; the computation rules for each head (perquisite valuation, depreciation and so on) sit under the head-specific sections."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "CBDT Circular 6/2016",
+     "date": "29.02.2016",
+     "gist": "Under the 1961 Act: taxpayer may treat listed shares held for over 12 months as investments (capital gains); the choice must be applied consistently. Check whether it has been re-issued under the 2025 Act."
+    },
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026 — computation rules and forms for each head from tax year 2026-27."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Fatehsinh Mohansinh Chauhan v. ACIT",
+     "court": "ITAT Surat",
+     "date": "reported 06.11.2026",
+     "cite": "AY 2016-17",
+     "held": "Rent from industrial buildings held as stock by a land dealer and builder is house property income, not business income; AO to recompute with admissible deductions.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Ambalal Sarabhai Enterprises Ltd. v. Revenue",
+     "court": "Gujarat HC",
+     "date": "reported 20.03.2026",
+     "cite": "AY 2013-14",
+     "held": "Rent from unsold stock that is not a tool of the business is house property income; relies on Raj Dadarkar and Rayala. Judgment date not reported — verify before citing.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Raj Dadarkar & Associates v. ACIT",
+     "court": "Supreme Court",
+     "date": "09.05.2017",
+     "cite": "394 ITR 592",
+     "held": "Objects clause not decisive; letting a shopping centre was not shown to be the principal business, so the income is house property income.",
+     "status": "Binding"
+    },
+    {
+     "name": "Rayala Corporation (P) Ltd. v. ACIT",
+     "court": "Supreme Court",
+     "date": "2016",
+     "cite": "386 ITR 500",
+     "held": "Where letting is the business, rent is business income; follows Chennai Properties.",
+     "status": "Binding"
+    },
+    {
+     "name": "Chennai Properties & Investments Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "2015",
+     "cite": "373 ITR 673",
+     "held": "A company whose main object and entire income was letting its properties earned business income.",
+     "status": "Binding"
+    },
+    {
+     "name": "United Commercial Bank v. CIT",
+     "court": "Supreme Court",
+     "date": "1999",
+     "cite": "240 ITR 355",
+     "held": "The heads are mutually exclusive; income falling under a specific head must be computed under that head.",
+     "status": "Binding"
+    },
+    {
+     "name": "Tuticorin Alkali Chemicals & Fertilizers Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "1997",
+     "cite": "227 ITR 172",
+     "held": "Interest on surplus borrowed funds before commencement of business is income from other sources and cannot be set off against pre-operative interest.",
+     "status": "Binding"
+    },
+    {
+     "name": "Ram Prashad v. CIT",
+     "court": "Supreme Court",
+     "date": "1972",
+     "cite": "86 ITR 122",
+     "held": "Whether a managing director is an employee depends on the control exercised over how the work is done.",
+     "status": "Binding"
+    },
+    {
+     "name": "Nalinikant Ambalal Mody v. S.A.L. Narayan Row, CIT",
+     "court": "Supreme Court",
+     "date": "1966",
+     "cite": "61 ITR 428",
+     "held": "Each head is a separate code; an expense is deductible only under the head to which the income belongs.",
+     "status": "Binding"
+    },
+    {
+     "name": "Sultan Brothers (P) Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "1964",
+     "cite": "51 ITR 353",
+     "held": "Objects clause not conclusive; an inseparable composite letting of building and furniture is not house property income.",
+     "status": "Binding"
+    },
+    {
+     "name": "East India Housing and Land Development Trust Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "1961",
+     "cite": "42 ITR 49",
+     "held": "Rent from shops is house property income even when received by a company dealing in land; the specific head prevails.",
+     "status": "Binding"
+    },
+    {
+     "name": "No reported ruling yet on s.13 of the 2025 Act",
+     "court": "—",
+     "date": "as of 30.11.2026",
+     "cite": "",
+     "held": "Our search found no judgment construing s.13 of the 2025 Act. The rulings above were decided under the 1961 Act and carry over because the wording is the same in substance.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "ITR forms for tax year 2026-27",
+     "use": "Separate schedules for each head (salary, house property, business, capital gains, other sources) — classification is fixed at the return stage."
+    },
+    {
+     "form": "Tax audit report (Income-tax Rules, 2026)",
+     "use": "Business income disclosures; also shows how property and investments are held in the books."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Section 13 Income Tax Act 2025: what are the five heads of income?",
+     "author": "AapTaxLaw team of advocates",
+     "source": "AapTaxLaw",
+     "date": "10 Nov 2026",
+     "url": "https://www.aaptaxlaw.com/income-tax-act-2025/section-13-income-tax-act-2025-five-heads-of-income.html",
+     "gist": "Plain-language explainer of s.13, mapping it to 1961-Act s.14 and pointing to the sections where each head begins."
+    },
+    {
+     "title": "Income-tax Act 1961 vs 2025 — comparative study",
+     "author": "Shivam Chaurasia",
+     "source": "TaxGuru",
+     "date": "21 Mar 2026",
+     "url": "https://taxguru.in/income-tax/income-tax-act-1961-2025-comparative-study.html",
+     "gist": "Table mapping each head's 1961 section range to the new Act; describes the change as renumbering and consolidation."
+    },
+    {
+     "title": "Section 22 prevails for rent where letting is not business: ITAT Surat",
+     "author": "CA Vijayakumar Shetty",
+     "source": "TaxGuru",
+     "date": "6 Nov 2026",
+     "url": "https://taxguru.in/income-tax/section-22-prevails-rent-letting-not-business-itat-surat.html",
+     "gist": "Note on the Surat ruling that rent from buildings held as stock is house property income."
+    },
+    {
+     "title": "HC rules rental income from unsold inventory taxable as 'income from house property'",
+     "author": "Meetu Kumari",
+     "source": "StudyCafe",
+     "date": "20 Mar 2026",
+     "url": "https://studycafe.in/hc-rules-rental-income-from-unsold-inventory-taxable-as-income-from-house-property-413758.html",
+     "gist": "Report of the Gujarat HC ruling in Ambalal Sarabhai Enterprises, which applies the Supreme Court's 'tool of the business' test."
+    },
+    {
+     "title": "Raj Dadarkar & Associates vs. ACIT (Supreme Court)",
+     "author": "editorial",
+     "source": "itatonline.org",
+     "date": "13 May 2017",
+     "url": "https://itatonline.org/archives/raj-dadarkar-associates-vs-acit-supreme-court-law-on-tests-to-be-applied-to-determine-whether-income-from-property-is-chargeable-as-income-from-house-property-or-as-profits/",
+     "gist": "Summary of the leading test for rent, with the earlier cases it followed or distinguished."
+    }
+   ],
+   "checklist": [
+    "For each income line in a tax year 2026-27 return, record which of the five heads applies and why.",
+    "Rent: treat it as house property income unless letting is shown to be the main business, or the property is a tool of the business; keep the evidence (objects, share of income, services provided).",
+    "Builders letting unsold stock: expect the house property head (Gujarat HC 2026; ITAT Surat 2026) and compute the 30% deduction accordingly.",
+    "Never claim an expense under one head against income of another head.",
+    "Interest earned before commencement: tax it under other sources unless it is inextricably linked to setting up the asset.",
+    "Shares: apply a consistent treatment (investment or stock) year to year, and check whether CBDT Circular 6/2016 has been re-issued under the 2025 Act.",
+    "Directors and consultants: test control over how the work is done before deciding between salary and professional receipts, and match the TDS section."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, section 13",
+     "url": "https://www.incometaxindia.gov.in/w/section-13-234"
+    },
+    {
+     "t": "Income Tax Department — salient features of the new Income-tax Act (PDF)",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/english-salient-features-of-new-income-tax-act-pdf"
+    },
+    {
+     "t": "e-Filing portal — latest news",
+     "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+     "t": "TaxGuru — 1961 vs 2025 comparative study",
+     "url": "https://taxguru.in/income-tax/income-tax-act-1961-2025-comparative-study.html"
+    },
+    {
+     "t": "itatonline — Raj Dadarkar & Associates (SC)",
+     "url": "https://itatonline.org/archives/raj-dadarkar-associates-vs-acit-supreme-court-law-on-tests-to-be-applied-to-determine-whether-income-from-property-is-chargeable-as-income-from-house-property-or-as-profits/"
+    }
+   ]
   }
  ],
  "updates": [
@@ -6224,12 +8257,68 @@
      "url": "https://calcguru.in/tax-updates/2026/11/28/"
     }
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Commerce Ministry letter (25 Nov 2026): manual endorsement of DTA supply invoices by SEZ officers discontinued; invoices now flow from SEZ Online to GSTN — affects refund claims on supplies to SEZ units.",
+     "url": "https://calcguru.in/tax-updates/sez-online-gstn-integration-manual-endorsement-discontinued/"
+    },
+    {
+     "t": "Calcutta HC (reported 28 Nov 2026): proceedings quashed because the show cause notice was unsigned; a valid digital signature is needed to assume jurisdiction. Party name not reported — verify.",
+     "url": "https://www.jurishour.in/case-compilation/tax-law-daily-bulletin-28-november-2026/"
+    },
+    {
+     "t": "Reminder: 30 Nov 2026 is the last date for FY 2025-26 credit notes under s.34(2) and ITC under s.16(4); post-supply discounts now need only a s.34 credit note and ITC reversal (s.15(3)(b) from 1 Nov 2026).",
+     "url": "https://calcguru.in/?p=9897"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Notification 155/2026 (27 Nov 2026): Income-tax (Ninth Amendment) Rules, 2026 insert Rule 288A and Form 180A — annual statement of exempt income and interest paid in India by the New Development Bank (as reported).",
+     "url": "https://calcguru.in/tax-updates/2026/11/29/"
+    },
+    {
+     "t": "Notification 154/2026 (26 Nov 2026): ONGC Energy Centre Trust, Delhi, approved as a research association for scientific research (as reported).",
+     "url": "https://calcguru.in/tax-updates/2026/11/29/"
+    },
+    {
+     "t": "Bombay HC (eBay Singapore, 27 Nov 2026): Revenue's 121-day delay condoned in its appeal against ITAT relief on the ₹7,440 crore Flipkart share sale; the s.260A period runs from receipt of the certified copy. Merits to be heard later.",
+     "url": "https://www.livelawbiz.com/income-tax/high-court/bombay-high-court-condones-tax-departments-delay-in-challenging-ebays-tax-relief-on-flipkart-share-sale-560444"
+    },
+    {
+     "t": "ITAT Chennai (order 27 Nov 2026, as reported): s.14A / Rule 8D disallowances for AYs 2017-18 and 2018-19 deleted where the assessee had already disallowed its entire exempt income; 2022 Explanation to s.14A prospective.",
+     "url": "https://calcguru.in/tax-updates/2026/11/29/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "act": "GST",
+   "items": [
+    {
+     "t": "GSTAT Pune Bench (reported 28 Nov 2026): a GSTR-2A mismatch alone cannot justify denial of ITC; demand quashed. Party name not reported — verify.",
+     "url": "https://www.jurishour.in/case-compilation/tax-law-daily-bulletin-28-november-2026/"
+    },
+    {
+     "t": "Gujarat HC (reported 28 Nov 2026): once the officer accepts the taxpayer's explanation in s.61 scrutiny, s.73 proceedings cannot be started on the same issue. Party name not reported — verify.",
+     "url": "https://www.jurishour.in/case-compilation/tax-law-daily-bulletin-28-november-2026/"
+    },
+    {
+     "t": "GSTAT (reported 28 Nov 2026): reversing ITC is not payment of output tax unless the adjustment is made through the prescribed mechanism (s.49). Party name not reported — verify.",
+     "url": "https://www.jurishour.in/case-compilation/tax-law-daily-bulletin-28-november-2026/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "15",
-   "17",
    "18",
    "22–25",
    "29–30",
@@ -6268,8 +8357,6 @@
    "171"
   ],
   "IT": [
-   "11",
-   "13",
    "15–16",
    "19",
    "20–21",
