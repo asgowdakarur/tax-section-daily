@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30",
+ "lastUpdated": "2026-12-01",
  "entries": [
   {
    "id": "gst-16",
@@ -8039,6 +8039,914 @@
      "url": "https://itatonline.org/archives/raj-dadarkar-associates-vs-acit-supreme-court-law-on-tests-to-be-applied-to-determine-whether-income-from-property-is-chargeable-as-income-from-house-property-or-as-profits/"
     }
    ]
+  },
+  {
+   "id": "gst-18",
+   "date": "2026-12-01",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "18",
+   "title": "Availability of credit in special circumstances",
+   "chapter": "Chapter V — Input Tax Credit",
+   "tags": [
+    "ITC",
+    "ITC-01",
+    "ITC-02",
+    "ITC-03",
+    "Amalgamation",
+    "Composition switch",
+    "Capital goods",
+    "18(3)"
+   ],
+   "summary": "Section 18 handles credit at the edges of a registration's life: when a person first becomes liable or registers voluntarily, moves out of composition, or sees an exempt supply become taxable (s.18(1)); when a business is merged, demerged, sold or leased (s.18(3)); when credit must be paid back on moving into composition or full exemption (s.18(4)); and when capital goods on which credit was taken are later sold (s.18(6)). In 2026 the Gujarat High Court gave two rulings on s.18(3) that point different ways in practice: Emerson allows cross-State transfer despite portal limits, while Alstom treats Form ITC-02 as the only route and refuses a refund of credit left behind.",
+   "glance": [
+    {
+     "k": "Who it applies to",
+     "v": "New registrants, persons leaving composition, suppliers whose exempt supply turns taxable, and businesses that are reorganised or switch into composition/exemption"
+    },
+    {
+     "k": "Core rule",
+     "v": "Credit on stock (and in some cases capital goods) held on the day before the change, claimed in ITC-01 within the time allowed and never on invoices more than one year old (s.18(2))"
+    },
+    {
+     "k": "Hot issue (2026)",
+     "v": "s.18(3) on amalgamation: cross-State transfer allowed (Emerson, Guj HC, Mar 2026; Umicore, Bom HC, 2025) but partial transfer and refund of the balance refused (Alstom, Guj HC, Jan 2026)"
+    },
+    {
+     "k": "Capital goods formula",
+     "v": "Credit reduced by 5 percentage points per quarter or part of a quarter from the invoice date (Rules 40(1)(a) and 44)"
+    },
+    {
+     "k": "Linked provisions",
+     "v": "ss.9, 10, 16, 17, 22(4), 25(3), 29, 49, 85, 87; Rules 40, 41, 41A, 44, 44A"
+    },
+    {
+     "k": "Key forms",
+     "v": "GST ITC-01, ITC-02, ITC-02A, ITC-03; GSTR-3B"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Subject to such conditions and restrictions as may be prescribed— (a) a person who has applied for registration under this Act within thirty days from the date on which he becomes liable to registration and has been granted such registration shall be entitled to take credit of input tax in respect of inputs held in stock and inputs contained in semi-finished or finished goods held in stock on the day immediately preceding the date from which he becomes liable to pay tax under the provisions of this Act; (b) a person who takes registration under sub-section (3) of section 25 shall be entitled to take credit of input tax in respect of inputs held in stock and inputs contained in semi-finished or finished goods held in stock on the day immediately preceding the date of grant of registration; (c) where any registered person ceases to pay tax under section 10, he shall be entitled to take credit of input tax in respect of inputs held in stock, inputs contained in semi-finished or finished goods held in stock and on capital goods on the day immediately preceding the date from which he becomes liable to pay tax under section 9 [proviso: credit on capital goods reduced by such percentage points as may be prescribed]; (d) where an exempt supply of goods or services or both by a registered person becomes a taxable supply, such person shall be entitled to take credit of input tax in respect of inputs held in stock and inputs contained in semi-finished or finished goods held in stock relatable to such exempt supply and on capital goods exclusively used for such exempt supply on the day immediately preceding the date from which such supply becomes taxable [proviso: credit on capital goods reduced by such percentage points as may be prescribed]."
+    },
+    {
+     "sub": "(2)",
+     "t": "A registered person shall not be entitled to take input tax credit under sub-section (1) in respect of any supply of goods or services or both to him after the expiry of one year from the date of issue of tax invoice relating to such supply."
+    },
+    {
+     "sub": "(3)",
+     "t": "Where there is a change in the constitution of a registered person on account of sale, merger, demerger, amalgamation, lease or transfer of the business with the specific provisions for transfer of liabilities, the said registered person shall be allowed to transfer the input tax credit which remains unutilised in his electronic credit ledger to such sold, merged, demerged, amalgamated, leased or transferred business in such manner as may be prescribed."
+    },
+    {
+     "sub": "(4)",
+     "t": "Where any registered person who has availed of input tax credit opts to pay tax under section 10 or, where the goods or services or both supplied by him become wholly exempt, he shall pay an amount, by way of debit in the electronic credit ledger or electronic cash ledger, equivalent to the credit of input tax in respect of inputs held in stock and inputs contained in semi-finished or finished goods held in stock and on capital goods, reduced by such percentage points as may be prescribed, on the day immediately preceding the date of exercise of such option or, as the case may be, the date of such exemption. [Proviso: after payment, the balance of input tax credit, if any, lying in the electronic credit ledger shall lapse.]"
+    },
+    {
+     "sub": "(5)",
+     "t": "The amount of credit under sub-section (1) and the amount payable under sub-section (4) shall be calculated in such manner as may be prescribed."
+    },
+    {
+     "sub": "(6)",
+     "t": "In case of supply of capital goods or plant and machinery, on which input tax credit has been taken, the registered person shall pay an amount equal to the input tax credit taken on the said capital goods or plant and machinery reduced by such percentage points as may be prescribed or the tax on the transaction value of such capital goods or plant and machinery determined under section 15, whichever is higher. [Proviso: refractory bricks, moulds and dies, jigs and fixtures supplied as scrap may pay tax on the transaction value under section 15.]"
+    }
+   ],
+   "textNote": "Sub-sections (2), (3), (5) and (6) are given close to the enacted wording; the provisos to (1)(c), (1)(d), (4) and (6) are condensed in square brackets. We could not open an official consolidated text in this run, so check the wording on the CBIC Tax Information portal before quoting it in a reply or appeal.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: credit that follows the business through a change",
+     "p": [
+      "Section 16 deals with credit on each purchase as it happens. Section 18 deals with credit that is <i>stranded</i> by a change in status. Without it, a trader who registers late, leaves composition, or merges into another company would lose tax already paid on stock or would carry credit into a period where no output tax is due. The section works in both directions: s.18(1) and (3) give or move credit, s.18(4) and (6) claw it back.",
+      "It is also a set of conditions. The opening words <i>'subject to such conditions and restrictions as may be prescribed'</i> bring in Rules 40, 41, 41A and 44, and the forms they require. Most disputes are about whether a form was filed on time and in the right way, not about whether the credit exists."
+     ]
+    },
+    {
+     "h": "2. Section 18(1): four doors in, and the one-year wall",
+     "p": [
+      "<b>(a) Compulsory registration</b> — only if the person applied within 30 days of becoming liable; late applicants lose the stock credit. <b>(b) Voluntary registration</b> — stock held the day before registration is granted. <b>(c) Leaving composition</b> — stock <i>and</i> capital goods, with capital goods reduced by 5 percentage points per quarter. <b>(d) Exempt supply becomes taxable</b> — stock relatable to that supply and capital goods used <i>exclusively</i> for it.",
+      "Two limits apply to all four. First, s.18(2): no credit on an invoice more than one year old on the relevant date. Secondly, Rule 40 requires a declaration in <b>Form GST ITC-01</b> within 30 days of becoming eligible (extendable by the Commissioner), with a CA/CMA certification where the claim exceeds the prescribed amount. Credit under s.18 also has to clear s.16 and s.17 — a blocked item does not become eligible just because it was in stock on the switch-over date."
+     ]
+    },
+    {
+     "h": "3. Section 18(3) in 2026: transfer on amalgamation and business transfer",
+     "p": [
+      "The sub-section allows unutilised credit in the electronic credit ledger to move to the successor on a sale, merger, demerger, amalgamation, lease or transfer, <i>provided</i> the arrangement specifically transfers liabilities. Rule 41 sets the route: the transferor files <b>ITC-02</b> with a CA/CMA certificate, the transferee accepts it on the portal, and in a demerger the credit is split in the ratio of the value of assets of the new units. Circular 133/03/2020-GST explains that the ratio uses the value of assets of the whole unit transferred, not only assets on which credit was taken.",
+      "<b>Cross-State transfer.</b> The portal blocks ITC-02 between GSTINs in different States. The Bombay HC (Goa) in <i>Umicore Autocat India</i> (10 July 2025) allowed transfer of CGST and IGST credit from Goa to Maharashtra, the petitioner having given up SGST. The Gujarat HC in <i>Emerson Process Management</i> (5 March 2026) followed it: s.18(3) and Rule 41 contain no same-State condition, a portal limitation cannot override the statute, and ITC-02 is to be accepted manually until the system is changed.",
+      "<b>Partial transfer and the residue.</b> In <i>Alstom Transport India Ltd.</i> (23 January 2026) the same High Court took a strict view on a different question. The transferor had moved only part of its credit by ITC-02 and later sought refunds of the balance; the petitions were dismissed, and, as reported, the court treated ITC-02 as the only way out of the ledger and did not accept a partial transfer followed by refund (verify paragraphs after 47 of the judgment before relying on the detail). <b>Practical reading:</b> transfer the entire balance, in ITC-02, promptly after the scheme becomes effective, and keep the transferor's registration alive until the transfer is accepted."
+     ]
+    },
+    {
+     "h": "4. Section 18(4): paying back on entering composition or full exemption",
+     "p": [
+      "When a registered person opts for composition, or all its supplies become wholly exempt, it must pay back credit on stock, semi-finished and finished goods and capital goods held the day before (capital goods reduced by 5 percentage points per quarter). The declaration is <b>Form GST ITC-03</b>, filed within 60 days of the option or exemption (Rule 44). Any credit left in the ledger after that payment <b>lapses</b> under the proviso.",
+      "The lapse proviso is sometimes challenged by reference to the CENVAT-era line in <i>Eicher Motors</i> (SC, 1999) that credit validly taken is indefeasible. Under GST the Supreme Court has treated credit as a statutory concession (<i>Bharti Airtel</i>, 2021, and earlier <i>Jayam & Co.</i>, 2016, under VAT), so the lapse is likely to be upheld; we found no reported ruling striking it down."
+     ]
+    },
+    {
+     "h": "5. Section 18(6): selling capital goods on which credit was taken",
+     "p": [
+      "On a supply of used capital goods or plant and machinery, the supplier pays the <b>higher</b> of (i) the credit taken less 5 percentage points per quarter of use (Rule 44(6)), and (ii) tax on the transaction value under s.15. The rule stops a business taking full credit, using an asset briefly and selling it for a token price. Refractory bricks, moulds and dies, and jigs and fixtures sold as scrap pay tax on transaction value only.",
+      "Where no credit was taken (for example, a blocked motor vehicle under s.17(5)), s.18(6) does not apply, and the sale is taxed on transaction value, or on the margin where the used-goods valuation scheme is available. Check this before raising the invoice."
+     ]
+    },
+    {
+     "h": "6. Interaction with other provisions",
+     "p": [
+      "<b>Registration:</b> s.22(4) makes the transferee liable from the date of transfer or, in an amalgamation, from the date of the Registrar of Companies certificate; s.29(1)(a) allows the transferor's registration to be cancelled. Cancelling too early can trap the credit — the Alstom facts are a warning. <b>Liability:</b> s.85 and s.87 make transferor and transferee jointly and severally liable, so the credit moves with the liabilities. <b>Multiple registrations:</b> Rule 41A and ITC-02A let a person who takes a separate registration within the same State move credit to the new GSTIN. <b>Composition:</b> s.10 and s.18(1)(c)/(4) together decide credit each time a person moves in or out of the scheme."
+     ]
+    },
+    {
+     "h": "7. Risk map for practitioners",
+     "p": [
+      "Most s.18 disputes arise from: (i) ITC-01 filed late or not at all, after a late registration or composition exit; (ii) credit claimed on invoices older than one year; (iii) ITC-02 not filed before the transferor's registration was cancelled, or filed for only part of the balance; (iv) cross-State transfers rejected by the portal; and (v) ITC-03 reversals under-computed on capital goods. Build the GST steps into every scheme of arrangement and business transfer agreement, including a clause that transfers liabilities expressly."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Moving credit on amalgamation or business transfer — s.18(3) and Rule 41",
+    "steps": [
+     {
+      "label": "Scheme or agreement transfers liabilities expressly",
+      "ref": "s.18(3) — 'with the specific provisions for transfer of liabilities'",
+      "fail": "No liability transfer → no s.18(3) transfer"
+     },
+     {
+      "label": "Transferee registered (from the effective / RoC date)",
+      "ref": "s.22(4) · s.25",
+      "fail": "Transferee GSTIN missing → ITC-02 cannot be accepted"
+     },
+     {
+      "label": "Transferor files ITC-02 for the unutilised balance",
+      "ref": "Rule 41(1) · ITC-02",
+      "fail": "Partial transfer and refund of the rest refused (Alstom, Guj HC 2026)"
+     },
+     {
+      "label": "CA / CMA certificate attached",
+      "ref": "Rule 41(2)",
+      "fail": "Certificate missing → filing defective"
+     },
+     {
+      "label": "Demerger: split credit by value of assets",
+      "ref": "Rule 41(1) proviso · Circular 133/03/2020-GST",
+      "fail": "Wrong ratio → excess credit recoverable"
+     },
+     {
+      "label": "Transferee accepts ITC-02 on the portal",
+      "ref": "Rule 41(3)",
+      "fail": "Not accepted → credit stays with transferor"
+     },
+     {
+      "label": "Different State? Seek manual processing",
+      "ref": "Umicore (Bom HC 2025) · Emerson (Guj HC 2026)",
+      "fail": "Portal rejection is not a statutory bar — CGST/IGST components"
+     },
+     {
+      "label": "Only then cancel the transferor's registration",
+      "ref": "s.29(1)(a) · s.87",
+      "fail": "Early cancellation can strand the credit"
+     }
+    ],
+    "end": "Credit appears in the transferee's electronic credit ledger"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Share of capital-goods credit that survives the 5-points-per-quarter reduction (Rules 40(1)(a), 44)",
+     "unit": "% of original ITC",
+     "data": [
+      {
+       "label": "0 qtrs",
+       "value": 100
+      },
+      {
+       "label": "4 qtrs (1 yr)",
+       "value": 80
+      },
+      {
+       "label": "8 qtrs (2 yrs)",
+       "value": 60
+      },
+      {
+       "label": "12 qtrs (3 yrs)",
+       "value": 40
+      },
+      {
+       "label": "16 qtrs (4 yrs)",
+       "value": 20
+      },
+      {
+       "label": "20 qtrs (5 yrs)",
+       "value": 0
+      }
+     ],
+     "note": "Arithmetic of the prescribed formula, counting each quarter or part of a quarter from the invoice date. Applies to credit taken under s.18(1)(c)/(d) and to amounts payable under s.18(4) and s.18(6)(a)."
+    },
+    {
+     "type": "timeline",
+     "title": "Section 18(3) in the courts and circulars",
+     "events": [
+      {
+       "date": "23 Mar 2020",
+       "label": "Circular 133/03/2020-GST — demerger ratio uses value of assets of the whole unit",
+       "tone": "warn"
+      },
+      {
+       "date": "10 Jul 2025",
+       "label": "Umicore Autocat India (Bom HC, Goa) — CGST/IGST credit may move across States despite portal block",
+       "tone": "good"
+      },
+      {
+       "date": "23 Jan 2026",
+       "label": "Alstom Transport India (Guj HC) — ITC-02 the only route; refund of credit left behind refused",
+       "tone": "bad"
+      },
+      {
+       "date": "5 Mar 2026",
+       "label": "Emerson Process Management (Guj HC) — no same-State condition; manual ITC-02 ordered",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "warn",
+       "Clarification"
+      ]
+     ]
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 40",
+     "title": "Manner of claiming credit in special circumstances",
+     "gist": "Declaration in ITC-01 within 30 days of becoming eligible (extendable by the Commissioner); capital goods credit reduced by 5 percentage points per quarter; certification by a CA/CMA where the claim exceeds the prescribed amount; details checked against the supplier's returns."
+    },
+    {
+     "ref": "Rule 41",
+     "title": "Transfer of credit on sale, merger, amalgamation, lease or transfer",
+     "gist": "Transferor files ITC-02 with a CA/CMA certificate; in a demerger, credit split by value of assets; transferee accepts on the portal and records the inputs and capital goods in its books."
+    },
+    {
+     "ref": "Rule 41A",
+     "title": "Transfer on obtaining separate registration within a State",
+     "gist": "Credit can be moved to a new registration of the same person in the same State through ITC-02A, in proportion to the value of assets."
+    },
+    {
+     "ref": "Rule 44",
+     "title": "Manner of reversal in special circumstances",
+     "gist": "Computes the s.18(4) amount and the s.18(6) amount; declaration in ITC-03 within 60 days of opting for composition or of the exemption."
+    },
+    {
+     "ref": "Rule 44A",
+     "title": "Reversal of credit of additional duty on gold dore bar",
+     "gist": "A narrow special-case reversal grouped with the s.18 rules; relevant only to gold dore bar imports."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 03/2019-Central Tax",
+     "date": "29.01.2019",
+     "gist": "CGST (Amendment) Rules, 2019 — among other changes, inserted Rule 41A and Form ITC-02A for transfer of credit to a new registration in the same State."
+    },
+    {
+     "ref": "Circular 133/03/2020-GST",
+     "date": "23.03.2020",
+     "gist": "Clarified, among other issues, how credit is apportioned on demerger under s.18(3) read with Rule 41(1)."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Emerson Process Management (India) Pvt. Ltd. v. Union of India",
+     "court": "Gujarat HC",
+     "date": "05.03.2026",
+     "cite": "R/SCA No. 7004 of 2024 (number as reported; verify)",
+     "held": "s.18(3) and Rule 41 contain no same-State condition; a portal limitation cannot deny a statutory benefit; manual filing of ITC-02 for CGST and IGST credit directed until the system is updated.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Alstom Transport India Ltd. v. Additional Commissioner, CGST (Appeals), Vadodara",
+     "court": "Gujarat HC",
+     "date": "23.01.2026",
+     "cite": "C/SCA No. 11025 of 2025 & connected",
+     "held": "Petitions dismissed. Credit had been moved only in part by ITC-02 after an amalgamation, and the balance claimed as refunds; as reported, the court treated ITC-02 as the exclusive route and refused the refunds. Verify the later paragraphs before citing the detail.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Umicore Autocat India Pvt. Ltd. v. Union of India",
+     "court": "Bombay HC (Goa)",
+     "date": "10.07.2025",
+     "cite": "",
+     "held": "Allowed transfer of CGST and IGST credit from a Goa transferor to a Maharashtra transferee despite the portal restriction; SGST claim not pressed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Union of India v. Bharti Airtel Ltd.",
+     "court": "Supreme Court",
+     "date": "28.10.2021",
+     "cite": "GST",
+     "held": "ITC is a statutory concession available on the terms of the Act; relevant to the lapse proviso in s.18(4).",
+     "status": "Binding"
+    },
+    {
+     "name": "Jayam & Co. v. Assistant Commissioner",
+     "court": "Supreme Court",
+     "date": "2016",
+     "cite": "TNVAT",
+     "held": "Input credit is a concession and the legislature may attach conditions to it.",
+     "status": "Related"
+    },
+    {
+     "name": "Eicher Motors Ltd. v. Union of India",
+     "court": "Supreme Court",
+     "date": "1999",
+     "cite": "Central Excise (Modvat)",
+     "held": "Credit validly taken is indefeasible and cannot be taken away retrospectively; cited against the s.18(4) lapse, though the GST concession line has weakened that argument.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST ITC-01",
+     "use": "Declaration of credit on stock and capital goods under s.18(1)(a)–(d); within 30 days of becoming eligible."
+    },
+    {
+     "form": "GST ITC-02",
+     "use": "Transfer of unutilised credit to the successor under s.18(3); transferee must accept on the portal."
+    },
+    {
+     "form": "GST ITC-02A",
+     "use": "Transfer of credit to a new registration of the same person within a State (Rule 41A)."
+    },
+    {
+     "form": "GST ITC-03",
+     "use": "Payment of credit on stock and capital goods on opting for composition or on supplies becoming wholly exempt (s.18(4)); within 60 days."
+    },
+    {
+     "form": "GSTR-3B",
+     "use": "Reports the tax paid on supply of used capital goods under s.18(6)."
+    }
+   ],
+   "articles": [
+    {
+     "title": "ITC in Special Circumstances: Special Rules for Preserving Input Tax Credit",
+     "author": "Lena Navas",
+     "source": "TaxGuru",
+     "date": "23 Sep 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/itc-special-circumstances-special-rules-preserving-input-tax-credit.html",
+     "gist": "Walks through each limb of s.18 with Rules 40, 41 and 44 and discusses the Umicore and Emerson rulings on cross-State transfer."
+    },
+    {
+     "title": "Cross-State Transfer of ITC on Amalgamation Cannot Be Denied Due To Portal Limitation: Gujarat HC",
+     "author": "Jyoti Baluni",
+     "source": "TaxGuru",
+     "date": "18 Mar 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/cross-state-transfer-itc-amalgamation-denied-due-portal-limitation-gujarat-hc.html",
+     "gist": "Case report on Emerson: the statute, not the portal, decides whether credit can move between States."
+    },
+    {
+     "title": "No bar on transfer of Inter-state ITC upon amalgamation of Company: Gujarat HC",
+     "author": "Bimal Jain",
+     "source": "TaxGuru",
+     "date": "28 Mar 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/bar-transfer-inter-state-itc-amalgamation-company-gujarat-hc.html",
+     "gist": "Explains why relief in Emerson was limited to CGST and IGST, following Umicore, and what manual filing of ITC-02 involves."
+    },
+    {
+     "title": "Case of M/s. Emerson Process Management (India) Pvt Ltd by Gujarat High Court",
+     "author": "N J Jain & Associates (editorial)",
+     "source": "njjain.com",
+     "date": "23 May 2026",
+     "url": "https://njjain.com/case-law-updates/case-of-m-s-emerson-process-management-india-pvt-ltd-by-gujarat-high-court/",
+     "gist": "Short practitioner note stressing that forms cannot add conditions the Act does not contain."
+    },
+    {
+     "title": "Section 18 of CGST Act — availability of credit in special circumstances",
+     "author": "CA Rahul Gupta",
+     "source": "carahulgupta.com",
+     "date": "12 Dec 2024",
+     "url": "https://carahulgupta.com/blogs/Section%2018-CGST-availability-of-credit-in-special-circumstances-Act-GST-Updated",
+     "gist": "Section text with the linked rules and forms set out together for quick reference."
+    }
+   ],
+   "checklist": [
+    "On a late or voluntary registration, check the 30-day condition and file ITC-01 within 30 days of eligibility.",
+    "Exclude invoices more than one year old on the relevant date (s.18(2)).",
+    "Apply the 5-points-per-quarter reduction to capital goods under ss.18(1)(c)/(d), 18(4) and 18(6).",
+    "In every scheme or business transfer agreement, provide expressly for transfer of liabilities.",
+    "File ITC-02 for the entire unutilised balance and get it accepted before cancelling the transferor's GSTIN.",
+    "If the portal blocks a cross-State ITC-02, apply for manual processing citing Umicore and Emerson, limited to CGST/IGST.",
+    "On opting for composition or full exemption, file ITC-03 within 60 days; expect the remaining balance to lapse.",
+    "On selling used capital goods, compare reduced ITC with tax on transaction value and pay the higher."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "CBIC Tax Information portal (Acts, Rules, Notifications, Circulars)",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "Gujarat HC — Alstom Transport India Ltd., SCA 11025 of 2025 (PDF)",
+     "url": "https://gstpress.s3.ap-south-1.amazonaws.com/CaseLaws/SCA/2026/cmkwf3ul0003hz1yqv451lrt6|R/Special%20Civil%20Application%20No.%2011025%20of%202025-1769507548370.pdf"
+    },
+    {
+     "t": "TaxGuru — Emerson Process Management (Gujarat HC)",
+     "url": "https://taxguru.in/goods-and-service-tax/cross-state-transfer-itc-amalgamation-denied-due-portal-limitation-gujarat-hc.html"
+    },
+    {
+     "t": "TaxGuru — ITC in special circumstances",
+     "url": "https://taxguru.in/goods-and-service-tax/itc-special-circumstances-special-rules-preserving-input-tax-credit.html"
+    }
+   ]
+  },
+  {
+   "id": "it-15-16",
+   "date": "2026-12-01",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "15–16",
+   "title": "Salaries (charge) and income from salary (meaning of “salary”)",
+   "chapter": "Chapter IV — Computation of Total Income (B.—Salaries)",
+   "old1961": "Section 15 (salaries) and section 17(1) (meaning of 'salary') of the Income-tax Act, 1961. Note: s.16 of the 2025 Act is NOT the 1961 s.16 (deductions from salaries). The case law below was decided under the 1961 provisions and is carried over because the wording is the same in substance.",
+   "tags": [
+    "Salaries",
+    "Employer-employee",
+    "Due or receipt",
+    "Arrears",
+    "Advance salary",
+    "Partner remuneration",
+    "s.17(1) (1961)"
+   ],
+   "summary": "Section 15 opens the salaries head. It taxes salary in the tax year in which it falls due, or earlier if paid in advance, and catches arrears not taxed before; a former employer counts as an employer, advance salary is not taxed twice, and a partner's remuneration from the firm is not salary. Section 16 then lists what 'salary' includes — wages, pension, gratuity, fees, commission, perquisites, profits in lieu of salary, advances, leave encashment, provident-fund accretions and employer pension contributions. Both carry over the 1961 law almost word for word, so the classic Supreme Court tests still decide whether a receipt is salary.",
+   "glance": [
+    {
+     "k": "In force",
+     "v": "1 April 2026 — tax year 2026-27 onwards"
+    },
+    {
+     "k": "Core rule",
+     "v": "Salary taxed on 'due' or 'paid', whichever is earlier; arrears taxed when paid if not taxed before (s.15(1))"
+    },
+    {
+     "k": "Pre-condition",
+     "v": "An employer–employee relationship; a partner's remuneration from the firm is excluded (s.15(4))"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.15 + Explanations 1 and 2; s.17(1)(i)–(ix) → 2025 s.16(a)–(l)"
+    },
+    {
+     "k": "Naming trap",
+     "v": "2025 s.16 = meaning of salary. Standard deduction and other salary deductions sit in a later section of the same Part — do not cite '1961 s.16' numbering"
+    },
+    {
+     "k": "Read with",
+     "v": "Rest of Part B (perquisites, exemptions, deductions), s.124 (pension scheme), s.125 (Agniveer), Schedule XI (provident funds), TDS on salary"
+    }
+   ],
+   "text": [
+    {
+     "sub": "15(1)",
+     "t": "The following income shall be chargeable to income-tax under the head “Salaries”: (a) any salary due from an employer to an assessee in the tax year, whether paid or not; (b) any salary paid or allowed to him in the tax year by or on behalf of an employer though not due or before it became due to him; and (c) any arrears of salary paid or allowed to him in the tax year by or on behalf of an employer, if not charged to income-tax for any earlier tax year."
+    },
+    {
+     "sub": "15(2)",
+     "t": "For the purposes of sub-section (1), “employer” includes a former employer."
+    },
+    {
+     "sub": "15(3)",
+     "t": "Where any salary paid in advance is included in the total income of any person for any tax year, it shall not be included again in his total income when the salary becomes due."
+    },
+    {
+     "sub": "15(4)",
+     "t": "Any salary, bonus, commission or remuneration, by whatever name called, due to, or received by, a partner of a firm from the firm shall not be regarded as salary for the purposes of this section."
+    },
+    {
+     "sub": "16",
+     "t": "For the purposes of this Part, “salary” includes— (a) wages; (b) any annuity or pension; (c) any gratuity; (d) any fees or commission; (e) perquisites; (f) profits in lieu of, or in addition to, any salary or wages; (g) any advance of salary; (h) any payment received in respect of any period of leave not availed of; (i) the annual accretion to the balance of a recognised provident fund, to the extent chargeable under Schedule XI; (j) the transferred balance in a recognised provident fund, to the extent chargeable under Schedule XI; (k) the contribution made by the Central Government or any other employer to the account of the employee under a pension scheme referred to in section 124; and (l) the contribution made by the Central Government to the Agniveer Corpus Fund account referred to in section 125."
+    }
+   ],
+   "textNote": "Based on the Income Tax Department's section pages for the 2025 Act. Section 15 is close to the published wording; in s.16, clauses (h)–(l) are condensed (the cross-references to paragraphs of Part A of Schedule XI are shortened). Confirm the exact text on incometaxindia.gov.in before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a charge that turns on employment, not on the label",
+     "p": [
+      "Section 15 does not tax every payment called 'salary'. It taxes salary from an <i>employer</i>, and s.15(4) expressly removes a partner's remuneration from the firm, which is business income in the partner's hands. Under the 1961 Act the Supreme Court held that a firm is not a legal person distinct from its partners, so 'salary' to a partner is really a share of profit (<i>R.M. Chidambaram Pillai</i>, 1977). That reasoning is now written into the section itself.",
+      "So the first question is always: is there a contract <i>of</i> service (employee) or a contract <i>for</i> services (independent professional, agent, consultant)? Only the first leads to this head."
+     ]
+    },
+    {
+     "h": "2. The employment test: control and the manner of work",
+     "p": [
+      "The 1961 case law carries over unchanged. In <i>Lakshminarayan Ram Gopal & Son</i> (SC, 1954) a managing agent was held not to be an employee because it was not subject to the company's control over the manner of its work. In <i>Ram Prashad</i> (SC, 1972) the court looked at the terms of the appointment as a whole to decide whether a managing director was a servant or an agent. <i>Karam Chand Thapar & Bros</i> (SC, 1971) applied the same distinction to agents.",
+      "<b>Directors in 2026:</b> a whole-time director under a service contract usually receives salary; sitting fees and commission paid to a non-executive director for attending meetings are generally not salary but income from other sources or professional income. When a director claims professional income, Revenue expects proof of specific professional services separate from the directorship. Look at the board resolution, appointment letter, PF and gratuity coverage, and how TDS was deducted."
+     ]
+    },
+    {
+     "h": "3. When salary is taxed: due, paid early, or arrears",
+     "p": [
+      "Section 15(1) creates three charging events. <b>(a)</b> Salary is taxed in the year it falls due, even if not paid. <b>(b)</b> If paid before it is due, it is taxed when paid, and s.15(3) prevents a second charge when it later falls due. <b>(c)</b> Arrears are taxed in the year paid, if not taxed earlier. Because the charge attaches when salary becomes due, a later waiver does not remove it; a surrender <i>before</i> accrual, under a binding arrangement, is a different matter.",
+      "Arrears and advances can push income into a higher slab. The relief provision for salary received in arrears or in advance (s.89 of the 1961 Act, with Form 10E) has its successor in the 2025 Act — check the new section number and form under the Income-tax Rules, 2026 before claiming it."
+     ]
+    },
+    {
+     "h": "4. Former employers, pension and gratuity",
+     "p": [
+      "Section 15(2) treats a former employer as an employer, so pension, gratuity, arrears and other dues paid after retirement or resignation are still salary. A pension paid by an employer is salary under s.16(b); a <i>family</i> pension received by the heirs after the employee's death is not paid by their employer and is taxed as income from other sources. Exemptions for gratuity, commuted pension and leave encashment are in other sections of the 2025 Act and must be checked separately."
+     ]
+    },
+    {
+     "h": "5. What s.16 adds, and what it leaves to later sections",
+     "p": [
+      "Section 16 is an <i>inclusive</i> definition: anything with the character of salary is caught even if not listed. Compared with 1961 s.17(1), the 2025 Act splits clause (iv) into three — (d) fees or commission, (e) perquisites, (f) profits in lieu of or in addition to salary — and moves the provident-fund rules from the Fourth Schedule to Schedule XI. Clauses (k) and (l) carry over the employer's NPS contribution (old s.80CCD link) and the Government's Agniveer Corpus Fund contribution (old s.80CCH link): they are first included in salary, and a matching deduction is given elsewhere.",
+      "The meaning of 'perquisite' and 'profits in lieu of salary', and the valuation rules, are in other sections and in the Income-tax Rules, 2026. Commission paid to a salesman under the terms of his employment is salary, not business income (<i>Gestetner Duplicators</i>, SC, 1979). A contingent benefit that never vests in the employee is not salary (<i>L.W. Russel</i>, SC, 1964)."
+     ]
+    },
+    {
+     "h": "6. Practical risk",
+     "p": [
+      "Common disputes in 2026: (i) consultants and retainers reclassified as employees, or the reverse, with TDS under the salary section instead of the professional-fee section; (ii) directors' remuneration treated as salary where no separate professional service is shown; (iii) Form 16 versus return mismatches on arrears, advances and leave encashment; and (iv) citations using 1961 numbering — especially '1961 s.16' for the standard deduction — in returns and replies for tax year 2026-27. Update templates and checklists to the new numbering."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Is this receipt taxable under 'Salaries' for the tax year?",
+    "steps": [
+     {
+      "label": "Payer is the assessee's employer or former employer",
+      "ref": "s.15(1), s.15(2) · control test",
+      "fail": "Contract for services → business/profession or other sources"
+     },
+     {
+      "label": "Payer is not a firm paying its own partner",
+      "ref": "s.15(4)",
+      "fail": "Partner's salary, bonus or commission → business income"
+     },
+     {
+      "label": "Receipt falls within 'salary'",
+      "ref": "s.16(a)–(l) (inclusive)",
+      "fail": "Not salary in character → consider other heads"
+     },
+     {
+      "label": "Falls due, is paid in advance, or is arrears paid in the year",
+      "ref": "s.15(1)(a)–(c)",
+      "fail": "Not due and not paid → not taxed this year"
+     },
+     {
+      "label": "Not already taxed as advance salary",
+      "ref": "s.15(3)",
+      "fail": "Already taxed → exclude now"
+     },
+     {
+      "label": "Apply exemptions, perquisite valuation and deductions",
+      "ref": "Rest of Part B · Income-tax Rules, 2026",
+      "fail": "—"
+     }
+    ],
+    "end": "Net income chargeable under 'Salaries' for the tax year"
+   },
+   "charts": [
+    {
+     "type": "matrix",
+     "title": "Common receipts — taxed under the salaries head?",
+     "cols": [
+      "Salary head?"
+     ],
+     "rows": [
+      {
+       "label": "Monthly salary due from employer, unpaid at year-end",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Salary paid in advance (and not again when due)",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Arrears not taxed in any earlier year",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Pension from former employer",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Family pension received by heirs",
+       "v": [
+        "no"
+       ]
+      },
+      {
+       "label": "Partner's remuneration from the firm",
+       "v": [
+        "no"
+       ]
+      },
+      {
+       "label": "Commission to a salesman under his employment terms",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Sitting fees to a non-executive director",
+       "v": [
+        "mid"
+       ]
+      }
+     ],
+     "note": "yes = ✔ salary, no = ✘ another head, mid = depends on the terms of appointment. A simplified view based on the sections and the case law below."
+    },
+    {
+     "type": "timeline",
+     "title": "Leading rulings carried over from the 1961 Act",
+     "events": [
+      {
+       "date": "1954",
+       "label": "Lakshminarayan Ram Gopal & Son (SC) — control test: managing agent not an employee",
+       "tone": "key"
+      },
+      {
+       "date": "1964",
+       "label": "CIT v. L.W. Russel (SC) — contingent benefit not vested is not salary",
+       "tone": "good"
+      },
+      {
+       "date": "1971",
+       "label": "Karam Chand Thapar & Bros (SC) — agent vs servant",
+       "tone": "key"
+      },
+      {
+       "date": "1972",
+       "label": "Ram Prashad v. CIT (SC) — managing director's status read from terms of appointment",
+       "tone": "key"
+      },
+      {
+       "date": "1977",
+       "label": "CIT v. R.M. Chidambaram Pillai (SC) — partner's salary is a share of profit",
+       "tone": "warn"
+      },
+      {
+       "date": "1979",
+       "label": "Gestetner Duplicators (SC) — commission under employment terms is salary",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force — ss.15–16 carry the rules over",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours assessee"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "warn",
+       "Classification"
+      ],
+      [
+       "key",
+       "Test / milestone"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.15(a)–(c) — Salaries",
+     "new": "s.15(1)(a)–(c)",
+     "note": "Same three charging events; 'previous year' becomes 'tax year'"
+    },
+    {
+     "old": "s.15 Explanation 1 — advance salary",
+     "new": "s.15(3)",
+     "note": "Moved into the body of the section"
+    },
+    {
+     "old": "s.15 Explanation 2 — partner's remuneration",
+     "new": "s.15(4)",
+     "note": "Moved into the body of the section"
+    },
+    {
+     "old": "'Employer includes former employer' (s.15(a))",
+     "new": "s.15(2)",
+     "note": "Separate sub-section"
+    },
+    {
+     "old": "s.17(1)(i)–(iii), (iv), (v), (va)",
+     "new": "s.16(a)–(h)",
+     "note": "Clause (iv) split into fees/commission, perquisites, profits in lieu"
+    },
+    {
+     "old": "s.17(1)(vi)–(vii) — RPF accretion / transferred balance (Fourth Schedule)",
+     "new": "s.16(i)–(j) (Schedule XI)",
+     "note": "Schedule renumbered"
+    },
+    {
+     "old": "s.17(1)(viii)–(ix) — NPS (s.80CCD) and Agniveer (s.80CCH) contributions",
+     "new": "s.16(k)–(l) (ss.124, 125)",
+     "note": "Cross-references updated"
+    },
+    {
+     "old": "s.16 — Deductions from salaries",
+     "new": "Later section of Part B (not s.16)",
+     "note": "Numbering trap"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026",
+     "title": "Notified 20 March 2026",
+     "gist": "Contain the perquisite valuation rules and salary-related forms (including the TDS certificate for salary) that apply from tax year 2026-27."
+    },
+    {
+     "ref": "Schedule XI, Part A",
+     "title": "Recognised provident funds",
+     "gist": "Decides how much of the annual accretion and the transferred balance is included in salary under s.16(i)–(j)."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026, including the rules used to value perquisites included in salary under s.16(e)."
+    },
+    {
+     "ref": "Press Release, CBDT",
+     "date": "01.04.2026",
+     "gist": "Income-tax Act, 2025 in force; salary earned from 1 April 2026 is taxed for tax year 2026-27 under ss.15–16."
+    }
+   ],
+   "cases": [
+    {
+     "name": "No reported ruling yet on ss.15–16 of the 2025 Act",
+     "court": "—",
+     "date": "as of 01.12.2026",
+     "cite": "",
+     "held": "We found no reported judgment construing ss.15–16 of the 2025 Act. The rulings below were given under ss.15 and 17(1) of the 1961 Act and carry over because the wording is the same in substance.",
+     "status": "Related"
+    },
+    {
+     "name": "Gestetner Duplicators (P) Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "1979",
+     "cite": "117 ITR 1",
+     "held": "Commission paid to a salesman under the terms of his employment is salary, not separate business income.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. R.M. Chidambaram Pillai",
+     "court": "Supreme Court",
+     "date": "1977",
+     "cite": "106 ITR 292",
+     "held": "Salary paid by a firm to a partner is not salary from an employer but a share of profit; now codified in s.15(4).",
+     "status": "Binding"
+    },
+    {
+     "name": "Ram Prashad v. CIT",
+     "court": "Supreme Court",
+     "date": "1972",
+     "cite": "86 ITR 122",
+     "held": "Whether a managing director is an employee depends on the terms of appointment read as a whole and the degree of control.",
+     "status": "Binding"
+    },
+    {
+     "name": "Karam Chand Thapar & Bros. (P) Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "1971",
+     "cite": "82 ITR 899",
+     "held": "Distinguished a contract of agency from a contract of service when classifying remuneration.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. L.W. Russel",
+     "court": "Supreme Court",
+     "date": "1964",
+     "cite": "53 ITR 91",
+     "held": "An employer's contribution that gives the employee only a contingent right, not a vested one, is not taxable as salary or perquisite.",
+     "status": "Binding"
+    },
+    {
+     "name": "Lakshminarayan Ram Gopal & Son Ltd. v. Government of Hyderabad",
+     "court": "Supreme Court",
+     "date": "1954",
+     "cite": "25 ITR 449",
+     "held": "A managing agent not subject to the company's control over the manner of its work is not an employee; remuneration is not salary.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Infosys Technologies Ltd.",
+     "court": "Supreme Court",
+     "date": "2008",
+     "cite": "297 ITR 167",
+     "held": "For the period before ESOP benefits were expressly taxed, an option was not a perquisite at grant; shows that the salary head taxes only what the statute reaches at the relevant time.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Salary TDS certificate (successor to Form 16)",
+     "use": "Issued by the employer for tax year 2026-27 under the Income-tax Rules, 2026; reconcile with ss.15–16 inclusions."
+    },
+    {
+     "form": "Arrears / advance salary relief form (successor to Form 10E)",
+     "use": "File before claiming relief for salary received in arrears or in advance."
+    },
+    {
+     "form": "ITR for tax year 2026-27",
+     "use": "Salary schedule now refers to the 2025 Act sections."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Section 15 — Salaries (Income-tax Act, 2025)",
+     "author": "Income Tax Department",
+     "source": "incometaxindia.gov.in",
+     "date": "2026",
+     "url": "https://www.incometaxindia.gov.in/w/section-15-223",
+     "gist": "Official section page with the four sub-sections of s.15."
+    },
+    {
+     "title": "Section 16 — Income from salary (Income-tax Act, 2025)",
+     "author": "Income Tax Department",
+     "source": "incometaxindia.gov.in",
+     "date": "2026",
+     "url": "https://www.incometaxindia.gov.in/w/section-16-220",
+     "gist": "Official page listing the twelve inclusions in 'salary'."
+    },
+    {
+     "title": "Section 15 — Salaries Charge",
+     "author": "editorial",
+     "source": "bharattax.co",
+     "date": "not stated",
+     "url": "https://bharattax.co/income-tax/act-2025/section/15",
+     "gist": "Clause-by-clause comparison with 1961 s.15, concluding the two are in substance identical and the Explanations survive as sub-sections."
+    },
+    {
+     "title": "Income Tax Act 1961 vs 2025 — comparative study",
+     "author": "TaxGuru contributor",
+     "source": "TaxGuru",
+     "date": "2025",
+     "url": "https://taxguru.in/income-tax/income-tax-act-1961-2025-comparative-study.html",
+     "gist": "Section mapping tables, useful for finding where the old salary sections now sit."
+    }
+   ],
+   "checklist": [
+    "Confirm an employer–employee relationship before treating a receipt as salary; keep the appointment terms on file.",
+    "Exclude a partner's remuneration from the firm from salary (s.15(4)); tax it as business income.",
+    "Tax salary when due, even if unpaid at year-end; advances once only (s.15(3)).",
+    "Track arrears and advances and claim the arrears relief under the 2025 Act's successor provision.",
+    "Treat pension from a former employer as salary; family pension as other sources.",
+    "Include employer NPS and Agniveer contributions in salary and claim the matching deductions.",
+    "For directors, separate whole-time salary from sitting fees or professional fees and match TDS to the head.",
+    "Replace 1961 section numbers in salary templates — '2025 s.16' is the meaning of salary, not the standard deduction."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, section 15",
+     "url": "https://www.incometaxindia.gov.in/w/section-15-223"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, section 16",
+     "url": "https://www.incometaxindia.gov.in/w/section-16-220"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 1961, section 16 (for comparison)",
+     "url": "https://www.incometaxindia.gov.in/w/section-16-228"
+    },
+    {
+     "t": "Income Tax Department — salient features of the new Income-tax Act (PDF)",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/english-salient-features-of-new-income-tax-act-pdf"
+    },
+    {
+     "t": "bharattax.co — section 15 comparison",
+     "url": "https://bharattax.co/income-tax/act-2025/section/15"
+    }
+   ]
   }
  ],
  "updates": [
@@ -8319,7 +9227,6 @@
  ],
  "queue": {
   "GST": [
-   "18",
    "22–25",
    "29–30",
    "31",
@@ -8357,7 +9264,6 @@
    "171"
   ],
   "IT": [
-   "15–16",
    "19",
    "20–21",
    "22",
