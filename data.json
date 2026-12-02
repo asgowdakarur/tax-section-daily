@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01",
+ "lastUpdated": "2026-12-02",
  "entries": [
   {
    "id": "gst-16",
@@ -8947,6 +8947,948 @@
      "url": "https://bharattax.co/income-tax/act-2025/section/15"
     }
    ]
+  },
+  {
+   "id": "gst-22-25",
+   "date": "2026-12-02",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "22–25",
+   "title": "Registration: who must register (s.22), who need not (s.23), compulsory registration (s.24) and procedure (s.25)",
+   "chapter": "Chapter VI — Registration",
+   "tags": [
+    "Registration",
+    "Aggregate turnover",
+    "Threshold",
+    "Compulsory registration",
+    "Rule 14A",
+    "Circular 257/03/2026",
+    "Distinct persons"
+   ],
+   "summary": "Sections 22–25 decide whether, where and how a supplier enters the GST net. Section 22 fixes the turnover threshold (₹20 lakh, ₹10 lakh in four special category States, ₹40 lakh for goods-only suppliers where notified). Section 23 keeps out persons making only non-taxable or wholly exempt supplies, agriculturists and notified categories. Section 24 overrides the threshold for inter-State suppliers, reverse-charge payers, e-commerce players and others. Section 25 lays down the State-wise, PAN-based procedure. In late 2026 the action is procedural: Circular 257/03/2026-GST curbs unwarranted officer queries, Rule 14A gives auto-registration to small B2B suppliers, and High Courts keep setting aside rejections made on wrong or trivial grounds.",
+   "glance": [
+    {
+     "k": "Threshold (s.22(1))",
+     "v": "₹20 lakh aggregate turnover; ₹10 lakh in Manipur, Mizoram, Nagaland, Tripura; ₹40 lakh for exclusive goods suppliers in States that adopted Notification 10/2019-CT"
+    },
+    {
+     "k": "Turnover basis",
+     "v": "All-India, per PAN: taxable + exempt + exports + inter-State supplies (s.2(6)); excludes inward RCM supplies and taxes"
+    },
+    {
+     "k": "Not liable (s.23)",
+     "v": "Only non-taxable / wholly exempt supplies; agriculturists for own produce; notified categories (e.g. persons making only RCM supplies)"
+    },
+    {
+     "k": "Compulsory (s.24)",
+     "v": "Inter-State suppliers, casual & non-resident taxable persons, RCM payers, ECOs and their suppliers, ISDs, agents, TDS/TCS persons, OIDAR from abroad — subject to notified relaxations"
+    },
+    {
+     "k": "Procedure (s.25)",
+     "v": "Apply within 30 days (casual / non-resident: 5 days before starting); one GSTIN per State per PAN; separate GSTINs optional per place of business; Aadhaar authentication"
+    },
+    {
+     "k": "Key 2026 changes",
+     "v": "Circular 257/03/2026-GST (26 Oct 2026); Rule 14A auto-registration in 3 working days; Rule 20 automatic cancellation from 1 Dec 2026"
+    }
+   ],
+   "text": [
+    {
+     "sub": "22(1)",
+     "t": "Every supplier shall be liable to be registered under this Act in the State or Union territory, other than special category States, from where he makes a taxable supply of goods or services or both, if his aggregate turnover in a financial year exceeds twenty lakh rupees. [First proviso: ten lakh rupees where taxable supplies are made from a special category State. Second proviso: the Government may, at the request of a special category State, raise that limit up to twenty lakh rupees. Third proviso (from 1 Feb 2019): the Government may, at the request of a State, raise the limit up to forty lakh rupees for a supplier engaged exclusively in the supply of goods, subject to notified conditions.]"
+    },
+    {
+     "sub": "22(2)–(4)",
+     "t": "(2) Every person registered under an existing law immediately before the appointed day is liable to be registered from that day. (3) Where a business carried on by a taxable person registered under this Act is transferred, whether on account of succession or otherwise, to another person as a going concern, the transferee or successor is liable to be registered with effect from the date of such transfer or succession. (4) In a transfer under an order of a High Court, Tribunal or otherwise pursuant to a sanctioned scheme of amalgamation or demerger, the transferee is liable to be registered from the date on which the Registrar of Companies issues a certificate of incorporation giving effect to the order."
+    },
+    {
+     "sub": "22 Explanation",
+     "t": "(i) 'aggregate turnover' includes all supplies made by the taxable person, whether on his own account or on behalf of all his principals; (ii) the supply of goods, after completion of job work, by a registered job worker is treated as supply by the principal and is not included in the job worker's aggregate turnover; (iii) 'special category States' means the States in Article 279A(4)(g), except Jammu and Kashmir and the States of Arunachal Pradesh, Assam, Himachal Pradesh, Meghalaya, Sikkim and Uttarakhand (condensed)."
+    },
+    {
+     "sub": "23(1)",
+     "t": "The following persons shall not be liable to registration: (a) any person engaged exclusively in the business of supplying goods or services or both that are not liable to tax or wholly exempt from tax under this Act or under the IGST Act; (b) an agriculturist, to the extent of supply of produce out of cultivation of land."
+    },
+    {
+     "sub": "23(2)",
+     "t": "The Government may, on the recommendations of the Council, by notification, subject to such conditions and restrictions as may be specified therein, specify the category of persons who may be exempted from obtaining registration under this Act. [The non-obstante over s.22(1) and s.24 added by the Finance Act, 2023 allows such exemptions to override compulsory registration — verify the exact wording on the CBIC portal.]"
+    },
+    {
+     "sub": "24",
+     "t": "Notwithstanding anything contained in section 22(1), the following categories of persons shall be required to be registered: (i) persons making any inter-State taxable supply; (ii) casual taxable persons making taxable supply; (iii) persons who are required to pay tax under reverse charge; (iv) persons who are required to pay tax under section 9(5); (v) non-resident taxable persons making taxable supply; (vi) persons who are required to deduct tax under section 51, whether or not separately registered; (vii) persons who make taxable supply on behalf of other taxable persons as an agent or otherwise; (viii) Input Service Distributors, whether or not separately registered; (ix) persons who supply goods or services through an electronic commerce operator who is required to collect tax at source under section 52 (other than supplies covered by s.9(5)); (x) every electronic commerce operator who is required to collect tax at source under section 52; (xi) every person supplying online information and database access or retrieval services from a place outside India to a person in India, other than a registered person; and (xii) such other person or class of persons as may be notified on the recommendations of the Council."
+    },
+    {
+     "sub": "25(1)–(3)",
+     "t": "(1) Every person liable to be registered under s.22 or s.24 shall apply in every State or Union territory in which he is so liable within thirty days from the date he becomes liable, in the prescribed manner; a casual taxable person or non-resident taxable person shall apply at least five days prior to the commencement of business. [Provisos: a unit in an SEZ or an SEZ developer needs separate registration; a supplier in territorial waters registers in the nearest coastal State.] (2) A person seeking registration shall be granted a single registration in a State or Union territory; separate registration may be granted for each place of business, subject to prescribed conditions. (3) A person, though not liable under s.22 or s.24, may get himself registered voluntarily, and all provisions of this Act applicable to a registered person shall apply to him."
+    },
+    {
+     "sub": "25(4)–(12)",
+     "t": "(4)–(5) A person with more than one registration, in one or more States, is treated as a distinct person for each registration. (6) Every person must have a PAN to be eligible for registration (a person deducting tax under s.51 may use TAN). (6A)–(6D) Registration is subject to Aadhaar authentication in the prescribed manner, with exceptions for notified classes. (7) A non-resident taxable person may be registered on other prescribed documents. (8) Where a person liable fails to register, the proper officer may register him. (9) UN bodies, consulates, embassies and other notified persons get a Unique Identity Number. (10) Registration or UIN is granted or rejected after due verification in the prescribed manner. (11) A certificate of registration is issued in the prescribed form. (12) Registration or UIN is deemed granted if the proper officer does not reject the application within the prescribed time (condensed)."
+    }
+   ],
+   "textNote": "The statutory text is condensed for study. Long provisos, the Explanation to s.22 and sub-sections (4)–(12) of s.25 are summarised, and some bracketed notes are ours. Before quoting, check the text as amended on the CBIC Taxinformation portal — especially s.23(2) as amended by the Finance Act, 2023 and the Rules as amended by Notification 05/2026-CT and its corrigenda.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a threshold scheme with a long list of overrides",
+     "p": [
+      "Sections 22–25 work in layers. Section 22 is the general rule — register once aggregate turnover crosses the threshold. Section 23 takes some persons out altogether. Section 24 pulls others in regardless of turnover. Section 25 then says how and where. A notice usually rests on one layer, so a reply should first identify which one: a person below the threshold can still be liable under s.24, and a person above it can still be outside the net under s.23.",
+      "Registration is also the gateway to everything else. Only a registered supplier can issue a tax invoice (s.31), and only a registered buyer can take ITC (s.16). That is why compliance risk under these sections falls on both sides of a transaction."
+     ]
+    },
+    {
+     "h": "2. Section 22: computing the threshold correctly",
+     "p": [
+      "The threshold applies to <b>aggregate turnover</b> as defined in s.2(6): the value of all taxable supplies, exempt supplies, exports and inter-State supplies of all persons having the same PAN, computed on an all-India basis, excluding taxes and the value of inward supplies on which tax is paid under reverse charge. So a person whose turnover consists mostly of exempt supplies can cross ₹20 lakh and need registration for a small taxable slice. Advance Rulings have even included interest on deposits in aggregate turnover (Gujarat AAR, 2020) — a persuasive view only, and contested.",
+      "The ₹40 lakh limit is not automatic. It comes from Notification 10/2019-CT under the third proviso, applies only to persons supplying <i>exclusively goods</i>, excludes certain goods (such as ice cream, pan masala and tobacco), and does not apply in States that did not opt in. A supplier who adds even one taxable service falls back to ₹20 lakh. Liability arises in the State <i>from where</i> the taxable supply is made, and s.22(3)–(4) fix the date for successors and amalgamated companies."
+     ]
+    },
+    {
+     "h": "3. Section 23: who is outside the net",
+     "p": [
+      "Section 23(1)(a) covers persons dealing <i>exclusively</i> in non-taxable or wholly exempt supplies; one taxable supply above the threshold breaks the exclusion. Section 23(1)(b) protects an agriculturist only for produce of his own cultivation. Section 23(2) supports notified exemptions, including persons making only reverse-charge supplies (Notification 5/2017-CT) and, after the 2023 amendment, small sellers making intra-State supplies through e-commerce operators (Notification 34/2023-CT).",
+      "Recent Karnataka Advance Rulings dated 18 Nov 2026 show how the exclusion works in practice: a lessor of a poultry shed with land, whose supply is nil-rated, was held not liable to register; and a liaison office doing only representational work was held to make no taxable supply at all. These bind only the applicants, but the reasoning is useful."
+     ]
+    },
+    {
+     "h": "4. Section 24: compulsory registration and its relaxations",
+     "p": [
+      "Section 24 begins 'Notwithstanding anything contained in section 22(1)', so the threshold is irrelevant for the categories it lists. In practice the list is softened by notifications: inter-State <b>service</b> suppliers below the threshold are exempt (Notification 10/2017-IT); job workers making inter-State job-work supplies, handicraft makers and casual sellers of handicrafts have relief; service suppliers through e-commerce operators get the threshold benefit (Notification 65/2017-CT); and small goods sellers through e-commerce get conditional relief for intra-State sales (Notification 34/2023-CT). Inter-State <b>goods</b> suppliers, however small, still need registration.",
+      "Clause (iii) catches every recipient liable under reverse charge, but s.23(2) and Notification 5/2017-CT mean a person whose only outward supplies are RCM supplies need not register as a <i>supplier</i>. Clause (xi) was narrowed by the Finance Act, 2023 to OIDAR supplies to persons in India 'other than a registered person'."
+     ]
+    },
+    {
+     "h": "5. Section 25: the procedure and the current litigation",
+     "p": [
+      "Registration is State-wise and PAN-based, with separate registration for SEZ units, optional separate GSTINs per place of business, voluntary registration (s.25(3)) and Aadhaar authentication (s.25(6A)–(6D), with biometric verification at GST Suvidha Kendras for flagged applications under Rule 8). Each GSTIN is a distinct person, so supplies between branches are taxable (Schedule I).",
+      "Most litigation is about <i>how</i> officers decide applications. Courts have set aside rejections made on trivial grounds (<i>Ranjana Singh</i>, Allahabad HC, 2021, with costs), on physical verification done without notice (<i>Curil Tradex</i>, Delhi HC, 2022), and on verification against the wrong municipal portal (<i>SKD Suppliers</i>, Calcutta HC, 22 Oct 2026). <b>Circular 257/03/2026-GST</b> (26 Oct 2026) now writes much of this into departmental instructions: no questions on the applicant's residence elsewhere, Udyam certificates or the type of electricity connection; deficiencies must be raised in REG-03; and deemed approval under s.25(12) and Rule 9 if the officer does not act within seven working days."
+     ]
+    },
+    {
+     "h": "6. Interaction with other sections",
+     "p": [
+      "Read with s.2(6) (aggregate turnover), s.9(5) (ECO liability), s.10 (composition), s.29–30 (cancellation and revocation, now with automatic cancellation through REG-38 from 1 Dec 2026), s.31 (only registered persons issue tax invoices), s.32 (unregistered persons cannot collect tax), s.122 (penalty for failing to register) and s.16 (buyer's ITC depends on supplier's valid registration). Under s.18(1)(a), a person who applies within 30 days of becoming liable can take credit on stock held on the day before liability arose; a late applicant loses it."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Common exposures: (i) suppliers who miss the ₹20 lakh limit because they ignore exempt or export turnover; (ii) goods suppliers assuming ₹40 lakh in a State that did not adopt it, or while also supplying services; (iii) small sellers making one inter-State sale of goods; (iv) multi-State service providers registering only at head office; (v) premises documents that do not match the type of possession, which Circular 257 now maps. Failure to register attracts tax with interest from the date of liability, penalty under s.122 and loss of the buyer's credit."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Do I need GST registration? — work through the gates in order",
+    "steps": [
+     {
+      "label": "Do you make only non-taxable / wholly exempt supplies, or sell only own agricultural produce?",
+      "ref": "s.23(1)",
+      "fail": "Yes → not liable (unless s.24 catches you, e.g. as an RCM recipient)"
+     },
+     {
+      "label": "Are you in a notified exempt class? (only-RCM supplies, small e-commerce sellers on conditions, handicrafts, job workers)",
+      "ref": "s.23(2) · Notfn 5/2017, 34/2023-CT",
+      "fail": "Yes → exempt, subject to the notification's conditions"
+     },
+     {
+      "label": "Does any clause of s.24 apply? (inter-State goods, RCM, casual, non-resident, ECO, ISD, agent, TDS/TCS, OIDAR)",
+      "ref": "s.24 · Notfn 10/2017-IT, 65/2017-CT",
+      "fail": "Yes → register irrespective of turnover"
+     },
+     {
+      "label": "Has all-India aggregate turnover crossed the threshold? (₹20 lakh; ₹10 lakh in 4 States; ₹40 lakh goods-only where adopted)",
+      "ref": "s.22(1) · s.2(6) · Notfn 10/2019-CT",
+      "fail": "No → registration optional (voluntary under s.25(3))"
+     },
+     {
+      "label": "Apply in each State of liability within 30 days (casual / non-resident: 5 days before starting)",
+      "ref": "s.25(1) · Rule 8",
+      "fail": "Late → tax, interest and s.122 penalty from date of liability; ITC on opening stock lost"
+     },
+     {
+      "label": "PAN, Aadhaar authentication, premises proof matched to type of possession",
+      "ref": "s.25(6)–(6D) · Rules 8, 9, 14A · Circular 257/03/2026",
+      "fail": "Deficiency raised in REG-03; reply in REG-04 within 7 working days"
+     }
+    ],
+    "end": "GSTIN granted (REG-06) — or deemed granted if the officer does not act in time (s.25(12))"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Turnover threshold for registration under s.22 (₹ lakh)",
+     "unit": "₹ lakh",
+     "data": [
+      {
+       "label": "Goods only, States adopting Notfn 10/2019-CT",
+       "value": 40
+      },
+      {
+       "label": "Services / mixed, normal States",
+       "value": 20
+      },
+      {
+       "label": "Manipur, Mizoram, Nagaland, Tripura",
+       "value": 10
+      },
+      {
+       "label": "Persons listed in s.24 (compulsory)",
+       "value": 0
+      }
+     ],
+     "note": "Thresholds are on all-India aggregate turnover per PAN. Exceptions apply within each notification; check the State and the goods."
+    },
+    {
+     "type": "timeline",
+     "title": "How the registration rules have moved (2017–2026)",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "GST in force; ₹20 lakh / ₹10 lakh thresholds",
+       "tone": "key"
+      },
+      {
+       "date": "1 Apr 2019",
+       "label": "₹40 lakh option for goods-only suppliers (Notfn 10/2019-CT)",
+       "tone": "good"
+      },
+      {
+       "date": "26 Aug 2022",
+       "label": "Curil Tradex (Delhi HC): physical verification without notice breaches natural justice",
+       "tone": "good"
+      },
+      {
+       "date": "1 Oct 2023",
+       "label": "Small sellers through e-commerce exempted on conditions (Notfn 34/2023-CT, after Finance Act, 2023 amendment)",
+       "tone": "good"
+      },
+      {
+       "date": "Nov 2025",
+       "label": "Rule 14A simplified registration for small B2B suppliers",
+       "tone": "good"
+      },
+      {
+       "date": "22 Oct 2026",
+       "label": "SKD Suppliers (Calcutta HC): rejection based on the wrong municipal portal set aside",
+       "tone": "good"
+      },
+      {
+       "date": "26 Oct 2026",
+       "label": "Circular 257/03/2026-GST: REG-01 guide, limits on officer queries, deemed approval",
+       "tone": "key"
+      },
+      {
+       "date": "1 Dec 2026",
+       "label": "Rule 20 amended (Notfn 08/2026-CT): automatic cancellation through REG-38",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Relief for taxpayers"
+      ],
+      [
+       "warn",
+       "Procedural change"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 8",
+     "title": "Application for registration (REG-01)",
+     "gist": "Part A verifies PAN, mobile and e-mail; Aadhaar authentication or biometric verification at a GST Suvidha Kendra for applications flagged on risk parameters."
+    },
+    {
+     "ref": "Rule 9",
+     "title": "Verification and approval",
+     "gist": "Officer may raise deficiencies in REG-03; applicant replies in REG-04; deemed approval if the officer fails to act within the prescribed time. Circular 257/03/2026 says seven working days with Aadhaar authentication, thirty days where physical verification applies."
+    },
+    {
+     "ref": "Rule 10 / 10A",
+     "title": "Certificate and bank details",
+     "gist": "Certificate in REG-06; bank account details to be furnished within 30 days of registration or before filing GSTR-1, whichever is earlier."
+    },
+    {
+     "ref": "Rule 14A",
+     "title": "Simplified registration",
+     "gist": "Small suppliers whose output tax passed on to registered persons is within ₹2.5 lakh a month get registration automatically within three working days."
+    },
+    {
+     "ref": "Rule 16",
+     "title": "Suo motu registration",
+     "gist": "Where a person liable fails to register, the officer may grant temporary registration (REG-12) under s.25(8)."
+    },
+    {
+     "ref": "Rules 20–21",
+     "title": "Cancellation",
+     "gist": "From 1 Dec 2026 a voluntary cancellation application is processed automatically (REG-38) if returns are filed and dues paid; Rule 21 grounds expanded by Notification 05/2026-CT and its corrigenda."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 5/2017-CT",
+     "date": "19.06.2017",
+     "gist": "Persons making only supplies on which the recipient pays tax under reverse charge are exempt from registration."
+    },
+    {
+     "ref": "Notification 10/2017-IT",
+     "date": "13.10.2017",
+     "gist": "Inter-State service suppliers with aggregate turnover within the threshold are exempt from compulsory registration."
+    },
+    {
+     "ref": "Notification 65/2017-CT",
+     "date": "15.11.2017",
+     "gist": "Service suppliers through e-commerce operators (other than s.9(5) services) get the threshold exemption."
+    },
+    {
+     "ref": "Notification 10/2019-CT",
+     "date": "07.03.2019",
+     "gist": "₹40 lakh threshold for exclusive goods suppliers from 1 Apr 2019, with State and commodity exceptions."
+    },
+    {
+     "ref": "Notification 34/2023-CT",
+     "date": "31.07.2023",
+     "gist": "Conditional exemption from registration for small intra-State goods suppliers selling through e-commerce operators."
+    },
+    {
+     "ref": "Circular 257/03/2026-GST",
+     "date": "26.10.2026",
+     "gist": "Applicant guide to REG-01 with 51 FAQs and document checklists; no unwarranted officer queries; deficiencies only in REG-03; deemed approval; escalation to Chief Commissioner.",
+     "url": "https://amlegals.com/cbics-eight-circulars-of-26-october-2026-easier-registration-disciplined-adjudication-and-relief-on-itc-and-export-refunds/"
+    },
+    {
+     "ref": "Notification 08/2026-CT",
+     "date": "25.11.2026",
+     "gist": "Rule 20(5)–(6) substituted from 1 Dec 2026: automatic cancellation through REG-38 where returns filed and dues paid; others go to the officer.",
+     "url": "https://www.corplawupdates.in/updates/cbic-notification-08-2026-central-tax-rule-20-gst-cancellation"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Titanium International Group SRL (Advance Ruling)",
+     "court": "Karnataka AAR",
+     "date": "18.11.2026",
+     "cite": "as reported",
+     "held": "An RBI-approved liaison office in Bengaluru doing only representational work makes no taxable supply and need not register.",
+     "status": "Related"
+    },
+    {
+     "name": "R. Manoj (Advance Ruling)",
+     "court": "Karnataka AAR",
+     "date": "18.11.2026",
+     "cite": "as reported",
+     "held": "Leasing a poultry shed with land and allied facilities is nil-rated; the lessor need not register (s.23(1)(a)).",
+     "status": "Related"
+    },
+    {
+     "name": "SKD Suppliers Pvt. Ltd. v. Superintendent, CGST, Rishra Division",
+     "court": "Calcutta HC",
+     "date": "22.10.2026",
+     "cite": "WPA 16380 of 2026",
+     "held": "Rejection set aside where the officer checked a Gram Panchayat trade licence on the Kolkata Municipal Corporation portal; reasoned order after hearing within 30 working days.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Curil Tradex Pvt. Ltd. v. Commissioner",
+     "court": "Delhi HC",
+     "date": "26.08.2022",
+     "cite": "2022 LiveLaw (Del) 905",
+     "held": "Physical verification of premises without notice and without the applicant's representative breaches natural justice; speaking order directed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Ranjana Singh v. Commissioner of State Tax",
+     "court": "Allahabad HC",
+     "date": "09.12.2021",
+     "cite": "Writ Tax No. 1084 of 2021",
+     "held": "Rejection for not filing an electricity bill, when a house-tax receipt was filed, held arbitrary; reconsideration in 7 working days and ₹15,000 costs.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Shree Sawai Manoharlal Rath (Advance Ruling)",
+     "court": "Gujarat AAR",
+     "date": "2020",
+     "cite": "GUJ/GAAR/R/2020/10",
+     "held": "Interest on PPF, savings accounts and deposits counted in aggregate turnover for the threshold. Binds only the applicant; contested view.",
+     "status": "Related"
+    },
+    {
+     "name": "T & D Electricals (Advance Ruling)",
+     "court": "Karnataka AAR",
+     "date": "31.03.2020",
+     "cite": "",
+     "held": "No separate registration needed in another State for executing a construction contract there. Binds only the applicant; check place-of-supply facts.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "REG-01",
+     "use": "Application for registration (Part A and Part B)."
+    },
+    {
+     "form": "REG-03 / REG-04",
+     "use": "Officer's notice seeking clarification; applicant's reply."
+    },
+    {
+     "form": "REG-06",
+     "use": "Registration certificate."
+    },
+    {
+     "form": "REG-07 / REG-09 / REG-10",
+     "use": "Registration as TDS deductor or TCS collector; non-resident taxable person; OIDAR supplier from outside India."
+    },
+    {
+     "form": "REG-12",
+     "use": "Temporary registration granted by the officer (s.25(8))."
+    },
+    {
+     "form": "REG-13",
+     "use": "UIN for UN bodies, embassies and notified persons (s.25(9))."
+    }
+   ],
+   "articles": [
+    {
+     "title": "CBIC's eight circulars of 26 October 2026: easier registration, disciplined adjudication and relief on ITC and export refunds",
+     "author": "editorial",
+     "source": "AMLEGALS",
+     "date": "29 Oct 2026",
+     "url": "https://amlegals.com/cbics-eight-circulars-of-26-october-2026-easier-registration-disciplined-adjudication-and-relief-on-itc-and-export-refunds/",
+     "gist": "Walks through Circular 257/03/2026-GST: what officers may and may not ask, premises documents by type of possession, timelines and deemed approval."
+    },
+    {
+     "title": "GST Registration Beyond ₹20 Lakh and ₹40 Lakh Turnover Limits",
+     "author": "Aijaz Hussain Malik, JKAS, STO",
+     "source": "TaxGuru",
+     "date": "29 Oct 2026",
+     "url": "https://taxguru.in/?p=1095790",
+     "gist": "Explains how aggregate turnover is computed and lists the s.24 categories that need registration whatever the turnover, with the main relaxation notifications."
+    },
+    {
+     "title": "Calcutta HC quashes rejection of GST registration as verification done on wrong municipal portal",
+     "author": "Kalyani B. Nair",
+     "source": "Taxscan",
+     "date": "24 Oct 2026",
+     "url": "https://www.taxscan.in/gst/calcutta-hc-quashes-rejection-of-gst-registration-as-verification-done-on-wrong-municipal-portal-despite-valid-business-registration-records-read-order",
+     "gist": "Case report on SKD Suppliers: verification against the wrong local body vitiated the rejection."
+    },
+    {
+     "title": "Physical verification of business premises for GST registration without notice violates natural justice",
+     "author": "Mariya Paliwala",
+     "source": "LiveLaw",
+     "date": "25 Sep 2022",
+     "url": "https://www.livelaw.in/news-updates/physical-verification-business-premises-gst-registration-without-issuing-notice-violation-principle-natural-justice-delhi-high-court-210181",
+     "gist": "Report of the Delhi HC ruling in Curil Tradex on the procedure for physical verification."
+    }
+   ],
+   "checklist": [
+    "Compute aggregate turnover on an all-India PAN basis, including exempt supplies and exports, every month.",
+    "Confirm whether your State adopted the ₹40 lakh goods-only threshold, and whether any service income takes you back to ₹20 lakh.",
+    "Check s.24 before relying on the threshold: one inter-State sale of goods, RCM liability or e-commerce sales can trigger registration.",
+    "Apply within 30 days of liability (casual / non-resident: 5 days before starting) to keep ITC on opening stock under s.18(1)(a).",
+    "Register in every State from which you supply; take a separate GSTIN for SEZ units.",
+    "Match premises documents to the type of possession (owned, rented, consent, co-working) as mapped in Circular 257/03/2026-GST.",
+    "If an officer raises queries outside REG-03 or beyond the circular, reply in writing, cite the circular and escalate; if rejected, file an appeal or writ with the documents.",
+    "Add bank details within 30 days or before the first GSTR-1, whichever is earlier."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information portal — CGST Act and Rules",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "AMLEGALS — summary of Circular 257/03/2026-GST",
+     "url": "https://amlegals.com/cbics-eight-circulars-of-26-october-2026-easier-registration-disciplined-adjudication-and-relief-on-itc-and-export-refunds/"
+    },
+    {
+     "t": "TaxGuru — registration thresholds (Oct 2026)",
+     "url": "https://taxguru.in/?p=1095790"
+    },
+    {
+     "t": "Taxscan — SKD Suppliers (Calcutta HC)",
+     "url": "https://www.taxscan.in/gst/calcutta-hc-quashes-rejection-of-gst-registration-as-verification-done-on-wrong-municipal-portal-despite-valid-business-registration-records-read-order"
+    },
+    {
+     "t": "TaxGuru — notifications for week ending 29 Nov 2026",
+     "url": "https://taxguru.in/chartered-accountant/analysis-notifications-circulars-week-29th-november-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "it-19",
+   "date": "2026-12-02",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "19",
+   "title": "Deductions from salaries",
+   "chapter": "Chapter IV — Computation of Total Income (B.—Salaries)",
+   "old1961": "Section 16 (standard deduction and tax on employment) and the salary exemptions in sections 10(10) gratuity, 10(10A) commuted pension, 10(10AA) leave encashment, 10(10B) retrenchment compensation and 10(10C) voluntary retirement of the Income-tax Act, 1961. The case law below was decided under those provisions and is carried over because the substance is the same.",
+   "tags": [
+    "Standard deduction",
+    "Professional tax",
+    "Gratuity",
+    "Leave encashment",
+    "Commuted pension",
+    "VRS",
+    "Retrenchment",
+    "₹25 lakh limit"
+   ],
+   "summary": "Section 19 gathers into one table every deduction from salary income: tax on employment, the standard deduction (₹75,000 under the default regime in s.202(1), ₹50,000 otherwise) and the retirement-related items that the 1961 Act listed as exemptions in s.10 — gratuity, commuted pension, retrenchment compensation, VRS compensation and leave encashment. The amounts and conditions are carried over; what changes is the label (deduction instead of exemption) and the location. The live issue in late 2026 is whether retirees before 1 April 2023 can claim the ₹25 lakh leave-encashment limit: tribunals and the Telangana High Court are allowing it, while an earlier Kerala High Court view treated the limit as a policy matter.",
+   "glance": [
+    {
+     "k": "In force",
+     "v": "1 April 2026 — tax year 2026-27 onwards; 1961 Act s.16 and s.10 apply up to FY 2025-26"
+    },
+    {
+     "k": "Standard deduction",
+     "v": "₹75,000 (or salary, if lower) where tax is computed under s.202(1); ₹50,000 in any other case"
+    },
+    {
+     "k": "Retirement items",
+     "v": "Gratuity, commuted pension, retrenchment, VRS (₹5 lakh cap), leave encashment — 14 serial numbers in one table"
+    },
+    {
+     "k": "Notified limits",
+     "v": "Gratuity and leave encashment use 'A − B' lifetime caps with A notified by the Government (1961-Act figures: ₹20 lakh and ₹25 lakh)"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.16(ia), 16(iii); s.10(10), (10A), (10AA), (10B), (10C)"
+    },
+    {
+     "k": "Hot issue (2026)",
+     "v": "₹25 lakh leave-encashment limit for pre-April 2023 retirees: Telangana HC and several ITAT benches allow it — Kerala HC (2024) called it policy"
+    }
+   ],
+   "text": [
+    {
+     "sub": "19(1)",
+     "t": "The income chargeable under the head “Salaries” shall be computed after making the deductions specified in column B of the Table below, subject to the limits specified in column C."
+    },
+    {
+     "sub": "Sl. 1–2",
+     "t": "1. Sum paid by the assessee as a tax on employment as per article 276(2) of the Constitution, leviable by or under any law — entire amount. 2. Standard deduction — (a) ₹75,000 or the salary, whichever is less, where income-tax is computed under section 202(1); (b) ₹50,000 or the salary, whichever is less, in any other case."
+    },
+    {
+     "sub": "Sl. 3–6 (gratuity)",
+     "t": "3. Death-cum-retirement gratuity referred to in sub-section (2)(g) — entire amount. 4. Retiring gratuity under the Pension Code or Regulations for the defence services — entire amount. 5. Gratuity under the Payment of Gratuity Act, 1972 — restricted to the amount calculated under section 4(2) and (3) of that Act. 6. Any other gratuity received on retirement, on becoming incapacitated before retirement or on termination — the least of the gratuity received, the notified limit, and half a month's salary for each completed year of service (by formula)."
+    },
+    {
+     "sub": "Sl. 7–12",
+     "t": "7–9. Commuted pension — entire amount for Central/State Government, defence, civil-service and local-authority schemes and for pension from a fund in Schedule VII; for other employees, the commuted value of one-third of the pension where gratuity is also received, otherwise one-half. 10–11. Retrenchment compensation to a workman — least of the amount received, the amount under section 25F(b) of the Industrial Disputes Act, 1947 and a notified amount not less than ₹50,000; compensation under an approved scheme — amount received. 12. Compensation on voluntary retirement or termination under a scheme — the amount received or ₹5,00,000, whichever is less."
+    },
+    {
+     "sub": "Sl. 13–14 (leave)",
+     "t": "13. Cash equivalent of leave salary for Central or State Government employees — entire amount. 14. Other employees, on retirement or otherwise — least of the leave salary for the period of earned leave (capped at 30 days for each year of service), ten months' average salary, the notified amount and the amount actually received."
+    },
+    {
+     "sub": "19(2)",
+     "t": "Interpretation rules: (a) gratuity from one or more employers in a tax year is capped at A − B, where A is the notified limit and B the gratuity already exempted or deducted in earlier years; (b) 'salary' includes dearness allowance if the terms of employment so provide, but excludes other allowances and perquisites; (c) specified payments on closure or transfer of ownership are treated as retrenchment compensation; (d) 'employer' and 'workman' take their meanings from the Industrial Disputes Act, 1947; (e) the VRS deduction is subject to scheme guidelines, can be claimed only once, and is barred where relief under section 157 has been allowed; (f) leave encashment from one or more employers is capped at A − B on the same lines; (g)–(h) define death-cum-retirement gratuity schemes and the employers whose voluntary retirement schemes qualify."
+    }
+   ],
+   "textNote": "Items 1–2 follow the wording on the Income Tax Department's section page. Items 3–14 and sub-section (2) are condensed: the formulas, the scheme lists in (2)(g)–(h) and the conditions in (2)(e) are summarised. We found no entertainment-allowance deduction in the published text of s.19. Confirm the full text on incometaxindia.gov.in before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: one table for everything taken off salary",
+     "p": [
+      "Under the 1961 Act, an employee's retirement benefits were <i>exempt</i> under various clauses of s.10, while the standard deduction and professional tax were <i>deductions</i> under s.16. Section 19 puts all of them into one 14-row table of deductions from salary income. The amounts and conditions are largely unchanged, so the 1961 case law carries over. One practical difference: because these are now deductions in computing salary income, the gross receipt appears as salary under s.15–16 first and is then reduced. Returns and Form 16 equivalents should show both figures.",
+      "Section 19 must be read with s.15 (charge), s.16 (meaning of salary), s.17–18 (perquisites and profits in lieu of salary) and s.157 (relief for arrears and advances, successor to 1961 s.89)."
+     ]
+    },
+    {
+     "h": "2. Standard deduction and tax on employment",
+     "p": [
+      "The standard deduction is ₹75,000 where tax is computed under s.202(1) — the default concessional regime that replaces 1961 s.115BAC — and ₹50,000 in any other case. It is capped at the salary itself, so it cannot create a loss. Pensioners get it too, because pension from a former employer is salary (s.15(2), s.16(b)); a <i>family</i> pension received by heirs is not salary and has its own deduction under the 'other sources' head.",
+      "Professional tax (tax on employment under Article 276(2)) is deductible in the year paid. Under the 1961 Act, s.115BAC denied this deduction and the entertainment allowance in the new regime; check the list of disallowed deductions in s.202 before claiming item 1 under the default regime. The entertainment-allowance deduction for Government employees under 1961 s.16(ii) does not appear in the published table — verify before relying on it for tax year 2026-27."
+     ]
+    },
+    {
+     "h": "3. Gratuity and commuted pension",
+     "p": [
+      "Gratuity is split by employer type: Government and defence gratuity is fully deductible; gratuity under the Payment of Gratuity Act, 1972 is limited to the statutory formula; any other gratuity is limited to the least of three amounts. Sub-section (2)(a) makes the notified limit a <b>lifetime cap</b> across employers (A − B). Under the 1961 Act the limit was raised to ₹20 lakh by Notification S.O. 1213(E) for retirements from 29 March 2018, and the Madras HC refused to apply it to earlier retirements (<i>G. Srinivasan</i>, 2021). Check whether a fresh notification has been issued under s.19 or whether the old one continues under the s.536 savings clause.",
+      "Commuted pension is fully deductible for Government employees and pension funds in Schedule VII; for others, one-third of the pension may be commuted tax-free where gratuity is also received, and one-half where it is not. Uncommuted (monthly) pension remains taxable salary."
+     ]
+    },
+    {
+     "h": "4. Leave encashment: the ₹25 lakh question",
+     "p": [
+      "Government employees deduct the entire leave encashment; all others are limited by item 14 and the lifetime cap in s.19(2)(f). The notified limit stood at ₹3 lakh for many years until CBDT Notification 31/2023 (24 May 2023) raised it to ₹25 lakh from 1 April 2023. Retirees before that date have litigated for the higher figure.",
+      "<b>Where it stands (Dec 2026):</b> several ITAT benches have applied ₹25 lakh to earlier years, treating it as beneficial — e.g. <i>Chandra Prakash Vashistha</i> (ITAT Jaipur, 2025) and an ITAT Jodhpur order of 2 Nov 2026 for an AY 2020-21 Bank of Baroda retiree. The Telangana High Court in <i>Susheela Devi Vicharapu</i> and <i>Srinivas Tirumala</i> (reported 4 Nov 2026) disagreed with the Department's reading that the notification applies only to retirements from 1 April 2023 and directed fresh consideration of delay-condonation requests. The full judgments are behind a paywall, so confirm the exact relief. A Kerala HC single judge (reported June 2024) had declined to direct revision of the limit for earlier retirees, calling it policy. The question is not settled at the Supreme Court; expect departmental appeals."
+     ]
+    },
+    {
+     "h": "5. Retrenchment and voluntary retirement",
+     "p": [
+      "Retrenchment compensation to a workman is limited to the Industrial Disputes Act formula and a notified amount; compensation under a Government-approved scheme is deductible in full. VRS compensation is deductible up to ₹5 lakh, once in a lifetime, only if the scheme meets the prescribed guidelines and the employer is of a listed type (s.19(2)(e) and (h)).",
+      "Under the 1961 Act the Bombay HC in <i>Nagesh Devidas Kulkarni</i> (2007) and the Kerala HC in <i>V. Gopalan</i> (2021) allowed both the s.10(10C) exemption and s.89 relief on the excess. A later amendment to the 1961 Act barred that double benefit, and s.19(2)(e) now denies the VRS deduction where relief under s.157 has been allowed for any tax year. The employee must choose; work out both options."
+     ]
+    },
+    {
+     "h": "6. Interaction and transition",
+     "p": [
+      "For FY 2025-26 and earlier (returns for AY 2026-27 and before), cite 1961 s.16 and s.10. For tax year 2026-27, cite s.19 with the serial number. Delayed claims for old years go through s.119(2)(b) of the 1961 Act (s.239 of the 2025 Act, according to commentators — verify). Employers computing TDS on salary must apply s.19 and the regime choice under s.202 together; the regime decides whether the standard deduction is ₹75,000 or ₹50,000 and whether professional tax is allowed."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Typical errors: (i) claiming ₹75,000 standard deduction while opting out of s.202(1); (ii) ignoring the lifetime caps when an employee receives gratuity or leave encashment from a second employer; (iii) claiming VRS deduction and s.157 relief together; (iv) treating family pension as salary; (v) pre-2023 retirees not claiming the ₹25 lakh limit, where a tribunal or High Court route now exists. Keep employer certificates showing completed years of service, average salary and leave balance — the formulas need them."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Old vs new: where salary deductions sit",
+    "left": {
+     "h": "Income-tax Act, 1961",
+     "items": [
+      "s.16(ia) standard deduction: ₹75,000 (s.115BAC) / ₹50,000",
+      "s.16(iii) professional tax; s.16(ii) entertainment allowance (Govt employees)",
+      "Retirement benefits exempt under s.10(10), (10A), (10AA), (10B), (10C)",
+      "Limits set by separate notifications (₹20 lakh gratuity, ₹25 lakh leave)",
+      "s.89 relief — with a bar for VRS exemption cases"
+     ]
+    },
+    "right": {
+     "h": "Income-tax Act, 2025",
+     "items": [
+      "s.19 Sl. 2: ₹75,000 (s.202(1)) / ₹50,000",
+      "Sl. 1 tax on employment; no entertainment-allowance row found",
+      "Same benefits as deductions in Sl. 3–14 of one table",
+      "Lifetime caps written as 'A − B' in s.19(2)(a) and (f)",
+      "s.157 relief — VRS deduction barred if s.157 relief allowed (s.19(2)(e))"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Monetary caps that apply to salary deductions (₹ lakh)",
+     "unit": "₹ lakh",
+     "data": [
+      {
+       "label": "Leave encashment, non-Govt (notified under 1961 Act, from 1 Apr 2023)",
+       "value": 25
+      },
+      {
+       "label": "Gratuity, other employers (notified under 1961 Act, from 29 Mar 2018)",
+       "value": 20
+      },
+      {
+       "label": "VRS compensation (s.19 Sl. 12)",
+       "value": 5
+      },
+      {
+       "label": "Standard deduction, s.202(1) regime",
+       "value": 0.75
+      },
+      {
+       "label": "Standard deduction, other cases",
+       "value": 0.5
+      }
+     ],
+     "note": "Gratuity and leave-encashment figures are the limits notified under the 1961 Act; check whether they have been re-notified under s.19 of the 2025 Act."
+    },
+    {
+     "type": "timeline",
+     "title": "The leave-encashment limit for earlier retirees",
+     "events": [
+      {
+       "date": "24 May 2023",
+       "label": "CBDT Notification 31/2023 raises the limit from ₹3 lakh to ₹25 lakh from 1 Apr 2023",
+       "tone": "key"
+      },
+      {
+       "date": "Jun 2024",
+       "label": "Kerala HC (single judge): revising the limit for earlier retirees is a policy matter",
+       "tone": "bad"
+      },
+      {
+       "date": "2025",
+       "label": "ITAT Jaipur (Chandra Prakash Vashistha) and other benches apply ₹25 lakh to earlier years",
+       "tone": "good"
+      },
+      {
+       "date": "2 Nov 2026",
+       "label": "ITAT Jodhpur: full exemption for an AY 2020-21 retiree; 442-day delay condoned",
+       "tone": "good"
+      },
+      {
+       "date": "Nov 2026",
+       "label": "Telangana HC (Susheela Devi Vicharapu; Srinivas Tirumala): Department's prospective-only reading rejected; claims to be reconsidered",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours retirees"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "key",
+       "Notification"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.16(ia) — Standard deduction",
+     "new": "s.19(1) Sl. 2",
+     "note": "₹75,000 under s.202(1) / ₹50,000 otherwise"
+    },
+    {
+     "old": "s.16(iii) — Tax on employment",
+     "new": "s.19(1) Sl. 1",
+     "note": "Entire amount"
+    },
+    {
+     "old": "s.16(ii) — Entertainment allowance",
+     "new": "No row found in s.19",
+     "note": "Verify"
+    },
+    {
+     "old": "s.10(10) — Gratuity",
+     "new": "s.19(1) Sl. 3–6; s.19(2)(a), (g)",
+     "note": "Lifetime cap A − B"
+    },
+    {
+     "old": "s.10(10A) — Commuted pension",
+     "new": "s.19(1) Sl. 7–9",
+     "note": "Same fractions"
+    },
+    {
+     "old": "s.10(10AA) — Leave encashment",
+     "new": "s.19(1) Sl. 13–14; s.19(2)(f)",
+     "note": "Lifetime cap A − B"
+    },
+    {
+     "old": "s.10(10B) — Retrenchment compensation",
+     "new": "s.19(1) Sl. 10–11; s.19(2)(c), (d)",
+     "note": "Industrial Disputes Act link kept"
+    },
+    {
+     "old": "s.10(10C) — VRS compensation",
+     "new": "s.19(1) Sl. 12; s.19(2)(e), (h)",
+     "note": "₹5 lakh, once; no s.157 relief"
+    },
+    {
+     "old": "s.89 — Relief for arrears",
+     "new": "s.157",
+     "note": "Interacts with VRS"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026",
+     "title": "VRS guidelines and salary computation",
+     "gist": "The successor to 1961 Rule 2BA (VRS scheme conditions) and the forms for salary TDS and relief are in the 2026 Rules — check the new rule and form numbers before citing."
+    },
+    {
+     "ref": "Notification 31/2023 (1961 Act)",
+     "title": "Leave encashment limit",
+     "gist": "₹25 lakh for non-Government employees from 1 April 2023."
+    },
+    {
+     "ref": "Notification S.O. 1213(E) (1961 Act)",
+     "title": "Gratuity limit",
+     "gist": "₹20 lakh for retirements, deaths or terminations on or after 29 March 2018."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 31/2023",
+     "date": "24.05.2023",
+     "gist": "Raised the s.10(10AA)(ii) limit for leave encashment of non-Government employees to ₹25 lakh from 1 April 2023."
+    },
+    {
+     "ref": "Notification S.O. 1213(E)",
+     "date": "08.03.2019",
+     "gist": "Raised the s.10(10)(iii) gratuity limit to ₹20 lakh for events from 29 March 2018."
+    },
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026 — forms and procedures for salary deductions and TDS under the 2025 Act."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Susheela Devi Vicharapu v. Union of India",
+     "court": "Telangana HC (Division Bench)",
+     "date": "2026 (reported 04.11.2026)",
+     "cite": "2026 taxguru.in 17948",
+     "held": "Disagreed with the Department that Notification 31/2023 applies only to retirements from 1 April 2023; delay condoned and the ₹25 lakh claim directed to be reconsidered. Full text paywalled — verify the operative order.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Srinivas Tirumala v. Union of India",
+     "court": "Telangana HC",
+     "date": "2026 (reported 04.11.2026)",
+     "cite": "2026 taxguru.in 17949",
+     "held": "SBI retiree of 31 March 2023: rejection of the s.119(2)(b) request set aside; Kerala HC view not followed. Exact relief to be verified.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Mahesh Chand Methi (Bank of Baroda retiree)",
+     "court": "ITAT Jodhpur",
+     "date": "02.11.2026",
+     "cite": "AY 2020-21 (as reported)",
+     "held": "Entire leave encashment of ₹9.54 lakh exempt under the ₹25 lakh limit; 442-day delay condoned, following coordinate benches.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Chandra Prakash Vashistha v. ITO",
+     "court": "ITAT Jaipur",
+     "date": "2025",
+     "cite": "ITA No. 1139/JPR/2025",
+     "held": "₹25 lakh limit under Notification 31/2023 applied to an earlier year as beneficial.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Kerala HC single-judge ruling on leave-encashment limit (party names not reported in our source)",
+     "court": "Kerala HC",
+     "date": "2024 (reported 17.06.2024)",
+     "cite": "",
+     "held": "Fixing the limit is for the Government; the court declined to direct revision for employees who retired before 1 April 2023. Check for any appeal.",
+     "status": "Pending"
+    },
+    {
+     "name": "G. Srinivasan v. Union of India",
+     "court": "Madras HC",
+     "date": "2021",
+     "cite": "(2021) 430 ITR 189 (Mad)",
+     "held": "₹20 lakh gratuity limit effective 29 March 2018 is not retrospective; PSU and Central Government employees are not one class.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "V. Gopalan v. CCIT",
+     "court": "Kerala HC",
+     "date": "2021",
+     "cite": "(2021) 197 DTR 438 (Ker)",
+     "held": "Both the s.10(10C) VRS exemption and s.89 relief allowed under the law as it then stood.",
+     "status": "Overridden"
+    },
+    {
+     "name": "CIT v. Nagesh Devidas Kulkarni",
+     "court": "Bombay HC",
+     "date": "09.04.2007",
+     "cite": "[2007] 291 ITR 407 (Bom)",
+     "held": "VRS payment above ₹5 lakh is profits in lieu of salary and qualifies for s.89 relief. Double benefit later barred by statute; now s.19(2)(e).",
+     "status": "Overridden"
+    },
+    {
+     "name": "No reported ruling yet on s.19 of the 2025 Act",
+     "court": "—",
+     "date": "as of 02.12.2026",
+     "cite": "",
+     "held": "We found no judgment construing s.19 itself. Because it carries over 1961 s.16 and s.10 in substance, the rulings above should apply.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Salary TDS certificate under the 2026 Rules (successor to Form 16)",
+     "use": "Shows gross salary and each s.19 deduction claimed by the employer."
+    },
+    {
+     "form": "ITR for tax year 2026-27",
+     "use": "Salary schedule lists s.19 deductions by serial number; first filed in 2027."
+    },
+    {
+     "form": "Relief form under s.157 (successor to Form 10E)",
+     "use": "Claim relief for arrears or advance salary; filing it affects the VRS deduction."
+    },
+    {
+     "form": "Application under s.119(2)(b) (1961 Act)",
+     "use": "Condonation of delay for old-year refund claims such as the ₹25 lakh leave-encashment limit."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Telangana HC allows condonation of delay to claim enhanced leave encashment exemption of ₹25 lakh",
+     "author": "Adv. Akruti Goyal (CA)",
+     "source": "TaxGuru",
+     "date": "4 Nov 2026",
+     "url": "https://taxguru.in/income-tax/telangana-hc-condonation-delay-claim-enhanced-leave-encashment-exemption-rs-25-lakh.html",
+     "gist": "Case note on Susheela Devi Vicharapu: the court did not accept that the notification helps only post-April 2023 retirees."
+    },
+    {
+     "title": "He retired from Bank of Baroda before leave encashment up to ₹25 lakh became tax-free. Yet ITAT allowed him the full exemption",
+     "author": "Rajeev Kumar",
+     "source": "Upstox News",
+     "date": "22 Nov 2026",
+     "url": "https://upstox.com/news/personal-finance/tax/he-retired-from-bank-of-baroda-before-leave-encashment-up-to-25-lakh-became-tax-free-yet-itat-allowed-him-the-full-exemption-here-s-why/article-203820/",
+     "gist": "Explains the ITAT Jodhpur order and why the tribunal condoned a long delay."
+    },
+    {
+     "title": "Can Rs. 25 Lakh Leave Encashment exemption be claimed retrospectively? Legal analysis",
+     "author": "CA Aman Rajput",
+     "source": "TaxTMI",
+     "date": "undated",
+     "url": "https://www.taxtmi.com/article/detailed?id=15961",
+     "gist": "Surveys the tribunal rulings, notes the lack of a High Court or Supreme Court decision at the time, and lists remedies such as rectification and condonation."
+    },
+    {
+     "title": "Section 19 of the Income-tax Act, 2025: deductions from salary",
+     "author": "Nitesh Parashar",
+     "source": "TaxClue",
+     "date": "5 Sep 2026",
+     "url": "https://www.taxclue.in/blog/section-19-income-tax-act-2025-deductions-from-salary",
+     "gist": "Maps each serial number of s.19 to the old s.16 and s.10 clauses, with worked examples."
+    }
+   ],
+   "checklist": [
+    "Confirm the employee's regime: ₹75,000 standard deduction only where tax is computed under s.202(1).",
+    "Check s.202 before allowing professional tax under the default regime.",
+    "For gratuity and leave encashment, collect amounts already claimed with earlier employers to apply the lifetime 'A − B' caps.",
+    "Use the right gratuity row: Government, Payment of Gratuity Act, or other employer.",
+    "For VRS, compare the ₹5 lakh deduction with s.157 relief; they cannot both be claimed.",
+    "Do not treat family pension as salary.",
+    "For pre-April 2023 retirees, consider a s.119(2)(b) application or appeal for the ₹25 lakh limit, citing the Telangana HC and ITAT rulings.",
+    "Cite 1961 s.16/s.10 for FY 2025-26 and earlier; s.19 with serial number from tax year 2026-27."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — section 19, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-19-199"
+    },
+    {
+     "t": "Income Tax Department — salient features of the new Act",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/english-salient-features-of-new-income-tax-act-pdf"
+    },
+    {
+     "t": "TaxGuru — Telangana HC on ₹25 lakh limit",
+     "url": "https://taxguru.in/income-tax/telangana-hc-condonation-delay-claim-enhanced-leave-encashment-exemption-rs-25-lakh.html"
+    },
+    {
+     "t": "ITATonline — G. Srinivasan v. UOI",
+     "url": "https://itatonline.org/digest/g-srinivasan-v-uoi-2021-430-itr-189-197-ctr-1-318-ctr-167-mad-hc"
+    },
+    {
+     "t": "ITATonline — V. Gopalan v. CCIT",
+     "url": "https://itatonline.org/digest/v-gopalan-v-ccit-2021-197-dtr-438-318-ctr-712-ker-hc/"
+    },
+    {
+     "t": "LegitQuest — CIT v. Nagesh Devidas Kulkarni",
+     "url": "https://www.legitquest.com/case/commissioner-of-income-tax-iii-v-nagesh-devidas-kulkarni/D4CBF"
+    }
+   ]
   }
  ],
  "updates": [
@@ -9223,11 +10165,46 @@
      "url": "https://www.jurishour.in/case-compilation/tax-law-daily-bulletin-28-november-2026/"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Corrigendum G.S.R. 1005(E) (25 Nov 2026) to the CGST (Amendment) Rules, 2026: Rule 21 now lists two more cancellation grounds — not conducting business from the declared place, and issuing invoices without supply (as reported).",
+     "url": "https://taxguru.in/chartered-accountant/analysis-notifications-circulars-week-29th-november-2026.html"
+    },
+    {
+     "t": "GSTN advisory (26 Nov 2026): revised RFD-01 formats live from 1 Dec 2026 with HSN/SAC and rate columns, and new categories for supplies to merchant exporters and additional IGST on upward export price revision.",
+     "url": "https://taxguru.in/chartered-accountant/analysis-notifications-circulars-week-29th-november-2026.html"
+    },
+    {
+     "t": "Karnataka AAR (18 Nov 2026, Titanium International Group SRL): an RBI-approved liaison office doing only representational work makes no taxable supply and need not register.",
+     "url": "https://taxguru.in/chartered-accountant/analysis-notifications-circulars-week-29th-november-2026.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Notification 151/2026 (23 Nov 2026): Regional Air Connectivity Fund Trust granted conditional exemption under s.10(46) of the 1961 Act for AY 2026-27 (companion to Notification 152/2026 under the 2025 Act).",
+     "url": "https://taxguru.in/chartered-accountant/analysis-notifications-circulars-week-29th-november-2026.html"
+    },
+    {
+     "t": "Delhi HC (PCIT v. DLF Ltd, 18 Nov 2026, AY 2007-08): commercial units let out earlier and vacant despite genuine leasing efforts qualify for vacancy allowance under s.23(1)(c); notional rent addition rejected.",
+     "url": "https://taxguru.in/chartered-accountant/analysis-notifications-circulars-week-29th-november-2026.html"
+    },
+    {
+     "t": "Telangana HC (Susheela Devi Vicharapu; Srinivas Tirumala, reported 4 Nov 2026) and ITAT Jodhpur (2 Nov 2026): ₹25 lakh leave-encashment limit extended to retirees before 1 April 2023 — see today's s.19 study.",
+     "url": "https://taxguru.in/income-tax/telangana-hc-condonation-delay-claim-enhanced-leave-encashment-exemption-rs-25-lakh.html"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "22–25",
    "29–30",
    "31",
    "34",
@@ -9264,7 +10241,6 @@
    "171"
   ],
   "IT": [
-   "19",
    "20–21",
    "22",
    "26–27",
