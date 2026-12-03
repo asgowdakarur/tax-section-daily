@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02",
+ "lastUpdated": "2026-12-03",
  "entries": [
   {
    "id": "gst-16",
@@ -9889,6 +9889,1181 @@
      "url": "https://www.legitquest.com/case/commissioner-of-income-tax-iii-v-nagesh-devidas-kulkarni/D4CBF"
     }
    ]
+  },
+  {
+   "id": "gst-29-30",
+   "date": "2026-12-03",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "29–30",
+   "title": "Cancellation or suspension of registration (s.29) and revocation of cancellation (s.30)",
+   "chapter": "Chapter VI — Registration",
+   "tags": [
+    "Cancellation",
+    "Suspension",
+    "Revocation",
+    "Retrospective cancellation",
+    "Rule 20",
+    "Rule 21",
+    "Rule 21A",
+    "REG-38",
+    "Natural justice"
+   ],
+   "summary": "Section 29 lets a registration end in two ways: on the taxpayer's own application (business closed, transferred, no longer liable, or voluntary registrant opting out) or by the proper officer for defaults such as prolonged non-filing or fraud, from any date including a past one. Pending either kind of proceeding the registration may be suspended. Section 30 lets a person whose registration was cancelled by the officer apply for revocation within the prescribed time (now 90 days, extendable by up to 180 more). In late 2026 the rules have been rebuilt: Rule 20 now cancels on application electronically in REG-38 where returns are filed and dues paid (from 1 Dec 2026, Notification 08/2026-CT); Rule 21 grounds were narrowed from 1 Nov 2026 and two were restored by corrigendum; and system-based suspension, deemed cancellation and system revocation (Rules 21A, 22, 23A) arrive on 1 Apr 2027. High Courts continue to quash cryptic, non-speaking and unannounced retrospective cancellations.",
+   "glance": [
+    {
+     "k": "Who may cancel (s.29(1))",
+     "v": "Proper officer, suo motu or on application by the registered person or legal heirs: business discontinued / transferred / amalgamated / demerged, change in constitution, no longer liable, or voluntary registrant opting out"
+    },
+    {
+     "k": "Officer's grounds (s.29(2))",
+     "v": "Prescribed contraventions (Rule 21); composition annual return over 3 months late; non-filing for prescribed continuous periods; voluntary registrant not starting business in 6 months; registration obtained by fraud, wilful misstatement or suppression"
+    },
+    {
+     "k": "Retrospective effect",
+     "v": "Permitted by s.29(2) (\"any retrospective date\"), but courts insist the SCN propose it and the order give reasons for it"
+    },
+    {
+     "k": "Suspension",
+     "v": "Provisos to s.29(1) and (2); Rule 21A. No taxable supplies and no tax invoices while suspended; return filing relaxed for the period"
+    },
+    {
+     "k": "Revocation (s.30, Rule 23)",
+     "v": "REG-21 within 90 days of service of the cancellation order; Commissioner may extend by up to 180 more days; returns and dues to be cleared first where cancelled for non-filing"
+    },
+    {
+     "k": "2026–27 changes",
+     "v": "Rule 20 and REG-38 (1 Nov 2026; simplified 1 Dec 2026 by Notfn 08/2026-CT); Rule 21 narrowed (1 Nov 2026) with two grounds restored by G.S.R. 1005(E); system suspension, deemed cancellation and Rule 23A revocation from 1 Apr 2027"
+    }
+   ],
+   "text": [
+    {
+     "sub": "29(1)",
+     "t": "The proper officer may, either on his own motion or on an application filed by the registered person or by his legal heirs, in case of death of such person, cancel the registration, in such manner and within such period as may be prescribed, having regard to the circumstances where,— (a) the business has been discontinued, transferred fully for any reason including death of the proprietor, amalgamated with other legal entity, demerged or otherwise disposed of; or (b) there is any change in the constitution of the business; or (c) the taxable person is no longer liable to be registered under section 22 or section 24 or intends to opt out of the registration voluntarily made under sub-section (3) of section 25."
+    },
+    {
+     "sub": "29(1) proviso",
+     "t": "Provided that during pendency of the proceedings relating to cancellation of registration filed by the registered person, the registration may be suspended for such period and in such manner as may be prescribed."
+    },
+    {
+     "sub": "29(2)",
+     "t": "The proper officer may cancel the registration of a person from such date, including any retrospective date, as he may deem fit, where,— (a) a registered person has contravened such provisions of the Act or the rules made thereunder as may be prescribed; or (b) a person paying tax under section 10 has not furnished the return for a financial year beyond three months from the due date of furnishing the said return; or (c) any registered person, other than a person specified in clause (b), has not furnished returns for such continuous tax period as may be prescribed; or (d) any person who has taken voluntary registration under sub-section (3) of section 25 has not commenced business within six months from the date of registration; or (e) registration has been obtained by means of fraud, wilful misstatement or suppression of facts."
+    },
+    {
+     "sub": "29(2) provisos",
+     "t": "Provided that the proper officer shall not cancel the registration without giving the person an opportunity of being heard. Provided further that during pendency of the proceedings relating to cancellation of registration, the proper officer may suspend the registration for such period and in such manner as may be prescribed."
+    },
+    {
+     "sub": "29(3)–(4)",
+     "t": "(3) The cancellation of registration under this section shall not affect the liability of the person to pay tax and other dues under this Act or to discharge any obligation under this Act or the rules made thereunder for any period prior to the date of cancellation whether or not such tax and other dues are determined before or after the date of cancellation. (4) The cancellation of registration under the State Goods and Services Tax Act or the Union Territory Goods and Services Tax Act, as the case may be, shall be deemed to be a cancellation of registration under this Act."
+    },
+    {
+     "sub": "29(5)–(6)",
+     "t": "(5) Every registered person whose registration is cancelled shall pay an amount, by way of debit in the electronic credit ledger or electronic cash ledger, equivalent to the credit of input tax in respect of inputs held in stock and inputs contained in semi-finished or finished goods held in stock or capital goods or plant and machinery on the day immediately preceding the date of such cancellation or the output tax payable on such goods, whichever is higher, calculated in such manner as may be prescribed. [Proviso: for capital goods or plant and machinery, the amount is the ITC taken reduced by prescribed percentage points, or tax on their transaction value under s.15, whichever is higher.] (6) The amount payable under sub-section (5) shall be calculated in such manner as may be prescribed."
+    },
+    {
+     "sub": "30(1)",
+     "t": "Subject to such conditions as may be prescribed, any registered person, whose registration is cancelled by the proper officer on his own motion, may apply to such officer for revocation of cancellation of the registration in such manner, within such time and subject to such conditions and restrictions, as may be prescribed. [Substituted by the Finance Act, 2023 with effect from 1 Oct 2023; earlier the Act itself fixed 30 days from service of the cancellation order, with extensions of up to 30 + 30 days added by the Finance Act, 2020.]"
+    },
+    {
+     "sub": "30(2)–(3)",
+     "t": "(2) The proper officer may, in such manner and within such period as may be prescribed, by order, either revoke cancellation of the registration or reject the application for revocation of cancellation of the registration: Provided that the proper officer shall not reject the application for revocation of cancellation of registration without issuing a show cause notice and without giving the person a reasonable opportunity of being heard. (3) Revocation of cancellation of registration under the State Goods and Services Tax Act or the Union Territory Goods and Services Tax Act shall be deemed to be a revocation of cancellation of registration under this Act."
+    }
+   ],
+   "textNote": "The text above reflects ss.29–30 as amended by the CGST (Amendment) Act, 2018 (suspension provisos, from 1 Feb 2019), the Finance Act, 2022 (s.29(1)(c) and s.29(2)(b)–(c), from 1 Oct 2022) and the Finance Act, 2023 (s.30(1), from 1 Oct 2023). The capital-goods proviso to s.29(5) is condensed, bracketed notes are ours, and minor wording should be checked against the CBIC Taxinformation portal before quoting. The 2026 changes are to the CGST Rules, not the Act; commentators expect matching amendments to s.29 alongside the system-based Rules 21A, 22 and 23A from 1 Apr 2027 — verify when notified.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: an exit door with two keys, and a way back in",
+     "p": [
+      "Sections 29–30 manage the end of a registration. Section 29(1) is the <b>taxpayer's key</b>: closure, transfer, change of constitution, or no longer being liable. Section 29(2) is the <b>officer's key</b>: cancellation as a consequence of default or fraud. Section 30 is the <b>way back</b>, available only where the officer cancelled on his own motion; a person who chose to cancel cannot use s.30 and must apply afresh under s.25.",
+      "Cancellation is not a settlement. Section 29(3) keeps past liabilities alive, s.29(5) requires reversal of credit on stock and capital goods (now reported in REG-16 itself from 1 Dec 2026, alongside Rule 44), and s.45 still demands a final return in GSTR-10. For a running business, cancellation is in practice a commercial shutdown: buyers lose credit and the person cannot lawfully issue tax invoices — which is why the Allahabad HC described cancellation without reasons as <i>economic death</i>."
+     ]
+    },
+    {
+     "h": "2. Section 29(1) and the new Rule 20: cancellation on request becomes automatic",
+     "p": [
+      "Clause (c) was widened by the Finance Act, 2022 so that a voluntary registrant may also opt out. The application in REG-16 is now governed by a substituted <b>Rule 20</b> (Notification 05/2026-CT, from 1 Nov 2026): apply within 30 days of the triggering event (not applicable on a sole proprietor's death), file all returns due, and the registration stays suspended until the application is decided.",
+      "From <b>1 Dec 2026</b>, Notification 08/2026-CT substituted Rule 20(5)–(6). Where all returns are filed on time and every amount payable is paid, the common portal cancels from the date sought and communicates it in <b>REG-38</b>; the earlier ₹2.5 lakh-per-month and early-GSTR-10 gates are gone. Other cases go to the officer, who has 15 days to cancel (REG-19) or raise deficiencies (REG-03); the applicant replies in REG-04 within 15 days; silence by the applicant is a deemed rejection (REG-05A), and inaction by the officer is a deemed approval. This ends the familiar complaint of cancellation applications lying undecided for years, which had exposed closed businesses to s.73 demands for later periods."
+     ]
+    },
+    {
+     "h": "3. Section 29(2) and Rule 21: the officer's grounds after the 2026 rewrite",
+     "p": [
+      "Clause (a) works through grounds prescribed in Rule 21. The substituted Rule 21 (from 1 Nov 2026) says registration is liable to cancellation <i>only</i> on listed grounds: late composition annual return, six continuous months of non-filing (monthly filers) or two continuous tax periods (QRMP), breach of the post-revocation filing conditions in Rule 23(1), and failure to furnish bank details under Rule 10A. Earlier grounds such as ITC availed in breach of s.16, anti-profiteering violations, Rule 86B breaches and GSTR-1 exceeding GSTR-3B were dropped. Corrigendum <b>G.S.R. 1005(E)</b> (25 Nov 2026) then restored two grounds as clauses (f) and (g): not conducting business from the declared place, and issuing invoices or bills without supply.",
+      "Clause (c) (non-filing) is the commonest ground in practice, and Rule 22 has long let the officer drop proceedings if the person files the returns and pays dues in reply to the notice. Clause (e) (fraud, wilful misstatement, suppression) is the heavy ground, used against fake-invoice networks; it requires material that is disclosed to the taxpayer, not a bare recital. Taxpayers facing pending proceedings on grounds that no longer exist in Rule 21 can cite the amendment in replies and appeals, though whether it applies to proceedings begun earlier is arguable — <i>verify</i> as orders emerge."
+     ]
+    },
+    {
+     "h": "4. Natural justice, reasons and retrospective cancellation",
+     "p": [
+      "The proviso to s.29(2) requires a hearing, and courts read in a duty to give reasons and to disclose the material relied on. In <i>Aggarwal Dyeing and Printing Works</i> (Gujarat HC, 2022) one-line REG-17 notices and cryptic orders were quashed. The Allahabad HC has quashed orders that merely call the reply 'not satisfactory' (<i>Anil Art and Craft</i>, 2025, SLPs dismissed in July 2026) and notices that do not name the issuing officer (<i>M Y Ent Bhatta</i>, 2025; followed in <i>Gupta Enterprises</i>, 2026, SLP dismissed 20 Nov 2026).",
+      "On <b>retrospective cancellation</b>, the Delhi HC line (<i>Riddhi Siddhi Enterprises</i>, <i>Ramesh Chander</i>, <i>Sujeet Kumar Jha</i>, <i>Globe Coal</i>) is now settled at High Court level: the power exists, but the SCN must propose a retrospective date and the order must give objective reasons for it. Retrospection cannot be applied mechanically, because it unsettles buyers' credit and the taxpayer's own records. The usual relief is cancellation only from the SCN date. The Punjab and Haryana HC took the same view in <i>Jordan Enterprises</i> (Feb 2026)."
+     ]
+    },
+    {
+     "h": "5. Suspension: Rule 21A now and from April 2027",
+     "p": [
+      "Suspension is an interim measure while cancellation is pending. Under Rule 21A a suspended person cannot make taxable supplies or issue tax invoices but is relieved of filing returns for the period; when suspension is revoked, it is lifted from its start date. The 2023 version of Rule 21A(2A) also allowed suspension on return mismatches and on Rule 10A (bank details) breaches, with intimation in REG-31 and 30 days to respond — a device criticised for working as cancellation in all but name.",
+      "From <b>1 Apr 2027</b> substituted Rule 21A splits suspension into officer suspension (once cancellation proceedings start) and <b>system suspension</b> for non-filing or Rule 10A default, intimated in a substituted REG-31. If the default is not cured within 30 days, Rule 22(5) deems the registration cancelled by the portal (REG-38). Because a portal-driven cancellation sits uneasily with the hearing proviso in s.29(2) and the Allahabad HC view that the power lies with officers, not the system, expect litigation unless s.29 is amended to match — <i>verify</i>."
+     ]
+    },
+    {
+     "h": "6. Section 30: time limits, condonation and the courts' livelihood approach",
+     "p": [
+      "The time limit has moved repeatedly: 30 days in the Act (2017); extensions of 30 + 30 days by the Finance Act, 2020; a one-time amnesty for cancellations under s.29(2)(b)/(c) up to 31 Dec 2022 (Notification 03/2023-CT, applications by 30 Jun 2023, extended to 31 Aug 2023 by Notification 23/2023-CT); and, after the Finance Act, 2023 moved the limit into the Rules, <b>90 days</b> from service of the order, extendable by the Commissioner for a further period of up to <b>180 days</b> (Notification 38/2023-CT, from 1 Oct 2023). Where cancellation was for non-filing, returns and dues must be cleared before the application; returns for the gap period must be filed within 30 days of revocation.",
+      "Beyond these limits, courts frequently grant relief anyway. <i>Suguna Cutpiece Center</i> (Madras HC, 2022) restored registrations on filing returns and paying dues, reasoning that permanent exclusion serves neither revenue nor livelihood; the Gauhati HC regularly quashes old cancellations on a 30-day compliance condition; and the Uttarakhand HC has held that limitation alone does not bar revocation once dues are cleared (<i>Maan Resorts</i>, 2026) and that revocation cannot be refused on a ground absent from the cancellation order (<i>R B Enterprises</i>, 2026). New <b>Rule 23A</b> (from 1 Apr 2027) will give automatic, deemed-approved revocation within 180 days for system cancellations once returns and dues are cleared. An appeal under s.107 against the cancellation order remains a parallel route."
+     ]
+    },
+    {
+     "h": "7. Interaction with other sections and practical risk",
+     "p": [
+      "Read with s.16(2)(c) and <b>s.16(6)</b> (credit for the gap period after revocation, inserted retrospectively by the Finance (No. 2) Act, 2024), s.39 (returns, the trigger for s.29(2)(b)–(c)), s.45 (GSTR-10 final return), s.46 and s.62 (best-judgment assessment of non-filers), s.29(3) with ss.73/74 (demands survive cancellation; the Gauhati HC has reset s.73(10) limitation from the date of restoration), s.107 (appeal), s.122 (penalty) and s.31 (no tax invoice while suspended or cancelled).",
+      "Biggest exposures: (i) buyers losing ITC when a supplier is cancelled retrospectively — the Supreme Court issued notice in <i>Roshan Sharma</i> (Nov 2025) on whether that alone justifies denial, and GSTAT Thane in <i>Trivesh Enterprises</i> (Oct 2026) required independent verification; (ii) missing the 90-day revocation window, then losing the appeal on limitation; (iii) automatic REG-38 cancellation from 1 Dec 2026 meaning that a filed REG-16 is now final quickly, so check the date sought; (iv) from April 2027, six months of non-filing (or two quarters) leading to system suspension and, 30 days later, deemed cancellation without an officer's hearing."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Officer-initiated cancellation and the road back — work through the steps",
+    "steps": [
+     {
+      "label": "Default detected: non-filing, Rule 10A, fake invoices, no business at declared place, fraud",
+      "ref": "s.29(2) · Rule 21 (as substituted 1 Nov 2026, corrigendum G.S.R. 1005(E))",
+      "fail": "Ground not in Rule 21 / s.29(2) → challenge jurisdiction"
+     },
+     {
+      "label": "Show cause notice in REG-17 with reasons, material relied on and any proposed retrospective date; registration may be suspended",
+      "ref": "s.29(2) provisos · Rules 21A, 22(1)",
+      "fail": "Cryptic, unsigned or silent on retrospection → order liable to be quashed"
+     },
+     {
+      "label": "Reply in REG-18 within 7 working days; file pending returns and pay dues",
+      "ref": "Rule 22(2), (4)",
+      "fail": "Satisfactory → proceedings dropped in REG-20; suspension lifted"
+     },
+     {
+      "label": "Speaking order in REG-19 within 30 days, stating the effective date and dues",
+      "ref": "Rule 22(3) · s.29(3), (5)",
+      "fail": "No reasons / no hearing → writ or appeal under s.107"
+     },
+     {
+      "label": "Clear returns and dues; apply for revocation in REG-21 within 90 days (Commissioner may extend by up to 180 more)",
+      "ref": "s.30(1) · Rule 23(1)",
+      "fail": "Time over → seek appeal with condonation or writ; courts often allow on compliance"
+     },
+     {
+      "label": "Officer revokes in REG-22 or issues REG-23 notice; reply in REG-24",
+      "ref": "s.30(2) · Rule 23(2)–(3)",
+      "fail": "Rejected (REG-05) → appeal under s.107"
+     }
+    ],
+    "end": "Registration restored: file gap-period returns within 30 days of revocation and claim gap-period ITC under s.16(6)"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "How cancellation and revocation law has moved (2019–2027)",
+     "events": [
+      {
+       "date": "1 Feb 2019",
+       "label": "Suspension provisos added to s.29 (CGST Amendment Act, 2018)",
+       "tone": "warn"
+      },
+      {
+       "date": "31 Jan 2022",
+       "label": "Suguna Cutpiece Center (Madras HC): revocation on filing returns and paying dues",
+       "tone": "good"
+      },
+      {
+       "date": "24 Feb 2022",
+       "label": "Aggarwal Dyeing (Gujarat HC): cryptic SCNs and orders quashed",
+       "tone": "good"
+      },
+      {
+       "date": "31 Mar 2023",
+       "label": "Revocation amnesty, Notfn 03/2023-CT (deadline later 31 Aug 2023)",
+       "tone": "good"
+      },
+      {
+       "date": "1 Oct 2023",
+       "label": "s.30 time limit moved to Rules: 90 days + up to 180 (Notfn 38/2023-CT)",
+       "tone": "key"
+      },
+      {
+       "date": "4 Dec 2025",
+       "label": "Globe Coal (Delhi HC): no retrospective cancellation unless SCN proposes it",
+       "tone": "good"
+      },
+      {
+       "date": "1 Nov 2026",
+       "label": "Rules 20 and 21 substituted; REG-38 introduced (Notfn 05/2026-CT)",
+       "tone": "key"
+      },
+      {
+       "date": "25 Nov 2026",
+       "label": "Corrigendum G.S.R. 1005(E) restores two Rule 21 grounds",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Dec 2026",
+       "label": "Rule 20(5)–(6) simplified: REG-38 whenever returns filed and dues paid (Notfn 08/2026-CT)",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2027",
+       "label": "System suspension, deemed cancellation and Rule 23A revocation take effect",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Relief for taxpayers"
+      ],
+      [
+       "bad",
+       "Tightening"
+      ],
+      [
+       "warn",
+       "Procedural change"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Key time limits in cancellation and revocation (days)",
+     "unit": "days",
+     "data": [
+      {
+       "label": "Revocation application, Rule 23(1)",
+       "value": 90
+      },
+      {
+       "label": "Further extension by Commissioner (maximum)",
+       "value": 180
+      },
+      {
+       "label": "System revocation window, Rule 23A (from 1 Apr 2027)",
+       "value": 180
+      },
+      {
+       "label": "Appeal under s.107 (3 months, approx.)",
+       "value": 90
+      },
+      {
+       "label": "Apply to cancel after triggering event, Rule 20(1)",
+       "value": 30
+      },
+      {
+       "label": "Officer to decide Rule 20 application (officer route)",
+       "value": 15
+      },
+      {
+       "label": "Reply to REG-17 (working days)",
+       "value": 7
+      }
+     ],
+     "note": "The s.107 appeal limit is three months (plus one month on sufficient cause), shown here as about 90 days. The REG-17 reply period is seven working days after corrigendum G.S.R. 1001(E)."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 20",
+     "title": "Cancellation on the taxpayer's request",
+     "gist": "Substituted from 1 Nov 2026 (Notfn 05/2026-CT): REG-16 within 30 days, returns to be filed, registration suspended meanwhile. From 1 Dec 2026 (Notfn 08/2026-CT) the portal cancels in REG-38 where returns are filed and dues paid; otherwise officer decides in 15 days with deemed approval on inaction. REG-34 to REG-37 for changing the effective date (forms from 1 Apr 2027)."
+    },
+    {
+     "ref": "Rule 21",
+     "title": "Grounds for cancellation",
+     "gist": "Substituted from 1 Nov 2026: only composition annual-return default, breach of post-revocation filing provisos to Rule 23(1), six months / two quarters of non-filing, and Rule 10A default; corrigendum G.S.R. 1005(E) (25 Nov 2026) added (f) no business from declared place and (g) invoices without supply."
+    },
+    {
+     "ref": "Rule 21A",
+     "title": "Suspension",
+     "gist": "Suspension while cancellation is pending; no taxable supplies and no returns during suspension. Substituted from 1 Apr 2027: officer suspension plus system suspension for non-filing or Rule 10A default, intimation in REG-31 and 30 days to cure."
+    },
+    {
+     "ref": "Rule 22",
+     "title": "Cancellation by the proper officer",
+     "gist": "SCN in REG-17, reply in REG-18 within 7 working days, drop in REG-20 or cancel in REG-19 within 30 days. Substituted from 1 Apr 2027 with Rule 22(5) deemed cancellation by the portal (REG-38) if a system suspension is not cured in 30 days."
+    },
+    {
+     "ref": "Rule 23",
+     "title": "Revocation of cancellation",
+     "gist": "REG-21 within 90 days of service of the order, extendable by the Commissioner (or an Additional / Joint Commissioner he authorises) by up to 180 days (from 1 Oct 2023). Returns and dues first where cancelled for non-filing; revocation in REG-22 or SCN in REG-23, reply in REG-24, rejection in REG-05."
+    },
+    {
+     "ref": "Rule 23A",
+     "title": "System revocation (from 1 Apr 2027)",
+     "gist": "For deemed cancellations under Rule 22(5): REG-21 within 180 days after filing returns and paying dues (or furnishing bank details); deemed approved and revoked in REG-22; gap-period returns within 30 days."
+    },
+    {
+     "ref": "Rule 44",
+     "title": "Reversal of ITC on cancellation",
+     "gist": "Computes the s.29(5) amount on stock and capital goods; from 1 Dec 2026 the reversal is also reported in the revised REG-16 (in addition to ITC-03)."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 03/2023-CT",
+     "date": "31.03.2023",
+     "gist": "One-time amnesty: persons cancelled under s.29(2)(b)/(c) up to 31 Dec 2022 could seek revocation after filing returns and paying dues.",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/03_eng.pdf"
+    },
+    {
+     "ref": "Notification 23/2023-CT",
+     "date": "17.07.2023",
+     "gist": "Extended the amnesty deadline from 30 Jun 2023 to 31 Aug 2023."
+    },
+    {
+     "ref": "Notification 28/2023-CT",
+     "date": "31.07.2023",
+     "gist": "Brought most CGST amendments of the Finance Act, 2023, including the new s.30(1), into force from 1 Oct 2023.",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-28-2023.pdf"
+    },
+    {
+     "ref": "Notification 38/2023-CT",
+     "date": "04.08.2023",
+     "gist": "Rule 23(1): 90 days to apply for revocation, extendable by up to 180 days (from 1 Oct 2023); Rule 21A(2A) recast to cover Rule 10A defaults.",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-38-2023.pdf"
+    },
+    {
+     "ref": "Notification 05/2026-CT (G.S.R. 919(E))",
+     "date": "26.10.2026",
+     "gist": "CGST (Amendment) Rules, 2026: Rules 20 and 21 substituted and REG-38 inserted from 1 Nov 2026; Rules 21A and 22 substituted and Rule 23A inserted from 1 Apr 2027."
+    },
+    {
+     "ref": "Corrigendum G.S.R. 1001(E)",
+     "date": "18.11.2026",
+     "gist": "Corrects Notfn 05/2026-CT: cross-references in Rules 21A and 22 to s.29(2); REG-17 reply period seven working days; Rule 20(7) wording.",
+     "url": "https://a2ztaxcorp.net/cbic-corrects-cgst-amendment-rules-2026-through-corrigenda-restoring-refund-revalidation-provisos-and-rectifying-40-items-of-errors-in-notification-no-05-2026-central-tax/"
+    },
+    {
+     "ref": "Corrigendum G.S.R. 1005(E)",
+     "date": "25.11.2026",
+     "gist": "Adds clauses (f) and (g) to Rule 21: no business from declared place; invoices or bills without supply.",
+     "url": "https://a2ztaxcorp.net/cbic-issues-corrigendum-to-notification-no-05-2026-central-tax-restores-two-grounds-for-cancellation-of-gst-registration-under-rule-21-of-the-cgst-rules/"
+    },
+    {
+     "ref": "Notification 08/2026-CT (G.S.R. 1006(E))",
+     "date": "25.11.2026",
+     "gist": "CGST (Second Amendment) Rules, 2026: Rule 20(5)–(6) substituted from 1 Dec 2026; REG-38 cancellation whenever returns filed and dues paid, ₹2.5 lakh and GSTR-10 gates removed.",
+     "url": "https://www.corplawupdates.in/updates/cbic-notification-08-2026-central-tax-rule-20-gst-cancellation"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Trivesh Enterprises LLP v. Joint Commissioner of State Tax, Thane/Kalyan",
+     "court": "GSTAT, Thane Bench",
+     "date": "22.10.2026",
+     "cite": "APL/52/THN/2026 & APL/53/THN/2026; 2026 LLBiz GSTAT(THA) 66",
+     "held": "A supplier's retrospective cancellation does not by itself justify denying the buyer's ITC; transactions must be independently verified. Remanded.",
+     "status": "Related"
+    },
+    {
+     "name": "The Maan Resorts v. Assistant Commissioner, State GST, Nainital",
+     "court": "Uttarakhand HC",
+     "date": "2026 (reported 22.06.2026)",
+     "cite": "2026 TAXSCAN (HC) 845",
+     "held": "Expiry of the time limit alone does not bar revocation of a cancellation made for non-filing, once dues are paid and the department can verify compliance. Exact date to verify.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "R B Enterprises v. Commissioner, CGST",
+     "court": "Uttarakhand HC (DB)",
+     "date": "25.05.2026",
+     "cite": "WP (M/B) No. 397 of 2026; 2026 TAXSCAN (HC) 728",
+     "held": "Revocation cannot be refused on a ground not stated in the cancellation order; fresh application allowed on filing returns and paying dues, to be decided in four weeks.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Gupta Enterprises v. Central Board of Indirect Taxes and Customs",
+     "court": "Allahabad HC",
+     "date": "11.03.2026",
+     "cite": "Writ Tax No. 1501 of 2026",
+     "held": "Following M Y Ent Bhatta (13.05.2025), a system-generated notice that does not name the issuing officer cannot found a cancellation. SLP against it reportedly dismissed by the Supreme Court on 20.11.2026 — verify.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Jordan Enterprises v. Union of India",
+     "court": "Punjab & Haryana HC",
+     "date": "25.02.2026",
+     "cite": "2026 taxguru.in 3079",
+     "held": "Cryptic cancellation without reasons or reference to material set aside; retrospective cancellation needs prior notice in the SCN.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Choudhury Tea and Agro Industries Pvt. Ltd. v. Union of India",
+     "court": "Gauhati HC",
+     "date": "11.02.2026",
+     "cite": "WP(C)/252/2026; 2026 TAXSCAN (HC) 340",
+     "held": "2021 cancellation quashed on condition that all pending returns are filed within 30 days with tax, interest, penalty and late fee; s.73(10) limitation to run from the judgment date.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Globe Coal Company v. Commissioner of DGST, Delhi",
+     "court": "Delhi HC (DB)",
+     "date": "04.12.2025",
+     "cite": "W.P.(C) 7207/2025",
+     "held": "Retrospective cancellation not proposed in the SCN cannot stand; cancellation to operate from the SCN date, appeal dismissal on limitation also set aside.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Anil Art and Craft v. State of U.P.",
+     "court": "Allahabad HC (DB); SLPs dismissed by Supreme Court",
+     "date": "20.11.2025",
+     "cite": "Writ Tax No. 5924 of 2025; 2025 TAXSCAN (HC) 2474",
+     "held": "Order calling the reply 'not satisfactory' without reasons is unsustainable; Commissioner to issue instructions on reasoned orders. Supreme Court (July 2026) declined to interfere and extended time for appeal.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Roshan Sharma v. Deputy Commissioner of Revenue, State Tax",
+     "court": "Supreme Court",
+     "date": "10.11.2025",
+     "cite": "SLP(C) No. 31296/2025",
+     "held": "Notice issued and HC order stayed on whether a buyer's ITC can be denied only because the supplier's registration was later cancelled retrospectively. Pending — verify current status.",
+     "status": "Pending"
+    },
+    {
+     "name": "Sujeet Kumar Jha v. Sales Tax Officer Class II, Avato",
+     "court": "Delhi HC (DB)",
+     "date": "14.10.2024",
+     "cite": "W.P.(C) 8000/2024",
+     "held": "SCN on a GSTR-1/3B mismatch that invoked no s.29 ground and did not propose retrospection could not support retrospective cancellation; follows Riddhi Siddhi Enterprises and Ramesh Chander.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Aggarwal Dyeing and Printing Works v. State of Gujarat",
+     "court": "Gujarat HC (DB)",
+     "date": "24.02.2022",
+     "cite": "SCA No. 18860 of 2021 (and connected)",
+     "held": "One-line REG-17 notices and cryptic, non-speaking cancellation orders violate natural justice; quashed with liberty to issue fresh notices with particulars.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Tvl. Suguna Cutpiece Center v. Appellate Deputy Commissioner (ST), Salem",
+     "court": "Madras HC",
+     "date": "31.01.2022",
+     "cite": "W.P. No. 25048 of 2021 (batch)",
+     "held": "Registrations cancelled for non-filing restored on filing returns and paying tax, interest and fees within a set time (ITC not usable for arrears); followed widely in later Madras HC orders.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "REG-16",
+     "use": "Application for cancellation by the taxpayer or legal heirs; revised from 1 Dec 2026 to include ITC reversal on stock."
+    },
+    {
+     "form": "REG-17 / REG-18",
+     "use": "Show cause notice for cancellation; reply within seven working days."
+    },
+    {
+     "form": "REG-19 / REG-20",
+     "use": "Order of cancellation; order dropping proceedings."
+    },
+    {
+     "form": "REG-38",
+     "use": "Electronic cancellation by the common portal (Rule 20(5) from 1 Nov 2026; deemed cancellation under Rule 22(5) from 1 Apr 2027)."
+    },
+    {
+     "form": "REG-31",
+     "use": "Intimation of suspension (system suspension and 30-day cure window, substituted from 1 Apr 2027)."
+    },
+    {
+     "form": "REG-21 / REG-22",
+     "use": "Application for revocation of cancellation; order of revocation."
+    },
+    {
+     "form": "REG-23 / REG-24 / REG-05",
+     "use": "Notice proposing rejection of revocation; reply; order of rejection."
+    },
+    {
+     "form": "REG-03 / REG-04 / REG-05A",
+     "use": "Deficiency notice and reply on a Rule 20 application (officer route); deemed rejection if no reply."
+    },
+    {
+     "form": "REG-34 to REG-37",
+     "use": "Notice, reply and orders on changing the effective date of cancellation (forms from 1 Apr 2027)."
+    },
+    {
+     "form": "GSTR-10 / APL-01",
+     "use": "Final return under s.45 after cancellation; appeal under s.107 against cancellation or rejection of revocation."
+    }
+   ],
+   "articles": [
+    {
+     "title": "CBIC Notification 08/2026-Central Tax: Rule 20 GST cancellation from 1 Dec 2026",
+     "author": "Komalpreet Singh",
+     "source": "CorpLaw Updates",
+     "date": "28 Nov 2026",
+     "url": "https://www.corplawupdates.in/updates/cbic-notification-08-2026-central-tax-rule-20-gst-cancellation",
+     "gist": "Explains how the substituted Rule 20(5)–(6) drops the ₹2.5 lakh and GSTR-10 conditions and sets out the 15-day officer route with deemed approval."
+    },
+    {
+     "title": "CBIC issues corrigendum to Notification No. 05/2026–Central Tax: restores two grounds for cancellation under Rule 21",
+     "author": "editorial",
+     "source": "A2Z Taxcorp LLP",
+     "date": "26 Nov 2026",
+     "url": "https://a2ztaxcorp.net/cbic-issues-corrigendum-to-notification-no-05-2026-central-tax-restores-two-grounds-for-cancellation-of-gst-registration-under-rule-21-of-the-cgst-rules/",
+     "gist": "Notes how G.S.R. 1005(E) adds back the declared-place and invoices-without-supply grounds, taking Rule 21 to seven grounds."
+    },
+    {
+     "title": "GST Registration Overhaul 2026: Key Changes Effective November, December 2026 and April 2027",
+     "author": "Vipin Jain",
+     "source": "TaxGuru",
+     "date": "30 Oct 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-registration-overhaul-2026-key-effective-november-december-2026-april-2027.html",
+     "gist": "Rule-by-rule map of the staged rewrite of Rules 20–23A and the related REG forms, with effective dates."
+    },
+    {
+     "title": "GST Registration Cannot Be Cancelled Through Nameless System-Generated Notices: Allahabad HC",
+     "author": "Ravindra Kumar Rastogi",
+     "source": "TaxGuru",
+     "date": "23 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-registration-cannot-cancelled-nameless-system-generated-notices-allahabad-hc.html",
+     "gist": "Discusses M Y Ent Bhatta and Gupta Enterprises and what the Supreme Court's refusal to interfere means for UP officers."
+    },
+    {
+     "title": "Supreme Court upholds Allahabad HC decision describing GST registration cancellation as 'economic death' of business",
+     "author": "Arpit Kulshrestha",
+     "source": "SAG Infotech",
+     "date": "22 Jul 2026",
+     "url": "https://blog.saginfotech.com/sc-allahabad-hc-decision-gst-registration-cancellation-economic-death-business",
+     "gist": "Reports the dismissal of the State's SLPs in Anil Art and Craft and the requirement of reasoned cancellation orders."
+    }
+   ],
+   "checklist": [
+    "Closing down? File REG-16 within 30 days of the event with all returns filed and dues paid, so the portal cancels in REG-38 under Rule 20 as amended from 1 Dec 2026; then file GSTR-10.",
+    "Check the effective date sought in REG-16 and compute the s.29(5) reversal on stock and capital goods before filing.",
+    "On receiving REG-17, check that the ground is one of the current Rule 21 / s.29(2) grounds, that the notice names the officer and gives particulars, and whether a retrospective date is proposed.",
+    "Reply in REG-18 within seven working days; where the ground is non-filing, file the returns and pay dues with the reply so proceedings can be dropped.",
+    "If cancelled, diarise 90 days from service for REG-21; if late, seek the Commissioner's extension (up to 180 days) with reasons in writing.",
+    "Unreasoned, unsigned or unannounced retrospective orders: consider a writ or s.107 appeal citing Aggarwal Dyeing, Anil Art and Craft, Globe Coal and similar rulings.",
+    "After revocation, file gap-period returns within 30 days and claim gap-period ITC under s.16(6) within its time limit.",
+    "Buyers: monitor suppliers' GSTIN status monthly; if a supplier is cancelled retrospectively, keep proof of receipt and payment to rebut ITC denial."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information portal — CGST Act and Rules",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "GST Council — Notification 38/2023-CT (Rule 23 time limits)",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-38-2023.pdf"
+    },
+    {
+     "t": "GST Council — Notification 03/2023-CT (revocation amnesty)",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/03_eng.pdf"
+    },
+    {
+     "t": "GST Council — Notification 28/2023-CT (Finance Act, 2023 commencement)",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-28-2023.pdf"
+    },
+    {
+     "t": "Delhi HC — Globe Coal Company, W.P.(C) 7207/2025",
+     "url": "https://delhihighcourt.nic.in/app/showFileJudgment/PMS04122025CW72072025_182653.pdf"
+    },
+    {
+     "t": "Gujarat HC — Aggarwal Dyeing and Printing Works (judgment PDF via TaxGuru)",
+     "url": "https://taxguru.in/wp-content/uploads/2022/04/Aggarwal-Dyeing-and-Printing-Works-Vs-State-of-Gujarat-Gujarat-High-Court.pdf"
+    },
+    {
+     "t": "A2Z Taxcorp — Rules 21A, 22 and new Rule 23A from 1 Apr 2027",
+     "url": "https://a2ztaxcorp.net/system-based-suspension-cancellation-and-revocation-of-gst-registration-rules-21a-and-22-substituted-and-new-rule-23a-inserted-w-e-f-01-04-2027/"
+    },
+    {
+     "t": "CorpLaw Updates — Notification 08/2026-CT",
+     "url": "https://www.corplawupdates.in/updates/cbic-notification-08-2026-central-tax-rule-20-gst-cancellation"
+    },
+    {
+     "t": "Taxscan — Anil Art and Craft (Allahabad HC)",
+     "url": "https://www.taxscan.in/top-stories/gst-cancellation-without-reason-is-economic-death-and-unlawful-allahabad-hc-1438660"
+    },
+    {
+     "t": "Taxscan — R B Enterprises (Uttarakhand HC)",
+     "url": "https://www.taxscan.in/top-stories/revocation-of-gst-registration-cannot-be-denied-on-new-grounds-not-mentioned-in-cancellation-order-uttarakhand-hc-1446521"
+    },
+    {
+     "t": "A2Z Taxcorp — Roshan Sharma SLP (ITC and retrospective cancellation)",
+     "url": "https://a2ztaxcorp.net/supreme-court-to-decide-denial-of-itc-due-to-sellers-registration-cancelled-retrospectively/"
+    }
+   ]
+  },
+  {
+   "id": "it-20-21",
+   "date": "2026-12-03",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "20–21",
+   "title": "Income from house property; Determination of annual value",
+   "chapter": "Chapter IV — Computation of Total Income (C.—Income from house property)",
+   "old1961": "Section 22 (income from house property) and section 23 (annual value how determined) of the Income-tax Act, 1961. The case law below was decided under sections 22 and 23 of the 1961 Act and is carried over because the 2025 wording is the same in substance. The deemed-owner rules of 1961 s.27 now sit in s.25 of the 2025 Act.",
+   "tags": [
+    "House property",
+    "Annual value",
+    "Expected rent",
+    "Vacancy allowance",
+    "Unrealised rent",
+    "Municipal taxes",
+    "Self-occupied",
+    "Unsold stock",
+    "Rent vs business income"
+   ],
+   "summary": "Section 20 charges the annual value of buildings and appurtenant land owned by the assessee under the head 'Income from house property', except portions the owner uses for his own taxable business or profession. Section 21 says how that annual value is fixed: the higher of the reasonable expected rent and the actual rent, reduced to actual rent where vacancy causes the shortfall, less municipal taxes paid in the year; with nil value for two self-occupied (or unoccupiable) houses and, for up to two years after completion, for unlet builder's stock. The sections re-enact 1961 ss.22–23, so the old case law carries over. The live issue in late 2026 is notional rent on vacant property: on 18 November 2026 the Delhi High Court (PCIT v. DLF Ltd) allowed vacancy allowance for units let in earlier years but empty all year.",
+   "glance": [
+    {
+     "k": "In force",
+     "v": "1 April 2026 — tax year 2026-27 onwards; 1961 Act ss.22–23 apply up to FY 2025-26"
+    },
+    {
+     "k": "Charge (s.20)",
+     "v": "Annual value of buildings/appurtenant land owned by the assessee; own-business premises excluded"
+    },
+    {
+     "k": "Annual value (s.21(1)–(3))",
+     "v": "Higher of expected rent and actual rent; actual rent if vacancy causes the shortfall; less municipal taxes actually paid in the year"
+    },
+    {
+     "k": "Nil value",
+     "v": "Up to two self-occupied or unoccupiable houses (s.21(6)–(7)); unlet stock-in-trade up to two years after completion certificate (s.21(5))"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.22 (charge) and s.23 (annual value); deemed owner s.27 → 2025 s.25"
+    },
+    {
+     "k": "Hot issue (2026)",
+     "v": "Vacancy allowance for property let earlier but vacant all year — Delhi HC (DLF, 18 Nov 2026) allows it; Ansal Housing (Del HC 2018) distinguished"
+    }
+   ],
+   "text": [
+    {
+     "sub": "20(1)",
+     "t": "The annual value of property consisting of any buildings or lands appurtenant thereto, owned by the assessee shall be chargeable to income-tax under the head “Income from house property”."
+    },
+    {
+     "sub": "20(2)",
+     "t": "The provisions of sub-section (1) shall not apply to such portions of the property, as the assessee may occupy for his business or profession, the profits of which are chargeable to income-tax."
+    },
+    {
+     "sub": "21(1)",
+     "t": "For the purposes of section 20, the annual value of any property shall be deemed to be the higher of the following:— (a) the sum for which it might reasonably be expected to let from year to year; or (b) the actual rent received or receivable by the owner, if the property or any part of it is let."
+    },
+    {
+     "sub": "21(2)",
+     "t": "If the property or any part of it is let and was vacant for the whole or any part of the tax year and owing to such vacancy the actual rent received or receivable by the owner in respect thereof is less than the sum referred to in sub-section (1)(a), the annual value of such property shall be deemed to be the amount so received or receivable."
+    },
+    {
+     "sub": "21(3)",
+     "t": "The annual value of the property shall be reduced by the taxes (including service taxes) levied by a local authority in respect of such property, actually paid during the tax year by the owner, irrespective of when such taxes became payable."
+    },
+    {
+     "sub": "21(4)",
+     "t": "The rent which cannot be realised by the owner shall not be included in computing the actual rent received or receivable, subject to the rules as may be made in this behalf."
+    },
+    {
+     "sub": "21(5)",
+     "t": "Where a property is held as stock-in-trade and is not let wholly or partly at any time during the tax year, the annual value of such property or part thereof shall be nil up to two years from the end of the financial year in which the certificate for completion of construction is obtained from the competent authority."
+    },
+    {
+     "sub": "21(6)",
+     "t": "The annual value of the property consisting of a house or any part thereof shall be taken as nil, if the owner occupies it for his own residence or cannot actually occupy it due to any reason."
+    },
+    {
+     "sub": "21(7)",
+     "t": "The provisions of sub-section (6)— (a) shall apply only in respect of two of such houses as specified by the assessee in this behalf; (b) shall not apply, if the house or any part thereof is actually let during any time of the tax year, or if the owner derives any other benefit from it."
+    }
+   ],
+   "textNote": "Text as published on the Income Tax Department's section pages for ss.20 and 21 (Income-tax Act, 2025, as amended). Nothing is condensed. In s.21(5) the words 'nil up to' replaced 'nil for' through the Finance Act, 2026 (clause 29 of the Bill), effective 1 April 2026; the Department page shows this only as a footnote marker. Confirm the text on incometaxindia.gov.in before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: tax on ownership, not on receipt",
+     "p": [
+      "Section 20 taxes the <i>annual value</i> of a building, not the rent. That is why a property can yield taxable house-property income even if it earns nothing: the charge falls on the owner because he owns a building capable of being let. Sections 20 and 21 re-enact 1961 ss.22 and 23 almost word for word, so we have <b>carried over the leading 1961-Act case law</b> under those sections in this entry; we found no ruling yet that construes s.20 or s.21 of the 2025 Act itself.",
+      "The chain is: s.20 (what is charged) → s.21 (how annual value is fixed) → s.22 (30% standard deduction and interest; successor to 1961 ss.24–25) → s.23 (arrears and unrealised rent later received; 1961 s.25A) → s.24 (co-owners; 1961 s.26) → s.25 (meaning of owner, including deemed owners; 1961 s.27)."
+     ]
+    },
+    {
+     "h": "2. The three conditions of s.20: building, ownership, not own business",
+     "p": [
+      "<b>Building or appurtenant land.</b> Vacant land is outside s.20 — its rent is 'other sources' or business income. Land appurtenant to a building (compound, parking, garden) goes with the building.",
+      "<b>Owned by the assessee.</b> The Supreme Court in <i>CIT v. Podar Cement</i> (1997) held that, for this head, the 'owner' is the person entitled to receive the income in his own right, even without a registered conveyance. Section 25 adds statutory deemed owners: transferees of a spouse or minor child without adequate consideration, holders of an impartible estate, allottees in a co-operative or company housing scheme, persons in possession under s.53A of the Transfer of Property Act, and holders of leases of twelve years or more. A tenant who sub-lets is not the owner; his income is 'other sources' or business.",
+      "<b>Own business exclusion (s.20(2)).</b> Premises the owner occupies for his own business or profession, the profits of which are taxable, are outside the head. No notional rent is charged; depreciation and repairs are claimed in the business computation instead. The exclusion needs the <i>owner's</i> business — letting to a group company does not qualify."
+     ]
+    },
+    {
+     "h": "3. Annual value: expected rent, actual rent and vacancy",
+     "p": [
+      "<b>Expected rent (s.21(1)(a))</b> is a notional figure — what a hypothetical tenant would pay from year to year. The Bombay HC in <i>CIT v. Tip Top Typography</i> (2014) held that municipal rateable value is a safe guide that the AO may discard only on cogent material; that expected rent cannot exceed the standard rent under rent-control law where that law applies; and that notional interest on an interest-free security deposit cannot be added. The Delhi HC Full Bench in <i>Moni Kumar Subba</i> (2011) took a similar view and required the AO to disclose comparables before relying on them. In <i>Tivoli Investment & Trading</i> (18 Aug 2025) the Bombay HC confirmed that notional interest alone is not a basis but upheld an AO valuation drawn from comparable rents in the same building, where the taxpayer could not show a current municipal value.",
+      "<b>Actual rent (s.21(1)(b))</b> replaces expected rent where it is higher. Rent 'receivable' means the contractual amount, whether or not collected — subject to s.21(4).",
+      "<b>Vacancy (s.21(2)).</b> Where a let property is vacant for all or part of the year and, because of that, actual rent falls below expected rent, the annual value is the actual rent — which may be nil. The question is whether a property empty for the <i>whole</i> year qualifies. The Andhra Pradesh HC in <i>Vivek Jain</i> (2011) read the clause to need three things: the property was let, it was vacant, and the shortfall arose from the vacancy. On 18 November 2026 the Delhi HC in <i>PCIT v. DLF Ltd</i> (AY 2007-08) applied that reading and allowed vacancy allowance for four commercial units let in earlier years and vacant despite genuine efforts to re-let, distinguishing <i>Ansal Housing</i> (Del HC 2018), where flats had never been let. The 2025 Act keeps the same words ('is let and was vacant'), so the reasoning carries over."
+     ]
+    },
+    {
+     "h": "4. Deductions inside annual value: unrealised rent and municipal taxes",
+     "p": [
+      "<b>Unrealised rent (s.21(4))</b> is excluded from actual rent only on the conditions in the rules — under 1961 Rule 4: a bona fide tenancy, the defaulting tenant has vacated or steps have been taken to evict him, he is not occupying another property of the owner, and the owner has taken or shown that legal proceedings would be useless. Commentators report the successor as Rule 21 of the Income-tax Rules, 2026 — verify before citing. If unrealised rent is later recovered, it is taxed under s.23.",
+      "<b>Municipal taxes (s.21(3))</b> are deducted only when actually paid by the owner, in the year of payment, whatever the period they relate to. Taxes paid by the tenant are not deductible by the owner. Arrears paid in one year can wipe out that year's annual value but cannot create a loss larger than the annual value."
+     ]
+    },
+    {
+     "h": "5. Nil value: self-occupied houses and builders' unsold stock",
+     "p": [
+      "<b>Self-occupied (s.21(6)–(7)).</b> Up to two houses chosen by the assessee have nil annual value if he lives in them or 'cannot actually occupy' them 'due to any reason'. The 1961 Act originally allowed the second limb only where the owner lived elsewhere because of employment, business or profession; the Finance Act 2025 widened 1961 s.23(2) to any reason, and the 2025 Act keeps the wider wording. Any letting during the year, or 'any other benefit' from the house, takes it out of the nil rule. Any third house is assessed on expected rent even if empty — the classic deemed let-out property.",
+      "<b>Builders' stock (s.21(5)).</b> A building held as stock-in-trade and not let at any time in the year has nil annual value for up to two years from the end of the financial year in which the completion certificate is obtained. After that, notional rent applies to unsold units — the issue in <i>Ansal Housing</i> and <i>DLF</i>. The Finance Act 2026 changed 'nil for' to 'nil up to', clarifying that the window is a maximum."
+     ]
+    },
+    {
+     "h": "6. Controversy: house property or business income?",
+     "p": [
+      "Section 20(2) aside, the head can be displaced by the business head where letting is itself the assessee's business. The Supreme Court has gone both ways on the facts. In <i>Chennai Properties</i> (2015) and <i>Rayala Corporation</i> (2016) rent from properties whose letting was the company's main business was business income. In <i>Raj Dadarkar & Associates</i> (2017) the Court held that the object clause is not decisive and, as the firm failed to prove letting was its business, the income stayed under house property. Composite lettings where the building cannot be separated from facilities or plant follow the older <i>Sultan Brothers</i> line (not covered further here).",
+      "<b>2026 position:</b> High Courts continue to decide this on facts. The Bombay HC in <i>PCIT v. Classique Associates</i> (reported Aug 2026, AY 2006-07) treated rent from a few flats held as stock-in-trade by a developer as business income; the Himachal Pradesh HC in <i>PCIT v. Noor Resorts</i> (reported Nov 2026, AY 2014-15) upheld business treatment where leasing was within the company's business and set aside a s.263 revision. Both full judgments are behind paywalls — verify the reasoning before citing.",
+      "The choice matters: house property gives a flat 30% deduction and no depreciation; business income allows actual expenses and depreciation and brings in TDS, presumptive and loss set-off differences."
+     ]
+    },
+    {
+     "h": "7. Transition and practical risk",
+     "p": [
+      "For FY 2025-26 and earlier, cite 1961 ss.22–23; from tax year 2026-27, cite ss.20–21. The 1961 judgments apply because the words are unchanged; the main textual differences are the merged deemed-owner rule in s.25 and the 'up to' wording in s.21(5).",
+      "Common errors: (i) claiming nil value for a third house; (ii) claiming vacancy allowance for a property never let, without evidence of letting efforts (agent mandates, advertisements, correspondence); (iii) deducting municipal tax that was due but not paid, or paid by the tenant; (iv) excluding unrealised rent without satisfying the rule conditions; (v) reporting builders' unsold stock as nil beyond the two-year window; (vi) accepting nominal rent from a related licensee — the AO can substitute expected rent based on comparables, as in <i>Tivoli</i>."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Computing annual value under ss.20–21",
+    "steps": [
+     {
+      "label": "Is it a building or land appurtenant to it?",
+      "ref": "s.20(1)",
+      "fail": "Vacant land: other sources or business income"
+     },
+     {
+      "label": "Is the assessee the owner or deemed owner?",
+      "ref": "s.20(1), s.25",
+      "fail": "Tenant sub-letting: other sources or business"
+     },
+     {
+      "label": "Is it used for the owner's own taxable business or profession?",
+      "ref": "s.20(2)",
+      "fail": "Yes: excluded — no annual value"
+     },
+     {
+      "label": "Is it a self-occupied or unoccupiable house (max two), not let, no other benefit?",
+      "ref": "s.21(6)–(7)",
+      "fail": "Yes: annual value nil"
+     },
+     {
+      "label": "Is it unlet stock-in-trade within two years of completion?",
+      "ref": "s.21(5)",
+      "fail": "Yes: annual value nil"
+     },
+     {
+      "label": "Take the higher of expected rent and actual rent (excluding unrealised rent); use actual rent if vacancy caused the shortfall",
+      "ref": "s.21(1), (2), (4)",
+      "fail": ""
+     },
+     {
+      "label": "Deduct municipal taxes actually paid by the owner in the year",
+      "ref": "s.21(3)",
+      "fail": ""
+     }
+    ],
+    "end": "Net annual value → deductions under s.22 (30% and interest) → income from house property"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Notional rent on vacant and unsold property",
+     "events": [
+      {
+       "date": "2011",
+       "label": "AP HC (Vivek Jain): vacancy allowance needs letting, vacancy and a shortfall caused by vacancy",
+       "tone": "key"
+      },
+      {
+       "date": "2018",
+       "label": "Delhi HC (Ansal Housing): notional ALV taxable on unsold flats never let",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force; s.21(5) reads 'nil up to two years' after Finance Act 2026",
+       "tone": "key"
+      },
+      {
+       "date": "18 Nov 2026",
+       "label": "Delhi HC (PCIT v. DLF Ltd): vacancy allowance for units let earlier but vacant all year; ₹3.28 crore addition deleted",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours owners"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "key",
+       "Law or test laid down"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Which head? Rent and property use",
+     "cols": [
+      "House property",
+      "Business income",
+      "Nil annual value"
+     ],
+     "rows": [
+      {
+       "label": "Let by an owner whose business is not letting",
+       "v": [
+        "yes",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Let by a company whose main business is letting (Chennai Properties, Rayala)",
+       "v": [
+        "no",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Owner's own business premises (s.20(2))",
+       "v": [
+        "no",
+        "mid",
+        "—"
+       ]
+      },
+      {
+       "label": "Up to two self-occupied houses",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Third house, not let",
+       "v": [
+        "yes",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Builder's unlet stock, within two years of completion",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Builder's stock let out (Classique Associates, Bom HC 2026)",
+       "v": [
+        "mid",
+        "mid",
+        "no"
+       ]
+      }
+     ],
+     "note": "'mid' = depends on facts: own-business premises carry no rent charge, the business head takes the expenses; developers' rent has been held to be business income in some cases and house property in others."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.22 — Income from house property",
+     "new": "s.20(1)–(2)",
+     "note": "Same charge and own-business exclusion"
+    },
+    {
+     "old": "s.23(1)(a) — Expected rent",
+     "new": "s.21(1)(a)",
+     "note": "Same"
+    },
+    {
+     "old": "s.23(1)(b) — Actual rent if higher",
+     "new": "s.21(1)(b)",
+     "note": "'Higher of' formulation"
+    },
+    {
+     "old": "s.23(1)(c) — Vacancy",
+     "new": "s.21(2)",
+     "note": "Same words: 'is let and was vacant'"
+    },
+    {
+     "old": "s.23(1) first proviso — Municipal taxes",
+     "new": "s.21(3)",
+     "note": "Paid basis"
+    },
+    {
+     "old": "s.23(1) Explanation; Rule 4 — Unrealised rent",
+     "new": "s.21(4); successor rule in 2026 Rules",
+     "note": "Rule number reported as 21 — verify"
+    },
+    {
+     "old": "s.23(5) — Unsold stock-in-trade",
+     "new": "s.21(5)",
+     "note": "'nil up to two years' (Finance Act 2026)"
+    },
+    {
+     "old": "s.23(2), (3), (4) — Self-occupied houses",
+     "new": "s.21(6)–(7)",
+     "note": "Two houses; 'any reason' wording"
+    },
+    {
+     "old": "s.27 — Deemed owner",
+     "new": "s.25",
+     "note": "Five categories kept"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026 (successor to 1962 Rule 4)",
+     "title": "Unrealised rent",
+     "gist": "Conditions for excluding unrealised rent under s.21(4): bona fide tenancy, tenant vacated or eviction steps taken, tenant not in another property of the owner, legal proceedings taken or shown to be futile. Reported as Rule 21 of the 2026 Rules — verify the number."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Finance Act, 2026 (clause 29 of the Finance Bill, 2026)",
+     "date": "2026",
+     "gist": "Substituted 'nil up to' for 'nil for' in s.21(5), from 1 April 2026, making the two-year nil window for unsold stock a maximum.",
+     "url": "https://incometaxindia.gov.in/Budgets%20and%20Bills/2026/Notes-on-clauses-2026.pdf"
+    },
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026 — includes the successor to Rule 4 on unrealised rent."
+    }
+   ],
+   "cases": [
+    {
+     "name": "PCIT v. DLF Ltd",
+     "court": "Delhi HC (Division Bench: Subramonium Prasad and Renu Bhatnagar, JJ.)",
+     "date": "18.11.2026",
+     "cite": "ITA 126/2019 (AY 2007-08)",
+     "held": "Units let in earlier years and vacant all year despite genuine efforts to re-let qualify for vacancy allowance under s.23(1)(c); annual value can be nil. Followed Vivek Jain; Ansal Housing distinguished. Revenue's appeal dismissed.",
+     "status": "Binding"
+    },
+    {
+     "name": "PCIT v. Noor Resorts Pvt. Ltd.",
+     "court": "Himachal Pradesh HC",
+     "date": "2026 (reported 10.11.2026)",
+     "cite": "AY 2014-15 (as reported)",
+     "held": "Rent treated as business income where leasing was part of the company's business; s.263 revision seeking house-property treatment rejected. Full text paywalled — verify.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "PCIT v. Classique Associates Ltd.",
+     "court": "Bombay HC",
+     "date": "2026 (reported 14.08.2026)",
+     "cite": "2026 taxguru.in 10896 (AY 2006-07)",
+     "held": "Rent from a few flats held as stock-in-trade by a developer was business income, as the letting was incidental to the development business. Full text paywalled — verify.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Tivoli Investment & Trading Co. Pvt. Ltd. v. ACIT",
+     "court": "Bombay HC (Alok Aradhe CJ and Sandeep V. Marne J.)",
+     "date": "18.08.2025",
+     "cite": "ITA No. 5 of 2004; 2025 TAXSCAN (HC) 2220; TS-1074-HC-2025(BOM)",
+     "held": "Notional interest on a security deposit cannot by itself fix annual value, but the AO's valuation from comparable rents in the same building was upheld; municipal value is only a guide and must be contemporaneous.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Ansal Housing & Constructions Ltd. v. ACIT",
+     "court": "Delhi HC",
+     "date": "2018",
+     "cite": "(2018) 89 taxmann.com 238 (Del)",
+     "held": "Notional annual value is taxable on a builder's unsold flats never let out. For later years, s.23(5) (now s.21(5)) gives a limited nil window.",
+     "status": "Binding"
+    },
+    {
+     "name": "Raj Dadarkar & Associates v. ACIT",
+     "court": "Supreme Court",
+     "date": "09.05.2017",
+     "cite": "(2017) 394 ITR 592 (SC)",
+     "held": "Whether rent is house-property or business income depends on facts; the object clause is not decisive. The firm failed to show letting was its business, so the income was house property.",
+     "status": "Binding"
+    },
+    {
+     "name": "Rayala Corporation (P) Ltd. v. ACIT",
+     "court": "Supreme Court",
+     "date": "11.08.2016",
+     "cite": "(2016) 386 ITR 500 (SC)",
+     "held": "Rent earned by a company whose business is letting its property is business income; followed Chennai Properties.",
+     "status": "Binding"
+    },
+    {
+     "name": "Chennai Properties & Investments Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "09.04.2015",
+     "cite": "(2015) 373 ITR 673 (SC)",
+     "held": "Where letting its properties is the company's main object and income comes almost wholly from rent, the rent is business income.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Tip Top Typography",
+     "court": "Bombay HC",
+     "date": "2014",
+     "cite": "(2014) 368 ITR 330 (Bom)",
+     "held": "Municipal rateable value is a safe guide to expected rent; standard rent under rent-control law cannot be ignored; notional interest on an interest-free deposit cannot be added.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Vivek Jain v. ACIT",
+     "court": "Andhra Pradesh HC",
+     "date": "2011",
+     "cite": "(2011) 337 ITR 74 (AP)",
+     "held": "Vacancy allowance requires that the property was let, was vacant, and that the shortfall in rent arose from the vacancy.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Moni Kumar Subba",
+     "court": "Delhi HC (Full Bench)",
+     "date": "2011",
+     "cite": "(2011) 333 ITR 38 (Del)(FB)",
+     "held": "Expected rent is generally capped by standard rent; the AO may look beyond agreed rent only on positive material, and must disclose comparables. Notional interest on a deposit is not added.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Podar Cement (P) Ltd.",
+     "court": "Supreme Court",
+     "date": "1997",
+     "cite": "(1997) 226 ITR 625 (SC)",
+     "held": "For the house-property head, the owner is the person entitled to receive the income in his own right, even without a registered sale deed.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "ITR for tax year 2026-27 (house property schedule)",
+     "use": "Report each property, annual value, municipal taxes paid, unrealised rent and the s.22 deductions; first filed in 2027."
+    },
+    {
+     "form": "Return under the 1961 Act for AY 2026-27 and earlier",
+     "use": "Use ss.22–23 of the 1961 Act for FY 2025-26 and before."
+    },
+    {
+     "form": "Evidence file (no prescribed form)",
+     "use": "Municipal tax receipts, lease or licence deeds, letting-effort records for vacancy claims, eviction proceedings for unrealised rent, completion certificate for builders' stock."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Delhi HC Allows Vacancy Allowance For Properties Previously Rented Out Despite Genuine Efforts To Find Tenants",
+     "author": "Kapil Dhyani",
+     "source": "LiveLaw",
+     "date": "19 Nov 2026",
+     "url": "https://www.livelawbiz.com/income-tax/delhi-hc-allows-vacancy-allowance-for-properties-previously-rented-out-despite-genuine-efforts-to-find-tenants-559202",
+     "gist": "Reports the DLF ruling and the deletion of the notional rent addition for previously let units."
+    },
+    {
+     "title": "Vacancy Allowance Allowed for Previously Let Properties Despite Full-Year Vacancy: Delhi HC",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "23 Nov 2026",
+     "url": "https://taxguru.in/income-tax/vacancy-allowance-allowed-previously-properties-full-year-vacancy-delhi-hc.html",
+     "gist": "Case note on DLF explaining why Ansal Housing did not apply."
+    },
+    {
+     "title": "Bombay High Court upholds annual letting value determined at average of comparable rent and notional interest on substantial security deposit",
+     "author": "editorial",
+     "source": "EY India Tax Alert",
+     "date": "24 Mar 2026",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2026/03/bombay-high-court-upholds-annual-letting-value-determined-at",
+     "gist": "Explains Tivoli Investment and how it sits with Tip Top Typography and Moni Kumar Subba on expected rent."
+    },
+    {
+     "title": "Income From House Property under Income Tax Act 2025",
+     "author": "CA Kapil Goyal",
+     "source": "TaxGuru",
+     "date": "9 May 2026",
+     "url": "https://taxguru.in/income-tax/income-house-property-income-tax-act-2025.html",
+     "gist": "Maps the 2025 Act's house-property sections to the 1961 Act and walks through each limb of s.21."
+    },
+    {
+     "title": "Finance Bill 2026: Relief For Builders, Clarity For Homeowners And Expansion Of PAN Reporting Framework",
+     "author": "Raj Jaggi",
+     "source": "CAclubindia",
+     "date": "9 Feb 2026",
+     "url": "https://www.caclubindia.com/articles/finance-bill-2026-relief-for-builders-clarity-for-homeowners-and-expansion-of-pan-reporting-framework-54756.asp",
+     "gist": "Explains the 'nil up to' change in s.21(5) and the related s.22(2) change on pre-construction interest."
+    }
+   ],
+   "checklist": [
+    "Confirm ownership or deemed ownership (s.25) — registered title is not essential if the assessee receives the rent in his own right.",
+    "Exclude premises used for the owner's own taxable business (s.20(2)); claim depreciation in the business computation instead.",
+    "Fix expected rent using municipal value, standard rent and comparables; do not accept nominal rent from a related licensee without support.",
+    "For a vacancy claim, document prior letting and efforts to re-let (agent mandates, advertisements, correspondence).",
+    "Deduct municipal taxes only when actually paid by the owner in the year.",
+    "Exclude unrealised rent only if the 2026 Rules' conditions are met; tax later recoveries under s.23.",
+    "Limit nil value to two self-occupied houses; assess any third house on expected rent.",
+    "Builders: track the two-year window from the end of the FY of the completion certificate (s.21(5)); consider whether rent from stock is business income."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — section 20, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-20-205"
+    },
+    {
+     "t": "Income Tax Department — section 21, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-21-203"
+    },
+    {
+     "t": "Income Tax Department — section 25 (meaning of owner), Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-25-213"
+    },
+    {
+     "t": "Notes on clauses, Finance Bill 2026",
+     "url": "https://incometaxindia.gov.in/Budgets%20and%20Bills/2026/Notes-on-clauses-2026.pdf"
+    },
+    {
+     "t": "Indian Kanoon — PCIT v. DLF Ltd (Delhi HC, 18 Nov 2026)",
+     "url": "https://indiankanoon.org/doc/154797598/"
+    },
+    {
+     "t": "Supreme Court — Raj Dadarkar & Associates v. ACIT (judgment PDF)",
+     "url": "https://api.sci.gov.in/supremecourt/2015/12352/12352_2015_Judgement_09-May-2017.pdf"
+    },
+    {
+     "t": "ITATonline — CIT v. Tip Top Typography",
+     "url": "https://itatonline.org/archives/cit-vs-tip-top-typography-bombay-high-court-s-231a-law-on-determination-of-annual-value-explained/"
+    },
+    {
+     "t": "ITATonline — Rayala Corporation v. ACIT",
+     "url": "https://itatonline.org/archives/rayala-corporation-pvt-ltd-vs-acit-supreme-court-s-28-income-from-letting-of-property-on-rent-by-an-assessee-engaged-in-the-business-of-letting-is-assessable-as-business-profits-us-28-and-not-a"
+    },
+    {
+     "t": "Taxscan — Tivoli Investment & Trading v. ACIT",
+     "url": "https://www.taxscan.in/top-stories/notional-interest-cannot-be-added-to-fair-rent-us-23-bombay-hc-upholds-aos-22-lakh-market-valuation-using-comparable-instances-1436378"
+    },
+    {
+     "t": "TaxGuru — PCIT v. Classique Associates (Bom HC)",
+     "url": "https://taxguru.in/income-tax/rental-income-stock-trade-properties-taxable-business-income-bombay-hc.html"
+    },
+    {
+     "t": "TaxGuru — PCIT v. Noor Resorts (HP HC)",
+     "url": "https://taxguru.in/income-tax/rental-income-taxable-business-income-leasing-companys-business-hp-hc.html"
+    }
+   ]
   }
  ],
  "updates": [
@@ -10201,11 +11376,62 @@
      "url": "https://taxguru.in/income-tax/telangana-hc-condonation-delay-claim-enhanced-leave-encashment-exemption-rs-25-lakh.html"
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Allahabad HC (Rayban Foods Pvt. Ltd v. Union of India, Writ Tax No. 2946 of 2026): held that GST Council classification recommendations bind the Revenue but not taxpayers, who can challenge them, and that extended-period proceedings under Section 74 need fraud, wilful misstatement or suppression (as reported).",
+     "url": "https://a2ztaxcorp.net/latest-case-laws-under-gst-02-12-2026-a2z-taxcorp-llp/"
+    },
+    {
+     "t": "Supreme Court (Union of India v. CHEC-TPL Line 4 Joint Venture): condoned delay and issued notice on the Revenue's SLP against a Bombay HC ruling that applied the amended Rule 89(5) refund formula retrospectively to claims filed before 5 July 2022 (as reported).",
+     "url": "https://a2ztaxcorp.net/latest-case-laws-under-gst-02-12-2026-a2z-taxcorp-llp/"
+    },
+    {
+     "t": "Madras HC (Vedantu Innovations Pvt. Ltd v. Principal Commissioner of GST, WP(MD) No. 20770 of 2026): held that attributing credit to a branch, or needing to speed up an investigation, is not a valid Rule 86A ground, and ordered the electronic credit ledger unblocked (as reported).",
+     "url": "https://a2ztaxcorp.net/latest-case-laws-under-gst-02-12-2026-a2z-taxcorp-llp/"
+    },
+    {
+     "t": "Bombay HC (Karnik and Patil JJ.): granted ad-interim protection against attaching a widow's personal flat for a company's GST dues where her late husband had been a director, finding a prima facie issue under Sections 79 and 89 of the CGST Act; the matter returns on 12 January 2027 (as reported).",
+     "url": "https://www.jurishour.in/gst/woman-personal-flat-gst-dues-company-late-husband-director/"
+    },
+    {
+     "t": "GSTAT Raipur State Bench: held that a CA certificate under Rule 89(2)(m) is not mandatory for a Section 54(8)(b) refund of unutilised ITC, and remanded the matter for verification and recomputation under Rule 89(5) (as reported).",
+     "url": "https://www.jurishour.in/gst/ca-certificate-mandatory-refund-unutilised-itc/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Notification 156/2026 (30 Nov 2026): the Income-tax (Tenth Amendment) Rules, 2026 insert Rule 281B and Form No. 173B; non-residents claiming the Schedule IV Sl. No. 13B exemption must e-file the form each tax year by the return due date.",
+     "url": "https://taxguru.in/income-tax/cbdt-notifies-rule-281b-form-173b-non-resident-tax-exemption.html"
+    },
+    {
+     "t": "Notification 157/2026 (30 Nov 2026): CBDT exempts from TDS under section 393(1) dividends that business trusts (REITs/InvITs) receive from an SPV that has opted for section 200, effective for tax year 2026-27.",
+     "url": "https://taxguru.in/income-tax/cbdt-notifies-no-tds-eligible-business-trust-dividend-income-tax-year-2026-27.html"
+    },
+    {
+     "t": "Notifications 158/2026 and 159/2026 (1 Dec 2026): CBDT notifies the Statue of Unity Area Development and Tourism Governance Authority for exemption under section 10(46A) of the 1961 Act for AY 2026-27, and under Schedule VII Sl. No. 42 of the 2025 Act from tax year 2026-27.",
+     "url": "https://taxguru.in/income-tax/cbdt-notifies-statue-unity-authority-tax-exemption-section-10-46a-ay-2026-27.html"
+    },
+    {
+     "t": "Notification 160/2026 (1 Dec 2026): a CBDT corrigendum, G.S.R. 1022(E), declares notification G.S.R. 1016(E) dated 27 November 2026 null and void.",
+     "url": "https://taxguru.in/income-tax/cbdt-declares-notification-1016-dated-27-november-2026-null-void.html"
+    },
+    {
+     "t": "Notification 09/2026 (30 Nov 2026): PCCIT(Exemptions) approves Scitech Centre, Mumbai under section 45(3)(b) of the Income-tax Act, 2025 for scientific research, for tax years 2026-27 to 2030-31.",
+     "url": "https://taxguru.in/income-tax/cbdt-approves-scitech-centre-scientific-research-section-45-3.html"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "29–30",
    "31",
    "34",
    "35–36",
@@ -10241,7 +11467,6 @@
    "171"
   ],
   "IT": [
-   "20–21",
    "22",
    "26–27",
    "28",
