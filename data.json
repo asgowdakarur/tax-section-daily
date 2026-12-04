@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03",
+ "lastUpdated": "2026-12-04",
  "entries": [
   {
    "id": "gst-16",
@@ -11064,6 +11064,925 @@
      "url": "https://taxguru.in/income-tax/rental-income-taxable-business-income-leasing-companys-business-hp-hc.html"
     }
    ]
+  },
+  {
+   "id": "gst-31",
+   "date": "2026-12-04",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "31",
+   "title": "Tax invoice",
+   "chapter": "Chapter VII — Tax Invoice, Credit and Debit Notes",
+   "tags": [
+    "Tax invoice",
+    "Rule 46–54",
+    "E-invoicing",
+    "Rule 47A",
+    "RCM self-invoice",
+    "Continuous supply",
+    "Section 129"
+   ],
+   "summary": "Section 31 fixes who must issue which document, and when: a tax invoice for taxable supplies of goods (before or at removal) and services (within the prescribed 30/45 days), a bill of supply for exempt or composition supplies, receipt, refund and payment vouchers, and a self-invoice for reverse-charge purchases from unregistered suppliers. Two live themes in late 2026: e-invoicing extends to RCM self-invoices and import of services from 1 January 2027, and tribunals and High Courts keep holding that a missing e-invoice, by itself, does not justify a s.129 detention penalty.",
+   "glance": [
+    {
+     "k": "Who must issue",
+     "v": "Every registered supplier; the recipient (self-invoice) for RCM purchases from unregistered persons"
+    },
+    {
+     "k": "Goods",
+     "v": "Before or at removal (movement) or delivery (no movement) — s.31(1)"
+    },
+    {
+     "k": "Services",
+     "v": "Within 30 days of supply; 45 days for banks, insurers, NBFCs (Rule 47)"
+    },
+    {
+     "k": "RCM self-invoice",
+     "v": "Within 30 days of receipt of supply (Rule 47A, from 1 Nov 2024)"
+    },
+    {
+     "k": "E-invoicing",
+     "v": "AATO above ₹5 crore (since 1 Aug 2023); RCM self-invoices and import of services added from 1 Jan 2027 (Notfn 04/2026-CT, as reported)"
+    },
+    {
+     "k": "Linked provisions",
+     "v": "ss.2(66), 12, 13, 16(2)(a), 31A, 34, 35, 68, 122, 129, 132; Rules 46–55A"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "A registered person supplying taxable goods shall, before or at the time of,— (a) removal of goods for supply to the recipient, where the supply involves movement of goods; or (b) delivery of goods or making available thereof to the recipient, in any other case, issue a tax invoice showing the description, quantity and value of goods, the tax charged thereon and such other particulars as may be prescribed. [Proviso: the Government may, on the Council's recommendation, notify categories of goods or supplies for which a tax invoice is to be issued within such time and in such manner as may be prescribed.]"
+    },
+    {
+     "sub": "(2)",
+     "t": "A registered person supplying taxable services shall, before or after the provision of service but within a period prescribed in this behalf, issue a tax invoice, showing the description, value, tax charged thereon and such other particulars as may be prescribed. [Proviso: the Government may notify categories of services for which (a) any other document shall be deemed to be a tax invoice, or (b) a tax invoice may not be issued.]"
+    },
+    {
+     "sub": "(3)(a)–(c)",
+     "t": "Notwithstanding sub-sections (1) and (2) — (a) a revised invoice may be issued within one month of the registration certificate for supplies made between the effective date of registration and the date of the certificate; (b) no tax invoice need be issued where the value supplied is less than two hundred rupees, subject to prescribed conditions; (c) a person supplying exempt goods or services, or paying tax under section 10, shall issue a bill of supply instead of a tax invoice (with a similar below-₹200 relaxation)."
+    },
+    {
+     "sub": "(3)(d)–(e)",
+     "t": "(d) On receipt of an advance, a receipt voucher or other prescribed document shall be issued; (e) where no supply is made and no tax invoice is issued against that advance, a refund voucher may be issued to the payer."
+    },
+    {
+     "sub": "(3)(f)–(g)",
+     "t": "(f) A registered person liable to pay tax under section 9(3) or 9(4) shall issue an invoice for goods or services received from a supplier who is not registered, within such period as may be prescribed [period-based wording substituted by the Finance (No. 2) Act, 2024; Rule 47A]; (g) such person shall issue a payment voucher at the time of making payment to the supplier."
+    },
+    {
+     "sub": "(4)",
+     "t": "In case of continuous supply of goods, where successive statements of accounts or successive payments are involved, the invoice shall be issued before or at the time each such statement is issued or, as the case may be, each such payment is received."
+    },
+    {
+     "sub": "(5)",
+     "t": "Subject to clause (d) of sub-section (3), in case of continuous supply of services — (a) where the due date of payment is ascertainable from the contract, the invoice shall be issued on or before the due date of payment; (b) where it is not ascertainable, before or at the time the supplier receives the payment; (c) where the payment is linked to the completion of an event, on or before the date of completion of that event."
+    },
+    {
+     "sub": "(6)",
+     "t": "Where the supply of services ceases under a contract before its completion, the invoice shall be issued at the time the supply ceases, to the extent of the supply made before such cessation."
+    },
+    {
+     "sub": "(7)",
+     "t": "Notwithstanding sub-section (1), where goods sent or taken on approval for sale or return are removed before the supply takes place, the invoice shall be issued before or at the time of supply or six months from the date of removal, whichever is earlier."
+    },
+    {
+     "sub": "Explanation",
+     "t": "For the purposes of this section, the expression “tax invoice” shall include any revised invoice issued by the supplier in respect of a supply made earlier."
+    }
+   ],
+   "textNote": "Sub-sections (1)–(2) and (4)–(7) follow the statutory wording; the provisos and clauses (3)(a)–(g) are condensed for study. Clause (3)(f) is shown as amended by the Finance (No. 2) Act, 2024. Confirm the current text on the CBIC Tax Information portal before quoting it.",
+   "interpretation": [
+    {
+     "h": "1. Why the invoice matters so much",
+     "p": [
+      "Under GST the invoice is more than a bill. It is the recipient's <b>entitlement document</b> for ITC (s.16(2)(a), Rule 36), the supplier's main evidence of the <b>time of supply</b> (ss.12 and 13 key off the date of invoice), the document that must travel with goods (Rule 138A), and the record on which GSTR-1, GSTR-2B and IMS are built. A defect in the invoice therefore spreads: it can delay the buyer's credit, shift the tax period, and expose the goods to detention.",
+      "Section 31 itself only fixes <i>which document</i> and <i>when</i>. The <i>contents</i> are in Rules 46 (tax invoice), 46A (combined invoice-cum-bill of supply), 49 (bill of supply), 50–52 (vouchers) and 53 (revised invoices, credit and debit notes); the <i>manner</i> is in Rule 48, including e-invoicing under Rule 48(4)."
+     ]
+    },
+    {
+     "h": "2. Goods versus services: two different clocks",
+     "p": [
+      "For goods, the clock is physical: the invoice must be issued <b>before or at the time of removal</b> where goods move, or of delivery where they do not. Issuing it after dispatch is a breach, which is why the invoice (or a delivery challan in the cases covered by Rule 55) must accompany the consignment.",
+      "For services, s.31(2) allows the invoice <i>before or after</i> the service, within the prescribed period. Rule 47 sets <b>30 days</b> from the date of supply, and <b>45 days</b> for insurers, banking companies, financial institutions and NBFCs. If the invoice is late, the time of supply under s.13(2) falls back to the date of provision of service, so a late invoice does not postpone the tax — it only adds interest exposure."
+     ]
+    },
+    {
+     "h": "3. Continuous supply, cessation and sale on approval",
+     "p": [
+      "Sub-sections (4)–(7) deal with supplies that do not happen at a single moment. For <b>continuous supply of services</b> the contract decides: on or before the due date of payment where it is ascertainable, on receipt of payment where it is not, and on completion of the milestone where payment is linked to an event. A practical consequence is that the tax point for a milestone contract can arise <i>before</i> the customer pays.",
+      "Where a service contract ends early, s.31(6) requires the invoice at cessation for the work done. For goods sent on <b>approval or sale-or-return</b>, s.31(7) gives an outer limit of six months from removal; after that the supply is treated as made and the invoice must be issued even if the customer has not confirmed. Goods moved on approval travel on a delivery challan (Rule 55)."
+     ]
+    },
+    {
+     "h": "4. Reverse-charge self-invoices: s.31(3)(f) and Rule 47A",
+     "p": [
+      "Where a registered person pays tax under s.9(3) or 9(4) on purchases from an <b>unregistered</b> supplier, the recipient must raise the invoice itself. The original clause required it 'on the date of receipt'; the Finance (No. 2) Act, 2024 changed this to a prescribed period, and Rule 47A (Notification 20/2024-CT, from 1 November 2024) sets <b>30 days from receipt of supply</b>. A payment voucher under s.31(3)(g) is also required when the supplier is paid.",
+      "This invoice is now doing more work. Circular 211/05/2024-GST ties the s.16(4) time limit for ITC on such RCM supplies to the financial year of the self-invoice, and, as reported, Notification 04/2026-CT extends e-invoicing to RCM self-invoices on purchases from unregistered persons and to import of services from <b>1 January 2027</b>, with the INV-01 schema updated to add RCM supply types (Notification 05/2026-CT). Verify the notification text before advising on it."
+     ]
+    },
+    {
+     "h": "5. E-invoicing: an extra layer, not a different invoice",
+     "p": [
+      "Rule 48(4) requires notified classes of taxpayers to prepare the invoice by uploading it to the Invoice Registration Portal and obtaining an IRN; Rule 48(5) says an invoice issued otherwise 'shall not be' treated as an invoice. The threshold has fallen in steps from ₹500 crore (1 October 2020) to ₹5 crore (1 August 2023, Notification 10/2023-CT). Taxpayers with AATO of ₹10 crore and above cannot report invoices to the IRP more than 30 days after the invoice date (GSTN advisory, applicable from 1 April 2025).",
+      "Despite the strong wording of Rule 48(5), the 2026 rulings treat a missing e-invoice as a <b>supplier-side procedural lapse</b> rather than an automatic transit offence. The GSTAT Thiruvananthapuram Bench (<i>Tasty Nut Industries</i>, 13 Nov 2026) held that s.31 and Rule 46 bind the supplier, so a s.129 penalty could not be imposed on the recipient where a proper tax invoice and valid e-way bill travelled with the goods. The Kerala High Court (<i>Osel Devices</i>, reported 24 Nov 2026) similarly set aside a s.129 penalty and left the department to act under s.122. A GSTAT Lucknow bench (reported 30 Sep 2026) took the same line where a later e-invoice and full documents showed no intent to evade. The safer course is still to generate the IRN before dispatch: these rulings turn on the absence of any evasion, which the taxpayer has to demonstrate."
+     ]
+    },
+    {
+     "h": "6. Invoices without supply — the other end of s.31",
+     "p": [
+      "Issuing an invoice without supplying goods or services is an offence under s.132(1)(b)–(c) and a penalty ground under s.122(1)(ii), and since 1 January 2021 s.122(1A) reaches any person who retains the benefit of such a transaction and at whose instance it was conducted. In <i>Parag Garg v. Commissioner</i> (Delhi HC, 29 Sep 2026) the court read 'any person' in s.122(1A) widely — it is not limited to taxable persons — but held it applies only to transactions on or after 1 January 2021. From 1 November 2026, issuing invoices without supply is also listed among the grounds for cancellation of registration in Rule 21 (as reported)."
+     ]
+    },
+    {
+     "h": "7. Civil consequences and practical risk",
+     "p": [
+      "The invoice timing rule also decides commercial disputes. In <i>Oam Industries India (P) Ltd v. Maharashtra Airport Development Co.</i> (Bombay HC, reported Feb 2026) a lessor that had not issued an invoice within the s.31 period was held unable to charge the lessee interest for 'late' GST, and was directed to refund it.",
+      "<b>Common audit findings:</b> service invoices raised after 30 days for milestone contracts (interest under s.50 for the gap), missing RCM self-invoices for purchases from unregistered persons, invoices lacking Rule 46 particulars such as HSN digits, place of supply or the reverse-charge declaration, and IRNs generated after dispatch. Keep the invoice series consecutive and unique per financial year (Rule 46(b)), and keep the document summary in GSTR-1 Table 13 aligned with the books."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Which document, and when? A s.31 decision path",
+    "steps": [
+     {
+      "label": "Is the supply taxable and are you registered?",
+      "ref": "s.31(1)–(2) · s.31(3)(c)",
+      "fail": "Exempt supply or composition dealer → bill of supply (Rule 49), not a tax invoice"
+     },
+     {
+      "label": "Goods: issue before or at removal / delivery",
+      "ref": "s.31(1) · Rule 46",
+      "fail": "Invoice raised after dispatch → transit detention risk (s.129) and breach of s.31(1)"
+     },
+     {
+      "label": "Services: issue within 30 days (45 for banks / insurers / NBFCs)",
+      "ref": "s.31(2) · Rule 47",
+      "fail": "Late invoice → time of supply moves to date of service (s.13(2)); interest exposure"
+     },
+     {
+      "label": "Continuous supply or milestone? Follow the contract's due date / event",
+      "ref": "s.31(4)–(6)",
+      "fail": "Invoice at payment instead of milestone → tax paid late"
+     },
+     {
+      "label": "Advance received? Receipt voucher; refund voucher if supply fails",
+      "ref": "s.31(3)(d)–(e) · Rules 50–51",
+      "fail": "No voucher → advance on services untaxed / unsupported"
+     },
+     {
+      "label": "RCM purchase from unregistered person? Self-invoice within 30 days + payment voucher",
+      "ref": "s.31(3)(f)–(g) · Rules 47A, 52",
+      "fail": "No self-invoice → ITC on RCM tax at risk; from 1 Jan 2027 IRN needed for e-invoicing taxpayers"
+     },
+     {
+      "label": "E-invoicing applicable? Generate IRN before issue",
+      "ref": "Rule 48(4)–(5) · Notfn 13/2020-CT",
+      "fail": "No IRN → invoice not valid under Rule 48(5); s.122 exposure"
+     }
+    ],
+    "end": "Valid tax invoice / document issued — reported in GSTR-1 and available to the buyer in GSTR-2B"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "E-invoicing threshold (aggregate turnover), by date it applied",
+     "unit": "₹ crore",
+     "data": [
+      {
+       "label": "1 Oct 2020",
+       "value": 500
+      },
+      {
+       "label": "1 Jan 2021",
+       "value": 100
+      },
+      {
+       "label": "1 Apr 2021",
+       "value": 50
+      },
+      {
+       "label": "1 Apr 2022",
+       "value": 20
+      },
+      {
+       "label": "1 Oct 2022",
+       "value": 10
+      },
+      {
+       "label": "1 Aug 2023",
+       "value": 5
+      }
+     ],
+     "note": "Taxpayers whose aggregate turnover in any FY from 2017-18 exceeds the threshold must e-invoice B2B supplies and exports. Notified by amendments to Notification 13/2020-CT."
+    },
+    {
+     "type": "timeline",
+     "title": "How invoicing law under s.31 has moved",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "CGST Act and Rules 46–55 in force",
+       "tone": "key"
+      },
+      {
+       "date": "1 Oct 2020",
+       "label": "E-invoicing starts (AATO above ₹500 crore), Rule 48(4)",
+       "tone": "warn"
+      },
+      {
+       "date": "1 Apr 2021",
+       "label": "HSN digits on invoices made mandatory by turnover band (Notfn 78/2020-CT)",
+       "tone": "warn"
+      },
+      {
+       "date": "1 Aug 2023",
+       "label": "E-invoicing threshold reaches ₹5 crore (Notfn 10/2023-CT)",
+       "tone": "warn"
+      },
+      {
+       "date": "1 Nov 2024",
+       "label": "Rule 47A: RCM self-invoice within 30 days (Notfn 20/2024-CT)",
+       "tone": "warn"
+      },
+      {
+       "date": "1 Apr 2025",
+       "label": "30-day IRP reporting limit extends to AATO ₹10 crore and above (GSTN advisory)",
+       "tone": "warn"
+      },
+      {
+       "date": "29 Sep 2026",
+       "label": "Parag Garg (Delhi HC): s.122(1A) reaches 'any person', but only for transactions from 1 Jan 2021",
+       "tone": "bad"
+      },
+      {
+       "date": "13 Nov 2026",
+       "label": "Tasty Nut Industries (GSTAT TVM): no s.129 penalty on recipient for supplier's missing e-invoice",
+       "tone": "good"
+      },
+      {
+       "date": "1 Jan 2027",
+       "label": "E-invoicing extends to RCM self-invoices and import of services (Notfn 04/2026-CT, as reported)",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Milestone"
+      ],
+      [
+       "warn",
+       "Compliance tightened"
+      ],
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ]
+     ]
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 46",
+     "title": "Tax invoice",
+     "gist": "Lists mandatory particulars: supplier and recipient details, a consecutive serial number unique for the FY (up to 16 characters), HSN/SAC, value, rate and amount of tax, place of supply, whether tax is payable on reverse charge, and signature. Dynamic QR code required on B2C invoices of large taxpayers."
+    },
+    {
+     "ref": "Rule 46A",
+     "title": "Invoice-cum-bill of supply",
+     "gist": "A single document where taxable and exempt supplies are made to an unregistered person."
+    },
+    {
+     "ref": "Rule 47",
+     "title": "Time limit for services invoice",
+     "gist": "30 days from the date of supply; 45 days for insurers, banks, financial institutions and NBFCs."
+    },
+    {
+     "ref": "Rule 47A",
+     "title": "Time limit for RCM self-invoice",
+     "gist": "Recipient liable under s.9(3)/(4) on supplies from unregistered persons must issue the invoice within 30 days of receipt of supply (from 1 Nov 2024)."
+    },
+    {
+     "ref": "Rule 48",
+     "title": "Manner of issuing invoice; e-invoicing",
+     "gist": "Triplicate for goods, duplicate for services; Rule 48(4) requires notified persons to obtain an IRN from the Invoice Registration Portal, and Rule 48(5) treats an invoice issued otherwise as not an invoice."
+    },
+    {
+     "ref": "Rules 49–55",
+     "title": "Bill of supply, vouchers, revised invoices, special cases, delivery challan",
+     "gist": "Rule 49 bill of supply; 50–52 receipt, refund and payment vouchers; 53 revised invoice and credit/debit notes; 54 special cases (ISD, banks, GTA, passenger transport); 55 delivery challan for movement without supply."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 13/2020-CT",
+     "date": "21.03.2020",
+     "gist": "Notifies the class of persons who must e-invoice under Rule 48(4); amended repeatedly to lower the threshold.",
+     "url": "https://cbic-gst.gov.in/"
+    },
+    {
+     "ref": "Notification 78/2020-CT",
+     "date": "15.10.2020",
+     "gist": "HSN digits on tax invoices: 4 digits up to ₹5 crore AATO, 6 digits above, from 1 Apr 2021."
+    },
+    {
+     "ref": "Notification 10/2023-CT",
+     "date": "10.05.2023",
+     "gist": "E-invoicing threshold reduced to ₹5 crore from 1 Aug 2023."
+    },
+    {
+     "ref": "Notification 20/2024-CT",
+     "date": "08.10.2024",
+     "gist": "CGST (Amendment) Rules inserting Rule 47A — RCM self-invoice within 30 days, from 1 Nov 2024.",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-10/ct-20-2024.pdf"
+    },
+    {
+     "ref": "Circular 211/05/2024-GST",
+     "date": "26.06.2024",
+     "gist": "For RCM supplies from unregistered persons, the s.16(4) time limit runs from the FY of the recipient's self-invoice."
+    },
+    {
+     "ref": "Notification 04/2026-CT",
+     "date": "Oct 2026 (as reported)",
+     "gist": "Amends Notification 13/2020-CT so that e-invoicing taxpayers must also obtain IRNs for RCM self-invoices on purchases from unregistered persons and for import of services, from 1 Jan 2027. Verify text."
+    },
+    {
+     "ref": "Notification 05/2026-CT",
+     "date": "Oct 2026 (as reported)",
+     "gist": "CGST (Amendment) Rules, 2026: among other changes, updates the e-invoice schema (INV-01) with RCM supply types."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Tasty Nut Industries v. Commissioner of Keralam Appellate State GST",
+     "court": "GSTAT, Thiruvananthapuram Bench",
+     "date": "13.11.2026",
+     "cite": "APL/64/TVP/2026",
+     "held": "Section 31 and Rule 46 bind the supplier; a s.129 penalty cannot be imposed on the recipient merely because the supplier did not generate an e-invoice where a tax invoice and valid e-way bill accompanied the goods. Any Rule 48 lapse is for the supplier's assessment.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Osel Devices Ltd v. Assistant Enforcement Officer",
+     "court": "Kerala HC",
+     "date": "Reported 24.11.2026",
+     "cite": "2026 taxguru.in 19567",
+     "held": "An e-invoice default does not automatically attract a s.129 penalty where invoice and e-way bill accompany the goods; the department may act under s.122. Exact order date to verify.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Parag Garg v. Commissioner, Adjudication, CGST Delhi West",
+     "court": "Delhi HC",
+     "date": "29.09.2026",
+     "cite": "W.P.(C) 5193/2025 & connected",
+     "held": "'Any person' in s.122(1A) is not limited to taxable persons; it covers whoever retains the benefit of, and causes, transactions such as invoices without supply. It applies only to transactions on or after 1 Jan 2021. Petitioners relegated to appeal.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Oam Industries India (P) Ltd v. Maharashtra Airport Development Co. Ltd",
+     "court": "Bombay HC",
+     "date": "2026 (reported 21.02.2026)",
+     "cite": "[2026] 183 taxmann.com 400",
+     "held": "Where the supplier did not issue the invoice within the s.31 period, the recipient could not be charged interest for late GST; interest collected was to be refunded.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Radhika Agarwal v. Union of India",
+     "court": "Supreme Court",
+     "date": "27.02.2025",
+     "cite": "",
+     "held": "Upheld GST arrest powers with safeguards; the context is offences such as fake invoicing under s.132. Relevant to the criminal end of s.31 breaches.",
+     "status": "Related"
+    },
+    {
+     "name": "Assistant Commissioner (ST) v. Satyam Shivam Papers Pvt Ltd",
+     "court": "Supreme Court",
+     "date": "12.01.2022",
+     "cite": "",
+     "held": "Dismissed the Revenue's SLP with costs where goods were detained for a technical e-way bill lapse without any intent to evade — the principle tribunals now apply to missing e-invoices.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Tax invoice / bill of supply",
+     "use": "Rules 46, 46A, 49 — the base documents under s.31(1)–(3)(c)."
+    },
+    {
+     "form": "E-invoice (FORM GST INV-01) / IRN",
+     "use": "Uploaded to the Invoice Registration Portal by notified taxpayers before issue (Rule 48(4))."
+    },
+    {
+     "form": "Receipt, refund and payment vouchers",
+     "use": "Advances received, advances refunded, and payments under reverse charge (Rules 50–52)."
+    },
+    {
+     "form": "Delivery challan",
+     "use": "Movement of goods without a supply, including goods sent on approval (Rule 55)."
+    },
+    {
+     "form": "GSTR-1 (Table 13 document summary)",
+     "use": "Reports invoices and the serial ranges of documents issued during the period."
+    }
+   ],
+   "articles": [
+    {
+     "title": "GST E-Invoice Default Cannot Automatically Attract Section 129 Penalty: Kerala HC",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "24 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-invoice-default-cannot-automatically-attract-section-129-penalty-kerala-hc.html",
+     "gist": "Reports the Kerala HC setting aside a s.129 penalty for an e-invoice lapse and pointing the department to s.122 instead."
+    },
+    {
+     "title": "Missing E-Invoice Alone Can't Justify Rs. 63.72 Lakh GST Penalty Without Evidence of Tax Evasion: GSTAT",
+     "author": "Nikhil Bhandari",
+     "source": "Juris Hour",
+     "date": "30 Sep 2026",
+     "url": "https://www.jurishour.in/gst/missing-e-invoice-gst-penalty-evidence-tax-evasion/",
+     "gist": "GSTAT Lucknow treats a later-generated e-invoice and complete transport documents as relevant to showing no intent to evade."
+    },
+    {
+     "title": "GST Notifications 03/2026, 04/2026 & 05/2026-Central Tax: Key Changes",
+     "author": "Taxonation.AI Team",
+     "source": "Taxonation.AI",
+     "date": "28 Oct 2026",
+     "url": "https://www.taxonation.ai/blog/gst-notifications-03-2026-04-2026-05-2026-central-tax-key-changes-changes-to-discounts-refunds-e-invoicing-and-registration-explained",
+     "gist": "Walks through the e-invoicing extension to RCM and import-of-services self-invoices from 1 Jan 2027 and the INV-01 schema update."
+    },
+    {
+     "title": "No GST Interest Liability Without Invoice – Refund Directed | HC",
+     "author": "Taxmann editorial",
+     "source": "Taxmann",
+     "date": "21 Feb 2026",
+     "url": "https://www.taxmann.com/post/blog/no-gst-interest-liability-without-invoice-refund-directed-hc",
+     "gist": "Bombay HC links the supplier's s.31 duty to the question of who bears interest on late GST in a lease."
+    },
+    {
+     "title": "Supplier's E-Invoice Lapse Cannot Sustain Section 129 Transit Penalty",
+     "author": "editorial",
+     "source": "TaxHeal",
+     "date": "Nov 2026",
+     "url": "https://www.taxheal.com/and-ramamoorthi-sriram-technical-member-10.html",
+     "gist": "Case note on the GSTAT Thiruvananthapuram order in Tasty Nut Industries, including its reading of s.31 and Rule 46."
+    }
+   ],
+   "checklist": [
+    "Goods: make sure the invoice (and IRN, if applicable) is generated before the vehicle leaves; never dispatch on a proforma.",
+    "Services: run a monthly report of completed milestones and services not invoiced within 30 days (45 for financial-sector suppliers).",
+    "Read each contract for the payment due date or milestone; that fixes the invoice date for continuous supplies under s.31(5).",
+    "RCM purchases from unregistered persons: issue the self-invoice within 30 days and a payment voucher on payment; plan IRN generation for these from 1 Jan 2027.",
+    "Check Rule 46 particulars on templates: serial number unique per FY, HSN digits, place of supply, reverse-charge declaration, signature or digital signature.",
+    "Issue receipt vouchers for advances and refund vouchers where the supply falls through.",
+    "If goods are detained only for a missing e-invoice, file the invoice, e-way bill and transport proof, and cite Tasty Nut / Osel Devices to argue no intent to evade.",
+    "Reconcile GSTR-1 Table 13 serial ranges with the books every month."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "CBIC Tax Information portal (Acts, Rules, Notifications)",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "Notification 20/2024-CT (Rule 47A) — GST Council",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-10/ct-20-2024.pdf"
+    },
+    {
+     "t": "Delhi HC — Parag Garg judgment (PDF)",
+     "url": "https://delhihighcourt.nic.in/app/showFileJudgment/75029092026CW138832026_150649.pdf"
+    },
+    {
+     "t": "ICAI — Handbook on Invoicing under GST (2025)",
+     "url": "https://d23z1tp9il9etb.cloudfront.net/download/pdf25/Handbook_on_Invoicing_under_GST17-06-2025.pdf"
+    },
+    {
+     "t": "TaxHeal — Tasty Nut Industries (GSTAT)",
+     "url": "https://www.taxheal.com/and-ramamoorthi-sriram-technical-member-10.html"
+    }
+   ]
+  },
+  {
+   "id": "it-22",
+   "date": "2026-12-04",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "22",
+   "title": "Deductions from income from house property",
+   "chapter": "Chapter IV — Computation of Total Income (Income from house property)",
+   "old1961": "Section 24 (deductions from income from house property) and section 25 (amounts not deductible) of the Income-tax Act, 1961. The case law below was decided under sections 24 and 25 of the 1961 Act and is carried over because the 2025 wording is the same in substance.",
+   "tags": [
+    "House property",
+    "30% deduction",
+    "Home-loan interest",
+    "Pre-construction interest",
+    "₹2 lakh cap",
+    "s.202 new regime"
+   ],
+   "summary": "Only two deductions are allowed against the annual value of a house: a flat 30% of the annual value for repairs and upkeep, and interest on capital borrowed to acquire, build, repair or reconstruct the property. Pre-construction interest is spread over five years, interest on a self-occupied home is capped at ₹2 lakh (₹30,000 in some cases), and interest paid abroad without TDS is disallowed. Under the default new regime (s.202), the self-occupied interest deduction is not available.",
+   "glance": [
+    {
+     "k": "Who it applies to",
+     "v": "Every owner (or deemed owner) whose annual value is computed under s.21"
+    },
+    {
+     "k": "Standard deduction",
+     "v": "30% of annual value — flat, regardless of what was actually spent"
+    },
+    {
+     "k": "Interest",
+     "v": "Interest payable on borrowed capital for acquisition, construction, repair, renewal or reconstruction"
+    },
+    {
+     "k": "Self-occupied cap",
+     "v": "₹2,00,000 if acquired/built with a loan and completed within 5 years; otherwise ₹30,000 (s.22(2), (5))"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.24 (deductions) and s.25 (interest payable outside India)"
+    },
+    {
+     "k": "New regime",
+     "v": "Self-occupied interest not allowed; let-out interest allowed but house-property loss cannot be set off against other heads (s.202)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "22(1)",
+     "t": "The income chargeable under the head “Income from house property” shall be computed after making the following deductions: (a) a sum equal to thirty per cent of the annual value determined under section 21; (b) where the property has been acquired, constructed, repaired, renewed or reconstructed with borrowed capital, the amount of any interest payable on such capital; (c) interest payable on capital borrowed for acquisition or construction, for the period prior to the tax year in which the property is acquired or constructed, deductible in five equal instalments beginning with the tax year of acquisition or construction and the four tax years immediately following."
+    },
+    {
+     "sub": "22(2)",
+     "t": "For a property referred to in section 21(6) [self-occupied / not let], the deduction under sub-section (1)(b) shall not exceed — (a) two lakh rupees, where the property is acquired or constructed with capital borrowed on or after the prescribed date, the acquisition or construction is completed within five years from the end of the tax year in which the capital was borrowed, and the assessee furnishes a certificate from the lender; (b) thirty thousand rupees, in any other case."
+    },
+    {
+     "sub": "22(3)",
+     "t": "The amount deductible under sub-section (1)(c) shall be reduced by any part of that interest already allowed as a deduction under any other provision of the Act."
+    },
+    {
+     "sub": "22(4)",
+     "t": "The certificate referred to in sub-section (2)(a) shall specify the amount of interest payable on the borrowed capital and, where a new loan has been taken to repay the whole or part of that capital, the interest payable on the new loan."
+    },
+    {
+     "sub": "22(5)",
+     "t": "The aggregate deduction under sub-section (2) in respect of the properties referred to in section 21(6) shall not exceed two lakh rupees."
+    },
+    {
+     "sub": "22(6)",
+     "t": "Any interest chargeable under this Act which is payable outside India, on which tax has not been deducted at source under Chapter XIX-B, and in respect of which there is no person in India who may be treated as an agent under section 306, shall not be allowed as a deduction under this section."
+    }
+   ],
+   "textNote": "Condensed from the section as shown on the Income Tax Department's site and secondary reproductions; sub-sections (2)–(6) are paraphrased and the reference to the 'prescribed date' for borrowings (1 April 1999 under the 1961 Act) should be checked against the official text before quoting.",
+   "interpretation": [
+    {
+     "h": "1. A closed list of two deductions",
+     "p": [
+      "Section 22 is exhaustive. Once the annual value is fixed under s.21 (net of municipal taxes paid), the only deductions are the <b>30% flat allowance</b> and <b>interest on borrowed capital</b>. Nothing else — insurance, maintenance charges, ground rent, collection costs, brokerage on letting — is separately deductible, because the 30% is meant to cover all of it. This was also the position under s.24 of the 1961 Act after the Finance Act, 2001 replaced the earlier itemised list.",
+      "The 30% is computed on the <i>annual value</i>, not on gross rent, and applies even if the owner spent nothing. Where the annual value is nil (a self-occupied home under s.21(6)), there is nothing to apply it to."
+     ]
+    },
+    {
+     "h": "2. Interest on borrowed capital — what qualifies",
+     "p": [
+      "The test is <b>purpose and use</b>: the borrowed money must have gone into acquiring, constructing, repairing, renewing or reconstructing <i>that</i> property. Where a property is only pledged as collateral for a business loan, the interest and processing charges are not deductible under this head (<i>Salarpuria Developers</i>, ITAT Kolkata, reported June 2026). The clause speaks of 'property' without limiting it to residential property, so interest on loans for commercial buildings qualifies (ITAT Bangalore in <i>Indraprastha Shelters</i>).",
+      "<b>Refinancing:</b> interest on a new loan taken to repay the original acquisition loan is allowed — CBDT Circular No. 28 of 20 August 1969 accepted this, and s.22(4) now builds it into the certificate requirement. Tribunals have followed it (<i>Patton Developers</i>, ITAT Kolkata). The deduction is for interest <i>payable</i>, so it follows the accrual of interest, not the date of payment, and the cap for self-occupied property applies to the total for the year."
+     ]
+    },
+    {
+     "h": "3. Pre-construction interest: five equal instalments",
+     "p": [
+      "Interest for the period <b>before</b> the tax year in which the property is acquired or construction is completed is not lost; it is pooled and allowed in five equal instalments starting in that year (s.22(1)(c)). Under the 1961 Act this sat in the Explanation and provisos to s.24(b); the 2025 Act makes it a separate clause. Section 22(3) prevents double counting where part of that interest has already been allowed elsewhere, for example as a business deduction.",
+      "For a self-occupied home, the instalment is <i>within</i> the ₹2 lakh cap, not on top of it. Tribunals have also held that possession is not a precondition for claiming interest once the assessee owns the property (<i>Abeezar Faizullabhoy</i>, ITAT Mumbai, 2021) — the trigger is acquisition or completion, which can be a contested question of fact for under-construction flats."
+     ]
+    },
+    {
+     "h": "4. The caps for self-occupied houses",
+     "p": [
+      "For property whose annual value is nil under s.21(6) (up to two self-occupied homes), interest is capped at <b>₹2,00,000</b> if the loan was taken to acquire or construct the house and the work was completed within five years from the end of the tax year of borrowing, supported by a lender's certificate; otherwise (including loans only for repairs) the cap is <b>₹30,000</b>. Section 22(5) makes ₹2 lakh the <i>aggregate</i> limit across both self-occupied homes.",
+      "For <b>let-out</b> property there is no cap on interest, but a resulting loss can be set off against other heads only up to the inter-head limit carried over from 1961 s.71(3A) (₹2 lakh, with the excess carried forward for eight years) — verify the 2025 Act section number before citing it."
+     ]
+    },
+    {
+     "h": "5. Interest paid abroad without TDS",
+     "p": [
+      "Section 22(6) (old s.25) disallows interest payable outside India if tax was not deducted under the TDS chapter and there is no agent in India under s.306. It mirrors the business disallowance for non-deduction, but here the entire interest is denied, not a percentage. NRIs and residents with overseas loans should either deduct tax (applying DTAA rates where a valid tax residency certificate is held) or document why no tax was deductible."
+     ]
+    },
+    {
+     "h": "6. New regime, ownership and the business-income boundary",
+     "p": [
+      "Under s.202 (the default regime, successor to 1961 s.115BAC), interest on a <b>self-occupied</b> house is not deductible, and a house-property loss from a let-out house cannot be set off against salary or other heads, only carried forward (CA Journal, ICAI, Oct 2026). The 30% deduction and interest on let-out property remain. For many salaried taxpayers with large home loans, this is the single biggest factor in choosing the old regime.",
+      "Section 22 applies only if the income is assessable as house property. The Supreme Court in <i>Chennai Properties & Investments</i> (2015) and <i>Rayala Corporation</i> (2016) held that rent can be business income where letting is the business; then s.22 is replaced by business deductions. And only the 'owner' can claim it — in <i>CIT v. Podar Cement</i> (SC, 1997) the Court looked at who is entitled to receive the income in its own right."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Common errors that attract notices: claiming interest above ₹2 lakh for two self-occupied homes; claiming principal repayment here (principal belongs in the old regime's s.80C-type deduction, not in s.22); claiming pre-construction interest before completion; co-borrowers who are not co-owners claiming interest; and claiming home-loan interest in the new regime. Keep the lender's interest certificate, the completion or possession certificate, and the loan-utilisation trail."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Self-occupied versus let-out house under s.22",
+    "left": {
+     "h": "Self-occupied (annual value nil — s.21(6))",
+     "items": [
+      "30% deduction: nothing to apply (annual value is nil)",
+      "Interest capped at ₹2 lakh (₹30,000 if not completed in 5 years / repairs)",
+      "₹2 lakh is the aggregate cap for up to two homes",
+      "Pre-construction instalment counts within the cap",
+      "New regime (s.202): no interest deduction at all"
+     ]
+    },
+    "right": {
+     "h": "Let-out or deemed let-out",
+     "items": [
+      "30% of annual value, flat",
+      "Interest on borrowed capital: no cap",
+      "Pre-construction interest in 5 instalments, no cap",
+      "Loss set-off against other heads limited; excess carried forward",
+      "New regime (s.202): interest allowed, but no set-off of loss against other heads"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Interest deduction cap for a self-occupied house (s.22(2))",
+     "unit": "₹",
+     "data": [
+      {
+       "label": "Loan for acquisition/construction, completed within 5 years, lender's certificate",
+       "value": 200000
+      },
+      {
+       "label": "Any other case (late completion, repairs, older loans)",
+       "value": 30000
+      }
+     ],
+     "note": "Caps apply only under the old regime. Let-out property has no cap on interest; the new regime under s.202 allows no interest deduction for self-occupied property."
+    },
+    {
+     "type": "matrix",
+     "title": "What is deductible under s.22, by regime and property type",
+     "cols": [
+      "30% standard deduction",
+      "Interest (current year)",
+      "Pre-construction interest",
+      "Loss set-off against other heads"
+     ],
+     "rows": [
+      {
+       "label": "Self-occupied — old regime",
+       "v": [
+        "—",
+        "mid",
+        "mid",
+        "mid"
+       ]
+      },
+      {
+       "label": "Self-occupied — new regime (s.202)",
+       "v": [
+        "—",
+        "no",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Let-out — old regime",
+       "v": [
+        "yes",
+        "yes",
+        "yes",
+        "mid"
+       ]
+      },
+      {
+       "label": "Let-out — new regime (s.202)",
+       "v": [
+        "yes",
+        "yes",
+        "yes",
+        "no"
+       ]
+      }
+     ],
+     "note": "yes = allowed; no = not allowed; mid = allowed within a cap; — = not applicable (annual value nil). Simplified — check the caps and set-off rules for the year."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.24(a) — 30% of annual value",
+     "new": "s.22(1)(a)",
+     "note": "Same"
+    },
+    {
+     "old": "s.24(b) — Interest on borrowed capital",
+     "new": "s.22(1)(b)",
+     "note": "Same purposes listed"
+    },
+    {
+     "old": "Explanation / 2nd proviso to s.24(b) — Pre-construction interest",
+     "new": "s.22(1)(c), s.22(3)",
+     "note": "Now a separate clause"
+    },
+    {
+     "old": "1st and 3rd provisos to s.24(b) — ₹2 lakh / ₹30,000 caps; lender's certificate",
+     "new": "s.22(2), (4)",
+     "note": "Same limits"
+    },
+    {
+     "old": "s.24(b) last proviso — aggregate cap for two self-occupied homes",
+     "new": "s.22(5)",
+     "note": "₹2 lakh aggregate"
+    },
+    {
+     "old": "s.25 — Interest payable outside India",
+     "new": "s.22(6)",
+     "note": "Agent reference now s.306"
+    },
+    {
+     "old": "s.115BAC(2) — New regime restrictions",
+     "new": "s.202",
+     "note": "Self-occupied interest denied"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026",
+     "title": "No separate computation rule",
+     "gist": "Section 22 works without a computation rule; the lender's interest certificate and the ITR schedule for house property carry the claim. Check the 2026 Rules for the TDS and Form requirements on interest payable outside India."
+    },
+    {
+     "ref": "CBDT Circular No. 28 (1969)",
+     "title": "Interest on loan taken to repay an earlier loan",
+     "gist": "Accepted that interest on a fresh loan used to repay the original acquisition loan is deductible; reflected in s.22(4)."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026, in force 1 April 2026; returns for tax year 2026-27 report s.22 deductions in the house-property schedule."
+    },
+    {
+     "ref": "CBDT FAQ — Income-tax Act, 2025",
+     "date": "2026",
+     "gist": "Confirms that FY 2025-26 house-property claims (AY 2026-27) remain under s.24 of the 1961 Act; s.22 applies from tax year 2026-27."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Salarpuria Developers Pvt. Ltd. (assessee)",
+     "court": "ITAT Kolkata",
+     "date": "Reported 06.06.2026",
+     "cite": "Taxscan report; order details to verify",
+     "held": "Interest and loan processing charges not deductible under s.24(b) where the property was merely offered as collateral for a business loan and the funds were not used for the property.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Abeezar Faizullabhoy v. CIT",
+     "court": "ITAT Mumbai",
+     "date": "2021",
+     "cite": "[2021] 130 taxmann.com 156 (Mum-Trib); AY 2015-16",
+     "held": "Interest under s.24(b) allowable on a loan for a residential flat even before possession; annual value depends on ownership, not possession.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Indraprastha Shelters Pvt. Ltd. v. DCIT",
+     "court": "ITAT Bangalore",
+     "date": "Reported 25.01.2021",
+     "cite": "ITA No. 2597/Bang/2019",
+     "held": "s.24(b) speaks of 'property', not only residential property, so interest on loans for commercial buildings qualifies; interest on a loan taken to repay the construction loan is allowed (CBDT Circular 28 of 1969).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "DCIT v. Patton Developers Pvt. Ltd.",
+     "court": "ITAT Kolkata",
+     "date": "Reported 11.03.2017",
+     "cite": "AY 2010-11",
+     "held": "Interest on a subsequent loan used to repay the original acquisition loan is deductible under s.24(b).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Rayala Corporation (P) Ltd v. ACIT",
+     "court": "Supreme Court",
+     "date": "2016",
+     "cite": "(2016) 386 ITR 500",
+     "held": "Rental income can be business income where letting is the business of the assessee; the house-property deductions then do not apply.",
+     "status": "Related"
+    },
+    {
+     "name": "Chennai Properties & Investments Ltd v. CIT",
+     "court": "Supreme Court",
+     "date": "2015",
+     "cite": "(2015) 373 ITR 673",
+     "held": "Where the main object of the company is to acquire and let properties, the rent is business income.",
+     "status": "Related"
+    },
+    {
+     "name": "CIT v. Podar Cement Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "1997",
+     "cite": "(1997) 226 ITR 625",
+     "held": "For the house-property head, the 'owner' is the person entitled to receive income from the property in its own right, even without a registered deed.",
+     "status": "Binding"
+    },
+    {
+     "name": "No reported ruling yet on s.22 of the 2025 Act",
+     "court": "—",
+     "date": "as of 04.12.2026",
+     "cite": "",
+     "held": "Our search found no reported judgment construing s.22 of the 2025 Act. The 1961-Act precedents above should carry over because the wording is the same in substance.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "ITR — Schedule HP (tax year 2026-27)",
+     "use": "Reports annual value, 30% deduction and interest per property, with lender details."
+    },
+    {
+     "form": "Lender's interest certificate",
+     "use": "Required for the ₹2 lakh cap on self-occupied property (s.22(2)(a), (4)); split between principal and interest and any refinance loan."
+    },
+    {
+     "form": "Employer declaration (Form 12BB successor under 2026 Rules)",
+     "use": "Salaried employees in the old regime declare home-loan interest for TDS on salary."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Deductions available under the new tax regime — section 202 of the Income-tax Act, 2025",
+     "author": "CA. Deepak Rathore",
+     "source": "The Chartered Accountant Journal (ICAI)",
+     "date": "Oct 2026",
+     "url": "https://cajournal.icai.org/article-details/deductions-available-under-the-new-tax-regime-section-202-of-the-income-tax-act-2025",
+     "gist": "Explains that self-occupied interest is lost under the new regime, let-out interest survives, and house-property losses stay within the head."
+    },
+    {
+     "title": "Loan Processing Charges Not Deductible u/s 24(b) Where Property Was Merely Collateral for Business Loan: ITAT",
+     "author": "Ansha Dillu PK",
+     "source": "Taxscan",
+     "date": "6 Jun 2026",
+     "url": "https://www.taxscan.in/top-stories/loan-processing-charges-not-deductible-us-24b-where-property-was-merely-collateral-for-business-loan-itat-1447040",
+     "gist": "The purpose-and-use test applied: pledging a house does not make the loan a house-property loan."
+    },
+    {
+     "title": "Sec. 24(b) doesn't mandate acquiring possession of property to claim interest deduction: ITAT",
+     "author": "Taxmann editorial",
+     "source": "Taxmann",
+     "date": "13 Sep 2021 (updated Feb 2026)",
+     "url": "https://www.taxmann.com/post/blog/sec-24b-doesnt-mandate-acquiring-possession-of-property-to-claim-interest-deduction-itat/",
+     "gist": "Ownership, not possession, drives the house-property computation and the interest claim."
+    },
+    {
+     "title": "Interest on sum borrowed to repay loan utilised for construction of commercial property deductible under Section 24(b)",
+     "author": "editorial",
+     "source": "Lakshmikumaran & Sridharan",
+     "date": "25 Jan 2021",
+     "url": "https://www.lkslaw.com/insights/news/interest-on-sum-borrowed-to-repay-loan-utilised-for-construction-of-commercial-property",
+     "gist": "Covers refinancing loans and commercial property under the interest deduction, relying on the 1969 CBDT circular."
+    }
+   ],
+   "checklist": [
+    "Decide the regime first: under s.202 a self-occupied home gives no interest deduction and let-out losses cannot reduce salary.",
+    "Collect the lender's certificate splitting principal and interest, including any refinance or top-up loan.",
+    "Trace loan use: only money used to acquire, build, repair or reconstruct the property qualifies; collateral loans do not.",
+    "Compute pre-construction interest separately and claim one-fifth a year from the year of completion or acquisition.",
+    "Apply the ₹2 lakh aggregate cap across both self-occupied homes, including the pre-construction instalment.",
+    "For interest paid to a non-resident lender, deduct tax at source or the whole interest is disallowed (s.22(6)).",
+    "Check whether the rent is really business income (letting as a business) before applying s.22.",
+    "Keep claims for FY 2025-26 under s.24 of the 1961 Act; use s.22 from tax year 2026-27."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 22, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-22-211"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-202511"
+    },
+    {
+     "t": "ICAI CA Journal — Deductions under section 202",
+     "url": "https://cajournal.icai.org/article-details/deductions-available-under-the-new-tax-regime-section-202-of-the-income-tax-act-2025"
+    },
+    {
+     "t": "Taxscan — Salarpuria Developers (ITAT Kolkata)",
+     "url": "https://www.taxscan.in/top-stories/loan-processing-charges-not-deductible-us-24b-where-property-was-merely-collateral-for-business-loan-itat-1447040"
+    }
+   ]
   }
  ],
  "updates": [
@@ -11428,11 +12347,38 @@
      "url": "https://taxguru.in/income-tax/cbdt-approves-scitech-centre-scientific-research-section-45-3.html"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Allahabad HC (Future Trucks v. Commissioner (Appeals), reported 3 Dec 2026): an appellate authority cannot enhance a GST demand without first issuing a show-cause notice under the provisos to Section 107(11); order set aside and remitted (as reported).",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-appellate-authority-cannot-enhance-tax-demand-without-issuing-fresh-scn-allahabad-hc.html"
+    },
+    {
+     "t": "Allahabad HC (Tej Farm Services Pvt. Ltd., reported 3 Dec 2026): admitted an appeal against a GSTAT order on whether ITC can be denied under Section 73 where it was claimed as CGST/SGST instead of IGST by a clerical error (FY 2017-18).",
+     "url": "https://www.taxscan.in/gst/can-itc-be-denied-for-mistakenly-claiming-under-cgst-sgst-instead-of-igst-allahabad-hc-admits-appeal-against-gstat-order"
+    },
+    {
+     "t": "Kerala HC (Osel Devices Ltd v. Assistant Enforcement Officer, reported 24 Nov 2026) and GSTAT Thiruvananthapuram (Tasty Nut Industries, 13 Nov 2026): a missing e-invoice does not by itself justify a Section 129 penalty where invoice and e-way bill travel with the goods — see today's s.31 study.",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-invoice-default-cannot-automatically-attract-section-129-penalty-kerala-hc.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Section 147A (faceless reassessment, 1961 Act): the Supreme Court, which stayed the P&H HC ruling in Jyoti Sareen (10 Sep 2026) on 18 Sep 2026 on condition that assessments do not proceed, listed the Union's SLP for final hearing on 3 Dec 2026; outcome not yet reported — verify. The Andhra Pradesh HC also struck down s.147A on 12 Oct 2026 (Bala Sreenivas Rao Somisetty v. ITO, as reported).",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-stays-ph-high-court-judgment-striking-down-s147a-income-tax-act-550616"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "31",
    "34",
    "35–36",
    "37–39",
@@ -11467,7 +12413,6 @@
    "171"
   ],
   "IT": [
-   "22",
    "26–27",
    "28",
    "29",
