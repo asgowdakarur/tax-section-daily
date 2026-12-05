@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-04",
+ "lastUpdated": "2026-12-05",
  "entries": [
   {
    "id": "gst-16",
@@ -11983,6 +11983,1001 @@
      "url": "https://www.taxscan.in/top-stories/loan-processing-charges-not-deductible-us-24b-where-property-was-merely-collateral-for-business-loan-itat-1447040"
     }
    ]
+  },
+  {
+   "id": "gst-34",
+   "date": "2026-12-05",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "34",
+   "title": "Credit and debit notes",
+   "chapter": "Chapter VII — Tax Invoice, Credit and Debit Notes",
+   "tags": [
+    "Credit note",
+    "Debit note",
+    "Post-sale discount",
+    "ITC reversal",
+    "30 November",
+    "IMS",
+    "Finance Act 2026"
+   ],
+   "summary": "Section 34 is the only route by which a supplier can revise the tax on an invoice already issued: a credit note to reduce it, a debit note to increase it. Two recent amendments reshaped it. From 1 Oct 2025 the supplier's tax reduction depends on the registered recipient actually reversing the matching ITC, and from 1 Nov 2026 a post-sale discount can be passed through a credit note without the old 'prior agreement linked to invoices' test.",
+   "glance": [
+    {
+     "k": "Who it applies to",
+     "v": "Registered suppliers revising the value or tax on invoices already issued, and their registered recipients"
+    },
+    {
+     "k": "Credit note grounds",
+     "v": "Value/tax charged too high, goods returned, goods/services deficient, and (from 1 Nov 2026) a post-sale discount under s.15(3)(b)"
+    },
+    {
+     "k": "Credit note deadline",
+     "v": "Return for the month of issue, but not later than 30 November after the FY of supply, or the annual return if earlier"
+    },
+    {
+     "k": "Condition (from 1 Oct 2025)",
+     "v": "No reduction of output tax unless the registered recipient has reversed the ITC attributable to the credit note"
+    },
+    {
+     "k": "Debit note",
+     "v": "Where value/tax charged is too low; no time limit to issue, but recipient's ITC follows s.16(4) by the debit note's own FY"
+    },
+    {
+     "k": "Read with",
+     "v": "ss.15(3), 16(4), 31, 37, 38, 39, 42/43 (legacy); Rules 53, 59; IMS; Circulars 92/2019, 251/2025, 253/2025"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Where one or more tax invoices have been issued for supply of any goods or services or both and the taxable value or tax charged in that tax invoice is found to exceed the taxable value or tax payable in respect of such supply, or where the goods supplied are returned by the recipient, or where goods or services or both supplied are found to be deficient, or where a discount referred to in clause (b) of sub-section (3) of section 15 is given, the registered person, who has supplied such goods or services or both, may issue to the recipient one or more credit notes for supplies made in a financial year containing such particulars as may be prescribed. [Words on the s.15(3)(b) discount inserted by s.154 of the Finance Act, 2026, w.e.f. 1 Nov 2026]"
+    },
+    {
+     "sub": "(2)",
+     "t": "Any registered person who issues a credit note in relation to a supply of goods or services or both shall declare the details of such credit note in the return for the month during which such credit note has been issued but not later than the thirtieth day of November following the end of the financial year in which such supply was made, or the date of furnishing of the relevant annual return, whichever is earlier, and the tax liability shall be adjusted in such manner as may be prescribed."
+    },
+    {
+     "sub": "Proviso to (2)",
+     "t": "[Condensed; substituted by s.126 of the Finance Act, 2025, w.e.f. 1 Oct 2025] No reduction in the supplier's output tax liability is permitted if (a) where the recipient is a registered person, the input tax credit attributable to the credit note, if availed, has not been reversed by the recipient; or (b) in other cases, the incidence of tax and interest on the supply has been passed on to any other person."
+    },
+    {
+     "sub": "(3)",
+     "t": "Where one or more tax invoices have been issued for supply of any goods or services or both and the taxable value or tax charged in that tax invoice is found to be less than the taxable value or tax payable in respect of such supply, the registered person, who has supplied such goods or services or both, shall issue to the recipient one or more debit notes for supplies made in a financial year containing such particulars as may be prescribed."
+    },
+    {
+     "sub": "(4)",
+     "t": "Any registered person who issues a debit note in relation to a supply of goods or services or both shall declare the details of such debit note in the return for the month during which such debit note has been issued and the tax liability shall be adjusted in such manner as may be prescribed."
+    },
+    {
+     "sub": "Explanation",
+     "t": "For the purposes of this Act, the expression “debit note” shall include a supplementary invoice."
+    }
+   ],
+   "textNote": "Sub-sections (1)–(4) reproduced for study as amended to date to the best of our verification; the proviso to sub-section (2) is condensed. Earlier text of the proviso (before 1 Oct 2025) allowed no reduction only where the incidence of tax and interest had been passed on to any other person. Confirm wording on the CBIC Taxinformation portal before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: one door for revising tax after the invoice",
+     "p": [
+      "GST is charged invoice by invoice, and s.31 fixes the tax at the time of supply. Section 34 is the statutory way to correct that figure afterwards. A <b>credit note</b> reduces the supplier's tax and, correspondingly, the recipient's eligible credit; a <b>debit note</b> (which includes a supplementary invoice) increases both. Anything outside s.34 — a commercial or 'financial' credit note — moves money between the parties but does not change the tax on the original invoice.",
+      "Note the drafting difference: the supplier <i>may</i> issue a credit note (s.34(1)) but <i>shall</i> issue a debit note (s.34(3)). Under-charging tax must be corrected; over-charging may be left uncorrected, but then the tax already paid stays paid."
+     ]
+    },
+    {
+     "h": "2. The grounds for a credit note — now including post-sale discounts",
+     "p": [
+      "Until 31 Oct 2026, s.34(1) allowed credit notes for excess value or tax, goods returned, and deficient supplies. Post-sale discounts could be covered only if they met s.15(3)(b): a discount established by an agreement <i>at or before</i> the supply and specifically linked to the relevant invoices. Year-end rebates decided later usually failed that test, and suppliers issued financial credit notes instead, with no tax reduction.",
+      "From <b>1 Nov 2026</b> (ss.153–154 of the Finance Act, 2026; Notification 03/2026-CT dated 26 Oct 2026), s.15(3)(b) no longer requires a prior agreement or invoice-level linkage: a post-supply discount is excluded from value if the supplier issues a s.34 credit note and the recipient reverses the attributable ITC. Section 34(1) now names such a discount as a ground for a credit note. Commentators point out that the Act has no express transition rule for supplies made before November 2026 — check the Gazette text before applying the new test to older invoices."
+     ]
+    },
+    {
+     "h": "3. The time limit in s.34(2)",
+     "p": [
+      "A credit note must be reported in the return for the month of issue, and not later than <b>30 November</b> after the end of the FY in which the <i>supply</i> was made, or the date of filing the annual return for that year, if earlier. The limit is tied to the year of the supply, not the year the credit note is raised: a FY 2025-26 sale had to be adjusted by 30 Nov 2026. A credit note issued after that date can still settle the commercial account, but the supplier cannot reduce output tax with it.",
+      "There is no corresponding deadline for debit notes in s.34(4). However, since the Finance Act, 2020 amendment to s.16(4) the recipient's ITC on a debit note is measured from the FY of the <i>debit note</i>, not of the underlying invoice. For bona fide reporting errors, the Supreme Court's dismissal in March 2025 of CBIC's appeal in <i>Aberdare Technologies</i> supports rectification of GSTR-1 after the deadline in genuine cases — but that relief is discretionary, so do not plan around it."
+     ]
+    },
+    {
+     "h": "4. The recipient-reversal condition (proviso to s.34(2))",
+     "p": [
+      "Before 1 Oct 2025 the proviso denied the reduction only if the incidence of tax had been passed on. The substituted proviso (s.126, Finance Act, 2025; Notification 16/2025-CT) now says: where the recipient is registered, the supplier's output tax is <b>not reduced unless the recipient has reversed the ITC</b> attributable to the credit note, if it had availed it. For unregistered recipients, the old unjust-enrichment test continues.",
+      "In practice this is run through the Invoice Management System: the credit note shows up in the recipient's IMS, the recipient accepts it (and reverses the credit), rejects it, or keeps it pending; if rejected, the supplier's reduction is added back. CBIC withdrew the certificate route of Circular 212/06/2024-GST (CA/CMA certificate above ₹5 lakh, recipient's undertaking below) by Circular 253/10/2025-GST from 1 Oct 2025. Suppliers should still keep recipient-wise registers and acceptance trails, because audits for earlier years will test the old circular."
+     ]
+    },
+    {
+     "h": "5. Financial credit notes and secondary discounts — Circular 251/08/2025-GST",
+     "p": [
+      "Circular 251/08/2025-GST (12 Sep 2025) settled three long-running points. (i) Where the supplier issues a financial or commercial credit note without reducing its tax, the recipient need not reverse ITC — the original tax stands on both sides. (ii) A post-sale discount given by a manufacturer to a dealer, with no prior arrangement with the end customer, is a price reduction and is <i>not</i> consideration for a service by the dealer to the manufacturer. (iii) Where the manufacturer has agreed a reduced price with a specific end customer and compensates the dealer through a credit note, that amount is consideration for the dealer's supply to the end customer and goes into its value.",
+      "Separately identified promotional services by the dealer (co-branded advertising, campaigns) for a stated fee remain a taxable supply. Circular 92/11/2019-GST on samples, buy-one-get-one and secondary discounts continues and should be read with Circular 251."
+     ]
+    },
+    {
+     "h": "6. Where the courts stand",
+     "p": [
+      "There is still little appellate law on s.34 itself; most disputes concern discounts. The Madras HC in <i>Tvl. Shivam Steels</i> (2024) called it plainly wrong to treat a dealer's discount as a service to the supplier and set aside an ITC reversal on financial credit notes, and in <i>Supreme Paradise</i> (2024) remanded demands on post-sale discount credit notes. The Bombay HC in <i>Hindustan Coca-Cola Beverages</i> (interim order, reported April 2025) granted interim relief, finding a prima facie case that post-sale discounts linked to past transactions are allowable under s.15(3). The Rajasthan HC in <i>Hindustan Unilever</i> (2023) asked the Union to propose a credit-note matching mechanism — a gap that IMS has since largely filled.",
+      "The pre-GST Supreme Court line remains persuasive on the economics: trade discounts reduce the taxable value (<i>Bombay Tyre International</i>, 1984 under excise; <i>Southern Motors</i>, 2017 under KVAT, allowing post-sale discounts via credit notes where they were known at the time of sale). We found no 2026 High Court ruling construing the substituted proviso or the Finance Act, 2026 changes — watch for challenges to recipient-dependent reductions."
+     ]
+    },
+    {
+     "h": "7. Practical risk map",
+     "p": [
+      "<b>Suppliers:</b> (i) lost reductions where credit notes for a year are raised after 30 November; (ii) reductions reversed when recipients reject or ignore credit notes in IMS; (iii) using s.34 for invoice errors that should instead be handled by cancelling and reissuing within the same period. <b>Recipients:</b> (i) not reversing ITC on accepted credit notes — leads to Rule 88D-type mismatch notices and interest; (ii) wrongly reversing ITC on purely financial credit notes; (iii) for debit notes, missing the s.16(4) deadline computed from the debit note's FY. Align discount schemes, vendor contracts and IMS workflows with the November 2026 changes."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Reducing tax through a credit note (from 1 Nov 2026)",
+    "steps": [
+     {
+      "label": "Is there a valid ground?",
+      "ref": "s.34(1): excess value/tax, return, deficiency, s.15(3)(b) discount",
+      "fail": "Other adjustments → financial credit note only; no tax reduction"
+     },
+     {
+      "label": "Credit note issued with prescribed particulars",
+      "ref": "s.34(1) · Rule 53(1A)",
+      "fail": "Defective document → reduction can be denied"
+     },
+     {
+      "label": "Reported in GSTR-1 / return for the month of issue",
+      "ref": "s.34(2) · s.37 · Rule 59",
+      "fail": "Not reported → no adjustment"
+     },
+     {
+      "label": "Within 30 Nov after FY of supply, or annual return if earlier",
+      "ref": "s.34(2)",
+      "fail": "Late → output tax cannot be reduced"
+     },
+     {
+      "label": "Registered recipient accepts in IMS and reverses ITC",
+      "ref": "Proviso to s.34(2)(a) · s.15(3)(b)",
+      "fail": "Rejected / not reversed → reduction added back"
+     },
+     {
+      "label": "Unregistered recipient: tax incidence not passed on",
+      "ref": "Proviso to s.34(2)(b)",
+      "fail": "Passed on → no reduction (unjust enrichment)"
+     }
+    ],
+    "end": "Supplier's output tax reduced; recipient's ITC correspondingly lower"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "How the law on credit notes and discounts has moved",
+     "events": [
+      {
+       "date": "07 Mar 2019",
+       "label": "Circular 92/11/2019-GST — samples, BOGO offers and secondary discounts",
+       "tone": "warn"
+      },
+      {
+       "date": "28 Jun 2019",
+       "label": "Circular 105/24/2019-GST on post-sale discounts — withdrawn ab initio on 3 Oct 2019 by Circular 112/31/2019",
+       "tone": "bad"
+      },
+      {
+       "date": "26 Jun 2024",
+       "label": "Circular 212/06/2024-GST — CA/CMA certificate or recipient undertaking to evidence ITC reversal",
+       "tone": "warn"
+      },
+      {
+       "date": "12 Sep 2025",
+       "label": "Circular 251/08/2025-GST — financial credit notes need no ITC reversal; dealer discounts not a service",
+       "tone": "good"
+      },
+      {
+       "date": "01 Oct 2025",
+       "label": "Substituted proviso to s.34(2) in force (Notfn 16/2025-CT); Circular 212 withdrawn by Circular 253/10/2025",
+       "tone": "key"
+      },
+      {
+       "date": "01 Nov 2026",
+       "label": "Finance Act, 2026 ss.153–154 in force (Notfn 03/2026-CT): post-sale discounts via credit note without prior agreement",
+       "tone": "key"
+      },
+      {
+       "date": "30 Nov 2026",
+       "label": "Last date to report credit notes for FY 2025-26 supplies",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Withdrawn"
+      ],
+      [
+       "warn",
+       "Procedure / deadline"
+      ],
+      [
+       "key",
+       "Statutory change"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Which document does what (position from 1 Nov 2026)",
+     "cols": [
+      "Reduces supplier's output tax?",
+      "Recipient must reverse ITC?",
+      "30 Nov limit applies?",
+      "Reported in GSTR-1?"
+     ],
+     "rows": [
+      {
+       "label": "Tax credit note — excess value / return / deficiency",
+       "v": [
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Tax credit note — post-sale discount u/s 15(3)(b)",
+       "v": [
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Financial / commercial credit note",
+       "v": [
+        "no",
+        "no",
+        "—",
+        "no"
+       ]
+      },
+      {
+       "label": "Debit note / supplementary invoice",
+       "v": [
+        "no",
+        "—",
+        "no",
+        "yes"
+       ]
+      }
+     ],
+     "note": "yes = ✔, no = ✘, — = not applicable. A debit note increases the supplier's tax; the recipient's ITC on it is time-limited under s.16(4) by reference to the debit note's FY. Simplified view; read with the Act and circulars."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 53(1A)",
+     "title": "Particulars of credit and debit notes",
+     "gist": "Name, address and GSTIN of supplier; nature of document; serial number and date; recipient details; serial number and date of the original invoice(s); value, rate and amount of tax credited or debited; signature."
+    },
+    {
+     "ref": "Rule 59",
+     "title": "Furnishing details of outward supplies (GSTR-1/IFF)",
+     "gist": "Credit and debit notes are reported in GSTR-1/IFF for the month of issue; amendments flow to the recipient's GSTR-2B/IMS."
+    },
+    {
+     "ref": "Rule 61 / GSTR-3B",
+     "title": "Return and adjustment of liability",
+     "gist": "Net effect of credit and debit notes is adjusted in output liability; recipients reverse ITC on accepted credit notes in Table 4."
+    },
+    {
+     "ref": "Rule 88D",
+     "title": "ITC in GSTR-3B above GSTR-2B",
+     "gist": "Relevant to recipients who keep ITC on credit notes they have accepted; the difference triggers a DRC-01C intimation."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 03/2026-CT",
+     "date": "26.10.2026",
+     "gist": "Brings ss.153–155 of the Finance Act, 2026 into force from 1 Nov 2026, including the new s.15(3)(b) and the s.34(1) discount ground.",
+     "url": "https://www.lkslaw.com/insights/updates/indirect-tax-update/cgst-act-2017-amendments-by-sections-153-to-155-of-the-finance-act-2026-effective-from-1-november-2026"
+    },
+    {
+     "ref": "Notification 16/2025-CT",
+     "date": "17.09.2025",
+     "gist": "Brings the Finance Act, 2025 CGST amendments into force from 1 Oct 2025, including the substituted proviso to s.34(2) (s.126).",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-amendments-finance-act-2025-effective-oct-1-2025-notified.html"
+    },
+    {
+     "ref": "Circular 253/10/2025-GST",
+     "date": "01.10.2025",
+     "gist": "Withdraws Circular 212/06/2024-GST (certificate/undertaking route for evidencing recipient ITC reversal)."
+    },
+    {
+     "ref": "Circular 251/08/2025-GST",
+     "date": "12.09.2025",
+     "gist": "Financial credit notes, post-sale discounts to dealers and secondary discounts; promotional services by dealers.",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2025/09/cbic-clarifies-treatment-of-post-sale-and-secondary-discount-under-gst"
+    },
+    {
+     "ref": "Circular 212/06/2024-GST",
+     "date": "26.06.2024",
+     "gist": "Mechanism to evidence ITC reversal by recipients for s.15(3)(b)(ii) and s.34 (now withdrawn from 1 Oct 2025)."
+    },
+    {
+     "ref": "Circular 92/11/2019-GST",
+     "date": "07.03.2019",
+     "gist": "Treatment of free samples, buy-one-get-one offers and secondary discounts; still in force, read with Circular 251."
+    }
+   ],
+   "cases": [
+    {
+     "name": "CBIC v. Aberdare Technologies Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "Mar 2025",
+     "cite": "SLP against Bombay HC (2024) dismissed",
+     "held": "Upheld the Bombay HC's direction to allow bona fide clerical errors in GSTR-1 to be rectified after the statutory window; asked CBIC to keep rectification timelines realistic. Relevant to late reporting of credit/debit notes in genuine cases.",
+     "status": "Binding"
+    },
+    {
+     "name": "Hindustan Coca-Cola Beverages Pvt. Ltd. (writ petition)",
+     "court": "Bombay HC",
+     "date": "reported 07.04.2025",
+     "cite": "Interim order",
+     "held": "Interim relief: prima facie, post-sale discounts linked to past transactions appear allowable under s.15(3). Final outcome not traced — verify.",
+     "status": "Pending"
+    },
+    {
+     "name": "Tvl. Shivam Steels v. Assistant Commissioner (ST)(FAC)",
+     "court": "Madras HC",
+     "date": "2024",
+     "cite": "W.P. No. 15335/2024; 2024 LiveLaw (Mad) 265",
+     "held": "Treating a dealer's discount as a service to the supplier was clearly wrong; demand for ITC reversal on financial credit notes set aside.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Supreme Paradise v. Assistant Commissioner (ST), Tirupur",
+     "court": "Madras HC",
+     "date": "2024",
+     "cite": "W.P. No. 13424/2023 etc.; [2024] 159 taxmann.com 143",
+     "held": "Demand based on post-sale discount credit notes remanded for fresh consideration.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Hindustan Unilever Ltd. v. Union of India",
+     "court": "Rajasthan HC",
+     "date": "2023",
+     "cite": "D.B.C.W.P. No. 13617/2023",
+     "held": "Union directed to propose a mechanism to match suppliers' credit notes with recipients' ITC reversal; the gap has since been addressed largely through IMS.",
+     "status": "Related"
+    },
+    {
+     "name": "Commissioner of Commercial Taxes v. Southern Motors",
+     "court": "Supreme Court",
+     "date": "2017",
+     "cite": "KVAT (pre-GST)",
+     "held": "Trade discounts given after the sale by credit notes could be deducted where they were identifiable with the sale; persuasive under GST only.",
+     "status": "Related"
+    },
+    {
+     "name": "Union of India v. Bombay Tyre International Ltd.",
+     "court": "Supreme Court",
+     "date": "1984",
+     "cite": "Central Excise (pre-GST)",
+     "held": "Trade discounts allowed in the course of trade are excluded from assessable value — the root of the discount principle carried into s.15(3).",
+     "status": "Related"
+    },
+    {
+     "name": "No reported ruling yet on the substituted s.34(2) proviso",
+     "court": "—",
+     "date": "as of 05.12.2026",
+     "cite": "",
+     "held": "In our search we found no High Court judgment construing the recipient-reversal proviso (from 1 Oct 2025) or the Finance Act, 2026 changes.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GSTR-1 / IFF (Tables 9B, 9C)",
+     "use": "Reporting credit and debit notes (registered and unregistered recipients) and their amendments."
+    },
+    {
+     "form": "IMS",
+     "use": "Recipient accepts, rejects or keeps pending each credit note; acceptance drives ITC reversal and the supplier's reduction."
+    },
+    {
+     "form": "GSTR-3B — Tables 3.1 and 4",
+     "use": "Supplier's net liability after credit/debit notes; recipient's ITC reversal on accepted credit notes."
+    },
+    {
+     "form": "GSTR-9 — Tables 4, 5 and 6",
+     "use": "Annual reconciliation of credit/debit notes; filing it also closes the s.34(2) window for that year."
+    }
+   ],
+   "articles": [
+    {
+     "title": "GST Discounts from 1 November 2026: Section 15(3), Credit Notes, ITC Reversal & CBIC Circulars",
+     "author": "CA Sourav Roy",
+     "source": "TaxGuru",
+     "date": "18 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-discounts-1-november-2026-section-15-3-credit-notes-itc-reversal-cbic-circulars.html",
+     "gist": "Lays out the post-November 2026 discount regime, the IMS acceptance flow, the status of each circular and the case law, and flags the missing transition rule."
+    },
+    {
+     "title": "GST Credit Notes After 2026 Amendments: Practical Challenge of Verifying Recipient ITC Reversal",
+     "author": "CA Shanu Agrawal",
+     "source": "TaxGuru",
+     "date": "24 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-credit-notes-2026-amendments-practical-challenge-verifying-recipient-itc-reversal.html",
+     "gist": "With Circular 212 withdrawn, suggests the records a supplier should keep to show the recipient reversed credit, while noting none is conclusive proof."
+    },
+    {
+     "title": "Post-Sale Discounts Under GST After Finance Act 2026: What Changes for ITC Reversal and Credit Notes?",
+     "author": "Kavi Priya",
+     "source": "Taxscan",
+     "date": "12 Aug 2026",
+     "url": "https://www.taxscan.in/top-stories/post-sale-discounts-under-gst-after-finance-act-2026-what-changes-for-itc-reversal-and-credit-notes-1449893",
+     "gist": "Explains why year-end rebates failed the old s.15(3)(b) test and how the amendment changes that once in force."
+    },
+    {
+     "title": "CBIC clarifies treatment of post-sale and secondary discount under GST",
+     "author": "EY editorial",
+     "source": "EY India Tax Alert",
+     "date": "16 Sep 2025",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2025/09/cbic-clarifies-treatment-of-post-sale-and-secondary-discount-under-gst",
+     "gist": "Summary of Circular 251/08/2025-GST: financial credit notes, dealer discounts and when a discount becomes consideration."
+    },
+    {
+     "title": "CGST Act amendments by sections 153 to 155 of the Finance Act, 2026 effective from 1 November 2026",
+     "author": "Lakshmikumaran & Sridharan editorial",
+     "source": "LKS Indirect Tax Update",
+     "date": "Oct 2026",
+     "url": "https://www.lkslaw.com/insights/updates/indirect-tax-update/cgst-act-2017-amendments-by-sections-153-to-155-of-the-finance-act-2026-effective-from-1-november-2026",
+     "gist": "Short alert on the notified commencement and the amended wording of s.15(3)(b) and s.34(1)."
+    }
+   ],
+   "checklist": [
+    "Classify every credit note as a tax credit note (s.34) or a financial credit note before issuing it.",
+    "Diary the 30 November cut-off for each FY's supplies; do not file GSTR-9 early while credit notes are pending.",
+    "For post-sale discounts from 1 Nov 2026, issue s.34 credit notes and track recipient acceptance in IMS.",
+    "Follow up rejected or pending credit notes in IMS before the next return; expect add-back of the reduction.",
+    "Recipients: reverse ITC on accepted tax credit notes; do not reverse on purely financial credit notes (Circular 251).",
+    "Keep recipient-wise credit-note registers and acceptance trails; for pre-Oct 2025 periods keep Circular 212 certificates.",
+    "Use debit notes (not fresh invoices) for under-charged tax, and remind recipients that s.16(4) runs from the debit note's FY.",
+    "Review distributor schemes and contracts: separately priced promotional services by dealers attract GST."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "CBIC Tax Information portal (Acts, Rules, Notifications, Circulars)",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "LKS — Finance Act, 2026 CGST amendments from 1 Nov 2026",
+     "url": "https://www.lkslaw.com/insights/updates/indirect-tax-update/cgst-act-2017-amendments-by-sections-153-to-155-of-the-finance-act-2026-effective-from-1-november-2026"
+    },
+    {
+     "t": "TaxGuru — Finance Act, 2025 GST amendments effective 1 Oct 2025 (Notfn 16/2025-CT)",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-amendments-finance-act-2025-effective-oct-1-2025-notified.html"
+    },
+    {
+     "t": "EY — Circular 251/08/2025-GST alert",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2025/09/cbic-clarifies-treatment-of-post-sale-and-secondary-discount-under-gst"
+    },
+    {
+     "t": "LiveLaw — SC on realistic timelines for rectifying GST form errors",
+     "url": "https://www.livelaw.in/top-stories/timelines-to-rectify-bonafide-gst-form-errors-must-be-realistic-supreme-court-asks-cbic-to-re-examine-provisions-287762"
+    }
+   ]
+  },
+  {
+   "id": "it-26-27",
+   "date": "2026-12-05",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "26–27",
+   "title": "Income under the head “Profits and gains of business or profession” and manner of computing it",
+   "chapter": "Chapter IV — Computation of Total Income (Profits and gains of business or profession)",
+   "old1961": "Section 28 (profits and gains of business or profession) and section 29 (income computed in accordance with sections 30 to 43D) of the Income-tax Act, 1961. The case law below was decided under sections 28 and 29 of the 1961 Act and is carried over because the 2025 wording is the same in substance; the clause-by-clause mapping is our own reading.",
+   "tags": [
+    "Business income",
+    "Charge",
+    "Perquisite in cash or kind",
+    "Non-compete",
+    "Keyman policy",
+    "Speculation",
+    "Amalgamation",
+    "s.58 presumptive"
+   ],
+   "summary": "Section 26 opens the business head. It lists eleven kinds of receipts taxable as business income — from ordinary trading profits to non-compete fees, keyman policy money and inventory turned into a capital asset — and carves out residential lettings, which go to house property. Section 27 is a one-line bridge: the income is computed under sections 28 to 60, except the presumptive scheme in section 58. In January 2026 the Supreme Court used the 1961 equivalent to tax share swaps on amalgamation where shares were held as stock-in-trade.",
+   "glance": [
+    {
+     "k": "Who it applies to",
+     "v": "Every person carrying on a business or profession, and recipients of the deemed business receipts in s.26(2)(b)–(k)"
+    },
+    {
+     "k": "Core rule",
+     "v": "The receipts listed in s.26(2)(a)–(k) are chargeable under the business head and computed under ss.28–60 (s.27)"
+    },
+    {
+     "k": "Key carve-outs",
+     "v": "Speculation business treated as a distinct business (s.26(3)); letting a residential house goes to house property (s.26(4))"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.28 (clauses (i)–(vii) and Explanation 2) and s.29"
+    },
+    {
+     "k": "Latest SC position",
+     "v": "Jindal Equipment Leasing (SC, Jan 2026): shares received on amalgamation in place of stock-in-trade taxable as business income if commercially realisable"
+    },
+    {
+     "k": "Read with",
+     "v": "ss.28–60 (deductions and disallowances), s.58 (presumptive), s.2 definitions of business/profession, s.536 (transition)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "26(1)",
+     "t": "The incomes referred to in sub-section (2) shall be chargeable to income-tax under the head “Profits and gains of business or profession”. [Paraphrased]"
+    },
+    {
+     "sub": "26(2)",
+     "t": "[Condensed — clause headings only] (a) profits and gains of any business or profession carried on during the tax year; (b) compensation or other payments on termination or modification of the terms of a management, office, agency or business contract; (c) compensation for vesting in the Government the management of any property or business; (d) income of a trade, professional or similar association from specific services performed for its members; (e) profits on transfer of import licences and specified export incentives; (f) the value of any benefit or perquisite arising from business or profession, whether in cash or in kind; (g) salary, bonus, commission, remuneration or interest received by a partner from the firm, to the extent allowed as a deduction to the firm; (h) any sum received for not carrying out an activity in relation to a business or profession, or for not sharing know-how, patent, copyright, trademark, licence, franchise or similar right, subject to exceptions; (i) any sum received under a Keyman insurance policy, including bonus; (j) the fair market value of inventory converted into, or treated as, a capital asset; (k) any sum received on demolition, destruction, discard or transfer of a capital asset (other than land, goodwill or a financial instrument) whose whole cost was allowed as a deduction (including under s.35AD of the 1961 Act)."
+    },
+    {
+     "sub": "26(3)",
+     "t": "Where speculative transactions carried on by a person are of such a nature as to constitute a business, that business shall be deemed to be distinct and separate from any other business. [Paraphrased]"
+    },
+    {
+     "sub": "26(4)",
+     "t": "Income from letting out a residential house or a part of it by its owner is not chargeable under this head; it is chargeable under “Income from house property”. [Paraphrased]"
+    },
+    {
+     "sub": "27",
+     "t": "The income referred to in section 26 shall be computed as per the provisions of sections 28 to 60, except section 58."
+    }
+   ],
+   "textNote": "Section 27 is reproduced as published on the Income Tax Department's site. Section 26 is condensed and paraphrased clause by clause from the official text; its provisos, exceptions in clause (h) and the conditions in clauses (e) and (k) are not reproduced. Read the full text on incometaxindia.gov.in before quoting.",
+   "interpretation": [
+    {
+     "h": "1. What the two sections do",
+     "p": [
+      "Section 26 is the <b>charging list</b> for the business head; section 27 is the <b>computation gateway</b>. Together they replace ss.28 and 29 of the 1961 Act. The structure is unchanged: s.26 decides <i>what</i> is business income and s.27 sends you to ss.28–60 to work out <i>how much</i>, after deductions (successors of ss.30–37), disallowances (successors of ss.40, 40A, 43B) and special rules.",
+      "Section 27 expressly excludes s.58, the presumptive scheme for certain residents (successor to ss.44AD/44ADA/44AE). The point of the exclusion is that a presumptive assessee's income is fixed by s.58 itself, not built up from receipts and deductions — the same result as the 1961 Act's 'notwithstanding ss.28 to 43C' wording in s.44AD."
+     ]
+    },
+    {
+     "h": "2. Clause (a): profits of a business 'carried on during the tax year'",
+     "p": [
+      "The main charge applies to a business actually carried on in the tax year. Receipts after a business has closed are taxed under specific provisions (for example, remission of trading liabilities — successor of s.41) rather than under clause (a). Whether a receipt is revenue or capital remains a question of fact, and the classic 1961 tests continue: <i>Kettlewell Bullen</i> (SC, 1964) held that compensation for losing an agency is capital where it impairs the structure of the business, but revenue where the agency was one of many in the normal course. Clause (b) now settles most such compensation as business income by statute.",
+      "<b>Commercial realisation.</b> In <i>Jindal Equipment Leasing Consultancy Services Ltd. v. CIT</i> (SC, January 2026) the Court held that when shares held as stock-in-trade are extinguished on amalgamation and replaced by shares of the amalgamated company with a determinable value, the trading asset is realised and business income arises without waiting for a sale — provided the new shares are commercially realisable. The Court distinguished <i>Shiv Raj Gupta</i> (2020) on this point. Expect the same reasoning under clause (a) of the 2025 Act."
+     ]
+    },
+    {
+     "h": "3. Clause (f): benefits and perquisites — 'in cash or in kind'",
+     "p": [
+      "Under the 1961 Act, <i>CIT v. Mahindra & Mahindra Ltd.</i> (SC, 2018) held that s.28(iv) applied only to benefits in kind, so a cash waiver of a loan used for capital assets was not taxable under it (nor under s.41(1), as no deduction had been claimed). The Finance Act, 2023 amended s.28(iv) to cover benefits 'in cash or in kind', overriding that part of <i>Mahindra & Mahindra</i> from AY 2024-25. The 2025 Act carries the wider wording into s.26(2)(f).",
+      "Courts still apply the remaining limits: the benefit must <i>arise from</i> the business, and capital-account transactions fall outside. The Gujarat HC in <i>PCIT v. Shri Digvijay Cement Co. Ltd.</i> (24 Aug 2026) held that surrender of conversion rights on preference capital, moved to capital reserve, was a capital transaction outside s.28(iv) and s.41(1). The Karnataka HC in <i>PCIT v. AMD India Pvt. Ltd.</i> (24 Sep 2026) refused to tax as a perquisite testing equipment supplied free by an associated enterprise, because the assessee never owned, capitalised or depreciated it."
+     ]
+    },
+    {
+     "h": "4. Clause (h): non-compete and exclusivity receipts",
+     "p": [
+      "Before AY 2003-04, a non-compete fee was a capital receipt (<i>Guffic Chem</i>, SC 2011; <i>Shiv Raj Gupta</i>, SC 2020, on a deed of covenant held to be genuine and separate). The Finance Act, 2002 inserted s.28(va) to tax such sums as business income, subject to exceptions (for example, amounts taxable as capital gains on transfer of the right to manufacture or carry on business). Clause (h) keeps that design. When advising on share sale or business transfer deals, separate non-compete consideration and check whether the exception applies."
+     ]
+    },
+    {
+     "h": "5. Sub-sections (3) and (4): speculation and residential lettings",
+     "p": [
+      "Section 26(3) keeps the old Explanation 2 to s.28: a speculation business is a separate business, so its losses are ring-fenced under the set-off rules. Section 26(4) reflects the Finance (No. 2) Act, 2024 change from AY 2025-26: rent from a residential house is house-property income even for an owner whose business is letting. Before that, <i>Chennai Properties & Investments</i> (SC, 2015) and <i>Rayala Corporation</i> (SC, 2016) allowed business treatment where letting was the main business, while <i>Raj Dadarkar & Associates</i> (SC, 2017) shows the default is house property. Those cases now matter only for commercial property and for years before the amendment."
+     ]
+    },
+    {
+     "h": "6. Other deemed business receipts",
+     "p": [
+      "Clause (d) taxes trade and professional associations on specific services to members — the mutuality principle still protects ordinary member contributions, but income from dealing with non-members or third-party banks is not mutual (<i>Bangalore Club</i>, SC 2013). Clause (g) taxes a partner's remuneration and interest only to the extent the firm was allowed a deduction, keeping the two sides symmetrical. Clauses (j) and (k) carry over the 2018 and later anti-avoidance additions: conversion of inventory into a capital asset is taxed at FMV, and money received on discarding or transferring an asset whose full cost was deducted is taxed as business income."
+     ]
+    },
+    {
+     "h": "7. Practical risk map",
+     "p": [
+      "Most disputes under this head arise in four places: (i) revenue-versus-capital classification of one-time receipts (compensation, waivers, settlements); (ii) perquisites and waivers after the 2023 'cash' amendment; (iii) shares held as stock-in-trade in mergers after <i>Jindal Equipment</i>; and (iv) property companies' rental income after the 2024 change. For tax year 2026-27 onwards, cite ss.26–27 of the 2025 Act; for FY 2025-26 and earlier, ss.28–29 of the 1961 Act still apply (s.536)."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "1961 Act vs 2025 Act: the business head",
+    "left": {
+     "h": "Income-tax Act, 1961",
+     "items": [
+      "s.28(i)–(vii): list of business receipts",
+      "Explanation 2 to s.28: speculation business separate",
+      "s.28 proviso (from AY 2025-26): residential letting excluded",
+      "s.29: computed under ss.30 to 43D",
+      "s.44AD etc.: presumptive, 'notwithstanding ss.28–43C'"
+     ]
+    },
+    "right": {
+     "h": "Income-tax Act, 2025",
+     "items": [
+      "s.26(2)(a)–(k): same receipts, re-ordered as clauses",
+      "s.26(3): speculation business separate",
+      "s.26(4): residential letting goes to house property",
+      "s.27: computed under ss.28 to 60",
+      "s.58 (presumptive) expressly excluded by s.27"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "How the business-income charge has been widened and tested",
+     "events": [
+      {
+       "date": "1964",
+       "label": "Kettlewell Bullen (SC): compensation for loss of agency can be capital where it impairs the business structure",
+       "tone": "good"
+      },
+      {
+       "date": "AY 2003-04",
+       "label": "Finance Act, 2002 inserts s.28(va): non-compete fees taxed as business income",
+       "tone": "bad"
+      },
+      {
+       "date": "2015",
+       "label": "Chennai Properties (SC): rent can be business income where letting is the main business",
+       "tone": "good"
+      },
+      {
+       "date": "2018",
+       "label": "Mahindra & Mahindra (SC): s.28(iv) covers only benefits in kind",
+       "tone": "good"
+      },
+      {
+       "date": "AY 2024-25",
+       "label": "Finance Act, 2023: s.28(iv) extended to benefits in cash",
+       "tone": "bad"
+      },
+      {
+       "date": "AY 2025-26",
+       "label": "Finance (No. 2) Act, 2024: residential letting income moved to house property",
+       "tone": "bad"
+      },
+      {
+       "date": "Jan 2026",
+       "label": "Jindal Equipment Leasing (SC): share substitution on amalgamation taxable if commercially realisable",
+       "tone": "key"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force: ss.26–27 replace ss.28–29",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Widens the charge"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Is it business income under s.26? (common receipts)",
+     "cols": [
+      "Business income?"
+     ],
+     "rows": [
+      {
+       "label": "Benefit or perquisite in kind from business",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Benefit in cash (e.g. waiver) — tax year 2026-27 onwards",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Capital-account surrender/waiver (Digvijay Cement, 2026)",
+       "v": [
+        "no"
+       ]
+      },
+      {
+       "label": "Non-compete fee (subject to the capital-gains exception)",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Rent from residential house let by a property company",
+       "v": [
+        "no"
+       ]
+      },
+      {
+       "label": "Shares received on amalgamation for stock-in-trade (if realisable)",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Free equipment from AE, never owned (AMD India, 2026)",
+       "v": [
+        "no"
+       ]
+      }
+     ],
+     "note": "yes = ✔, no = ✘. Simplified from the statute and the cases cited; outcomes depend on facts."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.28(i) — Profits of business or profession",
+     "new": "s.26(2)(a)",
+     "note": "Same"
+    },
+    {
+     "old": "s.28(ii) — Compensation on termination/modification of contracts",
+     "new": "s.26(2)(b), (c)",
+     "note": "Government vesting now a separate clause"
+    },
+    {
+     "old": "s.28(iii) — Trade/professional associations",
+     "new": "s.26(2)(d)",
+     "note": "Same"
+    },
+    {
+     "old": "s.28(iiia)–(iiie) — Import licences, export incentives",
+     "new": "s.26(2)(e)",
+     "note": "Merged into one clause"
+    },
+    {
+     "old": "s.28(iv) — Benefit or perquisite",
+     "new": "s.26(2)(f)",
+     "note": "'Cash or kind' as amended in 2023"
+    },
+    {
+     "old": "s.28(v) — Partner's remuneration and interest",
+     "new": "s.26(2)(g)",
+     "note": "To extent allowed to the firm"
+    },
+    {
+     "old": "s.28(va) — Non-compete / non-sharing of know-how",
+     "new": "s.26(2)(h)",
+     "note": "Exceptions carried over"
+    },
+    {
+     "old": "s.28(vi) — Keyman insurance",
+     "new": "s.26(2)(i)",
+     "note": "Includes bonus"
+    },
+    {
+     "old": "s.28(via) — Inventory converted to capital asset",
+     "new": "s.26(2)(j)",
+     "note": "At FMV"
+    },
+    {
+     "old": "s.28(vii) — Sum on discard/transfer of fully-deducted asset",
+     "new": "s.26(2)(k)",
+     "note": "Refers back to 1961 s.35AD"
+    },
+    {
+     "old": "Explanation 2 to s.28 — Speculation business",
+     "new": "s.26(3)",
+     "note": "Same"
+    },
+    {
+     "old": "s.28 proviso — Residential letting (from AY 2025-26)",
+     "new": "s.26(4)",
+     "note": "Same"
+    },
+    {
+     "old": "s.29 — Computation under ss.30 to 43D",
+     "new": "s.27 — ss.28 to 60, except s.58",
+     "note": "Presumptive scheme excluded"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026",
+     "title": "Notified 20 March 2026 (Notification 22/2026)",
+     "gist": "Contain the valuation and procedural rules used when computing business income under ss.28–60 (for example, FMV rules for inventory converted into a capital asset and depreciation schedules)."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026 — apply to business-income computation from tax year 2026-27."
+    },
+    {
+     "ref": "Finance (No. 2) Act, 2024",
+     "date": "16.08.2024",
+     "gist": "Moved residential letting income from the business head to house property from AY 2025-26 — carried into s.26(4)."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Jindal Equipment Leasing Consultancy Services Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "Jan 2026",
+     "cite": "(2026) LiveLaw (SC) 37; [2026] 182 taxmann.com 219 (SC)",
+     "held": "Shares held as stock-in-trade replaced by shares of the amalgamated company on amalgamation are realised in a commercial sense; business income under s.28 arises if the new shares are realisable. Shiv Raj Gupta distinguished; Grace Collis relied on.",
+     "status": "Binding"
+    },
+    {
+     "name": "PCIT v. AMD India Pvt. Ltd.",
+     "court": "Karnataka HC",
+     "date": "24.09.2026",
+     "cite": "ITA Nos. 96 & 97 of 2026; 2026:KHC:52885-DB",
+     "held": "Testing equipment supplied free by an AE, never owned, capitalised or depreciated by the assessee, is not a perquisite under s.28(iv); Revenue's appeals dismissed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "PCIT v. Shri Digvijay Cement Co. Ltd.",
+     "court": "Gujarat HC",
+     "date": "24.08.2026",
+     "cite": "Tax Appeal No. 641 of 2022",
+     "held": "Surrender of conversion rights on preference capital credited to capital reserve is a capital transaction, outside s.28(iv) and s.41(1).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Shiv Raj Gupta v. CIT",
+     "court": "Supreme Court",
+     "date": "22.07.2020",
+     "cite": "Civil Appeal No. 12044 of 2016",
+     "held": "Non-compete fee under a genuine, separate deed of covenant (pre-s.28(va) year) was a capital receipt, not taxable under s.28(ii)(a).",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Mahindra & Mahindra Ltd.",
+     "court": "Supreme Court",
+     "date": "2018",
+     "cite": "404 ITR 1",
+     "held": "s.28(iv) applies only to benefits in kind; waiver of a loan used for capital assets not taxable under s.28(iv) or s.41(1).",
+     "status": "Overridden"
+    },
+    {
+     "name": "Raj Dadarkar & Associates v. ACIT",
+     "court": "Supreme Court",
+     "date": "2017",
+     "cite": "394 ITR 592",
+     "held": "Rental income is taxed as house property unless letting is the assessee's business; the main-object test is factual.",
+     "status": "Related"
+    },
+    {
+     "name": "Chennai Properties & Investments Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "2015",
+     "cite": "373 ITR 673",
+     "held": "Where letting of properties is the company's main object and business, rent is business income — now limited by s.26(4) for residential houses.",
+     "status": "Related"
+    },
+    {
+     "name": "Bangalore Club v. CIT",
+     "court": "Supreme Court",
+     "date": "2013",
+     "cite": "350 ITR 509",
+     "held": "Interest earned on deposits with member banks is not protected by mutuality and is taxable.",
+     "status": "Binding"
+    },
+    {
+     "name": "Guffic Chem (P) Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "2011",
+     "cite": "332 ITR 602",
+     "held": "Non-compete payments before AY 2003-04 were capital receipts; s.28(va) applies only prospectively.",
+     "status": "Related"
+    },
+    {
+     "name": "Kettlewell Bullen & Co. Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "1964",
+     "cite": "53 ITR 261",
+     "held": "Compensation for termination of an agency is a capital receipt where it destroys or impairs the structure of the business; revenue where it is a normal trading incident.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "ITR forms for tax year 2026-27 (business income schedules)",
+     "use": "First returns under the 2025 Act; business income computed under ss.26–60."
+    },
+    {
+     "form": "Tax audit report under the 2025 Act",
+     "use": "Reports the deemed business receipts and the computation adjustments for audited assessees."
+    },
+    {
+     "form": "ITR-3 / ITR-5 / ITR-6 for AY 2026-27",
+     "use": "FY 2025-26 business income still under ss.28–29 of the 1961 Act."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Substitution of shares on amalgamation taxable u/s 28",
+     "author": "Taxmann editorial",
+     "source": "Taxmann",
+     "date": "14 Jan 2026",
+     "url": "https://www.taxmann.com/post/blog/substitution-of-shares-on-amalgamation-taxable-u-s-28-sc",
+     "gist": "Case note on Jindal Equipment explaining the commercial-realisability test and how the Court treated earlier rulings."
+    },
+    {
+     "title": "Supreme Court Redraws The Tax Line On Amalgamations",
+     "author": "Rajasekhar V.K.",
+     "source": "LiveLaw",
+     "date": "28 Jan 2026",
+     "url": "https://www.livelaw.in/amp/articles/supreme-court-tax-line-520969",
+     "gist": "Commentary by a former NCLT member on what the share-swap ruling means for mergers and for dealers holding shares as stock."
+    },
+    {
+     "title": "AE-owned testing equipment supplied free did not trigger section 28(iv): Karnataka HC",
+     "author": "CA Vijayakumar Shetty",
+     "source": "TaxGuru",
+     "date": "7 Oct 2026",
+     "url": "https://taxguru.in/income-tax/ae-owned-testing-equipment-supplied-free-not-trigger-section-28-iv-karnataka-hc.html",
+     "gist": "Explains why title, capitalisation and depreciation were decisive in AMD India."
+    },
+    {
+     "title": "Extinguishment of liability on surrender of preference share capital not taxable under section 28(iv)",
+     "author": "Saksham Garg",
+     "source": "CA Blog India",
+     "date": "25 Nov 2026",
+     "url": "https://cablogindia.com/surrender-of-preference-share-capital-not-taxable-under-section-28iv/",
+     "gist": "Summary of the Gujarat HC's Digvijay Cement ruling on capital-account transactions."
+    }
+   ],
+   "checklist": [
+    "Map each one-time receipt to a clause of s.26(2) before deciding the head; record the revenue-versus-capital reasoning.",
+    "For waivers and benefits from tax year 2026-27, test cash benefits under s.26(2)(f) — Mahindra & Mahindra no longer protects them.",
+    "Dealers holding shares as stock-in-trade: plan for tax on amalgamation share swaps where the new shares are realisable (Jindal Equipment).",
+    "Split non-compete consideration in deal documents and check the capital-gains exception to clause (h).",
+    "Property companies: move residential rent to house property; keep business treatment only for commercial lettings with evidence.",
+    "Keep speculation transactions in a separate ledger for set-off under the speculation rules.",
+    "Presumptive (s.58) clients: do not claim ss.28–57 deductions separately; s.27 excludes s.58 from the regular computation.",
+    "Use ss.28–29 of the 1961 Act for FY 2025-26 and earlier; cite ss.26–27 only from tax year 2026-27."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 26, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-26-212"
+    },
+    {
+     "t": "Income Tax Department — Section 27, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-27-209"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "t": "Taxmann — Jindal Equipment Leasing (SC) case note",
+     "url": "https://www.taxmann.com/post/blog/substitution-of-shares-on-amalgamation-taxable-u-s-28-sc"
+    },
+    {
+     "t": "TaxGuru — PCIT v. AMD India (Karnataka HC)",
+     "url": "https://taxguru.in/income-tax/ae-owned-testing-equipment-supplied-free-not-trigger-section-28-iv-karnataka-hc.html"
+    },
+    {
+     "t": "LawText — Shiv Raj Gupta v. CIT (SC, 2020)",
+     "url": "https://lawtext.in/judgement.php?bid=5445"
+    }
+   ]
   }
  ],
  "updates": [
@@ -12375,11 +13370,46 @@
      "url": "https://www.livelaw.in/top-stories/supreme-court-stays-ph-high-court-judgment-striking-down-s147a-income-tax-act-550616"
     }
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Supreme Court (Dow Chemical International Pvt. Ltd. v. Commissioner of State Tax, reported 4 Dec 2026): admitted the appeal against a GSTAT ruling that Dow Europe's procurement services were an import of services, not intermediary services, and tagged it with the assessee's own case (as reported).",
+     "url": "https://a2ztaxcorp.net/latest-case-laws-under-gst-04-12-2026-a2z-taxcorp-llp/"
+    },
+    {
+     "t": "GSTAT Kolkata (reported 4 Dec 2026): a GST appellate authority cannot review or rewrite its own order on its own motion. Party name not reported — verify.",
+     "url": "https://www.livelawbiz.com/gst-vat-cst/gst-appellate-authority-cannot-review-or-rewrite-its-own-order-561254"
+    },
+    {
+     "t": "Bombay HC (Zim Integrate Shipping Services Ltd. v. State of Maharashtra, WP 5313/2026, reported 4 Dec 2026): ad-interim protection against an IGST demand of about ₹165 crore on remittances treated as import consideration; listed 14 Dec 2026.",
+     "url": "https://a2ztaxcorp.net/latest-case-laws-under-gst-04-12-2026-a2z-taxcorp-llp/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Notification 162/2026 (4 Dec 2026): Income-tax (Removal of Difficulties) Second Order, 2026 — pending 1961-Act assessments (AY 2026-27 and earlier) with s.90 treaty claims must verify residence under the substituted Rule 75 of the Income-tax Rules, 2026 (G.S.R. 1032(E), 4 Dec 2026); AO to allow time to file missing documents.",
+     "url": "https://www.caclubindia.com/notice_circulars/income-tax-notification-no-162-2026-residence-verification-for-pending-treaty-claims-under-1961-act-11769.asp"
+    },
+    {
+     "t": "Supreme Court (Union of India v. Gurjot Singh, SLP(C) Diary 42513/2026, reported 4 Dec 2026): High Courts not to pronounce reserved judgments on the JAO's power to issue reassessment notices; final hearing listed 8 Dec 2026.",
+     "url": "https://www.livelawbiz.com/income-tax/supreme-court/income-tax-supreme-court-asks-high-courts-to-defer-verdicts-on-jaos-power-to-issue-reassessment-notice-561212"
+    },
+    {
+     "t": "Supreme Court (Union of India v. Kanhaiya Lal, CA 5747 of 2012, reported 4 Dec 2026): courts may award compensation, including compound interest, where the Revenue inordinately delays statutory interest on refunds, even though s.244A does not provide interest on interest.",
+     "url": "https://www.livelawbiz.com/income-tax/supreme-court/courts-can-award-compound-interest-for-inordinate-delay-in-payment-of-interest-on-income-tax-refunds-supreme-court-561262"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "34",
    "35–36",
    "37–39",
    "41",
@@ -12413,7 +13443,6 @@
    "171"
   ],
   "IT": [
-   "26–27",
    "28",
    "29",
    "30–34",
