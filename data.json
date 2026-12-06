@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-05",
+ "lastUpdated": "2026-12-06",
  "entries": [
   {
    "id": "gst-16",
@@ -12978,6 +12978,947 @@
      "url": "https://lawtext.in/judgement.php?bid=5445"
     }
    ]
+  },
+  {
+   "id": "gst-35-36",
+   "date": "2026-12-06",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "35–36",
+   "title": "Accounts and other records; period of retention of accounts",
+   "chapter": "Chapter VIII — Accounts and Records",
+   "tags": [
+    "Books of account",
+    "Principal place of business",
+    "Rule 56",
+    "Excess stock",
+    "s.35(6)",
+    "s.130",
+    "72 months",
+    "Transporters & warehouses"
+   ],
+   "summary": "Section 35 tells every registered person what accounts to keep (production, inward and outward supplies, stock, ITC, output tax) and where — at the principal place of business, with each additional place keeping its own. Section 35(6) is the bridge to assessment: goods that are not accounted for are taxed as if supplied, through ss.73/74/74A. Section 36 fixes retention at 72 months from the annual-return due date, longer where litigation is pending. The live controversy is excess or short stock found in surveys: the Allahabad HC line (SLP dismissed in Vijay Trading, 2025) sends such cases to s.35(6) and ss.73/74, not to confiscation under s.130, but GSTAT benches in November 2026 have divided on the facts.",
+   "glance": [
+    {
+     "k": "Who must comply",
+     "v": "Every registered person (s.35(1)); warehouse/godown owners and transporters even if unregistered (s.35(2))"
+    },
+    {
+     "k": "Where",
+     "v": "Principal place of business; each additional place keeps accounts for that place; electronic form permitted"
+    },
+    {
+     "k": "Unaccounted goods",
+     "v": "Tax determined as if supplied, under s.73 / 74 / 74A (s.35(6)), subject to s.17(5)(h)"
+    },
+    {
+     "k": "Retention",
+     "v": "72 months from the due date of the annual return for the year; 1 year after final disposal if under appeal/investigation, whichever later"
+    },
+    {
+     "k": "Audit",
+     "v": "s.35(5) GST audit omitted from 1 Aug 2021; self-certified GSTR-9C instead (s.44)"
+    },
+    {
+     "k": "Linked provisions",
+     "v": "ss.17(5)(h), 44, 67, 71, 73, 74, 74A, 122(1)(xvi), 125, 130; Rules 56–58"
+    }
+   ],
+   "text": [
+    {
+     "sub": "35(1)",
+     "t": "Every registered person shall keep and maintain, at his principal place of business, as mentioned in the certificate of registration, a true and correct account of— (a) production or manufacture of goods; (b) inward and outward supply of goods or services or both; (c) stock of goods; (d) input tax credit availed; (e) output tax payable and paid; and (f) such other particulars as may be prescribed. Provisos: where more than one place of business is specified in the registration certificate, the accounts relating to each place shall be kept at that place; and the accounts may be kept and maintained in electronic form in the prescribed manner."
+    },
+    {
+     "sub": "35(2)",
+     "t": "Every owner or operator of a warehouse or godown or any other place used for storage of goods, and every transporter, irrespective of whether he is a registered person or not, shall maintain records of the consignor, consignee and other relevant details of the goods in the prescribed manner."
+    },
+    {
+     "sub": "35(3)",
+     "t": "The Commissioner may notify a class of taxable persons to maintain additional accounts or documents for such purpose as may be specified therein."
+    },
+    {
+     "sub": "35(4)",
+     "t": "Where the Commissioner considers that any class of taxable persons is not in a position to keep and maintain accounts in accordance with this section, he may, for reasons to be recorded in writing, permit such class to maintain accounts in such manner as may be prescribed."
+    },
+    {
+     "sub": "35(5)",
+     "t": "[Omitted by the Finance Act, 2021, w.e.f. 1 August 2021. It earlier required accounts of persons above a prescribed turnover to be audited by a chartered accountant or cost accountant, with the audited statements and reconciliation filed under s.44(2).]"
+    },
+    {
+     "sub": "35(6)",
+     "t": "Subject to the provisions of clause (h) of sub-section (5) of section 17, where the registered person fails to account for the goods or services or both in accordance with the provisions of sub-section (1), the proper officer shall determine the amount of tax payable on the goods or services or both that are not accounted for, as if such goods or services or both had been supplied by such person and the provisions of section 73 or section 74 or section 74A, as the case may be, shall, mutatis mutandis, apply for determination of such tax."
+    },
+    {
+     "sub": "36",
+     "t": "Every registered person required to keep and maintain books of account or other records in accordance with section 35(1) shall retain them until the expiry of seventy-two months from the due date of furnishing of annual return for the year pertaining to such accounts and records. Proviso: a registered person who is a party to an appeal, revision or any other proceedings before an Appellate Authority, Revisional Authority, Appellate Tribunal or court (whether filed by him or by the Commissioner), or is under investigation for an offence under Chapter XIX, shall retain the books and records pertaining to the subject matter for one year after final disposal of the appeal, revision, proceedings or investigation, or for the period specified above, whichever is later."
+    }
+   ],
+   "textNote": "Section 35(1) provisos and the omitted s.35(5) are condensed; s.35(6) shows the reference to s.74A inserted by the Finance (No. 2) Act, 2024 (in force from 1 Nov 2024). Check the CBIC Taxinformation portal for the authoritative current text.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: the records are the assessment base",
+     "p": [
+      "GST is self-assessed, so the department's only way to test a return is against the books. Section 35 therefore lists the minimum ledgers — production, inward and outward supplies, stock, ITC and output tax — and Rule 56 fills in the detail (separate records for goods received/supplied, advances, stock movements including goods lost, stolen, destroyed, written off or given as free samples, and names and addresses of suppliers and customers). Rule 57 adds conditions for electronic records, including backup and the ability to produce them in a legible form on demand.",
+      "<b>Practical reading:</b> a deficiency in records is rarely charged on its own. It is the foundation for something else — a demand under s.35(6), a s.17(5)(h) reversal for unexplained stock losses, a best-judgment assessment, or a general penalty under s.125 / s.122."
+     ]
+    },
+    {
+     "h": "2. Location: principal and additional places of business",
+     "p": [
+      "Accounts must be kept at the principal place of business shown in the registration certificate, and the first proviso requires each additional place to keep the records relating to it. This is why survey teams first ask for the stock register at the premises they visit: if goods at a godown are not traceable to the books kept there, the department treats them as unaccounted.",
+      "Keeping books in cloud ERP is allowed by the second proviso, but the records must be <i>producible</i> at each place on demand. A practical risk arises when a branch has no access to the central system during an inspection — record the access route in writing and train branch staff."
+     ]
+    },
+    {
+     "h": "3. Section 35(6): unaccounted goods are taxed, not confiscated",
+     "p": [
+      "Section 35(6) is the statutory answer to stock that does not match the books: the officer determines tax <i>as if the goods had been supplied</i>, and ss.73, 74 or 74A apply mutatis mutandis. The Allahabad High Court has repeatedly held that this specific route excludes confiscation under s.130 merely because excess stock is found in a survey — <i>Metenere Ltd.</i> (17 Dec 2020), <i>Vijay Trading Company</i> (2024), and <i>Vidyarthi Dresses</i> (17 Nov 2025). The Supreme Court dismissed the department's SLP in <i>Vijay Trading Company</i> on 4 April 2025; the order is non-speaking, so it settles that case but is not a declaration of law under Article 141.",
+      "Confiscation under s.130(1)(iv) is not ruled out entirely: it needs goods that are unaccounted <i>with intent to evade tax</i> (<i>Maa Mahamaya Alloys</i>, All HC, 23 Mar 2023). GSTAT benches are now applying this line case by case — in November 2026 the Agra bench (<i>Kamlesh Trading Co.</i>, 19 Nov 2026) upheld deletion of a s.130 fine for excess stock, while the Lucknow bench (<i>Agarwal Flexi Pack</i>, reported 23 Nov 2026) restored a demand with fine and penalty where a survey also showed large shortages. Read each order on its facts before citing it."
+     ]
+    },
+    {
+     "h": "4. Shortages and s.17(5)(h)",
+     "p": [
+      "Section 35(6) is expressly subject to s.17(5)(h): ITC on goods lost, stolen, destroyed, written off or given as gifts or free samples is blocked. So a <i>shortage</i> at a survey can be pursued two ways — as a clandestine supply (tax on the missing goods) or as a loss (ITC reversal). The department cannot ordinarily do both on the same goods; the taxpayer's records of write-offs, breakage and samples decide which applies. Keep write-off approvals and loss reports contemporaneous."
+     ]
+    },
+    {
+     "h": "5. Transporters, warehouses and additional records",
+     "p": [
+      "Section 35(2) reaches unregistered persons — godown owners and transporters — and Rule 58 requires them to enrol (FORM GST ENR-01 / ENR-02) and keep consignor/consignee details. These records are frequently used by officers to trace goods during e-way bill and s.129 / s.130 proceedings. Sections 35(3) and 35(4) let the Commissioner require extra records from a class, or relax the format for a class that cannot comply."
+     ]
+    },
+    {
+     "h": "6. Section 36: how long, and how it interacts with limitation",
+     "p": [
+      "The 72-month retention period runs from the <i>due date</i> of the annual return for the year, not from the date it was actually filed. It comfortably exceeds the longest normal limitation — five years from the annual-return due date for orders under s.74, and 42 months for the notice under s.74A for FY 2024-25 onwards — so records must still exist when a fraud-case notice can still be issued.",
+      "The proviso extends retention for records relating to the subject matter of any pending appeal, revision, court proceeding or Chapter XIX investigation until one year after final disposal. With GSTAT appeals and High Court writs now running for years, the safe rule is: do not destroy records of any year that is under dispute, whatever its age."
+     ]
+    },
+    {
+     "h": "7. Risk map for practitioners",
+     "p": [
+      "The usual sequence is survey or inspection under s.67 → stock taken by eye estimation or weighment → difference sheet / panchnama → s.130 notice or s.73/74 notice. Most successful challenges in 2024–26 turned on (i) the wrong provision being invoked (s.130 instead of s.35(6) with ss.73/74), and (ii) the method of stock-taking (eye estimation without weighment, no signature of the proprietor). Keep a perpetual stock register, reconcile it monthly, and insist that physical verification during a survey is itemised and countersigned."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Stock difference found in a survey — the statutory route",
+    "steps": [
+     {
+      "label": "Inspection / survey at the place of business",
+      "ref": "s.67(1) · s.35(1) first proviso",
+      "fail": "Records not kept at that place → adverse inference risk"
+     },
+     {
+      "label": "Physical stock compared with books (itemised, weighed, countersigned)",
+      "ref": "s.35(1)(c) · Rule 56",
+      "fail": "Eye estimation only → method can be challenged"
+     },
+     {
+      "label": "Excess goods not accounted for?",
+      "ref": "s.35(6)",
+      "fail": "Tax determined as if supplied — not automatic confiscation"
+     },
+     {
+      "label": "Shortage explained as loss / write-off / samples?",
+      "ref": "s.17(5)(h)",
+      "fail": "ITC on those goods to be reversed"
+     },
+     {
+      "label": "Intent to evade shown on evidence?",
+      "ref": "s.130(1)(iv) · Maa Mahamaya Alloys",
+      "fail": "Only then can confiscation be considered"
+     },
+     {
+      "label": "Show-cause notice and order within limitation",
+      "ref": "ss.73 / 74 / 74A",
+      "fail": "Time-barred → demand fails"
+     }
+    ],
+    "end": "Tax, interest and penalty determined under s.73/74/74A (s.35(6))"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Accounts, records and stock differences: law and rulings",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "ss.35–36 and Rules 56–58 in force",
+       "tone": "key"
+      },
+      {
+       "date": "17 Dec 2020",
+       "label": "Metenere Ltd. (All HC) — excess stock is dealt with under s.35(6) and ss.73/74",
+       "tone": "good"
+      },
+      {
+       "date": "1 Aug 2021",
+       "label": "s.35(5) GST audit omitted (Finance Act, 2021)",
+       "tone": "key"
+      },
+      {
+       "date": "23 Mar 2023",
+       "label": "Maa Mahamaya Alloys (All HC) — s.130 needs intent to evade",
+       "tone": "good"
+      },
+      {
+       "date": "Jul–Aug 2024",
+       "label": "Shree Om Steels, Dinesh Kumar Pradeep Kumar, V.K. Electricals, Vijay Trading Co. (All HC) — s.130 orders for excess stock quashed",
+       "tone": "good"
+      },
+      {
+       "date": "1 Nov 2024",
+       "label": "s.74A added to the s.35(6) reference (Finance (No. 2) Act, 2024)",
+       "tone": "key"
+      },
+      {
+       "date": "4 Apr 2025",
+       "label": "Vijay Trading Co. (SC) — department's SLP dismissed",
+       "tone": "key"
+      },
+      {
+       "date": "17 Nov 2025",
+       "label": "Vidyarthi Dresses (All HC) — s.130 for survey stock illegal",
+       "tone": "good"
+      },
+      {
+       "date": "19 Nov 2026",
+       "label": "Kamlesh Trading Co. (GSTAT Agra) — s.130 fine for excess stock set aside",
+       "tone": "good"
+      },
+      {
+       "date": "Nov 2026",
+       "label": "Agarwal Flexi Pack (GSTAT Lucknow, reported 23 Nov) — demand with fine restored on survey excess and shortages",
+       "tone": "bad"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "key",
+       "Statute / Supreme Court"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Stock found different from books — which route applies?",
+     "cols": [
+      "Tax under s.35(6) + s.73/74/74A",
+      "Confiscation under s.130",
+      "ITC reversal s.17(5)(h)"
+     ],
+     "rows": [
+      {
+       "label": "Excess stock, no evidence of intent to evade",
+       "v": [
+        "yes",
+        "no",
+        "—"
+       ]
+      },
+      {
+       "label": "Excess stock with evidence of intent to evade",
+       "v": [
+        "yes",
+        "mid",
+        "—"
+       ]
+      },
+      {
+       "label": "Shortage explained as loss / theft / write-off",
+       "v": [
+        "no",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Shortage unexplained (alleged clandestine sale)",
+       "v": [
+        "yes",
+        "no",
+        "mid"
+       ]
+      }
+     ],
+     "note": "Simplified reading of ss.17(5)(h), 35(6), 130 and the Allahabad HC line; mid = depends on facts. Not a substitute for reading the judgments."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 56",
+     "title": "Maintenance of accounts by registered persons",
+     "gist": "Detailed list of records: goods received and supplied, stock (including goods lost, stolen, destroyed, written off, free samples), advances, tax payable and paid, supplier and customer details, and premises where goods are stored. Entries must not be erased or overwritten; corrections must be traceable."
+    },
+    {
+     "ref": "Rule 57",
+     "title": "Generation and maintenance of electronic records",
+     "gist": "Electronic records need proper backup and must be producible in legible form on demand, with access details (passwords, file explanations) provided to the officer."
+    },
+    {
+     "ref": "Rule 58",
+     "title": "Records of transporters and warehouse/godown owners",
+     "gist": "Enrolment in FORM GST ENR-01 (transporters) and ENR-02 (godown owners) and maintenance of consignor/consignee and goods records for s.35(2)."
+    },
+    {
+     "ref": "Rule 80",
+     "title": "Annual return and reconciliation",
+     "gist": "After the omission of s.35(5), the reconciliation statement GSTR-9C is self-certified (from FY 2020-21), replacing the audited version."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 29/2021-CT",
+     "date": "30.07.2021",
+     "gist": "Brought s.110 of the Finance Act, 2021 (omission of s.35(5)) and s.111 (amendment of s.44) into force from 1 Aug 2021."
+    },
+    {
+     "ref": "Notification 30/2021-CT",
+     "date": "30.07.2021",
+     "gist": "Amended Rule 80 so that GSTR-9C is self-certified by the taxpayer."
+    },
+    {
+     "ref": "Notification 17/2024-CT",
+     "date": "27.09.2024",
+     "gist": "Notified 1 Nov 2024 for Finance (No. 2) Act, 2024 changes, including s.74A and the corresponding reference in s.35(6)."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Commissioner State Tax, U.P. v. Kamlesh Trading Company",
+     "court": "GSTAT, Agra State Bench",
+     "date": "19.11.2026",
+     "cite": "APL/86/AGR/2026",
+     "held": "Department's appeal dismissed: for allegedly unaccounted goods the officer should have used the tax-determination route, not s.130 read with s.122; relief granted by the first appellate authority stands.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Santosh Kumar Singh v. Agarwal Flexi Pack",
+     "court": "GSTAT, Lucknow State Bench",
+     "date": "Nov 2026 (reported 23.11.2026)",
+     "cite": "",
+     "held": "Revenue's appeal allowed; adjudication order on excess stock found in a 2019 search, with tax and equal fine/penalty, restored. Full reasoning not yet seen — verify before relying.",
+     "status": "Pending"
+    },
+    {
+     "name": "Vidyarthi Dresses v. State of U.P.",
+     "court": "Allahabad HC",
+     "date": "17.11.2025",
+     "cite": "",
+     "held": "Excess stock found in a survey must be dealt with under s.35(6) read with ss.73/74; invoking s.130 was illegal; orders quashed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Additional Commissioner Grade-2 v. Vijay Trading Company",
+     "court": "Supreme Court",
+     "date": "04.04.2025",
+     "cite": "SLP(C) Diary No. 5881/2025",
+     "held": "Department's SLP against the Allahabad HC judgment (s.130 not available for survey excess stock) dismissed by a non-speaking order.",
+     "status": "Binding"
+    },
+    {
+     "name": "V.K. Electricals v. Additional Commissioner Grade-II",
+     "court": "Allahabad HC",
+     "date": "23.08.2024",
+     "cite": "Writ Tax No. 957 of 2024",
+     "held": "s.130 proceedings for excess stock quashed; remedy lies in ss.73/74.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Dinesh Kumar Pradeep Kumar v. Additional Commissioner Grade-II",
+     "court": "Allahabad HC",
+     "date": "25.07.2024",
+     "cite": "Writ Tax No. 1082 of 2022",
+     "held": "Same line: excess stock in survey attracts s.35(6) and ss.73/74, not confiscation.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Shree Om Steels v. Additional Commissioner Grade-II",
+     "court": "Allahabad HC",
+     "date": "19.07.2024",
+     "cite": "Writ Tax No. 1007 of 2022",
+     "held": "Confiscation order for excess stock set aside.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Maa Mahamaya Alloys Pvt. Ltd. v. State of U.P.",
+     "court": "Allahabad HC",
+     "date": "23.03.2023",
+     "cite": "Writ Tax No. 31 of 2021",
+     "held": "s.130(1)(iv) requires goods to be unaccounted with intent to evade tax; mere excess on eye estimation is not enough.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Metenere Ltd. v. Union of India",
+     "court": "Allahabad HC",
+     "date": "17.12.2020",
+     "cite": "Writ Tax No. 360 of 2020",
+     "held": "Unaccounted stock found in survey is taxed through s.35(6) and ss.73/74; s.130 confiscation not attracted on that ground alone.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST ENR-01 / ENR-02",
+     "use": "Enrolment of transporters / warehouse and godown owners under Rule 58 for s.35(2)."
+    },
+    {
+     "form": "GSTR-9 / GSTR-9C",
+     "use": "Annual return and self-certified reconciliation; the GSTR-9 due date starts the s.36 retention clock."
+    },
+    {
+     "form": "INS-01 / INS-02 (with panchnama)",
+     "use": "Authorisation and seizure in s.67 proceedings where stock differences are usually found."
+    },
+    {
+     "form": "MOV-02 to MOV-11",
+     "use": "Inspection, physical verification and confiscation forms used in s.129/s.130 proceedings — check which form the officer used."
+    },
+    {
+     "form": "DRC-01 / DRC-07",
+     "use": "Show-cause notice and order under ss.73/74/74A for tax determined under s.35(6)."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Excess Stock Found During GST Inspection Cannot Automatically Justify Confiscation Under Section 130: GSTAT Agra",
+     "author": "S Prasad",
+     "source": "TaxGuru",
+     "date": "25 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/excess-stock-gst-inspection-cannot-automatically-justify-confiscation-section-130-gstat-agra.html",
+     "gist": "Case note on Kamlesh Trading Co.; explains why the procedural defect alone disposed of the appeal and flags an inconsistency in the order's summary."
+    },
+    {
+     "title": "Failure to Reconcile Physically Verified Stock Leads to Confiscation: GSTAT Lucknow",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "23 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/failure-reconcile-physically-verified-stock-leads-confiscation-gstat-lucknow.html",
+     "gist": "Reports the Lucknow bench restoring a demand with fine on survey stock differences; useful as the counter-example to the Allahabad HC line."
+    },
+    {
+     "title": "Excess Stock ≠ Confiscation: SC Settles GST Section 130 Misuse Debate",
+     "author": "CA Chitresh Gupta",
+     "source": "TaxGuru",
+     "date": "20 Jan 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/excess-stock-confiscation-supreme-court-settles-gst-section-130-misuse-debate.html",
+     "gist": "Walks through the Allahabad HC rulings and the SLP dismissal in Vijay Trading, and the role of s.35(6) as the specific provision."
+    },
+    {
+     "title": "Handbook on Accounts and Records under GST",
+     "author": "GST & Indirect Taxes Committee, ICAI",
+     "source": "ICAI",
+     "date": "Jun 2022",
+     "url": "https://idtc-icai.s3.ap-southeast-1.amazonaws.com/download/pdf22/Handbook-on-Accounts-and-Records-under-GST-Final-24-6-22.pdf",
+     "gist": "Practical guide to ss.35–36 and Rules 56–58, with record-wise explanations and FAQs."
+    }
+   ],
+   "checklist": [
+    "Keep accounts at the principal place and the place-wise records at each additional place on the registration certificate.",
+    "Maintain a perpetual stock register (quantity-wise) and reconcile it with physical stock at least monthly.",
+    "Record losses, thefts, write-offs and free samples with approvals at the time; reverse ITC under s.17(5)(h).",
+    "Ensure ERP backups and that branch staff can produce records on demand during an inspection (Rule 57).",
+    "During a survey, insist on itemised, weighed stock-taking countersigned by the proprietor; note objections in the panchnama.",
+    "If a s.130 notice is issued only for excess stock, object that s.35(6) with ss.73/74/74A is the correct route (Allahabad HC line).",
+    "Retain records for 72 months from the GSTR-9 due date — and longer for any year under appeal or investigation (s.36 proviso).",
+    "Check whether godowns and transporters you use are enrolled (ENR-01/ENR-02) and keep consignor/consignee records."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "CBIC Tax Information portal (CGST Act and Rules)",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "ICAI Handbook on Accounts and Records under GST (PDF)",
+     "url": "https://idtc-icai.s3.ap-southeast-1.amazonaws.com/download/pdf22/Handbook-on-Accounts-and-Records-under-GST-Final-24-6-22.pdf"
+    },
+    {
+     "t": "Metenere Ltd. v. Union of India (Indian Kanoon)",
+     "url": "https://indiankanoon.org/doc/70402221/"
+    },
+    {
+     "t": "TaxO — Vidyarthi Dresses (Allahabad HC, 17.11.2025)",
+     "url": "https://taxo.online/latest-news/22-11-2025-proceedings-under-section-130-not-maintainable-for-excess-stock-detected-during-survey-allahabad-high-court/"
+    },
+    {
+     "t": "Section 35 text and amendment history (bharattax)",
+     "url": "https://bharattax.co/gst/cgst-act/section/35"
+    }
+   ]
+  },
+  {
+   "id": "it-28",
+   "date": "2026-12-06",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "28",
+   "title": "Rent, rates, taxes, repairs and insurance",
+   "chapter": "Chapter IV — Computation of Total Income (Profits and gains of business or profession)",
+   "old1961": "Section 30 (rent, rates, taxes, repairs and insurance for buildings), section 31 (repairs and insurance of machinery, plant and furniture) and section 38(1)–(2) (building etc. partly used for business) of the Income-tax Act, 1961. The case law below was decided under those sections and is carried over because the 2025 wording is the same in substance; the mapping is our own reading.",
+   "tags": [
+    "Business deductions",
+    "Current repairs",
+    "Rent",
+    "Capital vs revenue",
+    "Tenant",
+    "Partial use",
+    "s.30/31 of 1961"
+   ],
+   "summary": "Section 28 merges the 1961 Act's ss.30 and 31 (and the partial-use rule of s.38) into one provision. It allows rent paid by a tenant, repairs of premises and of machinery, plant and furniture, insurance premiums, and land revenue, local rates and municipal taxes, for assets used in the business. Each repairs clause now carries the words 'not being in the nature of capital expenditure', so the long-running 'current repairs' case law — Saravana Spinning Mills and its successors, applied again by the Madras HC in April 2026 — continues to decide most disputes.",
+   "glance": [
+    {
+     "k": "Assets covered",
+     "v": "Premises, machinery, plant and furniture used for business or profession"
+    },
+    {
+     "k": "Deductions",
+     "v": "Insurance premium; land revenue / local rates / municipal taxes; rent (tenant); current repairs (owner); repairs borne by tenant; current repairs to machinery, plant, furniture"
+    },
+    {
+     "k": "Key limit",
+     "v": "Repairs must not be capital in nature — replacement of a whole machine or a new asset is capital"
+    },
+    {
+     "k": "Partial use",
+     "v": "Only a fair proportionate part, as determined by the AO (s.28(2))"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "ss.30, 31 and 38(1)–(2)"
+    },
+    {
+     "k": "Read with",
+     "v": "s.37 (actual-payment rule, old s.43B) for taxes; depreciation provisions for capital repairs; TDS on rent (s.393)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "28(1)",
+     "t": "In respect of premises, machinery, plant or furniture used for the purposes of the business or profession, the following shall be allowed as deduction: (a) premium paid for insurance against risk of damage or destruction; (b) land revenue, local rates or municipal taxes paid; (c) rent paid, where the assessee occupies the premises as a tenant; (d) amount paid on current repairs to the premises, not being in the nature of capital expenditure, where the assessee occupies the premises otherwise than as a tenant; (e) amount paid on repairs to the premises, not being in the nature of capital expenditure, where the assessee occupies the premises as a tenant and has undertaken to bear the cost of repairs; (f) amount paid on current repairs to machinery, plant or furniture, not being in the nature of capital expenditure."
+    },
+    {
+     "sub": "28(2)",
+     "t": "Where any premises, machinery, plant or furniture is used partly for the purposes of the business or profession, or is not used wholly and exclusively for such purposes, the deduction under sub-section (1) shall be limited to the fair proportionate part thereof as determined by the Assessing Officer."
+    }
+   ],
+   "textNote": "Condensed from the text on the Income Tax Department's site (Income-tax Act, 2025, as amended); clause wording is abridged. Confirm against the official text before quoting.",
+   "interpretation": [
+    {
+     "h": "1. What changed from the 1961 Act",
+     "p": [
+      "The 1961 Act spread these deductions over three sections: s.30 for buildings, s.31 for machinery, plant and furniture, and s.38 for partial use. Section 28 of the 2025 Act puts all of them in one place with a common opening — the asset must be <i>used for the purposes of the business or profession</i> — and then lists six deductions. The Explanation added to ss.30 and 31 in 2003 (current repairs exclude capital expenditure) is now written into each repairs clause.",
+      "<b>Practical reading:</b> no new deduction is created and none is withdrawn. The value of the change is clarity; the case law under ss.30, 31 and 38 continues to apply."
+     ]
+    },
+    {
+     "h": "2. Rent and tenant's repairs",
+     "p": [
+      "Rent is deductible only where the assessee is a <i>tenant</i> (clause (c)); an owner cannot claim notional rent. A tenant can also deduct repairs it has agreed to bear (clause (e)), and — unlike an owner — the word <i>current</i> is not used, though the capital-expenditure exclusion still applies.",
+      "Where a tenant spends on a building it does not own, the Supreme Court in <i>CIT v. Madras Auto Service</i> (1998) allowed it as revenue because the assessee acquired no capital asset and only secured lower rent. Where the expenditure is capital, the 1961 Act gave depreciation to the tenant (Explanation 1 to s.32(1)); check the corresponding provision in the 2025 Act before claiming. Related-party rent remains open to challenge on reasonableness, and TDS on rent now falls under s.393."
+     ]
+    },
+    {
+     "h": "3. 'Current repairs' versus capital expenditure",
+     "p": [
+      "This is where most disputes arise. <i>CIT v. Mahalakshmi Textile Mills</i> (SC, 1967) explained current repairs as expenditure that preserves and maintains an existing asset, not one that brings a new asset into being or a new advantage. In <i>CIT v. Saravana Spinning Mills</i> (SC, 2007) the Court held that replacing whole machines in a spinning mill is not current repairs, rejecting the Madras HC view in <i>Janakiraman Mills</i> (2005) that the mill as a whole was the asset. <i>Sri Mangayarkarasi Mills</i> (SC, 2009) confirmed that textile machinery is not one composite unit.",
+      "The Madras High Court applied this line again in <i>CIT v. Super Spinning Mills</i> (9 Apr 2026), setting aside an ITAT order that had relied on the overruled Janakiraman view and remanding the matter. Where the replaced part cannot work independently and capacity does not increase, tribunals still allow revenue treatment (for example, ITAT Pune in <i>Jaya Hind Industries</i>, 2021, under s.37)."
+     ]
+    },
+    {
+     "h": "4. Renovation and reconstruction of buildings",
+     "p": [
+      "<i>Ballimal Naval Kishore v. CIT</i> (SC, 1997) held that expenditure on renovating a cinema building, where the old structure was substantially replaced, was not current repairs: the test is whether the outlay merely preserves the existing asset or creates something new. Large refurbishments of leased showrooms and offices are therefore usually split — routine repairs claimed under s.28, structural and improvement work capitalised and depreciated."
+     ]
+    },
+    {
+     "h": "5. Taxes and insurance",
+     "p": [
+      "Land revenue, local rates and municipal taxes are deductible under clause (b), but only in the year of actual payment under s.37 of the 2025 Act (the successor to s.43B of the 1961 Act). Insurance premiums under clause (a) cover damage or destruction of the business asset; keyman and other life policies are dealt with elsewhere. GST paid on rent or repairs is part of the expense only where ITC is not available — where ITC is taken, the GST component cannot be claimed again."
+     ]
+    },
+    {
+     "h": "6. Partial use and interaction with other provisions",
+     "p": [
+      "Section 28(2) carries forward s.38: where a building or vehicle is partly used for personal or non-business purposes, the AO determines a fair proportion. For professionals working from home, document the area and time used for the profession. Section 28 is specific; anything it does not allow (for example, capital repairs) cannot be pushed into the general deduction for business expenditure, while revenue expenditure that falls outside s.28 (such as replacing small parts under a maintenance contract) may still be claimed under the general provision."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Scrutiny usually focuses on: repairs claims in years of heavy capex, refurbishment of rented premises, rent paid to relatives or group concerns, municipal tax paid after the return due date, and missing TDS on rent. Keep work orders that describe the nature of each repair, a fixed-asset policy that separates repairs from replacements, and evidence of business use."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Is the repair or premises cost deductible under s.28?",
+    "steps": [
+     {
+      "label": "Asset is premises, machinery, plant or furniture used for the business",
+      "ref": "s.28(1) opening words",
+      "fail": "Not used for business → no deduction"
+     },
+     {
+      "label": "Correct clause chosen (tenant rent / owner repairs / tenant repairs / machinery repairs / tax / insurance)",
+      "ref": "s.28(1)(a)–(f)",
+      "fail": "Owner cannot claim rent; tenant claims repairs only if it bears them"
+     },
+     {
+      "label": "Expenditure only preserves the existing asset",
+      "ref": "Mahalakshmi Textile · Ballimal Naval Kishore",
+      "fail": "New asset or enduring advantage → capital; claim depreciation"
+     },
+     {
+      "label": "Not replacement of a whole machine or independent unit",
+      "ref": "Saravana Spinning Mills · Super Spinning Mills (2026)",
+      "fail": "Replacement of whole machine → capital"
+     },
+     {
+      "label": "Taxes actually paid (where applicable)",
+      "ref": "s.37 (old s.43B)",
+      "fail": "Unpaid taxes allowed only in year of payment"
+     },
+     {
+      "label": "Fully used for business?",
+      "ref": "s.28(2)",
+      "fail": "Partial use → fair proportion only"
+     }
+    ],
+    "end": "Deduction allowed in computing business income"
+   },
+   "charts": [
+    {
+     "type": "matrix",
+     "title": "Which s.28 deductions are open to an owner and to a tenant of business premises",
+     "cols": [
+      "Owner-occupier",
+      "Tenant"
+     ],
+     "rows": [
+      {
+       "label": "Rent paid — cl.(c)",
+       "v": [
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Current repairs to premises — cl.(d)",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Repairs borne by tenant under the lease — cl.(e)",
+       "v": [
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Insurance premium — cl.(a)",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Land revenue / local rates / municipal taxes — cl.(b)",
+       "v": [
+        "yes",
+        "mid"
+       ]
+      },
+      {
+       "label": "Current repairs to machinery, plant, furniture — cl.(f)",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      }
+     ],
+     "note": "Read from the text of s.28(1). mid = clause (b) is not limited to owners, but a tenant can claim only taxes it actually bears and pays. Capital repairs are excluded in every case."
+    },
+    {
+     "type": "timeline",
+     "title": "'Current repairs': how the law developed",
+     "events": [
+      {
+       "date": "1967",
+       "label": "Mahalakshmi Textile Mills (SC) — current repairs preserve an existing asset",
+       "tone": "key"
+      },
+      {
+       "date": "1997",
+       "label": "Ballimal Naval Kishore (SC) — renovation replacing the old structure is capital",
+       "tone": "bad"
+      },
+      {
+       "date": "1998",
+       "label": "Madras Auto Service (SC) — tenant's building on lessor's land can be revenue",
+       "tone": "good"
+      },
+      {
+       "date": "AY 2004-05",
+       "label": "Explanation to ss.30–31 (1961): current repairs exclude capital expenditure",
+       "tone": "warn"
+      },
+      {
+       "date": "2007",
+       "label": "Saravana Spinning Mills (SC) — replacing whole machines is not current repairs",
+       "tone": "bad"
+      },
+      {
+       "date": "9 Apr 2026",
+       "label": "Super Spinning Mills (Mad HC) — ITAT order relying on Janakiraman set aside; remanded",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force — ss.30, 31, 38 merged into s.28",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours assessee"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "warn",
+       "Legislative"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.30(a)(i) — Rent of premises (tenant)",
+     "new": "s.28(1)(c)",
+     "note": "Same"
+    },
+    {
+     "old": "s.30(a)(ii) — Current repairs (owner)",
+     "new": "s.28(1)(d)",
+     "note": "Capital exclusion now in the clause"
+    },
+    {
+     "old": "s.30(a)(i) — Repairs borne by tenant",
+     "new": "s.28(1)(e)",
+     "note": "Same"
+    },
+    {
+     "old": "s.30(b) / s.31(ii) — Insurance premium",
+     "new": "s.28(1)(a)",
+     "note": "Buildings and machinery combined"
+    },
+    {
+     "old": "s.30(b)(ii) — Land revenue, local rates, municipal taxes",
+     "new": "s.28(1)(b)",
+     "note": "Actual-payment rule now in s.37"
+    },
+    {
+     "old": "s.31(i) — Current repairs to machinery, plant, furniture",
+     "new": "s.28(1)(f)",
+     "note": "Same"
+    },
+    {
+     "old": "Explanation to ss.30 and 31",
+     "new": "Built into s.28(1)(d)–(f)",
+     "note": "'Not being in the nature of capital expenditure'"
+    },
+    {
+     "old": "s.38(1)–(2) — Partial use",
+     "new": "s.28(2)",
+     "note": "Fair proportionate part, determined by the AO"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026",
+     "title": "No specific rule for s.28",
+     "gist": "Deduction is computed directly under the Act; repair and insurance details are reported in the tax-audit report and ITR schedules for tax year 2026-27."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026 — forms for tax year 2026-27, including the audit report in which repairs and rent are reported."
+    },
+    {
+     "ref": "No s.28-specific notification or circular",
+     "date": "as of 06.12.2026",
+     "gist": "In our search we found no CBDT circular specifically on s.28 of the 2025 Act."
+    }
+   ],
+   "cases": [
+    {
+     "name": "CIT v. Super Spinning Mills Ltd.",
+     "court": "Madras HC",
+     "date": "09.04.2026",
+     "cite": "TCA Nos. 459 & 460 of 2009",
+     "held": "Replacing whole textile machines is not current repairs; ITAT erred in relying on Janakiraman Mills; matter remanded. Decided under s.31 of the 1961 Act.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Jaya Hind Industries Ltd. v. DCIT",
+     "court": "ITAT Pune",
+     "date": "04.01.2021",
+     "cite": "AY 2010-11",
+     "held": "Replacing a gripper that cannot work on its own and adds no capacity is revenue expenditure under s.37; Saravana distinguished.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Sri Mangayarkarasi Mills (P) Ltd.",
+     "court": "Supreme Court",
+     "date": "2009",
+     "cite": "(2009) 315 ITR 114",
+     "held": "Textile machinery is not one composite asset; replacing individual machines is capital, not current repairs.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Ramaraju Surgical Cotton Mills Ltd.",
+     "court": "Supreme Court",
+     "date": "2007",
+     "cite": "(2007) 294 ITR 328",
+     "held": "Remanded with the direction that current repairs (s.31) and the general deduction (s.37) involve different tests; enduring advantage points to capital.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Saravana Spinning Mills (P) Ltd.",
+     "court": "Supreme Court",
+     "date": "2007",
+     "cite": "(2007) 293 ITR 201",
+     "held": "Replacement of entire machines is not 'current repairs'; the test is preservation of an existing asset, not the effect on the mill as a whole.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Madras Auto Service (P) Ltd.",
+     "court": "Supreme Court",
+     "date": "1998",
+     "cite": "(1998) 233 ITR 468",
+     "held": "Tenant's expenditure on constructing a building owned by the lessor, in return for a long lease at low rent, is revenue expenditure.",
+     "status": "Binding"
+    },
+    {
+     "name": "Ballimal Naval Kishore v. CIT",
+     "court": "Supreme Court",
+     "date": "1997",
+     "cite": "(1997) 224 ITR 414",
+     "held": "Renovation of a cinema that substantially replaced the old structure is not current repairs; it is capital.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Mahalakshmi Textile Mills Ltd.",
+     "court": "Supreme Court",
+     "date": "1967",
+     "cite": "(1967) 66 ITR 710",
+     "held": "Current repairs mean expenditure to preserve and maintain an existing asset, not to bring a new asset or new advantage into being.",
+     "status": "Binding"
+    },
+    {
+     "name": "No reported ruling yet on s.28 of the 2025 Act",
+     "court": "—",
+     "date": "as of 06.12.2026",
+     "cite": "",
+     "held": "We found no judgment construing s.28 of the 2025 Act; the 1961-Act rulings above are carried over because the wording is the same in substance.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Tax audit report (2026 Rules)",
+     "use": "Reports amounts debited for repairs to buildings and machinery, rent and capital/revenue classification for tax year 2026-27."
+    },
+    {
+     "form": "ITR — business schedule (tax year 2026-27)",
+     "use": "Rent, repairs, insurance and rates/taxes are shown as separate items in the profit and loss schedule."
+    },
+    {
+     "form": "Form 3CD (1961 Act)",
+     "use": "Still used for audits relating to FY 2025-26 and earlier (s.30/31 claims)."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Machinery Replacement creating enduring benefit constitutes capital expenditure: Madras HC",
+     "author": "CA Ajay Kumar Agrawal",
+     "source": "TaxGuru",
+     "date": "15 Apr 2026",
+     "url": "https://taxguru.in/income-tax/machinery-replacement-creating-enduring-benefit-constitutes-capital-expenditure-madras-hc.html",
+     "gist": "Case note on Super Spinning Mills, explaining why the Janakiraman view no longer holds and how the Supreme Court tests are applied."
+    },
+    {
+     "title": "Machinery part replacement expense not resulting in production capacity increase is revenue expense",
+     "author": "TaxGuru editorial",
+     "source": "TaxGuru",
+     "date": "4 Jan 2021",
+     "url": "https://taxguru.in/income-tax/machinery-part-replacement-expense-resulting-production-capacity-increase-revenue-expense.html",
+     "gist": "Reports ITAT Pune's Jaya Hind Industries order distinguishing Saravana for parts that cannot function independently."
+    },
+    {
+     "title": "Replacement of Parts, Machines etc., in a production System — tax implications",
+     "author": "TG Team",
+     "source": "TaxGuru",
+     "date": "16 Dec 2009",
+     "url": "https://taxguru.in/income-tax/replacement-of-parts-machines-etc-in-a-production-system-tax-implications.html",
+     "gist": "Background to the current-repairs controversy, tracing the Madras HC view and its reversal by the Supreme Court."
+    }
+   ],
+   "checklist": [
+    "Classify each repair bill: preservation of an existing asset (s.28) vs replacement, improvement or new asset (capitalise).",
+    "Replacing a whole machine or independent unit? Capitalise and claim depreciation, not repairs.",
+    "Rent: confirm tenancy, deduct TDS under s.393, and benchmark related-party rent.",
+    "Tenant's repairs: keep the lease clause showing the tenant bears repairs (s.28(1)(e)).",
+    "Municipal taxes and rates: pay before the return due date to claim in the year (s.37).",
+    "Partial business use (home office, shared premises): document the basis of apportionment (s.28(2)).",
+    "Do not claim GST on rent or repairs as an expense where ITC has been taken.",
+    "For FY 2025-26 and earlier, cite ss.30, 31 and 38 of the 1961 Act; from tax year 2026-27, cite s.28."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — section 28, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-28-207"
+    },
+    {
+     "t": "Income-tax Act, 2025 — salient features (Income Tax Department)",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/english-salient-features-of-new-income-tax-act-pdf"
+    },
+    {
+     "t": "Section 43B → new section 37 mapping (StudyCaller)",
+     "url": "https://studycaller.com/sections/income-tax-act-2025/section-43b-new-section-37"
+    },
+    {
+     "t": "TaxGuru — Super Spinning Mills (Madras HC, 2026)",
+     "url": "https://taxguru.in/income-tax/machinery-replacement-creating-enduring-benefit-constitutes-capital-expenditure-madras-hc.html"
+    }
+   ]
   }
  ],
  "updates": [
@@ -13406,11 +14347,34 @@
      "url": "https://www.livelawbiz.com/income-tax/supreme-court/courts-can-award-compound-interest-for-inordinate-delay-in-payment-of-interest-on-income-tax-refunds-supreme-court-561262"
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Karnataka HC (NewSpace India Ltd v. Joint Commissioner of Central Tax, WP 36515/2026, reported 4 Dec 2026): interim stay on a show-cause notice proposing 18% GST on transponder capacity leasing; listed 10 Feb 2027.",
+     "url": "https://a2ztaxcorp.net/latest-case-laws-under-gst-04-12-2026-a2z-taxcorp-llp/"
+    },
+    {
+     "t": "GSTAT Agra (Commissioner State Tax v. Kamlesh Trading Co., APL/86/AGR/2026, 19 Nov 2026) and GSTAT Lucknow (Agarwal Flexi Pack, reported 23 Nov 2026) reach different results on s.130 confiscation for survey stock differences — see today's ss.35–36 study.",
+     "url": "https://taxguru.in/goods-and-service-tax/excess-stock-gst-inspection-cannot-automatically-justify-confiscation-section-130-gstat-agra.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Notification 161/2026 (G.S.R. 1032(E), 4 Dec 2026): Rule 75 of the Income-tax Rules, 2026 substituted — treaty claims on transfer of investments made before 1 April 2017 use new Form 41A and the AO must accept residence once documents are filed; other claims use the substituted Form 41, and further examination needs written reasons and Commissioner-level approval.",
+     "url": "https://www.corplawupdates.in/updates/cbdt-notification-161-2026-rule-75-dtaa-form-41a"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "35–36",
    "37–39",
    "41",
    "44",
@@ -13443,7 +14407,6 @@
    "171"
   ],
   "IT": [
-   "28",
    "29",
    "30–34",
    "35",
