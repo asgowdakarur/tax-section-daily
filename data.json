@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-06",
+ "lastUpdated": "2026-12-07",
  "entries": [
   {
    "id": "gst-16",
@@ -13919,6 +13919,989 @@
      "url": "https://taxguru.in/income-tax/machinery-replacement-creating-enduring-benefit-constitutes-capital-expenditure-madras-hc.html"
     }
    ]
+  },
+  {
+   "id": "gst-37-39",
+   "date": "2026-12-07",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "37–39",
+   "title": "Furnishing details of outward supplies (GSTR-1), auto-generated ITC statement (GSTR-2B) and returns (GSTR-3B)",
+   "chapter": "Chapter IX — Returns",
+   "tags": [
+    "GSTR-1",
+    "GSTR-1A",
+    "GSTR-2B",
+    "IMS",
+    "GSTR-3B",
+    "Rectification",
+    "Three-year bar",
+    "Hard lock"
+   ],
+   "summary": "These three sections are the return engine of GST. The supplier reports sales in GSTR-1 (s.37), the system turns those details into the buyer's ITC statement, GSTR-2B (s.38), and every taxpayer then self-assesses and pays through GSTR-3B (s.39). Since 2022 the law has moved from 'match and correct' to 'report once and live with it': strict rectification deadlines, a three-year bar on filing old returns, GSTR-3B liability locked to GSTR-1, and an Invoice Management System (IMS) built into s.38 from 1 October 2025. The courts, led by the Supreme Court's 2025 order in Aberdare Technologies, keep a door open for genuine clerical errors.",
+   "glance": [
+    {
+     "k": "Who files",
+     "v": "Every normal registered person; ISD, non-resident, composition, TDS and TCS deductors have separate returns"
+    },
+    {
+     "k": "Core rule",
+     "v": "Report outward supplies in GSTR-1 (by the 11th / 13th for QRMP), take ITC as per GSTR-2B, and pay through GSTR-3B (by the 20th / 22nd–24th)"
+    },
+    {
+     "k": "Correction window",
+     "v": "Errors may be rectified only up to 30 November after the FY, or the annual return if earlier — ss.37(3), 39(9)"
+    },
+    {
+     "k": "Hard stop",
+     "v": "No GSTR-1 or GSTR-3B after 3 years from its due date — ss.37(5), 39(11) (in force 1 Oct 2023; enforced on the portal later)"
+    },
+    {
+     "k": "Hot issue (2025–26)",
+     "v": "Courts allowing late correction of bona fide, revenue-neutral errors after Aberdare (SC, 21 Mar 2025) vs. the system's hard locks"
+    },
+    {
+     "k": "Key forms",
+     "v": "GSTR-1 / IFF, GSTR-1A, IMS, GSTR-2B, GSTR-3B, PMT-06, CMP-08"
+    }
+   ],
+   "text": [
+    {
+     "sub": "37(1)",
+     "t": "Every registered person, other than an Input Service Distributor, a non-resident taxable person and a person paying tax under section 10, section 51 or section 52, shall furnish, electronically, subject to such conditions and restrictions and in such form and manner as may be prescribed, the details of outward supplies of goods or services or both effected during a tax period on or before the tenth day of the month succeeding the said tax period, and such details shall, subject to such conditions and restrictions, within such time and in such manner as may be prescribed, be communicated to the recipient of the said supplies. [Provisos: the Commissioner may extend the time limit for reasons recorded; a Commissioner-of-State extension needs CGST concurrence.]"
+    },
+    {
+     "sub": "37(3)",
+     "t": "Any registered person who has furnished the details under sub-section (1) for any tax period and which have remained unmatched / in which an error or omission is discovered shall, subject to such conditions and restrictions as may be prescribed, rectify such error or omission in such manner as may be prescribed, and shall pay the tax and interest, if any. No rectification shall be allowed after the thirtieth day of November following the end of the financial year to which such details pertain, or furnishing of the relevant annual return, whichever is earlier. [Condensed; 30 November substituted by the Finance Act, 2022.]"
+    },
+    {
+     "sub": "37(4)",
+     "t": "A registered person shall not be allowed to furnish the details of outward supplies under sub-section (1) for a tax period if the details of outward supplies for any of the previous tax periods have not been furnished by him (subject to prescribed exceptions)."
+    },
+    {
+     "sub": "37(5)",
+     "t": "A registered person shall not be allowed to furnish the details of outward supplies under sub-section (1) for a tax period after the expiry of a period of three years from the due date of furnishing the said details, subject to such conditions and restrictions as the Government may, on the recommendations of the Council, notify. [Inserted by the Finance Act, 2023.]"
+    },
+    {
+     "sub": "38(1)–(2)",
+     "t": "The details of outward supplies furnished by the registered persons under section 37(1), the details of other supplies as may be prescribed, and the actions taken by the recipient on those details, shall be made available electronically to the recipient in an auto-generated statement. The statement shall contain (a) details of inward supplies in respect of which credit of input tax may be available, and (b) details of supplies in respect of which such credit cannot be availed, whether wholly or partly, including supplies received from a newly registered supplier, a supplier who has defaulted in paying tax, a supplier whose outward tax as per s.37 exceeds tax paid as per s.39 beyond the prescribed limit, a supplier who has availed ITC beyond the prescribed limit, and other prescribed classes. [Substituted by the Finance Act, 2022; the reference to recipient actions (IMS) was added by the Finance Act, 2025 and brought into force from 1 October 2025. Condensed.]"
+    },
+    {
+     "sub": "39(1)",
+     "t": "Every registered person, other than an ISD, a non-resident taxable person and a person paying tax under section 10, 51 or 52 shall, for every calendar month or part thereof, furnish, in such form, manner and within such time as may be prescribed, a return, electronically, of inward and outward supplies of goods or services or both, input tax credit availed, tax payable, tax paid and such other particulars. Proviso: the Government may notify certain classes of registered persons who shall furnish a return for every quarter or part thereof (the QRMP scheme)."
+    },
+    {
+     "sub": "39(2)–(6)",
+     "t": "Separate returns for composition taxpayers (annual), TDS deductors, ISDs and non-resident taxable persons; the Commissioner may extend due dates. [Condensed.]"
+    },
+    {
+     "sub": "39(7)",
+     "t": "Every registered person required to furnish a return under sub-section (1) shall pay to the Government the tax due as per such return not later than the last date on which he is required to furnish such return (with provisos allowing monthly payment for quarterly filers)."
+    },
+    {
+     "sub": "39(8)",
+     "t": "Every registered person who is required to furnish a return under sub-section (1) or (2) shall furnish a return for every tax period whether or not any supplies of goods or services or both have been made during such tax period."
+    },
+    {
+     "sub": "39(9)",
+     "t": "Where any registered person after furnishing a return discovers any omission or incorrect particulars therein, other than as a result of scrutiny, audit, inspection or enforcement activity by the tax authorities, he shall rectify such omission or incorrect particulars in such form and manner as may be prescribed, subject to payment of interest. No such rectification shall be allowed after the thirtieth day of November following the end of the financial year, or the actual date of furnishing of the relevant annual return, whichever is earlier."
+    },
+    {
+     "sub": "39(10)",
+     "t": "A registered person shall not be allowed to furnish a return for a tax period if the return for any of the previous tax periods or the details of outward supplies under section 37(1) for the said tax period has not been furnished by him (subject to prescribed exceptions)."
+    },
+    {
+     "sub": "39(11)",
+     "t": "A registered person shall not be allowed to furnish a return for a tax period after the expiry of a period of three years from the due date of furnishing the said return, subject to such conditions and restrictions as the Government may, on the recommendations of the Council, notify. [Inserted by the Finance Act, 2023.]"
+    }
+   ],
+   "textNote": "Reproduced for study as amended to date to the best of our verification. Long provisos to ss.37(1), 39(1) and 39(7), the whole of s.38(2), and ss.39(2)–(6) are condensed or paraphrased; the bracketed notes are ours. Confirm the current wording on the CBIC Taxinformation portal before quoting it in a reply or appeal.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: one data flow, three sections",
+     "p": [
+      "The original 2017 design had a three-way exchange — GSTR-1, GSTR-2 and GSTR-3 — with invoice matching and a buyer-side return. That never worked, GSTR-2 and GSTR-3 were suspended, and GSTR-3B (meant to be temporary) became the real return. The Finance Act, 2022 (in force from 1 October 2022) rewrote ss.37–39 to match how the system actually works: the supplier's GSTR-1 is the <b>single source</b> of invoice data, s.38 turns it into the buyer's statement, and s.39 is the self-assessed payment return.",
+      "The consequence for practice is that a mistake in one GSTIN's GSTR-1 now travels: it changes the buyer's GSTR-2B, the buyer's ITC under s.16(2)(aa), and the supplier's own locked GSTR-3B liability."
+     ]
+    },
+    {
+     "h": "2. Section 37 — GSTR-1 and the end of 'fix it later'",
+     "p": [
+      "GSTR-1 is due by the 11th of the next month (13th for the quarterly IFF/QRMP filer, by rule and notification). Section 37(4) bars filing a later period's GSTR-1 while an earlier one is pending. Section 37(3) allows rectification only up to <b>30 November</b> after the end of the FY, or the date of filing the annual return if earlier.",
+      "<b>GSTR-1A</b> (introduced in July 2024 through Rule 59(4A)) lets the supplier add or amend records of the same period after filing GSTR-1 but before filing GSTR-3B. Since the July 2025 tax period, the outward liability auto-populated into GSTR-3B from GSTR-1/1A cannot be edited in GSTR-3B itself, according to GSTN advisories — so GSTR-1A is now the only same-month correction route. Lakshmikumaran &amp; Sridharan have pointed out that this 'hard lock' rests on portal advisories rather than on a statutory amendment."
+     ]
+    },
+    {
+     "h": "3. Section 38 — GSTR-2B and the IMS",
+     "p": [
+      "Section 38 does not create a return for the buyer; it creates a <i>statement</i>. Clause (a) shows credit that <i>may</i> be available, clause (b) shows credit that cannot be taken (for example, invoices from newly registered or defaulting suppliers). Rule 36(4) and s.16(2)(aa) tie ITC to this statement.",
+      "The Invoice Management System went live on the portal in October 2024, but the statutory basis — the Finance Act, 2025 amendments to ss.34(2) and 38 referring to the recipient's 'actions' — came into force only on <b>1 October 2025</b> (Notification 16/2025-CT, as reported). Commentators (e.g., Bijoy Das on TaxTMI) argue that IMS 'deemed acceptance' satisfies only the reflection condition in s.16(2)(aa); it does not prove receipt (s.16(2)(b)) or supplier payment (s.16(2)(c)), and the period from October 2024 to September 2025 sits in a grey zone. Treat 2B as a necessary, not a sufficient, condition for ITC."
+     ]
+    },
+    {
+     "h": "4. Section 39 — GSTR-3B, payment and rectification",
+     "p": [
+      "GSTR-3B is due by the 20th (22nd/24th for QRMP filers by state). Tax must be paid by the due date (s.39(7)), and a nil return is still compulsory (s.39(8)). Section 39(10) blocks a return while an earlier return, or the same period's GSTR-1, is pending.",
+      "Section 39(9) allows correction of an omission or incorrect particulars in the return of a later period, but not where the error was found through scrutiny, audit, inspection or enforcement, and not after 30 November / the annual return. In <i>Union of India v. Bharti Airtel</i> (SC, 28 Oct 2021) the Supreme Court held that GSTR-3B is self-assessment, the taxpayer cannot reopen it outside s.39(9), and set aside the Delhi High Court's 2020 direction permitting retrospective rectification."
+     ]
+    },
+    {
+     "h": "5. The courts' safety valve: bona fide clerical errors",
+     "p": [
+      "The Bombay High Court in <i>Aberdare Technologies</i> (29 Jul 2024) allowed a supplier to correct GSTR-1 entries (wrong GSTIN / wrong table) for July 2021–January 2022 after the s.37(3) deadline, because there was no revenue loss and the buyer's ITC depended on it. The Supreme Court dismissed CBIC's SLP on <b>21 March 2025</b>, asked CBIC to make rectification timelines realistic, and observed that software limitations are no ground to refuse correction. It added that contrary High Court views (<i>Bar Code India</i>, <i>Yokohama</i>) prima facie were not good law, to be examined later.",
+      "High Courts have since applied this broadly — e.g., Madras HC (<i>Deepa Traders</i>, reported Apr 2025) and Karnataka HC (<i>H.S. Carries</i>, 4 Nov 2025, GSTIN errors in GSTR-1 for June–September 2022). The common test: (i) a genuine clerical or arithmetical error, (ii) no loss of revenue (tax already paid, only the head or GSTIN is wrong), and (iii) a third party's ITC depends on it. A plea to change the tax position itself — e.g., to claim more ITC — is unlikely to succeed after <i>Bharti Airtel</i>."
+     ]
+    },
+    {
+     "h": "6. The three-year bar (ss.37(5), 39(11))",
+     "p": [
+      "Inserted by the Finance Act, 2023 and in force from 1 October 2023 (Notification 28/2023-CT), these sub-sections stop a GSTR-1 or GSTR-3B being filed at all once three years have passed from its due date (s.44(2) and s.52(15) do the same for GSTR-9 and GSTR-8). The portal began enforcing it later; the exact go-live date has been reported differently by commentators — verify on the GSTN advisory. A portal route to apply for 'unbarring' has been reported since 2026, but approval is discretionary and it does not revive ITC already time-barred under s.16(4).",
+      "For a registration under cancellation or a non-filer, this is serious: an unfiled return means the tax is assessed under s.62 or ss.73/74/74A with interest and penalty, and the buyers lose ITC because the invoices never reach their 2B."
+     ]
+    },
+    {
+     "h": "7. Interaction and practical risk",
+     "p": [
+      "<b>Links:</b> s.16(2)(aa) and (d) (ITC needs GSTR-2B reflection and the buyer's own return), s.29(2)(c) (cancellation for non-filing), s.46–47 (notice to non-filer and late fee), s.50 (interest on late payment, on net cash liability), s.61 (scrutiny of returns, ASMT-10), s.62 (best-judgment assessment of non-filers), s.75(12) (self-assessed tax unpaid can be recovered directly), Rules 59–61A and 88C–88D.",
+      "<b>Risks in 2026:</b> (i) GSTR-1/3B mismatches trigger DRC-01B intimations and blocking of the next GSTR-1; (ii) the hard lock means a wrong GSTR-1 is now a wrong GSTR-3B — check GSTR-1 before the 11th, not after the 20th; (iii) never let the 30 November window pass with known errors; (iv) track returns approaching the three-year limit, especially for clients with suspended or cancelled registrations; (v) where a deadline has been missed on a genuine error, write to the jurisdictional officer first and then approach the High Court citing <i>Aberdare</i>."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Monthly return cycle under ss.37–39 (normal taxpayer)",
+    "steps": [
+     {
+      "label": "Supplier files GSTR-1 / IFF — outward supplies",
+      "ref": "s.37(1) · Rule 59 · by 11th (IFF 13th)",
+      "fail": "Not filed → next GSTR-1 and GSTR-3B blocked (ss.37(4), 39(10))"
+     },
+     {
+      "label": "Supplier corrects same-period errors in GSTR-1A",
+      "ref": "Rule 59(4A)",
+      "fail": "Missed → correction only in a later GSTR-1 within the s.37(3) window"
+     },
+     {
+      "label": "Buyer acts on invoices in IMS (accept / reject / pending)",
+      "ref": "s.38 as amended (from 1 Oct 2025)",
+      "fail": "No action → deemed accepted into 2B"
+     },
+     {
+      "label": "GSTR-2B generated — ITC available / not available",
+      "ref": "s.38(2) · Rule 60 · s.16(2)(aa)",
+      "fail": "Not in 2B → no ITC (Rule 36(4)); excess claim → DRC-01C (Rule 88D)"
+     },
+     {
+      "label": "GSTR-3B filed; liability auto-populated and locked",
+      "ref": "s.39(1) · Rule 61 · GSTN hard lock",
+      "fail": "Wrong GSTR-1 = wrong locked liability"
+     },
+     {
+      "label": "Tax paid by due date",
+      "ref": "s.39(7) · s.50",
+      "fail": "Late → interest (s.50) and late fee (s.47)"
+     },
+     {
+      "label": "Errors rectified by 30 Nov / annual return",
+      "ref": "ss.37(3), 39(9)",
+      "fail": "After deadline → only court route (Aberdare line)"
+     },
+     {
+      "label": "Return filed within 3 years of due date",
+      "ref": "ss.37(5), 39(11)",
+      "fail": "Barred → best-judgment assessment (s.62) and lost ITC for buyers"
+     }
+    ],
+    "end": "Self-assessment complete; open to scrutiny under s.61"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "How the return framework in ss.37–39 has tightened",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "GST launched with GSTR-1/2/3 matching design; GSTR-3B introduced as an interim summary return",
+       "tone": "key"
+      },
+      {
+       "date": "28 Oct 2021",
+       "label": "Union of India v. Bharti Airtel (SC) — GSTR-3B is self-assessment; no rectification outside s.39(9)",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Oct 2022",
+       "label": "Finance Act, 2022 rewrites ss.37–39: GSTR-2/3 dropped, GSTR-2B statutory, 30 November rectification deadline",
+       "tone": "warn"
+      },
+      {
+       "date": "1 Oct 2023",
+       "label": "Three-year bar in ss.37(5), 39(11) in force (Notification 28/2023-CT)",
+       "tone": "bad"
+      },
+      {
+       "date": "Jul 2024",
+       "label": "GSTR-1A introduced for same-period corrections (Rule 59(4A))",
+       "tone": "good"
+      },
+      {
+       "date": "21 Mar 2025",
+       "label": "CBIC v. Aberdare Technologies (SC) — SLP dismissed; bona fide GSTR-1 errors can be corrected late",
+       "tone": "key"
+      },
+      {
+       "date": "Jul 2025",
+       "label": "GSTR-3B outward liability hard-locked to GSTR-1/1A (GSTN advisory, 7 Jun 2025)",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Oct 2025",
+       "label": "Finance Act, 2025 amendments to ss.34(2) and 38 (IMS) in force",
+       "tone": "warn"
+      },
+      {
+       "date": "4 Nov 2025",
+       "label": "H.S. Carries (Karnataka HC) — GSTIN errors in 2022 GSTR-1s allowed to be corrected",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Eases compliance / favours taxpayer"
+      ],
+      [
+       "bad",
+       "Tightens / favours Revenue"
+      ],
+      [
+       "warn",
+       "Structural change"
+      ],
+      [
+       "key",
+       "Milestone / Supreme Court"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Can a GSTR-1 error still be fixed?",
+     "cols": [
+      "On the portal by the taxpayer",
+      "Within the statute",
+      "Court relief seen in 2025–26"
+     ],
+     "rows": [
+      {
+       "label": "Same period, before GSTR-3B is filed",
+       "v": [
+        "yes",
+        "yes",
+        "—"
+       ]
+      },
+      {
+       "label": "After GSTR-3B, before 30 Nov / annual return",
+       "v": [
+        "yes",
+        "yes",
+        "—"
+       ]
+      },
+      {
+       "label": "After 30 Nov / annual return, bona fide and revenue-neutral",
+       "v": [
+        "no",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "After 30 Nov, error changes the tax or ITC position",
+       "v": [
+        "no",
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "Return not filed for more than 3 years",
+       "v": [
+        "mid",
+        "no",
+        "mid"
+       ]
+      }
+     ],
+     "note": "yes = ✔, no = ✘, mid = discretionary or case-specific (e.g., the reported unbarring application), — = not needed. A simplified view of the cases cited here; facts decide."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 59",
+     "title": "Form and manner of furnishing details of outward supplies",
+     "gist": "GSTR-1 monthly or IFF for QRMP filers; Rule 59(4A) brings in GSTR-1A for same-period amendments; Rule 59(6) blocks GSTR-1 where GSTR-3B is pending or a Rule 88C/88D intimation is unanswered."
+    },
+    {
+     "ref": "Rule 60",
+     "title": "Auto-generated statement of ITC",
+     "gist": "GSTR-2A (dynamic) and GSTR-2B (static, generated on the 14th) — the statement under s.38."
+    },
+    {
+     "ref": "Rule 61",
+     "title": "Form and manner of furnishing return",
+     "gist": "GSTR-3B as the return under s.39(1); quarterly return for QRMP filers."
+    },
+    {
+     "ref": "Rule 61A",
+     "title": "Quarterly return for monthly payment (QRMP)",
+     "gist": "Option to file quarterly with monthly payment in PMT-06 by the 25th."
+    },
+    {
+     "ref": "Rules 88C / 88D",
+     "title": "Liability and ITC mismatch intimations",
+     "gist": "DRC-01B where GSTR-1 tax exceeds GSTR-3B; DRC-01C where GSTR-3B ITC exceeds GSTR-2B. Non-response blocks GSTR-1 filing."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 18/2022-CT",
+     "date": "28.09.2022",
+     "gist": "Brought the Finance Act, 2022 changes to ss.37, 38, 39 and 16 into force from 1 Oct 2022."
+    },
+    {
+     "ref": "Notification 28/2023-CT",
+     "date": "31.07.2023",
+     "gist": "Brought ss.137–162 of the Finance Act, 2023 into force (most from 1 Oct 2023), including the three-year bar in ss.37(5), 39(11), 44(2), 52(15).",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-28-2023.pdf"
+    },
+    {
+     "ref": "Notification 12/2024-CT",
+     "date": "10.07.2024",
+     "gist": "CGST (Amendment) Rules, 2024 — inserted Rule 59(4A) and Form GSTR-1A."
+    },
+    {
+     "ref": "GSTN advisory",
+     "date": "07.06.2025",
+     "gist": "Outward liability in GSTR-3B auto-populated from GSTR-1/1A becomes non-editable from the July 2025 tax period; corrections only through GSTR-1A."
+    },
+    {
+     "ref": "Notification 16/2025-CT",
+     "date": "17.09.2025",
+     "gist": "Brought the Finance Act, 2025 amendments to ss.34(2) and 38 (IMS, recipient actions) into force from 1 Oct 2025 (as reported — verify on CBIC)."
+    }
+   ],
+   "cases": [
+    {
+     "name": "M/s H.S. Carries v. State of Karnataka",
+     "court": "Karnataka HC",
+     "date": "04.11.2025",
+     "cite": "",
+     "held": "Allowed correction of a wrongly entered GSTIN in GSTR-1 for June–September 2022 after the ss.37(3)/39(9) deadlines; inadvertent error with no revenue loss; portal limits cannot block it.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Deepa Traders (petitioner)",
+     "court": "Madras HC",
+     "date": "reported 30.04.2025",
+     "cite": "2025 TAXSCAN (HC) 633",
+     "held": "Clerical errors in GSTR-1 may be rectified beyond the statutory timelines; denying buyers ITC for a seller's slip amounts to double tax; software limits are no answer.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Central Board of Indirect Taxes and Customs v. Aberdare Technologies Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "21.03.2025",
+     "cite": "SLP (C) Diary No. 6332/2025; 2025 LiveLaw (SC) 361",
+     "held": "Dismissed CBIC's SLP against the Bombay HC; asked CBIC to make rectification timelines realistic; prima facie disapproved Bar Code India and Yokohama (to be examined later).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Aberdare Technologies Pvt. Ltd. v. CBIC",
+     "court": "Bombay HC",
+     "date": "29.07.2024",
+     "cite": "WP No. 7912 of 2024",
+     "held": "Permitted correction of GSTR-1 for July 2021, November 2021 and January 2022 after the s.37(3) deadline; no loss of revenue; buyer's ITC depended on it.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Union of India v. Bharti Airtel Ltd.",
+     "court": "Supreme Court",
+     "date": "28.10.2021",
+     "cite": "",
+     "held": "GSTR-3B is a self-assessed return; rectification only in the manner and time in s.39(9); no right to reopen past returns for a refund.",
+     "status": "Binding"
+    },
+    {
+     "name": "Bharti Airtel Ltd. v. Union of India",
+     "court": "Delhi HC",
+     "date": "2020",
+     "cite": "",
+     "held": "Had read down para 4 of Circular 26/26/2017-GST and allowed retrospective rectification of GSTR-3B; reversed by the Supreme Court in 2021.",
+     "status": "Overridden"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GSTR-1 / IFF",
+     "use": "Outward supplies; monthly by the 11th, or IFF by the 13th for QRMP filers (months 1–2 of the quarter)."
+    },
+    {
+     "form": "GSTR-1A",
+     "use": "Amend or add records of the same tax period after GSTR-1 and before GSTR-3B."
+    },
+    {
+     "form": "IMS",
+     "use": "Buyer accepts, rejects or keeps invoices pending before GSTR-2B is generated."
+    },
+    {
+     "form": "GSTR-2B",
+     "use": "Static ITC statement under s.38; the cap for ITC in GSTR-3B."
+    },
+    {
+     "form": "GSTR-3B",
+     "use": "Monthly/quarterly self-assessed return and payment under s.39(1)."
+    },
+    {
+     "form": "PMT-06",
+     "use": "Monthly tax payment for QRMP filers in the first two months."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Hard-locking GSTR-3B: a new compliance milestone and its pitfalls",
+     "author": "R. Sahana and Derlene Joshna (Lakshmikumaran & Sridharan)",
+     "source": "LKS Insights",
+     "date": "19 Jun 2025 (updated 28 Jan 2026)",
+     "url": "https://www.lkslaw.com/insights/articles/hard-locking-gstr-3b-a-new-compliance-milestone-and-its-pitfalls",
+     "gist": "Questions the statutory basis of locking GSTR-3B liability through portal advisories and explains how it narrows the s.39(9) correction route."
+    },
+    {
+     "title": "'Timelines to rectify bonafide GST form errors must be realistic': Supreme Court asks CBIC to re-examine provisions",
+     "author": "Anmol Kaur Bawa",
+     "source": "LiveLaw",
+     "date": "27 Mar 2025",
+     "url": "https://www.livelaw.in/top-stories/timelines-to-rectify-bonafide-gst-form-errors-must-be-realistic-supreme-court-asks-cbic-to-re-examine-provisions-287762",
+     "gist": "Report of the Aberdare order: SLP dismissed, software limits rejected as a ground, and contrary HC rulings flagged for later review."
+    },
+    {
+     "title": "IMS deemed acceptance under GST: does 'no action = ITC' survive s.16(2) scrutiny?",
+     "author": "Bijoy Das",
+     "source": "TaxTMI",
+     "date": "2026",
+     "url": "https://www.taxtmi.com/article/detailed?id=16236",
+     "gist": "Argues that IMS acceptance proves only invoice reflection, examines the pre-October-2025 gap period and interest exposure under a locked GSTR-3B, and suggests a clarifying circular."
+    },
+    {
+     "title": "GST returns barred permanently after three years: the unbarring application exists, but do not plan around it",
+     "author": "Prabhakar Kumar, CA",
+     "source": "VittSphere",
+     "date": "16 Aug 2026",
+     "url": "https://one.vittsphere.com/blog/gst/gst-three-year-filing-bar-unbarring-application-2026/",
+     "gist": "Explains which returns are caught by the three-year bar, how the discretionary unbarring request works, and why it does not cure lost ITC."
+    }
+   ],
+   "checklist": [
+    "Review GSTR-1 against the sales register before the 11th; fix same-period errors through GSTR-1A before filing GSTR-3B.",
+    "Check customer GSTINs, place of supply and B2B/B2C classification — they decide the buyer's 2B and your locked liability.",
+    "Act on IMS before 2B generation each month; do not rely on deemed acceptance for doubtful invoices.",
+    "Respond to DRC-01B / DRC-01C intimations at once so GSTR-1 filing is not blocked.",
+    "Before 30 November each year (or before filing GSTR-9, if earlier), clear all known GSTR-1 and GSTR-3B errors of the previous FY.",
+    "List returns approaching the three-year bar, especially for suspended or cancelled registrations, and file them first.",
+    "For a missed deadline on a genuine, revenue-neutral error: document the error, apply to the jurisdictional officer, then consider a writ citing Aberdare.",
+    "Keep nil returns going — s.39(8) applies even in months with no supplies."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information portal — CGST Act, Rules, Notifications",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "Notification 28/2023-CT (GST Council)",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-28-2023.pdf"
+    },
+    {
+     "t": "Supreme Court order — CBIC v. Aberdare Technologies, 21.03.2025",
+     "url": "https://api.sci.gov.in/supremecourt/2025/6332/6332_2025_1_14_60295_Order_21-Mar-2025.pdf"
+    },
+    {
+     "t": "Bombay HC — Aberdare Technologies (Indian Kanoon)",
+     "url": "https://indiankanoon.org/doc/195460917/"
+    },
+    {
+     "t": "Karnataka HC — H.S. Carries (TaxO report)",
+     "url": "https://taxo.online/latest-news/25-11-2025-rectification-of-gstr-1-beyond-statutory-time-limits-permissible-where-error-is-bona-fide-and-revenue-neutral-karnataka-high-court/"
+    },
+    {
+     "t": "Madras HC — Deepa Traders (Taxscan)",
+     "url": "https://www.taxscan.in/madras-hc-permits-rectification-of-clerical-errors-in-gstr-beyond-statutory-timelines-under-cgst-act/512771"
+    }
+   ]
+  },
+  {
+   "id": "it-29",
+   "date": "2026-12-07",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "29",
+   "title": "Deductions related to employee welfare",
+   "chapter": "Chapter IV — Computation of Total Income (Profits and gains of business or profession)",
+   "old1961": "Sections 36(1)(iv), 36(1)(iva), 36(1)(v) and 36(1)(va), and sections 40A(7) and 40A(9) of the Income-tax Act, 1961. The case law below was decided under those sections and is carried over where the 2025 wording is the same in substance; the mapping is our own reading. The one deliberate change — the deadline for employees' PF/ESI contributions — is discussed separately.",
+   "tags": [
+    "PF",
+    "ESI",
+    "Employees' contribution",
+    "Gratuity",
+    "Superannuation",
+    "NPS 14%",
+    "Checkmate Services",
+    "Finance Act 2026"
+   ],
+   "summary": "Section 29 collects in one place the employer's deductions for contributions to provident, superannuation, pension and gratuity funds, the deduction for employees' own contributions that the employer deducts from wages, and the bars on gratuity provisions and other welfare-fund payments. The headline change: as amended by the Finance Act, 2026, employees' PF/ESI contributions are deductible if credited by the due date of the return under s.263(1) — reversing, for tax year 2026-27 onwards, the strict fund-law deadline that the Supreme Court enforced in Checkmate Services (2022).",
+   "glance": [
+    {
+     "k": "Who it applies to",
+     "v": "Every employer computing business or professional income under s.26"
+    },
+    {
+     "k": "Core rule",
+     "v": "Contributions to recognised/approved funds are deductible within limits; other welfare-fund payments and gratuity provisions are not"
+    },
+    {
+     "k": "Big change",
+     "v": "Employees' PF/ESI share: deductible if credited by the return due date (s.29(1)(e) as amended by Finance Act, 2026), from tax year 2026-27"
+    },
+    {
+     "k": "Old years",
+     "v": "Tax year 2025-26 and earlier: Checkmate Services (SC, 2022) — must be paid by the PF/ESI Act due date; ITATs treat the change as prospective"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "ss.36(1)(iv), (iva), (v), (va); 40A(7); 40A(9)"
+    },
+    {
+     "k": "Read with",
+     "v": "s.2(49) (income includes employees' contributions received), s.37 (actual-payment rule, old s.43B), s.124 (pension scheme), s.263(1) (return due date)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "29(1)(a)",
+     "t": "Any sum paid by the assessee as an employer by way of contribution towards a recognised provident fund or an approved superannuation fund, subject to such limits as may be prescribed and to such conditions as the Board may specify. [Paraphrased.]"
+    },
+    {
+     "sub": "29(1)(b)",
+     "t": "Any sum paid by the assessee as an employer by way of contribution towards a pension scheme referred to in section 124 on account of an employee, to the extent it does not exceed fourteen per cent of the salary of the employee in the tax year (salary for this purpose includes dearness allowance, if the terms of employment so provide, but excludes all other allowances and perquisites). [Paraphrased.]"
+    },
+    {
+     "sub": "29(1)(c)",
+     "t": "Any sum paid by the assessee as an employer by way of contribution towards an approved gratuity fund created by him for the exclusive benefit of his employees under an irrevocable trust. [Paraphrased.]"
+    },
+    {
+     "sub": "29(1)(d)",
+     "t": "Any provision made by the assessee for the purpose of payment of a sum by way of contribution towards an approved gratuity fund, or for the purpose of payment of any gratuity that has become payable during the tax year. [Paraphrased.]"
+    },
+    {
+     "sub": "29(1)(e)",
+     "t": "Any sum received by the assessee from any of his employees, to which section 2(49)(o) applies, if such sum is credited by the assessee to the employee's account in the relevant fund or funds on or before the due date of furnishing the return of income under section 263(1). [As amended by the Finance Act, 2026; before the amendment, 'due date' meant the date by which the employer had to credit the contribution under the relevant Act, rule, order, standing order, award, contract of service or otherwise. Paraphrased.]"
+    },
+    {
+     "sub": "29(2)",
+     "t": "(a) No deduction shall be allowed for any provision made by the assessee for payment of gratuity to his employees on their retirement or on termination of their employment for any reason, except as provided in sub-section (1)(d); (b) where any provision has been allowed under sub-section (1)(d), no deduction shall be allowed again in respect of the actual payment of gratuity. [Paraphrased.]"
+    },
+    {
+     "sub": "29(3)",
+     "t": "No deduction shall be allowed in respect of any sum paid by the assessee as an employer towards the setting up or formation of, or as contribution to, any fund, trust, company, association of persons, body of individuals, society or other institution for any purpose, except where such sum is so paid for the purposes and to the extent provided under sub-section (1)(a), (b) or (c), or as required by or under any other law for the time being in force. [Paraphrased.]"
+    }
+   ],
+   "textNote": "The full statutory text is on the Income Tax Department's section page; it is paraphrased here clause by clause rather than reproduced, and the bracketed notes are ours. The wording of s.29(1)(e) after the Finance Act, 2026 is summarised from the Department's page and the Finance Bill, 2026 (clause 31) — check the enacted text before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: welfare spending, but only through controlled channels",
+     "p": [
+      "Section 29 allows an employer to deduct money it sends into recognised, approved or statutory employee funds, while s.29(2) and (3) stop two old abuses: deducting unfunded provisions (especially for gratuity) and parking profits in private 'welfare' trusts. It is the direct successor of ss.36(1)(iv)–(va), 40A(7) and 40A(9) of the 1961 Act, now in one section.",
+      "Read it with s.37 of the 2025 Act (the successor to s.43B): the <i>employer's own</i> contribution to PF, superannuation or gratuity funds is still deductible only when actually paid, on or before the return due date. Section 29 sets <i>what</i> is deductible; s.37 sets <i>when</i>."
+     ]
+    },
+    {
+     "h": "2. Employer contributions — clauses (a) to (c)",
+     "p": [
+      "<b>(a) Provident and superannuation funds:</b> only <i>recognised</i> PF and <i>approved</i> superannuation funds qualify, within prescribed limits (now in the Income-tax Rules, 2026). Contributions to an unrecognised fund fall under the s.29(3) bar unless another law requires them. <b>(b) Pension scheme (NPS):</b> deductible up to 14% of salary (basic plus DA where it counts for retirement benefits). <b>(c) Gratuity fund:</b> only an approved fund under an irrevocable trust for the exclusive benefit of employees.",
+      "The 1961-Act case law on these clauses carries over: deduction depends on recognition or approval being in place for the year, and an ordinary payment to an unapproved trust remains caught by the bar that s.40A(9) used to impose."
+     ]
+    },
+    {
+     "h": "3. Gratuity provisions — clause (d) and s.29(2)",
+     "p": [
+      "A provision for gratuity is deductible only if it is for contribution to an approved gratuity fund, or for gratuity that has actually become payable during the tax year. Any other provision, even if actuarially computed, is not deductible, and once a provision has been allowed, the later payment cannot be deducted again. This reproduces s.40A(7). In <i>Shree Sajjan Mills Ltd. v. CIT</i> (SC, 1985) the Supreme Court held that after s.40A(7) a gratuity provision is deductible only within these conditions — that reasoning continues under s.29(2)."
+     ]
+    },
+    {
+     "h": "4. Employees' contributions — the Checkmate rule and its reversal",
+     "p": [
+      "Money an employer deducts from wages for PF/ESI is the employee's money. Section 2(49) treats it as the employer's income, and s.29(1)(e) gives a matching deduction only if it is credited to the fund in time. Under the 1961 Act (s.36(1)(va)), the Supreme Court held in <b><i>Checkmate Services (P) Ltd. v. CIT</i></b> (12 Oct 2022) that 'due date' meant the deadline under the PF/ESI law, and that the s.43B grace period up to the return due date did not help. Explanation 2 to s.36(1)(va) and Explanation 5 to s.43B (Finance Act, 2021) had already said the same.",
+      "The 2025 Act originally kept that rule. The <b>Finance Act, 2026</b> amended s.29(1)(e) so that the credit only needs to be made by the due date of the return under s.263(1). This applies from tax year 2026-27. For earlier years the old rule stands: the Delhi High Court in <i>Woodland (Aero Club)</i> (8 Sep 2025) upheld disallowance and a s.143(1) adjustment on that basis, and ITAT Delhi in <i>MI2C Business Enterprises</i> (reported 18 Jun 2026) refused to apply the new Act's relaxation to AYs 2017-18 to 2019-20, calling it prospective. Expect taxpayers to argue that the change is curative and should apply to pending appeals; so far that argument has not succeeded in the rulings we found."
+     ]
+    },
+    {
+     "h": "5. The residual bar — s.29(3)",
+     "p": [
+      "Any other payment to a fund, trust, company, AOP, BOI, society or institution set up for employees is not deductible, unless it falls within (a)–(c) or is required by another law (for example, labour welfare fund levies under state law, or ESI employer contributions under the ESI Act). Courts under s.40A(9) allowed direct welfare spending on employees (canteens, medical expenses, staff events) because it is not a <i>contribution to a fund</i>; the bar is aimed at routing money through intermediate bodies. That distinction should continue."
+     ]
+    },
+    {
+     "h": "6. Practical risk",
+     "p": [
+      "For FY 2025-26 and earlier: late payment of employees' PF/ESI share — even by a day — will be disallowed, and the CPC adjusts it automatically from clause 20(b) of the tax audit report. For tax year 2026-27 onwards: the income-tax exposure falls away if the money reaches the fund by the return due date, but late payment still attracts interest and damages under the EPF and ESI laws, and wilful non-deposit of deducted amounts can be a criminal offence under those laws. The new rule relieves the tax, not the labour-law consequences."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Employees' PF/ESI contribution: when is it deductible?",
+    "left": {
+     "h": "Income-tax Act, 1961 (tax year 2025-26 and earlier)",
+     "items": [
+      "s.36(1)(va) with Explanations (Finance Act, 2021)",
+      "Due date = date under the PF/ESI Act, rules or scheme",
+      "s.43B grace period does not apply",
+      "Checkmate Services (SC, 2022) applies",
+      "Late by a day → whole amount disallowed; CPC adjusts under s.143(1)"
+     ]
+    },
+    "right": {
+     "h": "Income-tax Act, 2025 (tax year 2026-27 onwards)",
+     "items": [
+      "s.29(1)(e) as amended by the Finance Act, 2026",
+      "Due date = due date of return under s.263(1)",
+      "Same deadline as employer's own contribution under s.37",
+      "Checkmate no longer decides the tax question",
+      "PF/ESI-law interest, damages and prosecution still apply"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Employees' PF/ESI contributions: how the deduction rule moved",
+     "events": [
+      {
+       "date": "1 Apr 2021",
+       "label": "Finance Act, 2021 adds Explanations to ss.36(1)(va) and 43B: fund-law due date governs; s.43B does not help",
+       "tone": "bad"
+      },
+      {
+       "date": "12 Oct 2022",
+       "label": "Checkmate Services v. CIT (SC) — late deposit of employees' contributions not deductible",
+       "tone": "key"
+      },
+      {
+       "date": "8 Sep 2025",
+       "label": "Woodland (Aero Club) (Delhi HC) — disallowance and s.143(1) adjustment upheld",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Feb 2026",
+       "label": "Finance Bill, 2026 (clause 31) proposes return due date test in s.29(1)(e)",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force; amended s.29(1)(e) applies from tax year 2026-27",
+       "tone": "key"
+      },
+      {
+       "date": "Jun 2026",
+       "label": "MI2C Business Enterprises (ITAT Delhi, reported 18 Jun 2026) — relaxation is prospective; old years stay under Checkmate",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours employer"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "warn",
+       "Transition point"
+      ],
+      [
+       "key",
+       "Milestone / Supreme Court"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Which deadline decides the deduction?",
+     "cols": [
+      "PF/ESI-law due date",
+      "Return due date (s.263(1))",
+      "Approval / recognition needed"
+     ],
+     "rows": [
+      {
+       "label": "Employees' share — tax year 2026-27 onwards (s.29(1)(e))",
+       "v": [
+        "no",
+        "yes",
+        "—"
+       ]
+      },
+      {
+       "label": "Employees' share — FY 2025-26 and earlier (s.36(1)(va), 1961)",
+       "v": [
+        "yes",
+        "no",
+        "—"
+       ]
+      },
+      {
+       "label": "Employer's PF / superannuation contribution (s.29(1)(a) + s.37)",
+       "v": [
+        "no",
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Employer's NPS contribution (s.29(1)(b))",
+       "v": [
+        "—",
+        "mid",
+        "—"
+       ]
+      },
+      {
+       "label": "Gratuity provision (s.29(1)(d))",
+       "v": [
+        "—",
+        "mid",
+        "yes"
+       ]
+      }
+     ],
+     "note": "yes = the test applies, no = it does not, mid = depends on the facts (e.g., whether the payment-based rule in s.37 is triggered), — = not relevant. Our simplified reading; check the provisions for each case."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.36(1)(iv) — Recognised PF / approved superannuation fund",
+     "new": "s.29(1)(a)",
+     "note": "Same; limits in the 2026 Rules"
+    },
+    {
+     "old": "s.36(1)(iva) — Pension scheme (s.80CCD)",
+     "new": "s.29(1)(b)",
+     "note": "14% of salary; scheme now in s.124"
+    },
+    {
+     "old": "s.36(1)(v) — Approved gratuity fund",
+     "new": "s.29(1)(c)",
+     "note": "Same"
+    },
+    {
+     "old": "s.40A(7)(b) — Gratuity provision exceptions",
+     "new": "s.29(1)(d)",
+     "note": "Now framed as an allowance"
+    },
+    {
+     "old": "s.36(1)(va) — Employees' contributions",
+     "new": "s.29(1)(e)",
+     "note": "Due date changed to return due date by Finance Act, 2026"
+    },
+    {
+     "old": "s.40A(7)(a) — Bar on gratuity provision",
+     "new": "s.29(2)",
+     "note": "Same, with no-double-deduction rule"
+    },
+    {
+     "old": "s.40A(9) — Bar on other welfare-fund contributions",
+     "new": "s.29(3)",
+     "note": "Same"
+    },
+    {
+     "old": "s.43B(b) — Employer contribution on payment",
+     "new": "s.37 (2025 Act)",
+     "note": "Actual-payment rule continues"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026",
+     "title": "Recognised PF and approved superannuation / gratuity funds",
+     "gist": "Limits and conditions for clauses (a) and (c), and the approval framework for funds, carried over from Parts A–C of Schedule IV and Rules 67–111 of the 1962 Rules (our mapping — verify rule numbers)."
+    },
+    {
+     "ref": "Tax audit report (Form 3CD successor)",
+     "title": "Reporting of employees' contributions",
+     "gist": "The audit report records the date each employees' contribution was due and paid; CPC uses it for automatic adjustments."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Finance Act, 2026",
+     "date": "2026",
+     "gist": "Amended s.29(1)(e) so that employees' contributions credited by the return due date under s.263(1) are deductible; applies from tax year 2026-27."
+    },
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026 — limits and approval conditions for funds under s.29."
+    },
+    {
+     "ref": "No s.29-specific circular",
+     "date": "as of 07.12.2026",
+     "gist": "In our search we found no CBDT circular specifically on s.29 of the 2025 Act."
+    }
+   ],
+   "cases": [
+    {
+     "name": "MI2C Business Enterprises Pvt. Ltd. v. Revenue",
+     "court": "ITAT Delhi",
+     "date": "reported 18.06.2026",
+     "cite": "AYs 2017-18 to 2019-20",
+     "held": "Upheld s.36(1)(va) disallowance of late employees' PF/ESI deposits following Checkmate; the 2025 Act's relaxation is prospective from 1 April 2026 and does not apply to earlier years.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Woodland (Aero Club) Pvt. Ltd. v. Revenue",
+     "court": "Delhi HC",
+     "date": "08.09.2025",
+     "cite": "Appeal from ITA No. 2293/Del/2022 (AY 2019-20)",
+     "held": "Employees' contributions are deductible only if deposited by the PF/ESI Act due date; s.143(1)(a) adjustment valid where dates are disclosed in Form 3CD.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "SRC Projects Pvt. Ltd. v. ACIT",
+     "court": "ITAT Chennai",
+     "date": "reported 19.11.2025",
+     "cite": "AY 2017-18",
+     "held": "Disallowance of delayed employees' PF/ESI upheld following Checkmate; s.143(1)(a) adjustment valid; Raj Kumar Bothra (Chhattisgarh HC) distinguished as a pre-Checkmate case.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Checkmate Services (P) Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "12.10.2022",
+     "cite": "(2022) 448 ITR 518",
+     "held": "Employees' contributions must be deposited by the due date under the PF/ESI law to be deductible under s.36(1)(va); s.43B does not extend the time. Governs years up to tax year 2025-26; displaced for later years by the Finance Act, 2026 amendment.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Alom Extrusions Ltd.",
+     "court": "Supreme Court",
+     "date": "2009",
+     "cite": "(2009) 319 ITR 306",
+     "held": "The Finance Act, 2003 amendment to s.43B was curative and retrospective; the employer's own contribution paid by the return due date is deductible. Now reflected in s.37 of the 2025 Act.",
+     "status": "Binding"
+    },
+    {
+     "name": "Shree Sajjan Mills Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "1985",
+     "cite": "(1985) 156 ITR 585",
+     "held": "After s.40A(7), a provision for gratuity is deductible only within its conditions (approved fund or gratuity payable in the year).",
+     "status": "Binding"
+    },
+    {
+     "name": "No reported ruling yet on s.29 of the 2025 Act",
+     "court": "—",
+     "date": "as of 07.12.2026",
+     "cite": "",
+     "held": "In our search we found no reported judgment construing s.29 itself. Whether the Finance Act, 2026 change is curative for pending years remains open — verify before advising.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Tax audit report (Income-tax Rules, 2026)",
+     "use": "Reports due dates and actual dates of deposit of employees' contributions; drives CPC adjustments."
+    },
+    {
+     "form": "ITR for tax year 2026-27",
+     "use": "First return in which the return-due-date test under amended s.29(1)(e) applies."
+    },
+    {
+     "form": "EPF ECR / ESIC monthly challan",
+     "use": "Evidence of the date each employees' contribution was credited to the fund."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Employee contribution to PF/ESIC allowable if paid by ITR due date",
+     "author": "TaxGuru editorial",
+     "source": "TaxGuru",
+     "date": "2 Feb 2026",
+     "url": "https://taxguru.in/income-tax/employee-contribution-pf-esic-allowable-paid-itr-due-date.html",
+     "gist": "Explains clause 31 of the Finance Bill, 2026: the s.29(1)(e) deadline moves to the return due date, prospectively from tax year 2026-27."
+    },
+    {
+     "title": "Section 29 Income Tax Act 2025: which employee welfare deductions are allowed?",
+     "author": "AapTaxLaw team",
+     "source": "AapTaxLaw",
+     "date": "30 Nov 2026",
+     "url": "https://www.aaptaxlaw.com/income-tax-act-2025/section-29-income-tax-act-2025-employee-welfare-deductions.html",
+     "gist": "Clause-by-clause guide mapping s.29 to the old ss.36 and 40A, with a warning to test employer and employee contributions separately."
+    },
+    {
+     "title": "ITAT: employees' PF/ESI contributions paid late cannot claim deduction",
+     "author": "Vanshika Verma",
+     "source": "StudyCafe",
+     "date": "18 Jun 2026",
+     "url": "https://studycafe.in/itat-employees-pf-esi-contributions-paid-late-cannot-claim-deduction-under-income-tax-424298.html",
+     "gist": "Report of the ITAT Delhi ruling treating the new Act's relaxation as prospective."
+    },
+    {
+     "title": "Income-tax deduction of employees' PF/ESI allowable only if deposited by the statutory due date: Delhi HC",
+     "author": "Yogitha S. Yogesh",
+     "source": "Taxscan",
+     "date": "12 Sep 2025",
+     "url": "https://www.taxscan.in/top-stories/income-tax-deduction-claim-of-employees-contribution-to-pf-or-esi-is-allowable-only-if-deposited-on-or-before-statutory-due-date-under-esipf-act-delhi-hc-1432458",
+     "gist": "Case note on Woodland (Aero Club): Checkmate applied and the CPC adjustment route upheld."
+    }
+   ],
+   "checklist": [
+    "For FY 2025-26 (AY 2026-27) audits, list every employees' PF/ESI deposit made after the PF/ESI due date — it is still disallowable.",
+    "From tax year 2026-27, make sure all employees' contributions reach the fund before the return due date under s.263(1).",
+    "Keep paying on the labour-law due dates anyway: EPF/ESI interest, damages and prosecution are unaffected.",
+    "Check that the PF is recognised and the superannuation/gratuity funds are approved for the whole year before claiming clauses (a) and (c).",
+    "Cap NPS employer contributions at 14% of salary (basic + DA where it counts).",
+    "Disallow gratuity provisions unless for an approved fund or gratuity actually payable in the year; do not claim the later payment again.",
+    "Review payments to staff trusts or welfare societies — they are barred unless required by another law.",
+    "In appeals for older years, do not rely on the 2026 amendment alone; current rulings treat it as prospective."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, section 29",
+     "url": "https://www.incometaxindia.gov.in/w/section-29-207"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025 (home)",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "t": "Finance Bill, 2026 (incometaxindia)",
+     "url": "https://incometaxindia.gov.in/Budgets%20and%20Bills/2026/Finance_Bill-2026.pdf"
+    },
+    {
+     "t": "TaxGuru — Finance Bill 2026 change on PF/ESI",
+     "url": "https://taxguru.in/income-tax/employee-contribution-pf-esic-allowable-paid-itr-due-date.html"
+    },
+    {
+     "t": "Taxscan — Delhi HC, Woodland (Aero Club)",
+     "url": "https://www.taxscan.in/top-stories/income-tax-deduction-claim-of-employees-contribution-to-pf-or-esi-is-allowable-only-if-deposited-on-or-before-statutory-due-date-under-esipf-act-delhi-hc-1432458"
+    }
+   ]
   }
  ],
  "updates": [
@@ -14371,11 +15354,34 @@
      "url": "https://www.corplawupdates.in/updates/cbdt-notification-161-2026-rule-75-dtaa-form-41a"
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "act": "GST",
+   "items": [
+    {
+     "t": "GSTAT Kolkata (CCE Kolkata North v. Tea Beverages Exporters, APL/26/KLK/2026, reported 5 Dec 2026): ITC on July–December 2022 invoices availed in January–March 2023 can be included in that quarter's refund claim, as both periods fall in FY 2022-23; a debit note for rejected goods is not turnover.",
+     "url": "https://www.jurishour.in/gst/itc-months-eligible-refund-same-fy/"
+    },
+    {
+     "t": "GSTAT Kolkata (APL/56/KLK/2026, reported 5 Dec 2026): the EOU procedure in Circulars 14/14/2017 and 125/44/2019 does not apply to an EPCG authorisation holder claiming deemed-export refund; Revenue's appeal dismissed and a ₹40.92 lakh refund upheld. Party name not reported — verify.",
+     "url": "https://www.jurishour.in/gst/eou-export-refund-epcg-authorisation-holder/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Punjab & Haryana HC (Bharat Bhushan Gupta HUF v. ITO, CWP 23434/2026 & connected, 2 Dec 2026): reassessment cannot be reopened merely to verify loans and liabilities shown in audited accounts without information that income has escaped; notices and orders for three years quashed.",
+     "url": "https://www.livelawbiz.com/income-tax/high-court/income-tax-reassessment-cannot-be-initiated-merely-to-verify-liabilities-disclosed-in-audited-accounts-punjab-haryana-high-court-561116"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "37–39",
    "41",
    "44",
    "49",
@@ -14407,7 +15413,6 @@
    "171"
   ],
   "IT": [
-   "29",
    "30–34",
    "35",
    "56–57",
