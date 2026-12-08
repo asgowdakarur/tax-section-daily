@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-07",
+ "lastUpdated": "2026-12-08",
  "entries": [
   {
    "id": "gst-16",
@@ -14902,6 +14902,992 @@
      "url": "https://www.taxscan.in/top-stories/income-tax-deduction-claim-of-employees-contribution-to-pf-or-esi-is-allowable-only-if-deposited-on-or-before-statutory-due-date-under-esipf-act-delhi-hc-1432458"
     }
    ]
+  },
+  {
+   "id": "gst-41",
+   "date": "2026-12-08",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "41",
+   "title": "Availment of input tax credit",
+   "chapter": "Chapter IX — Returns",
+   "tags": [
+    "ITC",
+    "Self-assessment",
+    "Rule 37A",
+    "Reversal",
+    "Re-availment",
+    "s.50(3) interest",
+    "Supplier default"
+   ],
+   "summary": "Section 41 is the 'how' of input tax credit: a registered person avails eligible credit as self-assessed in the return, and it goes straight to the electronic credit ledger. Sub-section (2) is the safety valve that courts relied on in 2026 to uphold s.16(2)(c): if the supplier has not paid the tax, the buyer reverses the credit with interest, and may take it back once the supplier pays.",
+   "glance": [
+    {
+     "k": "Who it applies to",
+     "v": "Every registered person availing ITC in GSTR-3B"
+    },
+    {
+     "k": "Core rule",
+     "v": "Eligible ITC is availed as self-assessed in the return and credited to the electronic credit ledger — no longer 'provisional'"
+    },
+    {
+     "k": "Supplier default",
+     "v": "s.41(2) + Rule 37A: reverse with interest if the supplier has not paid; re-avail when the supplier pays"
+    },
+    {
+     "k": "Current text in force",
+     "v": "From 1 Oct 2022 (Finance Act, 2022; Notification 18/2022-CT); provisional-credit model and ss.42–43 matching dropped"
+    },
+    {
+     "k": "Hot issue (2026)",
+     "v": "Rajasthan HC (Sumetco Alloys, 13 Aug 2026) treats s.41(2) as making denial contingent and reversible; GSTAT Prayagraj (30 Nov 2026) denied ITC to a buyer who had paid a defaulting supplier"
+    },
+    {
+     "k": "Key forms",
+     "v": "GSTR-3B Table 4, GSTR-2B / IMS, Electronic Credit Reversal and Re-claimed Statement, DRC-01C"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Every registered person shall, subject to such conditions and restrictions as may be prescribed, be entitled to avail the credit of eligible input tax, as self-assessed, in his return and such amount shall be credited to his electronic credit ledger."
+    },
+    {
+     "sub": "(2)",
+     "t": "The credit of input tax availed by a registered person under sub-section (1) in respect of such supplies of goods or services or both, the tax payable whereon has not been paid by the supplier, shall be reversed along with applicable interest, in such manner as may be prescribed:"
+    },
+    {
+     "sub": "Proviso to (2)",
+     "t": "Provided that where the said supplier makes payment of the tax payable in respect of the aforesaid supplies, the said registered person may re-avail the amount of credit reversed by him in such manner as may be prescribed."
+    },
+    {
+     "sub": "Earlier text (1 Jul 2017 – 30 Sep 2022)",
+     "t": "[Condensed] The old s.41 allowed credit of eligible input tax, as self-assessed, to be credited to the ledger on a provisional basis, and allowed that provisional credit to be used only to pay self-assessed output tax. Final acceptance was to follow matching under ss.42 and 43, which never became operational and were omitted by the Finance Act, 2022."
+    }
+   ],
+   "textNote": "Current text as substituted by the Finance Act, 2022 with effect from 1 October 2022. The pre-2022 text is condensed. Confirm against the CBIC Tax Information portal before quoting in a reply or appeal.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: from provisional credit to self-assessed credit",
+     "p": [
+      "The 2017 design was a three-step loop: the buyer took credit provisionally (old s.41), the system matched it with the supplier's return (s.42) and mismatches were reversed. Because GSTR-2 and GSTR-3 were suspended in 2017, the matching never ran. Instead, the Government tightened credit through Rule 36(4) in stages, from a 20% cushion in October 2019 to no cushion beyond GSTR-2B from 1 January 2022.",
+      "The Finance Act, 2022 rewrote s.41 to match that practice. The word <i>provisional</i> was dropped, ss.42 and 43 were omitted, and a supplier-default mechanism was moved into s.41(2). The section now only says <b>how</b> credit is taken and when it must go back; <b>whether</b> credit is available is still decided by ss.16 to 18 and the rules."
+     ]
+    },
+    {
+     "h": "2. Section 41(1): 'eligible' and 'as self-assessed'",
+     "p": [
+      "Two words carry the weight. <b>Eligible</b> points back to s.16 (conditions), s.17 (apportionment and blocked credits) and Rule 36(4) (GSTR-2B ceiling). Taking credit in GSTR-3B does not make it eligible. <b>As self-assessed</b> confirms the return is the taxpayer's own assessment, which is how the Supreme Court described GSTR-3B in <i>Union of India v. Bharti Airtel</i> (2021).",
+      "Self-assessment cuts both ways. The taxpayer carries the risk of an ineligible claim, but the act of self-assessing is not, by itself, a concealment. The GSTAT Thiruvananthapuram bench in <i>Santhome Latex Enterprises</i> (reported 23 Aug 2026) held that merely availing ineligible self-assessed ITC does not amount to suppression for s.74. That matters for limitation and penalty: unless Revenue shows something more, the proceeding belongs under s.73 or s.74A's non-fraud limb."
+     ]
+    },
+    {
+     "h": "3. Section 41(2) and Rule 37A: reversal when the supplier has not paid",
+     "p": [
+      "Rule 37A (inserted by Notification 26/2022-CT, 26 Dec 2022) sets the mechanics. If the supplier has not furnished GSTR-3B for the relevant period by 30 September after the end of the financial year, the buyer must reverse the credit linked to that supplier's GSTR-1/IFF in a GSTR-3B filed by 30 November. As amended in 2023, the rule says that if it is not reversed by then, the amount is payable with interest under s.50 — whether interest also runs from an earlier utilisation date is debated, so <i>verify</i> before advising.",
+      "<b>A gap to watch:</b> Rule 37A is triggered only when the supplier has not filed GSTR-3B at all. Where the supplier filed but under-paid, Rule 37A does not apply and the department uses s.16(2)(c) with a s.73 or s.74 notice instead. Many 2025–26 notices are of this second kind."
+     ]
+    },
+    {
+     "h": "4. Why s.41(2) decided the s.16(2)(c) cases",
+     "p": [
+      "In upholding s.16(2)(c), the Gujarat High Court (<i>Maruti Enterprise</i>, May 2026, SLPs dismissed in <i>Bhandari Scrap Traders</i>, July 2026) read it with s.41(2) and Rule 37A. The Rajasthan High Court in <i>Sumetco Alloys</i> (13 Aug 2026) went further: because s.41(2) lets the buyer re-avail once the supplier pays, the denial is contingent and reversible, not final, and so not arbitrary.",
+      "Commentators (for example, Trilegal's May 2026 analysis) point out the limit of that reasoning: re-availment is relief after the event, and meanwhile the buyer bears the cash-flow cost, interest and pre-deposit. In practice, tribunals are now applying s.16(2)(c) strictly — the GSTAT Prayagraj bench in <i>Jai Bhawani Enterprises</i> (30 Nov 2026) denied credit to a buyer who had paid the supplier. The Allahabad High Court in <i>Garg Duplex & Paper Mills</i> (reported 23 Nov 2026) required fresh adjudication within four months and kept the appellate findings that favoured the buyer, which shows that the facts and procedure still decide many cases."
+     ]
+    },
+    {
+     "h": "5. Interest on reversal: s.50(3) and Rule 88B",
+     "p": [
+      "Section 50(3), substituted retrospectively from 1 July 2017 by the Finance Act, 2022, charges interest (18%) only where ITC is <b>wrongly availed and utilised</b>. Rule 88B(3) treats credit as utilised when the balance in the credit ledger falls below the wrongly availed amount, and only to the extent of that fall.",
+      "Tribunals are applying this strictly. The GSTAT Raipur bench (reported 7 Dec 2026) limited interest to the ₹4.31 lakh actually utilised out of the credit in question. If credit is reversed under s.41(2) before it is used — for example, because the ledger balance never fell below it — work out interest on the utilised portion only, and show the ledger balance month by month."
+     ]
+    },
+    {
+     "h": "6. Re-availment and reporting",
+     "p": [
+      "Circular 170/02/2022-GST (6 Jul 2022) tells taxpayers where to report: reversals in Table 4(B) of GSTR-3B (4(B)(2) for those that may be reclaimed) and reclaims in Table 4(A)(5) with a disclosure in 4(D)(1). GSTN's Electronic Credit Reversal and Re-claimed Statement keeps a running balance of temporarily reversed credit so that reclaims cannot exceed what was reversed.",
+      "The proviso to s.41(2) sets no time limit for re-availment. The better view is that taking back credit that was already availed and reversed is not a fresh availment caught by s.16(4), but there is no settled ruling on this; re-avail promptly once the supplier's payment shows up, and keep the evidence."
+     ]
+    },
+    {
+     "h": "7. Practical risk map",
+     "p": [
+      "Most exposure under s.41 now comes from three points: suppliers who file GSTR-1 but not GSTR-3B (Rule 37A, every 30 September/30 November), suppliers whose registration is cancelled with retrospective effect (s.16(2)(c) notices), and interest computed on the full credit rather than the utilised portion. Build a vendor-compliance check into the payment cycle, keep the credit reversal statement reconciled with Table 4, and in any reply separate the eligibility question (s.16) from the mechanics (s.41) and the interest (s.50(3), Rule 88B)."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Life cycle of a credit under s.41",
+    "steps": [
+     {
+      "label": "Invoice in GSTR-2B / IMS and conditions of ss.16–17 met",
+      "ref": "s.16 · s.17 · Rule 36(4)",
+      "fail": "Not eligible → do not avail"
+     },
+     {
+      "label": "Avail as self-assessed in GSTR-3B Table 4(A)",
+      "ref": "s.41(1) · s.39",
+      "fail": "Credit outside a return is not possible"
+     },
+     {
+      "label": "Credited to the electronic credit ledger",
+      "ref": "s.41(1) · s.49",
+      "fail": "—"
+     },
+     {
+      "label": "Supplier files GSTR-3B by 30 September after the FY?",
+      "ref": "Rule 37A",
+      "fail": "No → reverse in GSTR-3B by 30 November (Table 4(B)(2))"
+     },
+     {
+      "label": "Supplier paid the tax in full?",
+      "ref": "s.16(2)(c) · s.41(2)",
+      "fail": "Short payment → exposure to s.73/74 notice; reverse with interest on utilised portion"
+     },
+     {
+      "label": "Supplier pays later",
+      "ref": "Proviso to s.41(2)",
+      "fail": "Until then credit stays reversed"
+     },
+     {
+      "label": "Re-avail in Table 4(A)(5); disclose in 4(D)(1)",
+      "ref": "Circular 170/02/2022-GST · credit reversal statement",
+      "fail": "Reclaim cannot exceed reversed balance"
+     }
+    ],
+    "end": "Credit stands; interest (if any) limited to utilised amount — s.50(3), Rule 88B(3)"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "How s.41 and its rules have changed",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "Original s.41: provisional credit, to be confirmed by matching under ss.42–43 (never operational)",
+       "tone": "warn"
+      },
+      {
+       "date": "9 Oct 2019",
+       "label": "Rule 36(4) caps credit not reflected in GSTR-2A at 20% (Notification 49/2019-CT)",
+       "tone": "bad"
+      },
+      {
+       "date": "28 Oct 2021",
+       "label": "Bharti Airtel (SC): GSTR-3B is self-assessment; ITC is a concession",
+       "tone": "key"
+      },
+      {
+       "date": "1 Jan 2022",
+       "label": "Rule 36(4): no credit beyond GSTR-2B (Notification 40/2021-CT)",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Oct 2022",
+       "label": "Substituted s.41 in force: self-assessed credit, reversal and re-availment; ss.42–43 omitted",
+       "tone": "key"
+      },
+      {
+       "date": "26 Dec 2022",
+       "label": "Rule 37A inserted (Notification 26/2022-CT)",
+       "tone": "warn"
+      },
+      {
+       "date": "24 Jul 2026",
+       "label": "Bhandari Scrap Traders (SC): SLPs against Gujarat HC on s.16(2)(c) dismissed",
+       "tone": "key"
+      },
+      {
+       "date": "13 Aug 2026",
+       "label": "Sumetco Alloys (Raj HC): s.41(2) makes denial contingent and reversible",
+       "tone": "bad"
+      },
+      {
+       "date": "30 Nov 2026",
+       "label": "Jai Bhawani Enterprises (GSTAT Prayagraj): no ITC where supplier unpaid, even for a buyer who paid",
+       "tone": "bad"
+      }
+     ],
+     "legend": [
+      [
+       "warn",
+       "Procedure"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "key",
+       "Milestone / Supreme Court"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Rule 36(4): extra credit allowed above what suppliers uploaded",
+     "unit": "%",
+     "data": [
+      {
+       "label": "9 Oct 2019 (N 49/2019-CT)",
+       "value": 20
+      },
+      {
+       "label": "1 Jan 2020 (N 75/2019-CT)",
+       "value": 10
+      },
+      {
+       "label": "1 Jan 2021 (N 94/2020-CT)",
+       "value": 5
+      },
+      {
+       "label": "1 Jan 2022 (N 40/2021-CT)",
+       "value": 0
+      }
+     ],
+     "note": "Percentage of eligible credit reflected in GSTR-2A/2B that could be claimed in addition. From 1 Jan 2022 credit is limited to GSTR-2B. This tightening is what the 2022 rewrite of s.41 put into the statute."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 36(4)",
+     "title": "Credit limited to GSTR-2B",
+     "gist": "From 1 Jan 2022 no credit can be availed unless the invoice is furnished by the supplier and communicated in GSTR-2B — the 'prescribed condition' that s.41(1) refers to."
+    },
+    {
+     "ref": "Rule 37A",
+     "title": "Reversal where supplier has not filed GSTR-3B",
+     "gist": "Supplier not filed GSTR-3B by 30 September after the FY → buyer reverses by 30 November; re-avail after supplier files and pays. Amended in 2023 to the current 30 November timeline."
+    },
+    {
+     "ref": "Rule 37",
+     "title": "Non-payment to supplier within 180 days",
+     "gist": "Separate reversal under the second proviso to s.16(2); also re-availed on payment."
+    },
+    {
+     "ref": "Rule 88B",
+     "title": "Manner of computing interest",
+     "gist": "Rule 88B(3): interest on wrongly availed ITC only where and to the extent utilised, i.e., when the ledger balance falls below the wrongly availed amount."
+    },
+    {
+     "ref": "Rule 88D",
+     "title": "GSTR-3B credit above GSTR-2B",
+     "gist": "System intimation in DRC-01C where availed credit exceeds what 2B supports."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 18/2022-CT",
+     "date": "28.09.2022",
+     "gist": "Brought the Finance Act, 2022 amendments into force from 1 Oct 2022, including the substituted s.41 and omission of ss.42, 43 and 43A."
+    },
+    {
+     "ref": "Circular 170/02/2022-GST",
+     "date": "06.07.2022",
+     "gist": "Mandatory reporting of ITC reversals and reclaims in Table 4 of GSTR-3B; separates permanent and temporary reversals."
+    },
+    {
+     "ref": "Notification 26/2022-CT",
+     "date": "26.12.2022",
+     "gist": "CGST amendment rules that inserted Rule 37A, on reversal where the supplier has not filed GSTR-3B."
+    },
+    {
+     "ref": "Notification 40/2021-CT",
+     "date": "29.12.2021",
+     "gist": "Rule 36(4) limited credit to GSTR-2B from 1 Jan 2022."
+    },
+    {
+     "ref": "Notification 49/2019-CT",
+     "date": "09.10.2019",
+     "gist": "First Rule 36(4) cap (20%) on credit not uploaded by suppliers."
+    }
+   ],
+   "cases": [
+    {
+     "name": "M/s Jai Bhawani Enterprises v. Additional Commissioner, Grade II (Appeal), Prayagraj",
+     "court": "GSTAT, State Bench Prayagraj",
+     "date": "30.11.2026",
+     "cite": "APL/67/ALB/2026",
+     "held": "A buyer who had paid the supplier was still not entitled to ITC (about ₹35,766) where the supplier had not paid the tax; reversal and s.73 demand confirmed, relying on the Supreme Court's affirmance of Maruti Enterprise.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Garg Duplex & Paper Mills Pvt. Ltd. v. State of U.P.",
+     "court": "Allahabad HC",
+     "date": "reported 23.11.2026",
+     "cite": "2026 taxguru.in 19456",
+     "held": "Directed fresh adjudication of the supplier-default ITC issue within four months while preserving the appellate findings that favoured the buyer (as reported — full order not seen; verify).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sumetco Alloys Pvt. Ltd. v. Union of India",
+     "court": "Rajasthan HC (Jaipur)",
+     "date": "13.08.2026",
+     "cite": "D.B. Civil Writ Petition No. 9323/2026",
+     "held": "Rejected the challenge to s.16(2)(c) and Rule 36(4); s.41(2) reversal and re-availment make the denial contingent and reversible, answering the charge of arbitrariness; burden under s.155 on the claimant.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Santhome Latex Enterprises (GSTAT)",
+     "court": "GSTAT, Thiruvananthapuram Bench",
+     "date": "reported 23.08.2026",
+     "cite": "",
+     "held": "Mere availment of ineligible self-assessed ITC does not by itself amount to suppression for invoking s.74.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Shaurya Alloys Pvt. Ltd. v. State of Punjab",
+     "court": "Punjab & Haryana HC",
+     "date": "01.10.2026",
+     "cite": "CWP No. 34296 of 2024 & 423 connected",
+     "held": "s.16(2)(c) valid and not read down, but cannot be applied mechanically; to be applied with ss.41, 73, 74, 155 and Rules 36, 37A; guidelines issued.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Bhandari Scrap Traders v. Union of India",
+     "court": "Supreme Court",
+     "date": "24.07.2026",
+     "cite": "SLP(C) No. 23931/2026 & connected",
+     "held": "SLPs against the Gujarat HC judgment upholding s.16(2)(c) (read with s.41(2) and Rule 37A) dismissed.",
+     "status": "Binding"
+    },
+    {
+     "name": "Maruti Enterprise v. Union of India",
+     "court": "Gujarat HC",
+     "date": "01.05.2026",
+     "cite": "R/SCA No. 18080 of 2023",
+     "held": "Upheld s.16(2)(c), reading it with s.41(2), s.155 and Rule 37A — reversal and re-availment keep the scheme proportionate.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M/s Sahil Enterprises v. Union of India",
+     "court": "Tripura HC",
+     "date": "06.01.2026",
+     "cite": "WP(C) No. 688 of 2022",
+     "held": "s.16(2)(c) read down to protect bona fide purchasers; an SLP has been reported — verify status.",
+     "status": "Pending"
+    },
+    {
+     "name": "Union of India v. Bharti Airtel Ltd.",
+     "court": "Supreme Court",
+     "date": "28.10.2021",
+     "cite": "GST",
+     "held": "GSTR-3B is a self-assessment return; ITC is a concession; the taxpayer cannot reopen it outside the statutory mechanism.",
+     "status": "Binding"
+    },
+    {
+     "name": "Suncraft Energy Pvt. Ltd. v. ACST",
+     "court": "Calcutta HC",
+     "date": "02.08.2023",
+     "cite": "SLP dismissed, 14.12.2023",
+     "held": "Before reversing a buyer's ITC, the department must proceed against the defaulting supplier and examine the buyer's evidence.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GSTR-3B — Table 4(A)",
+     "use": "Where credit is availed under s.41(1); 4(A)(5) also carries re-availed credit."
+    },
+    {
+     "form": "GSTR-3B — Table 4(B)(1)/(B)(2)",
+     "use": "Permanent reversals (Rules 38, 42, 43, s.17(5)) and temporary reversals that may be reclaimed (Rules 37, 37A, s.41(2))."
+    },
+    {
+     "form": "GSTR-3B — Table 4(D)(1)",
+     "use": "Disclosure of ITC reclaimed that had earlier been reversed under 4(B)(2)."
+    },
+    {
+     "form": "Electronic Credit Reversal and Re-claimed Statement",
+     "use": "GSTN ledger that tracks temporarily reversed credit and caps reclaims."
+    },
+    {
+     "form": "GSTR-2B / IMS",
+     "use": "Defines the ceiling for availment under Rule 36(4)."
+    },
+    {
+     "form": "DRC-03",
+     "use": "Voluntary payment of interest or reversal outside the return, with reasons."
+    }
+   ],
+   "articles": [
+    {
+     "title": "ITC denial for supplier default: what Maruti Enterprise means for bona fide purchasers",
+     "author": "Dhruv Gupta, Sourabh Kumar and Yashaswi Singh (Trilegal)",
+     "source": "Trilegal",
+     "date": "28 May 2026",
+     "url": "https://trilegal.com/knowledge_repository/trilegal-analysis-itc-denial-for-supplier-default-what-maruti-enterprise-means-for-bona-fide-purchasers/",
+     "gist": "Explains why the Gujarat HC treats s.41(2) and Rule 37A as the answer to unfairness, and argues this is only relief after the event, leaving buyers with cash-flow and interest costs."
+    },
+    {
+     "title": "Supplier tax default condition for ITC constitutionally valid: Rajasthan HC",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "23 Sep 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/supplier-tax-default-condition-itc-constitutionally-valid-rajasthan-hc.html",
+     "gist": "Case note on Sumetco Alloys, including the court's use of s.41(2) re-availment to reject the arbitrariness challenge."
+    },
+    {
+     "title": "GST ITC cannot be mechanically denied solely for supplier's tax default: Allahabad HC",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "23 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-itc-cannot-mechanically-denied-solely-suppliers-tax-default-allahabad-hc.html",
+     "gist": "Reports the Garg Duplex order directing fresh adjudication and preserving buyer-friendly appellate findings."
+    },
+    {
+     "title": "Mere availment of ineligible self-assessed ITC does not amount to suppression u/s 74",
+     "author": "Kavi Priya",
+     "source": "Taxscan",
+     "date": "23 Aug 2026",
+     "url": "https://www.taxscan.in/top-stories/mere-availment-of-ineligible-self-assessed-gst-itc-does-not-by-itself-amount-to-suppression-us-74-gstat-1450416",
+     "gist": "GSTAT Thiruvananthapuram ruling on how self-assessed availment interacts with the extended limitation period."
+    },
+    {
+     "title": "Guide on section 41 of CGST Act",
+     "author": "Lawspedia (editorial)",
+     "source": "Lawspedia",
+     "date": "18 Mar 2026",
+     "url": "https://www.lawspedia.in/guide-on-section-41-of-cgst-act",
+     "gist": "Walk-through of s.41 and Rule 37A timelines with a worked example of reversal and re-availment."
+    }
+   ],
+   "checklist": [
+    "Avail credit only after checking ss.16–17 eligibility and GSTR-2B / IMS — availment does not create eligibility.",
+    "By 30 September each year, list suppliers who have not filed GSTR-3B for the previous FY; reverse their credit in a GSTR-3B filed by 30 November (Rule 37A).",
+    "Report temporary reversals in Table 4(B)(2) and keep the credit reversal statement reconciled with your books.",
+    "Re-avail in Table 4(A)(5) with a 4(D)(1) disclosure as soon as the supplier's payment is visible; keep the supplier's GSTR-3B proof on file.",
+    "In any interest demand, compute s.50(3) interest only on the utilised portion using Rule 88B(3); attach month-wise ledger balances.",
+    "Where the supplier filed but under-paid, expect a s.16(2)(c) notice rather than Rule 37A — prepare bona fides evidence and argue the supplier-first sequence.",
+    "Challenge s.74 invocation where the only allegation is availment of ineligible self-assessed credit.",
+    "Add vendor-compliance checks and GST withholding or indemnity terms to purchase contracts."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "CBIC Tax Information portal (Act, Rules, Notifications, Circulars)",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "Rajasthan HC — Sumetco Alloys order (PDF)",
+     "url": "https://blog.saginfotech.com/wp-content/uploads/2026/09/rajasthan-hc-order-sumetco-alloys-private-limited-vs-union-india.pdf"
+    },
+    {
+     "t": "GSTAT Prayagraj — Jai Bhawani Enterprises (PDF via LiveLaw Biz)",
+     "url": "https://www.livelawbiz.com/pdf_upload/2026/11/30/jai-bhawani-715013.pdf"
+    },
+    {
+     "t": "Gujarat HC — Maruti Enterprise judgment (PDF via LiveLaw)",
+     "url": "https://www.livelaw.in/pdf_upload/2026/07/28/sca180802023gjhc240680132023301052026-689826.pdf"
+    },
+    {
+     "t": "Jurishour — GSTAT Raipur on interest limited to utilised ITC",
+     "url": "https://www.jurishour.in/gst/interest-wrongly-itc-restrict-utilisation/"
+    }
+   ]
+  },
+  {
+   "id": "it-30-34",
+   "date": "2026-12-08",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "30–34",
+   "title": "Insurance premium, bad debts, other deductions, depreciation and the general deduction rule",
+   "chapter": "Chapter IV — Computation of Total Income (Profits and gains of business or profession)",
+   "old1961": "Sections 32 (depreciation), 36(1) (other deductions, including bad debts) and 37 (general deduction) of the Income-tax Act, 1961. The case law below was decided under those sections and is carried over because the 2025 wording is the same in substance; the mapping is our own reading.",
+   "tags": [
+    "Depreciation",
+    "Bad debts",
+    "Interest on borrowed capital",
+    "Section 37 successor",
+    "Commercial expediency",
+    "Additional depreciation",
+    "Renumbering"
+   ],
+   "summary": "Five sections that do most of the work in a business computation. Section 30 allows three kinds of insurance premium, s.31 bad debts and bank provisions, s.32 a list of specific deductions led by interest on borrowed capital, s.33 depreciation, and s.34 the residual 'wholly and exclusively' rule that replaces old s.37. The substance is largely unchanged, but the numbers have moved — old s.30 was rent and repairs, old s.32 was depreciation — so every cross-reference needs remapping.",
+   "glance": [
+    {
+     "k": "In force",
+     "v": "Tax year 2026-27 onwards; FY 2025-26 and earlier stay under ss.32, 36, 37 of the 1961 Act"
+    },
+    {
+     "k": "s.30",
+     "v": "Premium for stock/stores insurance, cattle insurance (federal milk co-operatives), employee health insurance paid other than in cash"
+    },
+    {
+     "k": "s.31",
+     "v": "Bad debts actually written off; provision for banks (8.5% of total income + 10% of average rural advances) and NBFCs/foreign banks/PFIs (5%)"
+    },
+    {
+     "k": "s.32",
+     "v": "Bonus/commission, interest on borrowed capital, zero-coupon discount, special reserve, STT/CTT, family planning and others"
+    },
+    {
+     "k": "s.33",
+     "v": "Depreciation on owned tangible and specified intangible assets (no goodwill); 50% if used under 180 days; additional 20% on new plant"
+    },
+    {
+     "k": "s.34",
+     "v": "Residual deduction for revenue expenditure laid out wholly and exclusively for business; bars illegal payments, CSR and political souvenirs"
+    }
+   ],
+   "text": [
+    {
+     "sub": "30",
+     "t": "[Condensed] Deduction on certain premium: (a) premium to insure stock or stores used for the business or profession against risk of damage or destruction; (b) premium paid by a federal milk co-operative society to insure the life of cattle owned by members of a primary society supplying milk to it; (c) premium paid by an employer, by any mode other than cash, to insure the health of employees under a scheme framed by the General Insurance Corporation of India and approved by the Central Government, or by any other IRDAI-approved insurer."
+    },
+    {
+     "sub": "31(1)",
+     "t": "[Condensed] Provision for bad and doubtful debts, per the Table: scheduled and non-scheduled banks (other than foreign banks) and co-operative banks (other than primary agricultural credit societies and primary co-operative agricultural and rural development banks) — up to 8.5% of total income (computed before this deduction and Chapter VIII deductions) plus up to 10% of the aggregate average advances of rural branches, with an optional further amount for income from redemption of specified Government securities; foreign banks, public financial institutions, State Financial Corporations, State Industrial Investment Corporations and NBFCs — up to 5% of total income."
+    },
+    {
+     "sub": "31(2)–(3)",
+     "t": "[Condensed] A bad debt or part of it written off as irrecoverable in the accounts for the tax year is deductible if (a) it was taken into income in that or an earlier year, or is money lent in the ordinary course of banking or money-lending; (b) any later recovery short of the net amount is deductible in the year of recovery; (c) for assessees under sub-section (1), only the excess over the credit balance in the provision account is allowed, the debt must be debited to that account, and there is a single account for all advances. A provision is not a write-off; a debt taken into income under the ICDS notified under s.276(2) without a book entry is deductible in the year it becomes irrecoverable."
+    },
+    {
+     "sub": "32",
+     "t": "[Condensed] Other deductions: (a) bonus or commission to employees not otherwise payable as profit or dividend; (b) interest on capital borrowed for the business or profession — but not interest on capital borrowed to acquire an asset, for the period from borrowing until the asset is first put to use, whether or not capitalised; (c) PFI contribution to the small-industries credit guarantee fund; (d) pro-rata discount on specified zero-coupon bonds; (e) transfer to a special reserve by specified financing entities, up to 20% of eligible profits and subject to an aggregate cap of twice paid-up capital plus general reserves; (f)–(h) expenditure of notified statutory corporations, sugarcane purchases by co-operative sugar factories at the fixed price, and ICDS mark-to-market and expected losses; (i) family-planning expenditure by companies (capital spread over five years); (j) loss on death of business animals; (k) securities and commodities transaction tax on business transactions."
+    },
+    {
+     "sub": "33(1)–(4)",
+     "t": "[Condensed] Depreciation on (a) buildings, machinery, plant or furniture and (b) know-how, patents, copyrights, trademarks, licences, franchises and similar commercial rights acquired on or after 1 April 1998 (not goodwill), owned wholly or partly by the assessee and used for the business or profession — at the prescribed percentage of actual cost for power undertakings, otherwise at the prescribed percentage of the written down value of the block. Partial use is restricted to a fair proportion; assets used for less than 180 days in the year of acquisition get 50% of the rate."
+    },
+    {
+     "sub": "33(5)–(12)",
+     "t": "[Condensed] Apportionment on succession, amalgamation and demerger; capital work on a leased building treated as owned; deduction applies whether or not claimed; additional depreciation for new plant and machinery of manufacturers and power undertakings at 20% of actual cost (10% + 10% if used under 180 days), with the usual exclusions; terminal deduction for power undertakings' assets sold or discarded below WDV; unabsorbed depreciation carried forward subject to ss.112(3) and 113(4); definitions of assets, know-how, sold and WDV of the block (by reference to s.41(1)(c))."
+    },
+    {
+     "sub": "34",
+     "t": "[Condensed] (1) Any expenditure (not covered by the specified sections, not capital and not personal) laid out or expended wholly and exclusively for the purposes of the business or profession is allowed. (2) Not allowed: expenditure for an offence or a purpose prohibited by law; CSR expenditure under s.135 of the Companies Act, 2013; advertisement in a souvenir, brochure or similar publication of a political party. (3) The first category includes benefits whose acceptance breaches a law or guideline governing the recipient, compounding of offences and settlement of notified proceedings."
+    }
+   ],
+   "textNote": "All five sections are condensed for study — s.33 and s.32 run to many clauses. The official page for s.33(1) reads 'used wholly and exclusively for the purposes of the business or profession' while s.33(3) still provides for a fair proportion where use is partial; check the exact wording on incometaxindia.gov.in before quoting. Depreciation rates are prescribed in the Income-tax Rules, 2026, not in the section.",
+   "interpretation": [
+    {
+     "h": "1. Same law, new numbers",
+     "p": [
+      "Part D of Chapter IV rebuilds the 1961 business-deduction code in a different order. Old s.36(1) — a long list of clauses — is split into s.30 (insurance), s.31 (bad debts) and s.32 (the rest). Old s.32 (depreciation) becomes s.33, and old s.37(1) becomes s.34. The disallowance sections follow: s.35 (old s.40), s.36 (old s.40A) and s.37 (old s.43B).",
+      "<b>The trap is numbering, not substance.</b> A 2026 notice or a client's note that says 'section 32' may mean depreciation (1961 Act) or other deductions (2025 Act). Write the Act next to every section number in replies, tax audit notes and opinions."
+     ]
+    },
+    {
+     "h": "2. Bad debts (s.31): write-off still decides",
+     "p": [
+      "Since 1 April 1989 the taxpayer need not prove that a debt has actually become irrecoverable; writing it off in the accounts is enough (<i>TRF Ltd. v. CIT</i>, SC 2010). Reducing the debtors or advances in the balance sheet by the provision counts as a write-off (<i>Vijaya Bank v. CIT</i>, SC 2010). Banks may claim both the provision under s.31(1) and the actual write-off of non-rural advances (<i>Catholic Syrian Bank v. CIT</i>, SC 2012).",
+      "The write-off itself is still essential. In <i>CIT v. India Cements</i> (reported April 2026) the Madras High Court remanded a claim where the statutory conditions and the book write-off had not been shown. For NBFCs, the 5% limit applies only to the provision; actual write-offs beyond the provision's credit balance are allowed under s.31(2)(c)."
+     ]
+    },
+    {
+     "h": "3. Interest on borrowed capital (s.32(b))",
+     "p": [
+      "The rules carry over unchanged: interest is allowed if the capital was borrowed for the business, but interest relating to the period before a newly acquired asset is first put to use is capital and goes into its cost. Where funds are advanced interest-free to a subsidiary or associate, the question is commercial expediency judged from the businessman's view (<i>S.A. Builders</i>, SC 2006; <i>Hero Cycles</i>, SC 2015). Where interest-free own funds exceed the advance, the presumption is that own funds were used (<i>Reliance Industries</i>, SC 2019).",
+      "The Supreme Court's <i>Sharp Business System</i> judgment (19 Dec 2025) applied the same test to allow interest on borrowings used for investment in a subsidiary and for an interest-free loan to a sister concern — useful authority under s.32(b), with the reminder that s.35 and the s.36 related-party provisions can still disallow."
+     ]
+    },
+    {
+     "h": "4. Depreciation (s.33): ownership, use and blocks",
+     "p": [
+      "Depreciation follows ownership and use. 'Owned' means the person entitled to use the asset in its own right, even without registered title (<i>Mysore Minerals</i>, SC 1999). Intangibles must fall within the listed commercial rights: a stock exchange membership card qualified (<i>Techno Shares and Stocks</i>, SC 2010), but goodwill no longer does. <i>Smifs Securities</i> (SC 2012) had allowed depreciation on goodwill; the Finance Act, 2021 reversed it, and s.33(1) carries that exclusion forward.",
+      "Additional depreciation of 20% for new plant and machinery used in manufacture or power generation, transmission or distribution continues, split 10% + 10% where the asset is used for under 180 days. Taxpayers under the concessional regimes that bar additional depreciation (the successors of 1961 ss.115BAA and 115BAB) must still check their option before claiming it. On the wording point flagged in the text note, a narrower 'wholly and exclusively' test in s.33(1) could affect mixed-use assets — <i>verify</i> the final text and watch for clarification."
+     ]
+    },
+    {
+     "h": "5. The residual rule (s.34): revenue, business, not personal",
+     "p": [
+      "Section 34(1) keeps the three negative tests (not capital, not personal, not covered by a specific section) and the positive test (wholly and exclusively for business). The leading capital-or-revenue test remains the commercial nature of the advantage: an enduring benefit is not conclusive (<i>Empire Jute</i>, SC 1980). In <i>Sharp Business System</i> the Supreme Court used this to hold a non-compete fee revenue expenditure, because it created no new asset and did not add to the profit-making apparatus — a ruling directly usable under s.34.",
+      "Section 34(2) and (3) turn the old Explanations into the main text: payments for an offence or prohibited purpose, CSR spending and political-party souvenir advertisements are not allowed. <i>Apex Laboratories</i> (SC 2022) held that freebies to doctors in breach of the medical council's regulations are barred; s.34(3) now states that rule expressly. On ad hoc disallowances, the Delhi High Court in <i>PCIT v. Experion Developers</i> (18 Nov 2026) refused to interfere where the Tribunal had deleted a 90% disallowance of a developer's expenses on facts."
+     ]
+    },
+    {
+     "h": "6. Insurance premium (s.30) and the specific items",
+     "p": [
+      "Section 30 is narrow: only stock and stores insurance, cattle insurance for milk co-operatives, and employee health insurance under approved schemes paid by a non-cash mode. Insurance on buildings and machinery is not here — it falls under the repairs-and-insurance section (s.28 of the 2025 Act). Key-man insurance and other premiums are tested under s.34 or the specific income provisions.",
+      "Among the s.32 items, securities and commodities transaction tax is deductible only where the income from those transactions is business income; bonus and commission is allowed under s.32(a) only if it is not a disguised distribution of profit; and the actual-payment rule for bonus and similar items continues through s.37 (old s.43B)."
+     ]
+    },
+    {
+     "h": "7. Practical risk map for the first tax year",
+     "p": [
+      "For 2026-27 computations and the first tax audits under the 2026 Rules: (i) remap every section reference in fixed-asset registers, depreciation schedules and audit working papers; (ii) carry forward WDVs of blocks and unabsorbed depreciation from FY 2025-26 under the savings in s.536; (iii) document commercial expediency for related-party advances before the year-end, not in reply to a notice; (iv) keep board approvals and accounting entries for bad-debt write-offs; (v) review CSR and promotional spend for s.34(2)–(3) exposure."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Is a business expense deductible? Order of questions under the 2025 Act",
+    "steps": [
+     {
+      "label": "Is it a specific deduction under ss.28–33?",
+      "ref": "ss.28–33 (premium, bad debts, interest, depreciation…)",
+      "fail": "No → test under the residual rule in s.34"
+     },
+     {
+      "label": "Revenue, not capital?",
+      "ref": "s.34(1) · Empire Jute; Sharp Business System",
+      "fail": "Capital → depreciation under s.33 if an eligible asset, else no deduction"
+     },
+     {
+      "label": "Not personal; wholly and exclusively for business?",
+      "ref": "s.34(1)",
+      "fail": "Personal or non-business → disallowed"
+     },
+     {
+      "label": "Not illegal, CSR or political souvenir?",
+      "ref": "s.34(2)–(3) · Apex Laboratories",
+      "fail": "Disallowed in full"
+     },
+     {
+      "label": "TDS deducted and paid where required?",
+      "ref": "s.35 (old s.40(a))",
+      "fail": "Disallowed (wholly or 30%) until TDS is paid"
+     },
+     {
+      "label": "Cash, related-party and other limits met?",
+      "ref": "s.36 (old s.40A)",
+      "fail": "Excess or cash payment disallowed"
+     },
+     {
+      "label": "Paid by the due date where the actual-payment rule applies?",
+      "ref": "s.37 (old s.43B)",
+      "fail": "Allowed only in the year of payment"
+     }
+    ],
+    "end": "Deduction allowed in computing profits under s.26"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Section 31(1): ceiling on provision for bad and doubtful debts",
+     "unit": "%",
+     "data": [
+      {
+       "label": "Banks & co-op banks — % of total income",
+       "value": 8.5
+      },
+      {
+       "label": "Banks & co-op banks — % of average rural-branch advances",
+       "value": 10
+      },
+      {
+       "label": "Foreign banks, PFIs, SFCs, SIICs, NBFCs — % of total income",
+       "value": 5
+      }
+     ],
+     "note": "Total income is computed before this deduction and Chapter VIII deductions. The bank limits are cumulative; an optional extra amount for income from redemption of specified Government securities is not shown."
+    },
+    {
+     "type": "timeline",
+     "title": "Supreme Court rulings that carry over to ss.30–34",
+     "events": [
+      {
+       "date": "1980",
+       "label": "Empire Jute — enduring benefit is not a conclusive test of capital expenditure",
+       "tone": "good"
+      },
+      {
+       "date": "1999",
+       "label": "Mysore Minerals — 'owned' means entitled to use in own right",
+       "tone": "good"
+      },
+      {
+       "date": "2006",
+       "label": "S.A. Builders — commercial expediency for interest-free advances to group companies",
+       "tone": "good"
+      },
+      {
+       "date": "2010",
+       "label": "TRF Ltd. and Vijaya Bank — write-off in accounts is enough for bad debt",
+       "tone": "good"
+      },
+      {
+       "date": "2012",
+       "label": "Smifs Securities — goodwill depreciable (reversed by Finance Act, 2021; goodwill excluded in s.33)",
+       "tone": "bad"
+      },
+      {
+       "date": "2022",
+       "label": "Apex Laboratories — freebies to doctors not deductible (now s.34(3))",
+       "tone": "bad"
+      },
+      {
+       "date": "19 Dec 2025",
+       "label": "Sharp Business System — non-compete fee is revenue; interest on group funding allowed",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Favours Revenue / overridden"
+      ],
+      [
+       "key",
+       "Latest"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.36(1)(i), (ia), (ib)",
+     "new": "s.30(a), (b), (c)",
+     "note": "Insurance premium; non-cash condition kept"
+    },
+    {
+     "old": "s.36(1)(viia)",
+     "new": "s.31(1) (Table)",
+     "note": "Same limits: 8.5% + 10% rural / 5%"
+    },
+    {
+     "old": "s.36(1)(vii), s.36(2), Explanation 1",
+     "new": "s.31(2)–(3)",
+     "note": "Write-off rule; ICDS clause kept"
+    },
+    {
+     "old": "s.36(1)(ii), (iii), (iiia), (viii), (ix), (xv), (xvi)",
+     "new": "s.32 (clauses a–k)",
+     "note": "Grouped as 'other deductions'"
+    },
+    {
+     "old": "s.32 — Depreciation",
+     "new": "s.33",
+     "note": "Goodwill excluded; additional depreciation kept"
+    },
+    {
+     "old": "s.32(1)(iia)",
+     "new": "s.33(8)–(9)",
+     "note": "20%, or 10% + 10%"
+    },
+    {
+     "old": "s.32(2) — Unabsorbed depreciation",
+     "new": "s.33(11)",
+     "note": "Subject to ss.112(3), 113(4)"
+    },
+    {
+     "old": "s.37(1) and Explanations 1–3",
+     "new": "s.34",
+     "note": "Explanations moved into the main text"
+    },
+    {
+     "old": "s.30 — Rent, rates, repairs (buildings)",
+     "new": "s.28",
+     "note": "Number reuse: old s.30 ≠ new s.30"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026",
+     "title": "Depreciation rates and rural-advance computation",
+     "gist": "Rates for blocks of assets and the method for average rural-branch advances are 'prescribed' — in the Rules notified on 20 Mar 2026 (Notification 22/2026). Check the rate table for each block."
+    },
+    {
+     "ref": "ICDS notified under s.276(2)",
+     "title": "Computation standards",
+     "gist": "Relevant to s.31(3)(b) (debts taken into income without a book entry) and s.32(h) (mark-to-market losses)."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026 — includes the prescribed depreciation rates and conditions referred to in ss.31–33."
+    },
+    {
+     "ref": "Press Release, CBDT",
+     "date": "01.04.2026",
+     "gist": "Income-tax Act, 2025 in force; first tax year 2026-27."
+    }
+   ],
+   "cases": [
+    {
+     "name": "PCIT v. Experion Developers Pvt. Ltd.",
+     "court": "Delhi HC",
+     "date": "18.11.2026",
+     "cite": "ITA 319/2026",
+     "held": "Revenue's appeal against deletion of a 90% ad hoc disallowance of a developer's expenses (claimed to be capitalisable to WIP) dismissed; findings factual, no substantial question of law (1961 s.37(1)).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. The India Cements Ltd.",
+     "court": "Madras HC",
+     "date": "reported 17.04.2026",
+     "cite": "TCA Nos. 53 & 54 of 2010",
+     "held": "Bad debt deduction needs an actual write-off and the statutory conditions; calling a debt irrecoverable is not enough; matter remanded.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sharp Business System v. CIT",
+     "court": "Supreme Court",
+     "date": "19.12.2025",
+     "cite": "Civil Appeal No. 4072 of 2014",
+     "held": "Non-compete fee is revenue expenditure under s.37(1); interest on borrowed funds used for group investment and interest-free loans allowed on commercial expediency.",
+     "status": "Binding"
+    },
+    {
+     "name": "Apex Laboratories Pvt. Ltd. v. DCIT",
+     "court": "Supreme Court",
+     "date": "22.02.2022",
+     "cite": "",
+     "held": "Freebies given to medical practitioners in breach of the medical council regulations are not deductible under Explanation 1 to s.37(1).",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Reliance Industries Ltd.",
+     "court": "Supreme Court",
+     "date": "2019",
+     "cite": "410 ITR 466",
+     "held": "Where interest-free own funds exceed the investment, the presumption is that own funds were used; no interest disallowance.",
+     "status": "Binding"
+    },
+    {
+     "name": "Hero Cycles (P) Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "2015",
+     "cite": "379 ITR 347",
+     "held": "Interest-free advances to a subsidiary for commercial expediency do not attract interest disallowance.",
+     "status": "Binding"
+    },
+    {
+     "name": "Catholic Syrian Bank Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "2012",
+     "cite": "343 ITR 270",
+     "held": "Banks can claim both the provision for rural advances and the write-off of other (urban) advances.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Smifs Securities Ltd.",
+     "court": "Supreme Court",
+     "date": "2012",
+     "cite": "348 ITR 302",
+     "held": "Goodwill is a depreciable intangible; overridden by the Finance Act, 2021 and by the exclusion of goodwill in s.33.",
+     "status": "Overridden"
+    },
+    {
+     "name": "TRF Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "2010",
+     "cite": "323 ITR 397",
+     "held": "After 1 April 1989 it is enough that the bad debt is written off in the accounts; the assessee need not prove it became irrecoverable.",
+     "status": "Binding"
+    },
+    {
+     "name": "Vijaya Bank v. CIT",
+     "court": "Supreme Court",
+     "date": "2010",
+     "cite": "323 ITR 166",
+     "held": "Debiting the P&L and reducing the provision from advances in the balance sheet is an actual write-off.",
+     "status": "Binding"
+    },
+    {
+     "name": "Techno Shares & Stocks Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "2010",
+     "cite": "327 ITR 323",
+     "held": "A stock exchange membership card is a business or commercial right eligible for depreciation.",
+     "status": "Binding"
+    },
+    {
+     "name": "S.A. Builders Ltd. v. CIT(A)",
+     "court": "Supreme Court",
+     "date": "2006",
+     "cite": "288 ITR 1",
+     "held": "Interest-free advances to a sister concern allowed where made for commercial expediency, judged from the businessman's view.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "ITR for tax year 2026-27 (business income)",
+     "use": "Depreciation schedule by block; s.31–34 claims under the 2026 forms."
+    },
+    {
+     "form": "Tax audit report under the 2026 Rules",
+     "use": "Successor to Form 3CD — reports depreciation, s.32 items and s.34 disallowances; check the new form number and clause mapping."
+    },
+    {
+     "form": "ITR for AY 2026-27 (FY 2025-26)",
+     "use": "Still uses ss.32, 36, 37 of the 1961 Act and the 1962 Rules."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Supreme Court holds that payment for non-compete fee is revenue expenditure",
+     "author": "Mrugen Trivedi, Pratik Vora, Simoli Shah and Nishi Doshi (Dhruva Advisors)",
+     "source": "Dhruva Advisors — Direct Tax Alert",
+     "date": "29 Dec 2025",
+     "url": "https://www.dhruvaadvisors.com/wp-content/uploads/2026/01/SC-Non-compete-fees-allowed-as-revenue-expenditure.pdf",
+     "gist": "Explains why the Court looked at the commercial nature of the advantage, and notes the interest deductions allowed on group funding."
+    },
+    {
+     "title": "No bad debt deduction from taxable income without actual write-off: Madras High Court",
+     "author": "Ruchi Shukla",
+     "source": "LiveLaw Biz",
+     "date": "17 Apr 2026",
+     "url": "https://www.livelawbiz.com/income-tax/high-court/no-bad-debt-deduction-from-taxable-income-without-actual-write-off-madras-high-court-530735",
+     "gist": "Report of the India Cements remand on the conditions for a bad-debt claim."
+    },
+    {
+     "title": "Section 30 Income Tax Act 2025: which insurance premiums are deductible?",
+     "author": "AapTaxLaw (editorial)",
+     "source": "AapTaxLaw",
+     "date": "30 Nov 2026",
+     "url": "https://www.aaptaxlaw.com/income-tax-act-2025/section-30-income-tax-act-2025-insurance-premium-deductions.html",
+     "gist": "Explains the three premiums covered and warns that old s.30 dealt with a different subject."
+    }
+   ],
+   "checklist": [
+    "Remap every 1961 section reference (32, 36, 37) to the 2025 numbers (30–34) in schedules, audit papers and replies.",
+    "Carry forward FY 2025-26 closing WDVs and unabsorbed depreciation into tax year 2026-27 and reconcile with the new depreciation schedule.",
+    "Apply the prescribed rates from the Income-tax Rules, 2026; check the 180-day rule and additional-depreciation eligibility for each addition.",
+    "Exclude goodwill from depreciation; review other intangibles against the listed commercial rights.",
+    "Capitalise interest on asset-specific borrowings until the asset is first put to use (s.32(b)).",
+    "Record commercial expediency for interest-free group advances; compare interest-free funds with investments.",
+    "Ensure bad debts are actually written off in the books with approval; NBFCs and banks reconcile with the provision account.",
+    "Screen promotional, CSR and settlement payments for s.34(2)–(3) disallowance."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, section 33",
+     "url": "https://www.incometaxindia.gov.in/w/section-33-187"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, section 34",
+     "url": "https://www.incometaxindia.gov.in/w/section-34-182"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025 (home)",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "t": "Taxsutra — Income-tax Act, 2025, section 30",
+     "url": "https://www.taxsutra.com/lsi/act/section/print/146481"
+    },
+    {
+     "t": "Taxsutra — Income-tax Act, 2025, section 31",
+     "url": "https://www.taxsutra.com/lsi/act/section/print/146485"
+    },
+    {
+     "t": "Taxsutra — Income-tax Act, 2025, section 32",
+     "url": "https://www.taxsutra.com/lsi/act/section/print/146486"
+    },
+    {
+     "t": "LiveLaw — Supreme Court on non-compete fee (Sharp Business System)",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-judgment-non-compete-fee-revenue-expenditure-section-37-income-tax-act-514058"
+    },
+    {
+     "t": "Indian Kanoon — PCIT v. Experion Developers (Del HC, 18.11.2026)",
+     "url": "https://indiankanoon.org/doc/160645104/"
+    }
+   ]
   }
  ],
  "updates": [
@@ -15378,11 +16364,34 @@
      "url": "https://www.livelawbiz.com/income-tax/high-court/income-tax-reassessment-cannot-be-initiated-merely-to-verify-liabilities-disclosed-in-audited-accounts-punjab-haryana-high-court-561116"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "act": "GST",
+   "items": [
+    {
+     "t": "GSTAT Raipur (reported 7 Dec 2026; party not named in report — verify): interest under s.50(3) read with Rule 88B(3) is limited to ITC actually utilised (₹4.31 lakh here), not the full amount availed; refund rejection of ₹7.34 lakh remanded. See today's s.41 study.",
+     "url": "https://www.jurishour.in/gst/interest-wrongly-itc-restrict-utilisation/"
+    },
+    {
+     "t": "Delhi HC (Parmanand and Sons Food Products Pvt. Ltd. & another, reported 7 Dec 2026): no s.50 interest on tax already lying in the electronic cash ledger before the due date even if GSTR-3B was filed late; the Rule 88B(1) proviso is clarificatory and applies to periods before 10 Jul 2024; matters remanded for recomputation.",
+     "url": "https://www.jurishour.in/gst/gst-interest-deposit-electronic-cash-ledger/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Delhi HC (s.12A-registered s.25 company v. Income Tax Department, reported 7 Dec 2026): assessment order for AY 2019-20 quashed because the video-conference hearing link was never sent; consequential demand and penalty notices set aside and fresh hearing directed despite the alternative appeal remedy.",
+     "url": "https://www.jurishour.in/direct-tax/vc-hearing-link-natural-justice-income-tax-assessment-order/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "41",
    "44",
    "49",
    "50",
@@ -15413,7 +16422,6 @@
    "171"
   ],
   "IT": [
-   "30–34",
    "35",
    "56–57",
    "58",
