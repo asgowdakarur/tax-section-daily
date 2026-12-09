@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-08",
+ "lastUpdated": "2026-12-09",
  "entries": [
   {
    "id": "gst-16",
@@ -15888,6 +15888,991 @@
      "url": "https://indiankanoon.org/doc/160645104/"
     }
    ]
+  },
+  {
+   "id": "gst-44",
+   "date": "2026-12-09",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "44",
+   "title": "Annual return",
+   "chapter": "Chapter IX — Returns",
+   "tags": [
+    "GSTR-9",
+    "GSTR-9C",
+    "Rule 80",
+    "Late fee s.47(2)",
+    "Three-year bar",
+    "FY 2025-26"
+   ],
+   "summary": "Section 44 requires every regular taxpayer to file one annual return per GSTIN (GSTR-9), which may include a self-certified reconciliation with the audited accounts (GSTR-9C). Section 44(2), in force from 1 October 2023, bars filing after three years from the due date. The return for FY 2025-26 is due on 31 December 2026, and filing it early also closes that year's ITC and correction windows. In 2026 the Madras High Court held that a late GSTR-9C attracts late fee, and that a general penalty can be added on top of the late fee.",
+   "glance": [
+    {
+     "k": "Who files",
+     "v": "Every registered person except ISDs, TDS/TCS deductors and collectors (ss.51/52), casual and non-resident taxable persons, and CAG-audited government departments and local authorities"
+    },
+    {
+     "k": "Due date",
+     "v": "31 December after the end of the FY (Rule 80(1)); FY 2025-26 → 31 Dec 2026, with no extension notified as of 8 Dec 2026"
+    },
+    {
+     "k": "Threshold (FY 2024-25 onwards)",
+     "v": "GSTR-9 only where PAN-wide aggregate turnover exceeds ₹2 crore (as reported, Notification 15/2025-CT); GSTR-9C where it exceeds ₹5 crore"
+    },
+    {
+     "k": "Outer limit",
+     "v": "No filing after 3 years from the due date unless notified (s.44(2), from 1 Oct 2023)"
+    },
+    {
+     "k": "Late fee",
+     "v": "s.47(2), reduced by Notification 07/2023-CT: ₹50/₹100/₹200 a day (CGST + SGST) depending on turnover, subject to a cap"
+    },
+    {
+     "k": "Linked provisions",
+     "v": "ss.16(4), 35(5) (omitted), 37(3), 39(9), 47(2), 61, 73(10), 74A, 125; Rule 80; Forms GSTR-9, 9A, 9C"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Every registered person, other than an Input Service Distributor, a person paying tax under section 51 or section 52, a casual taxable person and a non-resident taxable person, shall furnish an annual return which may include a self-certified reconciliation statement, reconciling the value of supplies declared in the return furnished for the financial year, with the audited annual financial statement for every financial year electronically, within such time and in such form and in such manner as may be prescribed:"
+    },
+    {
+     "sub": "First proviso",
+     "t": "Provided that the Commissioner may, on the recommendations of the Council, by notification, exempt any class of registered persons from filing annual return under this section:"
+    },
+    {
+     "sub": "Second proviso",
+     "t": "Provided further that nothing contained in this section shall apply to any department of the Central Government or a State Government or a local authority, whose books of account are subject to audit by the Comptroller and Auditor-General of India or an auditor appointed for auditing the accounts of local authorities under any law for the time being in force."
+    },
+    {
+     "sub": "(2)",
+     "t": "A registered person shall not be allowed to furnish an annual return under sub-section (1) after the expiry of a period of three years from the due date of furnishing the said annual return: Provided that the Government may, on the recommendations of the Council, by notification, subject to such conditions and restrictions as may be specified therein, allow a registered person or a class of registered persons to furnish an annual return under sub-section (1), even after the expiry of the said period of three years from the due date of furnishing the said annual return. [Inserted by the Finance Act, 2023, w.e.f. 1 Oct 2023]"
+    }
+   ],
+   "textNote": "Sub-section (1) as substituted by the Finance Act, 2021 (w.e.f. 1 Aug 2021), and sub-section (2) as inserted by the Finance Act, 2023. The original 2017 section, which required a separate CA/CMA-audited reconciliation under s.35(5), is not reproduced. Confirm the text on the CBIC Tax Information portal before quoting it.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: one statement that ties the year together",
+     "p": [
+      "GSTR-1 and GSTR-3B are filed every month or quarter. Section 44 asks for one consolidated statement each financial year that pulls those figures together and, through GSTR-9C, reconciles them with the audited accounts. It is not an assessment, but it is the main document an officer uses to start scrutiny under s.61 and to frame a notice under s.73 or s.74A.",
+      "Since 1 August 2021, Parliament has moved reconciliation from the auditor to the taxpayer. The CA/CMA audit under s.35(5) was removed, and s.44 now speaks of a <i>self-certified</i> reconciliation statement. GSTR-9C stayed, but the taxpayer now certifies it."
+     ]
+    },
+    {
+     "h": "2. Who files, and the threshold",
+     "p": [
+      "The exclusions are written into s.44(1) and its second proviso: ISDs, persons deducting or collecting tax at source under ss.51/52, casual and non-resident taxable persons, and government departments and local authorities whose accounts are audited by the CAG or a statutory local-fund auditor. Composition taxpayers file GSTR-9A, a form the Council has repeatedly exempted, so check the notification for each year.",
+      "The first proviso lets the Commissioner exempt classes of taxpayers. Smaller taxpayers were given relief year by year from FY 2017-18, and commentary reports that Notification 15/2025-CT (17 Sep 2025) exempts taxpayers with aggregate turnover up to ₹2 crore from FY 2024-25 onwards. Aggregate turnover is measured on an <b>all-India PAN basis</b> (s.2(6)), but the return is filed <b>per GSTIN</b>. A PAN above ₹2 crore must file for every registration, including a nil return for a GSTIN with no activity. GSTR-9C applies above ₹5 crore (Rule 80(3))."
+     ]
+    },
+    {
+     "h": "3. Is GSTR-9C part of the 'annual return'? The 2026 position",
+     "p": [
+      "The words <i>'may include a self-certified reconciliation statement'</i> matter here. In <i>Tvl. Madhu Agencies v. State Tax Officer</i> (Madras HC, 16 Apr 2026, as reported), the Court read them with Rule 80(3) and held that, for a taxpayer above the threshold, GSTR-9 filed without GSTR-9C is incomplete. Late fee under s.47(2) therefore keeps running until GSTR-9C is filed. The Court expressly declined to follow the Kerala High Court's approach in <i>Anishia Chandrakanth</i> (which turned on the 2023 waiver notifications).",
+      "CBIC had already taken the same view in Circular 246/03/2025-GST (30 Jan 2025). Late fee is charged once on the <i>complete</i> annual return, from the GSTR-9 due date to the date GSTR-9C is filed. Notification 08/2025-CT gave a one-time waiver for FYs up to 2022-23 where GSTR-9C was filed by 31 March 2025, with no refund of late fee already paid. <b>Practical reading:</b> for FY 2025-26 and later there is no waiver, so file GSTR-9 and GSTR-9C together."
+     ]
+    },
+    {
+     "h": "4. Late fee and penalty are separate",
+     "p": [
+      "Section 47(2) sets late fee at ₹100 a day under each Act, capped at a quarter per cent of turnover in the State or UT. Notification 07/2023-CT reduced it for FY 2022-23 onwards. Up to ₹5 crore turnover the fee is ₹25 + ₹25 a day, capped at 0.02% + 0.02% of turnover. From ₹5 crore to ₹20 crore it is ₹50 + ₹50 a day with the same cap. Above ₹20 crore the full statutory rate applies.",
+      "In <i>Tvl. KPK Fuel Services v. State Tax Officer, Hosur</i> (Madras HC, 2 Jun 2026, as reported), the Court held that late fee applies to non-filing as well as late filing, and that it accrues for as long as the default continues. Because the Act prescribes no specific penalty for not filing the annual return, the general penalty under s.125 (up to ₹25,000 under each Act) can also be imposed. Late fee compensates the revenue and the penalty punishes, so both can apply."
+     ]
+    },
+    {
+     "h": "5. Section 44(2): the three-year bar",
+     "p": [
+      "From 1 October 2023 an annual return cannot be filed after three years from its due date unless the Government allows it by notification. The Finance Act, 2023 inserted the same bar for GSTR-1 (s.37(5)), GSTR-3B (s.39(11)) and GSTR-8 (s.52(15)). For FY 2025-26 the last date is 31 December 2029. On the GST portal the bar is enforced automatically. Once it passes, the taxpayer can no longer cure the default and remains exposed to s.125 penalty and best-judgment proceedings."
+     ]
+    },
+    {
+     "h": "6. Interaction with ss.16(4), 37, 39, 73 and 74A",
+     "p": [
+      "<b>Filing early has a cost.</b> ITC for a year (s.16(4)) and corrections to that year's GSTR-1/GSTR-3B (provisos to ss.37(3) and 39(9)) are allowed only until 30 November after the year or until the annual return is filed, whichever is earlier. Filing GSTR-9 in October closes both windows that day. GSTR-9 cannot itself claim new ITC or reduce output tax. Extra liability found during reconciliation is paid through DRC-03, and from 22 Sep 2025 that payment can also come from the electronic credit ledger.",
+      "<b>Limitation runs from this due date.</b> Under s.73(10) and s.74(10), the time to issue an order is counted from the due date of the annual return. For FY 2024-25 onwards, s.74A allows a notice within 42 months of that date (54 months for fraud). So for FY 2025-26, a s.74A notice can issue up to 30 June 2030. Courts have held that GSTR-9 can be used to reconcile genuine errors made in GSTR-3B. The Karnataka HC (Shyam Prasad J., reported 12 Sep 2026) remanded a demand so the taxpayer could reconcile supplies omitted from GSTR-3B but disclosed in GSTR-9. The Gujarat HC in <i>Cosmos Business Machines</i> (reported 5 Nov 2026) quashed GSTR-9/9C mismatch demands that were confirmed without considering a filed reply."
+     ]
+    },
+    {
+     "h": "7. Practical risk for the 31 December 2026 deadline",
+     "p": [
+      "The most common sources of notices are: Table 8 differences between GSTR-2B and ITC claimed in GSTR-3B; turnover in GSTR-9C that differs from GSTR-9 because of unbilled revenue, credit notes or advances; HSN summaries that do not match rate changes after 22 Sep 2025; and Rule 37/37A reversals and reclaims reported in the wrong table. GSTR-9 cannot be revised once filed (consistent with <i>Bharti Airtel</i>, SC 2021, on the absence of a general right to rectify returns). Reconcile first, pay through DRC-03 where needed, and only then file."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Annual return for FY 2025-26: sequence before 31 Dec 2026",
+    "steps": [
+     {
+      "label": "Check whether you must file: PAN-wide aggregate turnover above ₹2 crore?",
+      "ref": "s.44(1) 1st proviso · s.2(6) · Notification 15/2025-CT (as reported)",
+      "fail": "Turnover ₹2 crore or less → GSTR-9 optional; above → every GSTIN files, including nil"
+     },
+     {
+      "label": "Take any remaining ITC and make GSTR-1/3B corrections by 30 Nov 2026",
+      "ref": "s.16(4) · s.37(3) · s.39(9)",
+      "fail": "After 30 Nov (or after GSTR-9 is filed) the window is closed"
+     },
+     {
+      "label": "Reconcile books ↔ GSTR-1 ↔ GSTR-3B ↔ GSTR-2B",
+      "ref": "Tables 4–9 · Table 8 (2B vs 3B)",
+      "fail": "Unexplained gaps → s.61 scrutiny / s.73 or s.74A notice"
+     },
+     {
+      "label": "Pay any shortfall through DRC-03",
+      "ref": "s.73(5) · Rule 142(2)",
+      "fail": "Unpaid difference → demand with interest under s.50"
+     },
+     {
+      "label": "Prepare GSTR-9C if turnover exceeds ₹5 crore",
+      "ref": "Rule 80(3) · self-certified",
+      "fail": "GSTR-9 alone is incomplete; late fee keeps running (Madhu Agencies, Circular 246)"
+     },
+     {
+      "label": "File GSTR-9 and GSTR-9C together by 31 Dec 2026",
+      "ref": "Rule 80(1) · s.47(2)",
+      "fail": "Late fee per day, up to the cap, plus possible s.125 penalty"
+     },
+     {
+      "label": "Final outer limit",
+      "ref": "s.44(2)",
+      "fail": "After 31 Dec 2029 the return cannot be filed"
+     }
+    ],
+    "end": "Annual return complete; limitation under s.73/s.74A now runs from 31 Dec 2026"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Late fee per day for a delayed annual return (CGST + SGST), FY 2022-23 onwards",
+     "unit": "₹ per day",
+     "data": [
+      {
+       "label": "Turnover up to ₹5 crore",
+       "value": 50
+      },
+      {
+       "label": "₹5 crore – ₹20 crore",
+       "value": 100
+      },
+      {
+       "label": "Above ₹20 crore",
+       "value": 200
+      }
+     ],
+     "note": "Notification 07/2023-CT read with s.47(2). Caps: 0.04% of turnover in the State/UT (combined) for the first two slabs; 0.5% (combined) above ₹20 crore."
+    },
+    {
+     "type": "timeline",
+     "title": "How s.44 and annual-return compliance have changed",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "Original s.44 in force; turnover-based audited reconciliation by a CA/CMA under s.35(5)",
+       "tone": "key"
+      },
+      {
+       "date": "1 Aug 2021",
+       "label": "s.44 substituted by the Finance Act, 2021; s.35(5) audit removed, GSTR-9C becomes self-certified (Notifications 29 & 30/2021-CT)",
+       "tone": "good"
+      },
+      {
+       "date": "31 Mar 2023",
+       "label": "Notification 07/2023-CT reduces late fee by turnover slab from FY 2022-23",
+       "tone": "good"
+      },
+      {
+       "date": "1 Oct 2023",
+       "label": "s.44(2) three-year bar in force (Finance Act, 2023)",
+       "tone": "bad"
+      },
+      {
+       "date": "30 Jan 2025",
+       "label": "Circular 246/03/2025-GST: late fee runs until GSTR-9C is filed; one-time waiver for FYs up to 2022-23",
+       "tone": "warn"
+      },
+      {
+       "date": "16 Apr 2026",
+       "label": "Madhu Agencies (Madras HC): late GSTR-9C attracts late fee under s.47(2)",
+       "tone": "bad"
+      },
+      {
+       "date": "2 Jun 2026",
+       "label": "KPK Fuel Services (Madras HC): late fee and s.125 penalty can both apply for non-filing",
+       "tone": "bad"
+      },
+      {
+       "date": "31 Dec 2026",
+       "label": "Due date for FY 2025-26 GSTR-9/9C",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Relief"
+      ],
+      [
+       "bad",
+       "Stricter"
+      ],
+      [
+       "warn",
+       "Clarification"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 80(1)",
+     "title": "Annual return in GSTR-9",
+     "gist": "Every person required to file under s.44 files GSTR-9 electronically on or before 31 December after the end of the FY. Composition taxpayers use GSTR-9A."
+    },
+    {
+     "ref": "Rule 80(1A)",
+     "title": "One-off extension",
+     "gist": "Shifted the FY 2020-21 date to 28 Feb 2022. It shows that the date can be changed by amending the rule; no such change has been made for FY 2025-26."
+    },
+    {
+     "ref": "Rule 80(3)",
+     "title": "Self-certified reconciliation in GSTR-9C",
+     "gist": "Where aggregate turnover exceeds ₹5 crore, GSTR-9C is filed along with GSTR-9. The Madras HC relied on this rule in Madhu Agencies."
+    },
+    {
+     "ref": "Rule 142(2)–(3)",
+     "title": "Voluntary payment in DRC-03",
+     "gist": "The route for paying tax found short during reconciliation before or with the annual return."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 29/2021-CT",
+     "date": "30.07.2021",
+     "gist": "Brought the substituted s.44 (Finance Act, 2021) into force from 1 Aug 2021, together with the omission of s.35(5)."
+    },
+    {
+     "ref": "Notification 30/2021-CT",
+     "date": "30.07.2021",
+     "gist": "Amended Rule 80 to make GSTR-9C self-certified, removing the CA/CMA certification."
+    },
+    {
+     "ref": "Notification 07/2023-CT",
+     "date": "31.03.2023",
+     "gist": "Turnover-based late fee for delayed GSTR-9 from FY 2022-23."
+    },
+    {
+     "ref": "Notification 28/2023-CT",
+     "date": "31.07.2023",
+     "gist": "Brought Finance Act, 2023 GST amendments, including s.44(2), into force from 1 Oct 2023."
+    },
+    {
+     "ref": "Notification 08/2025-CT",
+     "date": "23.01.2025",
+     "gist": "Waived late fee for GSTR-9C filed late for FYs up to 2022-23, to the extent above the GSTR-9 fee, if GSTR-9C was filed by 31 Mar 2025."
+    },
+    {
+     "ref": "Circular 246/03/2025-GST",
+     "date": "30.01.2025",
+     "gist": "Late fee under s.47(2) runs on the complete annual return (GSTR-9 + 9C) until both are filed; no refund of fee already paid."
+    },
+    {
+     "ref": "Notification 15/2025-CT",
+     "date": "17.09.2025",
+     "gist": "As reported by commentators: exempts taxpayers with aggregate turnover up to ₹2 crore from filing the annual return from FY 2024-25. Verify the text."
+    },
+    {
+     "ref": "Notification 05/2026-CT (CGST (Amendment) Rules, 2026)",
+     "date": "26.10.2026",
+     "gist": "Reported by commentators as the latest amendment affecting the forms. The FY 2024-25 optional tables (5D–5F, 5H–5K, 6B–6D, 15, 16, inward HSN in 18) remain optional for FY 2025-26. Verify the date against the Gazette."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Cosmos Business Machines Partnership Firm v. Union of India",
+     "court": "Gujarat HC",
+     "date": "reported 05.11.2026",
+     "cite": "2026 taxguru.in 17963",
+     "held": "Quashed FY 2017-18 demands based on GSTR-9/9C mismatches. Missing a personal hearing does not let the officer ignore a detailed written reply already filed; matters remanded.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Karnataka HC — unnamed company v. State (B.M. Shyam Prasad J.)",
+     "court": "Karnataka HC",
+     "date": "reported 12.09.2026",
+     "cite": "Party not named in report — verify",
+     "held": "A taxpayer must be allowed to reconcile supplies omitted from GSTR-3B but disclosed in GSTR-9; adjudication order and bank recovery quashed and the matter remanded. The SCN itself was not quashed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Tvl. KPK Fuel Services v. State Tax Officer, Hosur",
+     "court": "Madras HC",
+     "date": "02.06.2026",
+     "cite": "",
+     "held": "Late fee under s.47(2) covers non-filing of GSTR-9 and keeps accruing; the general penalty under s.125 can be imposed as well, because the two serve different purposes.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Tvl. Madhu Agencies v. State Tax Officer, Trichy",
+     "court": "Madras HC",
+     "date": "16.04.2026",
+     "cite": "",
+     "held": "GSTR-9C is an integral part of the annual return for taxpayers above ₹5 crore; GSTR-9 filed without it is incomplete, so late fee is payable for the GSTR-9C delay. Declined to follow Anishia Chandrakanth.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Raju Sreedharan v. Superintendent, Central Tax & Central Excise",
+     "court": "Kerala HC",
+     "date": "reported 05.07.2024",
+     "cite": "WP(C) No. 9681 of 2024",
+     "held": "Set aside a late-fee demand for delayed GSTR-9C, following Anishia Chandrakanth and the 2023 waiver notifications; no refund of fee already paid above ₹10,000.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Anishia Chandrakanth v. Superintendent, Central Tax & Central Excise",
+     "court": "Kerala HC",
+     "date": "2023–24 (verify)",
+     "cite": "",
+     "held": "Treated the 2023 amnesty notifications as covering the GSTR-9C delay and quashed the late-fee demand. The Madras HC declined to follow it in 2026, so the High Courts now take different views.",
+     "status": "Pending"
+    },
+    {
+     "name": "Union of India v. Bharti Airtel Ltd.",
+     "court": "Supreme Court",
+     "date": "28.10.2021",
+     "cite": "GST",
+     "held": "Returns are self-assessment; there is no general right to rectify them outside the statute. Relevant because GSTR-9 cannot be revised once filed.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GSTR-9",
+     "use": "Annual return for regular taxpayers, one per GSTIN; Parts II–V consolidate outward supplies, ITC, tax paid and next-year amendments."
+    },
+    {
+     "form": "GSTR-9C",
+     "use": "Self-certified reconciliation of GSTR-9 with the audited financial statements; required above ₹5 crore."
+    },
+    {
+     "form": "GSTR-9A",
+     "use": "Annual return for composition taxpayers; check the exemption notification for each year."
+    },
+    {
+     "form": "DRC-03",
+     "use": "Voluntary payment of shortfall found during reconciliation."
+    },
+    {
+     "form": "ASMT-10 / DRC-01",
+     "use": "Scrutiny notice and show-cause notice that commonly follow GSTR-9/9C discrepancies."
+    }
+   ],
+   "articles": [
+    {
+     "title": "ICAI updates GSTR-9 and 9C guides for FY 2025-26: key changes, 30 Nov ITC cut-off",
+     "author": "editorial",
+     "source": "CalcGuru",
+     "date": "25 Nov 2026",
+     "url": "https://calcguru.in/tax-updates/icai-gstr-9-gstr-9c-technical-guide-fy-2025-26/",
+     "gist": "Summarises ICAI's November 2026 technical guides: thresholds, optional tables carried over, the 30 November ITC cut-off and the 31 December due date with no extension."
+    },
+    {
+     "title": "GSTR-9 Annual Return under Section 44",
+     "author": "Taxmann editorial",
+     "source": "Taxmann",
+     "date": "2026",
+     "url": "https://www.taxmann.com/post/blog/gstr-9-annual-return",
+     "gist": "Explains who files, Rule 80, the late-fee slabs and the s.44(2) bar, with dates worked out for FY 2025-26."
+    },
+    {
+     "title": "Section 47(2) applies to delay in GSTR-9C even if GSTR-9 was filed earlier: Madras HC",
+     "author": "editorial",
+     "source": "TaxO",
+     "date": "24 Apr 2026",
+     "url": "https://taxo.online/latest-news/24-04-2026-section-472-applies-to-failure-to-furnish-return-under-section-44-delay-in-filing-gstr-9c-attracts-late-fee-even-if-gstr-9-was-filed-earlier-madras-high-court/",
+     "gist": "Case note on Madhu Agencies and why the Court treated the reconciliation statement as part of the return."
+    },
+    {
+     "title": "Failure to file GSTR-9 can attract both late fee and general penalty: Madras HC",
+     "author": "editorial",
+     "source": "TaxO",
+     "date": "16 Jun 2026",
+     "url": "https://taxo.online/latest-news/16-06-2026-failure-to-file-gstr-9-can-attract-both-compensatory-liability-late-fee-and-punitive-liability-general-penalty-as-the-madras-high-court-treats-them-as-distinct-statutory-consequences/",
+     "gist": "Case note on KPK Fuel Services and why late fee and s.125 penalty can both be levied."
+    },
+    {
+     "title": "GST demand for GSTR-9 and GSTR-9C mismatch quashed for ignoring reply: Gujarat HC",
+     "author": "editorial",
+     "source": "TaxGuru",
+     "date": "5 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-demand-gstr-9-gstr-9c-mismatch-quashed-ignoring-reply-gujarat-hc.html",
+     "gist": "Reports Cosmos Business Machines: an officer must deal with a written reply even if the taxpayer misses the hearing."
+    }
+   ],
+   "checklist": [
+    "Confirm PAN-wide aggregate turnover for FY 2025-26: above ₹2 crore means GSTR-9 for every GSTIN, and above ₹5 crore means GSTR-9C as well.",
+    "Treat 30 November 2026 as the last date for FY 2025-26 ITC and GSTR-1/3B corrections, and do not file GSTR-9 before your corrections are complete.",
+    "Reconcile Table 8 (GSTR-2B vs ITC in GSTR-3B) and explain or reverse the differences.",
+    "Reconcile turnover in the books with GSTR-1 and GSTR-3B: unbilled revenue, advances, credit notes and the 22 Sep 2025 rate changes.",
+    "Pay any shortfall through DRC-03 before filing, and report it in Table 14 of GSTR-9.",
+    "File GSTR-9 and GSTR-9C together; after the Madras HC rulings, a late GSTR-9C carries late fee, and the s.125 penalty is also possible.",
+    "Diarise 31 Dec 2029 (s.44(2) bar) and 30 Jun 2030 (s.74A notice limit) for FY 2025-26.",
+    "Keep working papers; GSTR-9/9C is the starting point for s.61 scrutiny and audits."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information portal — CGST Act (s.44) and Rule 80",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "Circular 246/03/2025-GST (GST Council)",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2025-01/cir-cgst-246-03-2025.pdf"
+    },
+    {
+     "t": "ICAI — Technical Guide on GST Annual Return (GSTR-9), November 2026",
+     "url": "https://d348t3gez84jj8.cloudfront.net/download/pdf26/Technical%20Guide%20on%20GST%20Annual%20Return%20(Form%20GSTR-9).pdf"
+    },
+    {
+     "t": "Kerala HC — Raju Sreedharan (LiveLaw)",
+     "url": "https://livelaw.in/high-court/kerala-high-court/kerala-high-court-order-demanding-late-fee-delay-filing-gstr-9c-262377"
+    },
+    {
+     "t": "Karnataka HC — GSTR-3B error reconciled via GSTR-9 (Juris Hour)",
+     "url": "https://www.jurishour.in/gst/gstr-3b-error-can-be-reconciled-gstr-9/"
+    }
+   ]
+  },
+  {
+   "id": "it-35",
+   "date": "2026-12-09",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "35",
+   "title": "Amounts not deductible in certain circumstances",
+   "chapter": "Chapter IV — Computation of Total Income (Profits and gains of business or profession)",
+   "old1961": "Section 40 of the Income-tax Act, 1961: clauses (a)(i), (ia), (ii), (iia), (iib), (iii), (iv), (v) and (b), (ba). The case law below was decided under s.40 and is carried over because the 2025 wording is the same in substance; the mapping is our own reading.",
+   "tags": [
+    "TDS default",
+    "30% disallowance",
+    "Partner remuneration",
+    "Book profit",
+    "Non-resident payments",
+    "AOP/BOI"
+   ],
+   "summary": "The overriding list of business expenses that cannot be deducted even if they would otherwise be allowed. The main items are income tax itself, payments on which TDS was not deducted or paid (30% for residents, 100% for non-residents and foreign payments), certain State-undertaking levies, and partners' remuneration and interest beyond the deed and statutory limits. It is the successor to s.40 of the 1961 Act, and the 2025 Act keeps the substance and the numbers.",
+   "glance": [
+    {
+     "k": "1961 equivalent",
+     "v": "s.40(a) and (b), (ba)"
+    },
+    {
+     "k": "Overrides",
+     "v": "Every other provision of Chapter IV-D (business income computation)"
+    },
+    {
+     "k": "TDS default — resident payee",
+     "v": "30% of the sum disallowed; allowed in the year the TDS is paid"
+    },
+    {
+     "k": "TDS default — non-resident / payable outside India",
+     "v": "100% disallowed; allowed in the year the TDS is paid"
+    },
+    {
+     "k": "Partners",
+     "v": "Working-partner remuneration capped at the higher of ₹3 lakh or 90% on the first ₹6 lakh of book profit, plus 60% of the balance; interest capped at 12% simple"
+    },
+    {
+     "k": "Read with",
+     "v": "s.33 (depreciation), s.34 (general deduction), s.263(1) (return due date), s.398(2) (deemed non-default), Chapter XIX-B (TDS), s.393 (TDS table)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "Opening",
+     "t": "Notwithstanding anything to the contrary in any other provision of this Chapter (Part D), the following amounts shall not be allowed as deduction in computing the income chargeable under the head “Profits and gains of business or profession”."
+    },
+    {
+     "sub": "(a) Taxes",
+     "t": "Any sum paid on account of tax on income, including tax paid by an employer on a non-monetary perquisite (Schedule III, Sl. No. 10) and tax paid outside India for which relief is allowable under section 159 or 160; including surcharge or cess on such tax."
+    },
+    {
+     "sub": "(b)(i) Resident payees",
+     "t": "30% of any sum payable to a resident on which tax is deductible under Chapter XIX-B and such tax has not been deducted, or after deduction has not been paid on or before the due date under section 263(1). Provisos: (A) where tax is deducted in a later year, or deducted and paid after that due date, 30% of the sum is allowed in the tax year in which the tax is paid; (B) where the assessee is not deemed to be in default under section 398(2) because the payee has furnished its return, the assessee is deemed to have deducted and paid the tax on the date the payee furnished the return."
+    },
+    {
+     "sub": "(b)(ii) Non-residents / payable outside India",
+     "t": "Interest, royalty, fees for technical services or other sum chargeable under this Act, payable outside India, or in India to a non-resident (not a company) or to a foreign company, on which tax deductible under Chapter XIX-B has not been deducted or, after deduction, not paid by the due date under section 263(1). The same provisos apply, but the whole sum is allowed in the year of payment."
+    },
+    {
+     "sub": "(b)(iii) Employee funds",
+     "t": "Any payment to a provident fund or other fund for employees, unless the assessee has made effective arrangements to secure that tax is deducted from payments out of the fund that are chargeable under “Salaries”."
+    },
+    {
+     "sub": "(c) Salary",
+     "t": "Any payment chargeable under “Salaries”, if payable outside India or to a non-resident, where tax has not been deducted or, after deduction, has not been paid."
+    },
+    {
+     "sub": "(d) State Government undertakings",
+     "t": "Any royalty, licence fee, service fee, privilege fee, service charge or other fee or charge levied exclusively on a State Government undertaking by the State Government, and any amount appropriated directly or indirectly from such an undertaking by the State Government."
+    },
+    {
+     "sub": "(e) Firms",
+     "t": "(i) Remuneration to a partner who is not a working partner. (ii) Remuneration to a working partner, or interest to any partner, not authorised by and in accordance with the partnership deed, or relating to a period before the deed (or not authorised by the earlier deed). (iii) Aggregate remuneration to working partners in excess of: on the first ₹6,00,000 of book profit or in case of a loss, ₹3,00,000 or 90% of the book profit, whichever is higher; on the balance, 60%. (iv) Interest to a partner in excess of 12% simple interest per annum, with rules for partners in a representative capacity. (v) 'Book profit' means net profit per the profit and loss account for the tax year computed under this Part, increased by partners' remuneration if deducted; 'working partner' means an individual actively engaged in conducting the business or profession of the firm."
+    },
+    {
+     "sub": "(f) AOP / BOI",
+     "t": "Interest, salary, bonus, commission or remuneration paid by an association of persons or body of individuals (other than a company, co-operative society or registered society) to its members; where a member has paid interest to the body, only the excess is disallowed; rules for members acting in a representative capacity."
+    }
+   ],
+   "textNote": "Condensed paraphrase of s.35 as published on the Income Tax Department's site and Taxsutra (Income-tax Act, 2025 as amended by the Finance Act, 2026). Clause labels follow those sources. Provisos and the representative-capacity rules are summarised. Read the official text before relying on the exact wording.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a non-obstante list that overrides the general deduction rules",
+     "p": [
+      "Sections 30–34 allow business expenditure; s.35 takes some of it back. The opening <i>'notwithstanding'</i> words mean that an expense allowed by s.34 (the general deduction, formerly s.37) or by any specific clause is still lost if s.35 applies. It uses three methods: (i) items that are never deductible because they are taxes on income; (ii) TDS-linked disallowances, which push taxpayers to comply with Chapter XIX-B; and (iii) limits on payments to partners and AOP members, so that profits are not paid out to the owners as 'expenses'.",
+      "<b>Continuity:</b> the clauses track s.40 of the 1961 Act closely. Gone are only items already obsolete, such as the equalisation-levy disallowance (s.40(a)(ib)), the levy having been abolished. The rest — the 30% figure, the 12% interest cap and the 2024 book-profit slabs — carries over unchanged."
+     ]
+    },
+    {
+     "h": "2. TDS default: 30% versus 100%",
+     "p": [
+      "<b>Resident payees (b)(i)</b>: since AY 2015-16 (Finance (No. 2) Act, 2014), only 30% of the sum is disallowed, and it is allowed back in the year the TDS is paid. <b>Non-resident and foreign payments (b)(ii)</b>: the whole sum is disallowed. The <i>second-proviso</i> mechanism, now proviso (B), protects a payer whose payee has included the receipt in its own return and paid tax. The payer is treated as having deducted on the date of the payee's return, and the Delhi HC in <i>Ansal Landmark Township</i> (2015) held this proviso to be curative and retrospective.",
+      "<b>'Payable' includes 'paid'.</b> In <i>Palam Gas Service v. CIT</i> (SC, 2017) the Supreme Court held that the disallowance applies whether or not the sum is still outstanding at year-end, which rejected the Special Bench view in <i>Merilyn Shipping</i>. In 2026 the Jharkhand HC (<i>New Punjab Motor Transport</i>, as reported 30 May 2026) remanded an ITAT order that had followed the overruled line. <i>CIT v. Calcutta Export Co.</i> (SC, 2018) held that the 2010 relaxation allowing payment up to the return due date is retrospective. Under the 2025 Act that due date is the one in s.263(1)."
+     ]
+    },
+    {
+     "h": "3. Short deduction, wrong section, and the non-discrimination argument",
+     "p": [
+      "Tribunals have consistently held that the clause applies to <i>non</i>-deduction or <i>non</i>-payment, not to deduction at a lower rate or under a different section. The ITAT Kolkata in <i>Shree Laminators</i> (reported 23 Oct 2026) followed the Calcutta HC in <i>S.K. Tekriwal</i> on this point. A short deduction may still mean interest and default under the TDS provisions.",
+      "For payments to non-residents, the gap between 30% and 100% has kept the non-discrimination argument alive. In <i>CIT v. Herbalife</i> (Del HC, 2016) the full disallowance was held to be discriminatory under Art. 26(3) of the India–US DTAA. In February 2024 the Delhi HC (ITA 180/2014, reported by PwC and KPMG as the Mitsubishi Corporation India case) held that the disparity survives the introduction of the resident clause and deleted a disallowance on purchases from Japanese and US group companies. That argument should carry over to s.35(b)(ii) wherever the relevant treaty has a non-discrimination article."
+     ]
+    },
+    {
+     "h": "4. Partners: deed, working partner and book profit",
+     "p": [
+      "Remuneration is deductible only if (i) it is paid to a <b>working partner</b> (an individual actively engaged in the business), (ii) it is <b>authorised by the deed</b> for that period and not for an earlier one, and (iii) it is within the <b>book-profit cap</b>. CBDT Circular 739 (1996) requires the deed to state the amount or the method of computing it. Clauses like 'as mutually agreed' are a common reason for disallowance. The Finance (No. 2) Act, 2024 raised the first slab to the higher of ₹3 lakh or 90% of the first ₹6 lakh, and s.35 carries this over.",
+      "Tribunals have read the conditions sensibly. The ITAT Mumbai (reported 17 Mar 2026) did not allow a clerical error in updating the deed's limits to defeat remuneration that was otherwise within the Act. The ITAT Jaipur (<i>Bharat Associates</i>, reported Sep 2025) held that book profit for the cap is computed <i>after</i> adding back survey income and disallowances, so additions raise the permitted remuneration too. Interest above 12% simple is disallowed only to the extent of the excess. Under the 1961 Act, <i>Rashiklal & Co.</i> (SC, 1997) held that a partner cannot avoid s.40(b) by saying he was paid as karta of an HUF, because an HUF cannot itself be a partner; the representative-capacity rules in s.35(e)(iv) continue that structure."
+     ]
+    },
+    {
+     "h": "5. Interaction with other provisions",
+     "p": [
+      "<b>Partner's side:</b> whatever the firm is allowed is taxed in the partner's hands as business income (the successor to s.28(v)), and only to that extent. From 1 April 2025, TDS at 10% applies to remuneration and interest to partners above ₹20,000 (s.194T of the 1961 Act, carried into the s.393 table). A firm that does not deduct it faces a 30% disallowance under s.35(b)(i), on top of the s.35(e) limits. <b>Other limits:</b> disallowances for related-party, cash and unpaid statutory dues are in separate sections and apply independently. A sum can be lost under one of them even when s.35 is satisfied.",
+      "<b>Transition:</b> for FY 2025-26 and earlier, s.40 of the 1961 Act still governs (s.536 savings). A TDS default from FY 2025-26 that is cured by paying in tax year 2026-27 raises a question for which there is not yet any guidance: is the deduction claimed under the 1961 proviso, or under the 2025 Act? Document the payment and claim it in the tax year of payment, citing both provisions."
+     ]
+    },
+    {
+     "h": "6. Practical risk",
+     "p": [
+      "The tax audit report flags these items: TDS defaults are reported clause-wise and partner payments are shown separately, so an AO's disallowance is often taken straight from the audit report. The main exposures are year-end provisions on which TDS was not deducted (some benches allow relief where the provision is reversed without income accruing), foreign service payments without a s.195/s.393 analysis, deeds that do not quantify remuneration, and firms with large survey or search additions where the book-profit cap has not been recomputed."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Is this business expense hit by s.35?",
+    "steps": [
+     {
+      "label": "Is it a tax on income (or surcharge/cess on it)?",
+      "ref": "s.35(a)",
+      "fail": "Yes → never deductible"
+     },
+     {
+      "label": "Was TDS required under Chapter XIX-B?",
+      "ref": "s.35(b) · s.393 table",
+      "fail": "If not required → no TDS disallowance"
+     },
+     {
+      "label": "Was TDS deducted and paid by the s.263(1) return due date?",
+      "ref": "s.35(b)(i)/(ii)",
+      "fail": "No → resident 30% / non-resident 100% disallowed; allowed in the year of payment"
+     },
+     {
+      "label": "Has the payee filed a return including the receipt and paid the tax?",
+      "ref": "Proviso (B) · s.398(2)",
+      "fail": "If yes → deemed deducted on the date of the payee's return"
+     },
+     {
+      "label": "Is it a levy imposed exclusively on a State Government undertaking?",
+      "ref": "s.35(d)",
+      "fail": "Yes → disallowed"
+     },
+     {
+      "label": "Is it a payment by a firm to a partner?",
+      "ref": "s.35(e)",
+      "fail": "Non-working partner, not in deed, or past period → disallowed"
+     },
+     {
+      "label": "Is it within the book-profit cap and the 12% interest cap?",
+      "ref": "s.35(e)(iii)–(iv)",
+      "fail": "Excess disallowed"
+     },
+     {
+      "label": "Is it a payment by an AOP/BOI to a member?",
+      "ref": "s.35(f)",
+      "fail": "Disallowed (net of interest the member paid to the AOP)"
+     }
+    ],
+    "end": "Expense survives s.35; test it next under ss.30–34 and the other limits"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Maximum deductible remuneration to all working partners at different book profits (s.35(e)(iii))",
+     "unit": "₹ lakh",
+     "data": [
+      {
+       "label": "Loss",
+       "value": 3
+      },
+      {
+       "label": "₹2 lakh",
+       "value": 3
+      },
+      {
+       "label": "₹5 lakh",
+       "value": 4.5
+      },
+      {
+       "label": "₹6 lakh",
+       "value": 5.4
+      },
+      {
+       "label": "₹10 lakh",
+       "value": 7.8
+      },
+      {
+       "label": "₹20 lakh",
+       "value": 13.8
+      },
+      {
+       "label": "₹50 lakh",
+       "value": 31.8
+      }
+     ],
+     "note": "Calculated from the statutory formula: the higher of ₹3 lakh or 90% on the first ₹6 lakh, plus 60% of the balance. The deed must also authorise the amount."
+    },
+    {
+     "type": "timeline",
+     "title": "How the TDS-linked disallowance developed",
+     "events": [
+      {
+       "date": "1 Apr 2005",
+       "label": "s.40(a)(ia) inserted for resident payments (Finance (No. 2) Act, 2004), with 100% disallowance",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Apr 2010",
+       "label": "Finance Act, 2010 allows TDS to be paid up to the return due date",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2013",
+       "label": "Second proviso: no disallowance if the payee has filed a return and paid tax (Finance Act, 2012)",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2015",
+       "label": "Disallowance for resident payments cut to 30% (Finance (No. 2) Act, 2014)",
+       "tone": "good"
+      },
+      {
+       "date": "2015",
+       "label": "Ansal Landmark Township (Del HC): second proviso is curative and retrospective",
+       "tone": "good"
+      },
+      {
+       "date": "May 2016",
+       "label": "Herbalife (Del HC): 100% non-resident disallowance discriminatory under the India–US DTAA",
+       "tone": "good"
+      },
+      {
+       "date": "May 2017",
+       "label": "Palam Gas Service (SC): 'payable' covers sums already paid",
+       "tone": "bad"
+      },
+      {
+       "date": "Apr 2018",
+       "label": "Calcutta Export Co. (SC): 2010 relaxation is retrospective",
+       "tone": "key"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "s.35(b) of the Income-tax Act, 2025 in force; same 30%/100% structure",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.40(a)(ii), (v) — tax on income; tax on non-monetary perquisite",
+     "new": "s.35(a)",
+     "note": "Schedule III Sl. No. 10 replaces s.10(10CC) reference"
+    },
+    {
+     "old": "s.40(a)(ia) — resident payments, 30%",
+     "new": "s.35(b)(i)",
+     "note": "Due date now s.263(1); deemed-payment proviso via s.398(2)"
+    },
+    {
+     "old": "s.40(a)(i) — non-resident payments, 100%",
+     "new": "s.35(b)(ii)",
+     "note": "Same structure"
+    },
+    {
+     "old": "s.40(a)(iv) — employee funds",
+     "new": "s.35(b)(iii)",
+     "note": "Unchanged in substance"
+    },
+    {
+     "old": "s.40(a)(iii) — salary payable abroad / to non-resident",
+     "new": "s.35(c)",
+     "note": "Unchanged in substance"
+    },
+    {
+     "old": "s.40(a)(iib) — State Government undertakings",
+     "new": "s.35(d)",
+     "note": "Unchanged in substance"
+    },
+    {
+     "old": "s.40(b) — firms",
+     "new": "s.35(e)",
+     "note": "2024 slabs (₹3 lakh / ₹6 lakh) carried over"
+    },
+    {
+     "old": "s.40(ba) — AOP/BOI",
+     "new": "s.35(f)",
+     "note": "Unchanged in substance"
+    },
+    {
+     "old": "s.40(a)(ib) — equalisation levy",
+     "new": "No equivalent found",
+     "note": "Levy abolished; clause not carried over (verify)"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026 — TDS rules and forms",
+     "title": "Deduction, payment and statements under Chapter XIX-B",
+     "gist": "Fix the deduction and payment mechanics that decide whether s.35(b) is triggered; the payee-return certificate for proviso (B) is the successor to Form 26A under the 1962 Rules (verify the form number)."
+    },
+    {
+     "ref": "Tax audit report under the 2026 Rules",
+     "title": "Clause-wise reporting of s.35 items",
+     "gist": "The auditor reports TDS defaults and partner payments separately; AOs often start from these figures."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "CBDT Circular 739",
+     "date": "25.03.1996",
+     "gist": "Partnership deed must specify the remuneration amount or the manner of quantifying it; otherwise no deduction."
+    },
+    {
+     "ref": "Finance (No. 2) Act, 2024",
+     "date": "16.08.2024",
+     "gist": "Raised the first book-profit slab to ₹6 lakh and the minimum to ₹3 lakh from AY 2025-26; inserted s.194T (TDS on partner payments) from 1 Apr 2025."
+    },
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026, which carry the TDS procedure and forms on which s.35(b) depends."
+    }
+   ],
+   "cases": [
+    {
+     "name": "New Punjab Motor Transport (Revenue appeal)",
+     "court": "Jharkhand HC",
+     "date": "reported 30.05.2026",
+     "cite": "AY 2010-11",
+     "held": "Set aside an ITAT order that followed the overruled 'payable' line; Palam Gas applies, and the matter was remitted.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Shree Laminators Ltd. v. ITO",
+     "court": "ITAT Kolkata",
+     "date": "reported 23.10.2026",
+     "cite": "AY 2011-12; 2026 taxguru.in 16558",
+     "held": "Deduction at a lower rate is not non-deduction; no disallowance under s.40(a)(ia). Followed S.K. Tekriwal (Cal HC).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "ITAT Mumbai — clerical error in partnership deed",
+     "court": "ITAT Mumbai",
+     "date": "reported 17.03.2026",
+     "cite": "Party not named in report — verify",
+     "held": "₹31.30 lakh disallowance deleted; a clerical error in updating the deed's s.40(b) limits does not defeat remuneration that is authorised and within the statutory cap.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Bharat Associates v. ITO (as reported)",
+     "court": "ITAT Jaipur",
+     "date": "reported 16.09.2025",
+     "cite": "",
+     "held": "Book profit for the partner-remuneration cap is computed after adding back survey income and disallowances.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Delhi HC — ITA 180/2014 (reported as Mitsubishi Corporation India Pvt. Ltd.)",
+     "court": "Delhi HC",
+     "date": "Feb 2024",
+     "cite": "ITA 180/2014",
+     "held": "The non-discrimination clauses of the India–Japan and India–US DTAAs bar a s.40(a)(i) disallowance on purchases from non-resident group companies; the 30%/100% disparity remains.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Calcutta Export Co.",
+     "court": "Supreme Court",
+     "date": "2018",
+     "cite": "(2018) 404 ITR 654",
+     "held": "The Finance Act, 2010 relaxation allowing TDS to be paid up to the return due date is curative and applies retrospectively.",
+     "status": "Binding"
+    },
+    {
+     "name": "Palam Gas Service v. CIT",
+     "court": "Supreme Court",
+     "date": "03.05.2017",
+     "cite": "(2017) 394 ITR 300",
+     "held": "'Payable' in s.40(a)(ia) covers sums paid during the year as well as sums outstanding at year-end.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Herbalife International India Pvt. Ltd.",
+     "court": "Delhi HC",
+     "date": "13.05.2016",
+     "cite": "[2016] 69 taxmann.com 205",
+     "held": "Disallowance under s.40(a)(i) discriminates against non-residents and is barred by Art. 26(3) of the India–US DTAA.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Ansal Landmark Township (P) Ltd.",
+     "court": "Delhi HC",
+     "date": "2015",
+     "cite": "(2015) 377 ITR 635",
+     "held": "The second proviso to s.40(a)(ia) (payee has filed return and paid tax) is declaratory and curative, and applies from 1 April 2005.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Rashiklal & Co. v. CIT",
+     "court": "Supreme Court",
+     "date": "09.12.1997",
+     "cite": "",
+     "held": "Commission paid to a partner is caught by s.40(b) even if he claims to be a partner as karta of an HUF, because an HUF cannot be a partner.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Tax audit report (successor to Form 3CD)",
+     "use": "Clause-wise reporting of TDS defaults and payments to partners."
+    },
+    {
+     "form": "TDS statements under the 2026 Rules",
+     "use": "Prove deduction and the payment date, which decides the year in which the deduction is allowed back."
+    },
+    {
+     "form": "Payee certificate (successor to Form 26A)",
+     "use": "Accountant's certificate that the payee has filed its return and paid tax, which triggers proviso (B)."
+    },
+    {
+     "form": "ITR for firms (tax year 2026-27)",
+     "use": "Computation of book profit and the remuneration cap."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Short deduction of TDS cannot trigger s.40(a)(ia) disallowance: ITAT Kolkata",
+     "author": "CA Vijayakumar Shetty",
+     "source": "TaxGuru",
+     "date": "23 Oct 2026",
+     "url": "https://taxguru.in/income-tax/short-deduction-tds-cannot-trigger-section-40-ia-disallowance-itat-kolkata.html",
+     "gist": "Case note on Shree Laminators, explaining why the clause is about non-deduction and what that means for rate disputes."
+    },
+    {
+     "title": "Clerical error in partnership deed not a ground to disallow partner's remuneration",
+     "author": "Solony Padhi",
+     "source": "Taxscan",
+     "date": "17 Mar 2026",
+     "url": "https://www.taxscan.in/top-stories/clerical-error-in-partnership-deed-not-a-ground-to-disallow-partners-remuneration-itat-sets-aside-lakh-disallowance-1443986",
+     "gist": "Reports the ITAT Mumbai order deleting a ₹31.30 lakh disallowance caused by a drafting slip in the deed."
+    },
+    {
+     "title": "No disallowance under s.40(a)(i) on payments to non-residents",
+     "author": "PwC India",
+     "source": "PwC Tax Insights",
+     "date": "26 Feb 2024",
+     "url": "https://www.pwc.in/assets/pdfs/news-alert/tax-insights/2024/pwc_tax_insights_26_february_2024_no_disallowance_is_warranted_under_section_40(a)(i)_of_the_act_on_payment_to_non-residents.pdf",
+     "gist": "Explains the Delhi HC ruling that DTAA non-discrimination clauses still bar the full disallowance on non-resident payments."
+    },
+    {
+     "title": "Partnership firm in 2026: what the deed must say and the s.40(b) limits",
+     "author": "editorial",
+     "source": "Gadhia Associate",
+     "date": "13 Sep 2026",
+     "url": "https://www.gadhiaassociate.com/blogs/179/partnership-firm-in-2026-what-the-deed-must-say-partner-remuneration-limits-under-section-40b-and-when-to-convert-to-an-llp",
+     "gist": "A practical guide to drafting the deed: quantification, timing of supplementary deeds, the 12% interest cap and the revised slabs."
+    }
+   ],
+   "checklist": [
+    "Run a year-end TDS check on every expense ledger; pay any outstanding TDS before the s.263(1) return due date to avoid the disallowance.",
+    "For defaults that cannot be cured, collect payee certificates (proviso (B)) from payees who have filed returns.",
+    "For payments abroad, document the s.393 analysis and any treaty non-discrimination position before claiming the deduction.",
+    "Check the partnership deed: does it quantify remuneration (or a formula) for working partners, and is it dated before the period it covers?",
+    "Recompute the book-profit cap after audit adjustments and any survey or search additions.",
+    "Deduct 10% TDS on partner remuneration and interest above ₹20,000, or 30% of it is lost under s.35(b)(i).",
+    "Cap partner interest at 12% simple; treat any excess as disallowed, not the whole interest.",
+    "For defaults from FY 2025-26 cured in 2026-27, record the payment date and claim the deduction in the year of payment."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, section 35",
+     "url": "https://www.incometaxindia.gov.in/w/section-35-181"
+    },
+    {
+     "t": "Income Tax Department — section 40 (1961 Act) text, 2026",
+     "url": "https://www.incometaxindia.gov.in/documents/20117/42998/Section-40_2026-05-05_11-48-27_06f241_en.pdf/6374c1e3-46ae-d0c0-31d4-9219c6635baf"
+    },
+    {
+     "t": "Taxsutra — section 35 (print)",
+     "url": "https://www.taxsutra.com/lsi/act/section/print/146489"
+    },
+    {
+     "t": "itatonline — CIT v. Calcutta Export Company (SC)",
+     "url": "https://itatonline.org/archives/?p=18425"
+    },
+    {
+     "t": "itatonline — Palam Gas Service judgment (PDF)",
+     "url": "https://itatonline.org/archives/wp-content/uploads/Palam-Gas-Service-194C-40aia-TDS.pdf"
+    },
+    {
+     "t": "itatonline — CIT v. Herbalife (Delhi HC)",
+     "url": "https://itatonline.org/archives/?p=13703"
+    }
+   ]
   }
  ],
  "updates": [
@@ -16388,11 +17373,34 @@
      "url": "https://www.jurishour.in/direct-tax/vc-hearing-link-natural-justice-income-tax-assessment-order/"
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Rajasthan HC (Jaipur, Sanjay K. Agrawal CJ and Sameer Jain J., reported 8 Dec 2026; petitioner not named in report — verify): a payment made through DRC-03 during a DGGI search is not presumed coerced without evidence; closure of the investigation or a later CBIC circular does not by itself give a refund, which must be claimed under s.54. Writ for refund of ₹5.30 lakh dismissed.",
+     "url": "https://www.jurishour.in/gst/drc-03-payment-presume-coercive-evidence/"
+    },
+    {
+     "t": "Delhi HC (Prateek Jalan and Bharat Parashar JJ., reported 8 Dec 2026; party not named in report — verify): refund rejections of about ₹39.97 lakh quashed because the proper officer relied on a Superintendent's verification report without applying an independent mind; matter remanded.",
+     "url": "https://www.jurishour.in/gst/independent-application-mind-proper-officer-mandatory/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Rajasthan HC (Stone Campus and others, Sudesh Bansal and Anuroop Singhi JJ., reported 8 Dec 2026): converting sandstone blocks into polished slabs and tiles is manufacture or production for s.80-IB (following Arihant Tiles, SC); reassessment notices from 2004 and the orders rejecting objections were quashed.",
+     "url": "https://www.jurishour.in/direct-tax/sandstone-cutting-polishing-s-80-ib-deduction/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "44",
    "49",
    "50",
    "51–52",
@@ -16422,7 +17430,6 @@
    "171"
   ],
   "IT": [
-   "35",
    "56–57",
    "58",
    "67",
