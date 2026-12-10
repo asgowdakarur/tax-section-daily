@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-09",
+ "lastUpdated": "2026-12-10",
  "entries": [
   {
    "id": "gst-16",
@@ -16873,6 +16873,1040 @@
      "url": "https://itatonline.org/archives/?p=13703"
     }
    ]
+  },
+  {
+   "id": "gst-49",
+   "date": "2026-12-10",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "49",
+   "title": "Payment of tax, interest, penalty and other amounts",
+   "chapter": "Chapter X — Payment of Tax",
+   "tags": [
+    "Electronic cash ledger",
+    "Electronic credit ledger",
+    "Order of utilisation",
+    "Rule 86A",
+    "Negative blocking",
+    "Pre-deposit",
+    "Rule 86B"
+   ],
+   "summary": "The payment engine of GST. Section 49 sets up three electronic records — the cash ledger, the credit ledger and the liability register — and fixes what each ledger can pay, the order in which input tax credit is used across IGST, CGST and SGST, and the order in which dues are discharged. In 2025–26 the hottest litigation has been about how far the department can freeze or debit the credit ledger: the Supreme Court has twice declined to interfere with High Court rulings that Rule 86A cannot create a negative balance, while the Madras High Court has allowed blocking for recovery under s.79.",
+   "glance": [
+    {
+     "k": "Who it applies to",
+     "v": "Every person liable to pay tax, interest, penalty, fee or other amount under the CGST Act"
+    },
+    {
+     "k": "Cash ledger (ECL)",
+     "v": "Can pay anything: tax (including reverse charge), interest, penalty, late fee, other amounts — s.49(3)"
+    },
+    {
+     "k": "Credit ledger (ECrL)",
+     "v": "Only output tax under the CGST/IGST Acts — not reverse-charge tax, interest, penalty or fee — s.49(4); Circular 172/04/2022-GST"
+    },
+    {
+     "k": "Utilisation order",
+     "v": "IGST credit first, fully; then CGST and SGST credit; CGST and SGST never pay each other — s.49(5), 49A, 49B, Rule 88A"
+    },
+    {
+     "k": "Hot issue (2026)",
+     "v": "Rule 86A negative blocking held impermissible (SC dismissed SLPs in K.K. Alloys, 18 Jun 2026); Madras HC allows blocking for s.79 recovery"
+    },
+    {
+     "k": "Linked provisions",
+     "v": "ss.41, 49A, 49B, 50, 54, 73, 74, 74A, 79, 107(6); Rules 85, 86, 86A, 86B, 87, 88A"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Every deposit made towards tax, interest, penalty, fee or any other amount by a person by internet banking, credit or debit card, NEFT, RTGS or any other prescribed mode shall be credited to the electronic cash ledger of such person, maintained in the prescribed manner."
+    },
+    {
+     "sub": "(2)",
+     "t": "The input tax credit as self-assessed in the return of a registered person shall be credited to his electronic credit ledger, in accordance with section 41, to be maintained in the prescribed manner."
+    },
+    {
+     "sub": "(3)",
+     "t": "The amount available in the electronic cash ledger may be used for making any payment towards tax, interest, penalty, fees or any other amount payable under the Act or the rules, in the prescribed manner."
+    },
+    {
+     "sub": "(4)",
+     "t": "The amount available in the electronic credit ledger may be used for making any payment towards output tax under this Act or the IGST Act, in the prescribed manner and subject to such conditions and restrictions and within such time as may be prescribed."
+    },
+    {
+     "sub": "(5)",
+     "t": "[Condensed] Order of utilisation: (a) IGST credit — first towards IGST, and the balance towards CGST and SGST/UTGST; (b) CGST credit — towards CGST and then IGST; (c) SGST credit — towards SGST and then IGST, the SGST credit being used for IGST only where the CGST balance is not available for it; (d) UTGST credit — similarly; (e) CGST credit cannot pay SGST/UTGST; (f) SGST/UTGST credit cannot pay CGST."
+    },
+    {
+     "sub": "(6)",
+     "t": "The balance in the electronic cash ledger or electronic credit ledger after payment of tax, interest, penalty, fee or any other amount may be refunded in accordance with section 54."
+    },
+    {
+     "sub": "(7)",
+     "t": "All liabilities of a taxable person under this Act shall be recorded and maintained in an electronic liability register in the prescribed manner."
+    },
+    {
+     "sub": "(8)",
+     "t": "Every taxable person shall discharge his tax and other dues in the following order: (a) self-assessed tax and other dues related to returns of previous tax periods; (b) self-assessed tax and other dues for the current tax period; (c) any other amount payable, including any demand determined under section 73, 74 or 74A."
+    },
+    {
+     "sub": "(9)",
+     "t": "Every person who has paid the tax on goods or services or both shall, unless the contrary is proved by him, be deemed to have passed on the full incidence of such tax to the recipient."
+    },
+    {
+     "sub": "Explanation",
+     "t": "[Condensed] The date of credit to the Government account in the authorised bank is the date of deposit in the cash ledger; 'tax dues' means tax payable (not interest, fee or penalty); 'other dues' means interest, penalty, fee or any other amount."
+    },
+    {
+     "sub": "(10)–(11)",
+     "t": "[Condensed] A registered person may transfer an amount of tax, interest, penalty, fee or other amount in the electronic cash ledger to the cash ledger for integrated, central, State or Union territory tax or cess, or to a distinct person's ledger, in the prescribed form (PMT-09); no transfer to a distinct person is allowed while he has unpaid liability in his liability register. The transfer is deemed a refund from the ledger, and the amount transferred is deemed deposited under sub-section (1)."
+    },
+    {
+     "sub": "(12)",
+     "t": "Notwithstanding anything in the Act, the Government may, on the recommendations of the Council, subject to such conditions and restrictions, specify such maximum proportion of output tax liability under this Act or the IGST Act that may be discharged through the electronic credit ledger by a registered person or a class of registered persons, as may be prescribed."
+    }
+   ],
+   "textNote": "Sub-sections (1)–(4) and (6)–(9) closely follow the official wording; sub-section (5), the Explanation and (10)–(11) are condensed. The s.41 reference in (2), the distinct-person transfer in (10) and sub-section (12) came with the Finance Act, 2022 (in force 1 Oct 2022); the s.74A reference in (8)(c) with the Finance (No. 2) Act, 2024. Confirm against the CBIC Tax Information portal before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: three registers and a strict payment hierarchy",
+     "p": [
+      "Section 49 does not create any liability — that comes from ss.9, 50, 73/74/74A and the penalty provisions. It creates the <b>machinery</b> for paying it: the electronic cash ledger (money deposited through PMT-06), the electronic credit ledger (ITC self-assessed in GSTR-3B, credited 'in accordance with section 41') and the electronic liability register (everything owed). A liability is discharged only when a debit is made from a ledger against an entry in the register; that is why a GSTR-3B filed without a debit, or a DRC-03 that is not linked to the demand, leads to disputes about whether tax was 'paid'.",
+      "Sub-section (9) adds a rebuttable presumption that tax has been passed on. It is the statutory foundation for the unjust-enrichment test in s.54: a person claiming a refund of tax paid must prove that the incidence was not passed on."
+     ]
+    },
+    {
+     "h": "2. What each ledger can pay",
+     "p": [
+      "<b>Cash ledger, s.49(3):</b> any amount — tax, interest, penalty, fee or other amount. <b>Credit ledger, s.49(4):</b> only <i>output tax</i>, which s.2(82) defines to exclude tax payable on reverse charge. CBIC Circular 172/04/2022-GST (issues 6 and 7) confirmed that output tax, including tax demanded in proceedings, can be paid from the credit ledger, but reverse-charge tax, interest, penalty and late fee cannot. Since Rule 86B (Notification 94/2020-CT, from 1 Jan 2021), a registered person whose taxable supplies exceed ₹50 lakh in a month must pay at least 1% of output tax in cash unless an exception (for example, income tax above ₹1 lakh paid in the previous two years, or refunds above ₹1 lakh on exports or inverted duty) applies. Section 49(12) gives that cap a statutory home.",
+      "<b>Pre-deposit for appeals.</b> Whether the 10% pre-deposit under s.107(6) can be paid from the credit ledger was settled for practical purposes when the Supreme Court dismissed the department's SLP in <i>Yasho Industries</i> (19 May 2025), leaving the Gujarat High Court ruling in force that it can, because the pre-deposit is part of the disputed output tax. The Delhi High Court has drawn a limit: credit that is <i>blocked</i> under Rule 86A cannot be appropriated for the pre-deposit while the restriction stands (<i>Spherion Solutions</i>, 3 Sep 2026)."
+     ]
+    },
+    {
+     "h": "3. The order of utilisation: s.49(5), 49A, 49B and Rule 88A",
+     "p": [
+      "IGST credit must be used first, and fully, before CGST or SGST credit is touched (s.49A). Rule 88A (Notification 16/2019-CT) and Circular 98/17/2019-GST then allow the IGST credit to be applied to IGST, CGST and SGST <i>in any order</i>, and CGST/SGST credit to be applied to IGST only after the IGST credit is exhausted. CGST credit can never pay SGST and SGST can never pay CGST — the cross-ban protects each government's revenue.",
+      "<b>2026 portal change.</b> GSTN advisories of 30 Jan 2026 and 19 Feb 2026 report that, from the February 2026 return period, once IGST credit is fully used, CGST and SGST credit can be applied to the remaining IGST liability in any order in GSTR-3B. This is a system change rather than an amendment, and it matters because the order affects which State ends up funding the IGST — and so whether CGST or SGST credit accumulates."
+     ]
+    },
+    {
+     "h": "4. Rule 86A and 'negative blocking': the 2025–26 position",
+     "p": [
+      "Rule 86A lets a Commissioner-authorised officer, with reasons to believe that credit is fraudulent or ineligible, disallow its debit for up to one year. Departments began blocking amounts larger than the credit available, pushing the ledger into a negative balance so that future credits were frozen too. The Delhi High Court in <i>Best Crop Science</i> (2024) held that Rule 86A presupposes credit that is <i>available</i> in the ledger. The Supreme Court declined to interfere in <i>DGGI v. Kings Security Guard Services</i> and <i>DGGI v. Super Products</i> (2025), and again in <i>Union of India v. K.K. Alloys</i> (18 Jun 2026, from the Punjab & Haryana High Court), which noted that recovery of excess credit must go through ss.73/74/74A.",
+      "<b>A different line for recovery.</b> In <i>Zigma Machinery & Equipment Solutions</i> (25 Aug 2026) the Madras High Court upheld blocking — including a negative entry — made to recover dues under <b>s.79</b> after an assessment, reasoning that s.79 is wider than the provisional power in Rule 86A. The two lines can be reconciled: Rule 86A is a pre-adjudication safeguard confined to existing credit, while s.79 operates once liability is determined. In a reply or writ, identify which power the officer actually used."
+     ]
+    },
+    {
+     "h": "5. Order of discharge, interest and refunds",
+     "p": [
+      "Section 49(8) requires old self-assessed dues to be paid before current ones, and both before demands. It is a statutory appropriation rule, so a payment cannot be marked against a demand while self-assessed arrears remain. Interest under s.50(1) is payable only on the part of tax paid <i>in cash</i> where a return is filed late (proviso substituted by the Finance Act, 2021 with retrospective effect from 1 July 2017); credit sitting in the ledger is not 'unpaid tax' for that purpose.",
+      "A balance in either ledger can be refunded under s.49(6) read with s.54. Excess cash can be moved between heads or to a distinct person through PMT-09 (s.49(10)), which avoids a refund claim; amounts wrongly paid under the wrong head are covered by s.77 and Rule 89."
+     ]
+    },
+    {
+     "h": "6. Interaction with other provisions",
+     "p": [
+      "s.16–17 decide whether credit exists; s.41 decides when it reaches the ledger; s.49 decides how it is spent; s.54 decides whether leftover balances come back. Rule 86(4B) allows credit that is re-paid after an erroneous refund to be re-credited. In proceedings, s.107(6) and s.112(8) pre-deposits, DRC-03 voluntary payments and the s.128A amnesty all depend on ledger debits being correctly linked to the demand — a common source of errors flagged in 2026 rulings where amounts paid were not given credit."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Check the credit ledger before each GSTR-3B for any Rule 86A restriction, and challenge a negative entry promptly by representation and, if needed, a writ relying on <i>K.K. Alloys</i> and <i>Best Crop Science</i>. Do not pay interest, penalty or reverse-charge tax from credit — the payment will not count. Plan IGST-heavy months so that credit does not pile up in one State's head, and use PMT-09 before seeking a cash-ledger refund."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Paying a month's GSTR-3B liability under s.49",
+    "steps": [
+     {
+      "label": "Liability posted to the electronic liability register",
+      "ref": "s.49(7) · Rule 85",
+      "fail": "Old self-assessed dues are discharged first (s.49(8))"
+     },
+     {
+      "label": "Reverse-charge tax, interest and late fee",
+      "ref": "s.49(3) · s.2(82) · Circular 172/04/2022-GST",
+      "fail": "Cash ledger only; a credit-ledger debit is not valid payment"
+     },
+     {
+      "label": "Rule 86B check (monthly supplies above ₹50 lakh)",
+      "ref": "Rule 86B · s.49(12)",
+      "fail": "Pay at least 1% of output tax in cash unless an exception applies"
+     },
+     {
+      "label": "Is any credit blocked under Rule 86A?",
+      "ref": "Rule 86A",
+      "fail": "Blocked credit cannot be debited; challenge a negative entry (K.K. Alloys)"
+     },
+     {
+      "label": "Use IGST credit first and fully",
+      "ref": "s.49A · Rule 88A",
+      "fail": "CGST/SGST credit cannot be touched while IGST credit remains"
+     },
+     {
+      "label": "Then CGST and SGST credit — never CGST for SGST or vice versa",
+      "ref": "s.49(5)(e)–(f) · s.49B",
+      "fail": "Cross-utilisation is invalid"
+     },
+     {
+      "label": "Balance of output tax paid in cash",
+      "ref": "s.49(1),(3) · PMT-06",
+      "fail": "Late cash payment attracts s.50 interest on the cash portion"
+     }
+    ],
+    "end": "Liability discharged; any surplus refundable under s.49(6) / s.54 or transferable via PMT-09"
+   },
+   "charts": [
+    {
+     "type": "matrix",
+     "title": "What each ledger can pay",
+     "cols": [
+      "Electronic cash ledger",
+      "Electronic credit ledger"
+     ],
+     "rows": [
+      {
+       "label": "Output tax (forward charge)",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Tax under reverse charge",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Interest",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Penalty",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Late fee",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "10% pre-deposit of disputed tax (s.107(6))",
+       "v": [
+        "yes",
+        "mid"
+       ]
+      }
+     ],
+     "note": "Based on s.49(3)–(4), s.2(82) and Circular 172/04/2022-GST. 'mid' for pre-deposit: allowed from the credit ledger after Yasho Industries (SC dismissed SLP, May 2025), but not from credit blocked under Rule 86A (Spherion Solutions, Del HC, 2026)."
+    },
+    {
+     "type": "timeline",
+     "title": "Rule 86A negative blocking in the courts",
+     "events": [
+      {
+       "date": "2024",
+       "label": "Best Crop Science (Delhi HC): Rule 86A applies only to credit available in the ledger",
+       "tone": "good"
+      },
+      {
+       "date": "19 May 2025",
+       "label": "DGGI v. Super Products (SC): SLP against Delhi HC dismissed",
+       "tone": "key"
+      },
+      {
+       "date": "2025",
+       "label": "DGGI v. Kings Security Guard Services (SC): SLP dismissed; Best Crop Science applied correctly",
+       "tone": "key"
+      },
+      {
+       "date": "Nov 2025",
+       "label": "Gurasees Sales Corporation (P&H HC): negative blocking impermissible (as reported)",
+       "tone": "good"
+      },
+      {
+       "date": "18 Jun 2026",
+       "label": "Union of India v. K.K. Alloys (SC): SLPs dismissed; recovery must go through ss.73/74/74A",
+       "tone": "key"
+      },
+      {
+       "date": "25 Aug 2026",
+       "label": "Zigma Machinery (Madras HC): blocking for s.79 recovery after assessment upheld",
+       "tone": "bad"
+      },
+      {
+       "date": "3 Sep 2026",
+       "label": "Spherion Solutions (Delhi HC): blocked credit cannot be appropriated for pre-deposit",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "warn",
+       "Balanced"
+      ],
+      [
+       "key",
+       "Supreme Court"
+      ]
+     ]
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 85",
+     "title": "Electronic liability register",
+     "gist": "Records every liability — return, demand, interest, penalty — and the debits made to discharge it."
+    },
+    {
+     "ref": "Rule 86",
+     "title": "Electronic credit ledger",
+     "gist": "Maintenance of the ledger; Rule 86(4B) allows re-credit where an erroneously refunded amount of credit is paid back."
+    },
+    {
+     "ref": "Rule 86A",
+     "title": "Conditions of use of amount in the credit ledger",
+     "gist": "Officer may disallow debit of credit believed to be fraudulent or ineligible, for up to one year. Courts have confined it to credit actually available."
+    },
+    {
+     "ref": "Rule 86B",
+     "title": "Restriction on use of credit",
+     "gist": "Taxpayers with monthly taxable supplies above ₹50 lakh must pay at least 1% of output tax in cash, subject to listed exceptions (Notification 94/2020-CT)."
+    },
+    {
+     "ref": "Rule 87",
+     "title": "Electronic cash ledger",
+     "gist": "Deposits through PMT-06; Rule 87(13) permits transfers between heads and to distinct persons through PMT-09."
+    },
+    {
+     "ref": "Rule 88A",
+     "title": "Order of utilisation of input tax credit",
+     "gist": "IGST credit first towards IGST, then CGST and SGST in any order; CGST/SGST credit for IGST only after IGST credit is fully used."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 16/2019-CT",
+     "date": "29.03.2019",
+     "gist": "Inserted Rule 88A on the order of utilisation of credit."
+    },
+    {
+     "ref": "Circular 98/17/2019-GST",
+     "date": "23.04.2019",
+     "gist": "Explained Rule 88A with worked examples; IGST credit must be exhausted first.",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-98-17-2019-gst.pdf"
+    },
+    {
+     "ref": "Notification 94/2020-CT",
+     "date": "22.12.2020",
+     "gist": "Inserted Rule 86B (1% cash payment) from 1 Jan 2021."
+    },
+    {
+     "ref": "Circular 172/04/2022-GST",
+     "date": "06.07.2022",
+     "gist": "Issues 6–7: output tax, including demanded tax, can be paid from the credit ledger; reverse-charge tax, interest, penalty and fee cannot.",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/cir-172-04-2022-cgst.pdf"
+    },
+    {
+     "ref": "Notification 18/2022-CT",
+     "date": "28.09.2022",
+     "gist": "Brought the Finance Act, 2022 amendments to s.49 (s.41 link, distinct-person transfers, s.49(12)) into force from 1 Oct 2022."
+    },
+    {
+     "ref": "GSTN advisories",
+     "date": "30.01.2026 / 19.02.2026",
+     "gist": "From the February 2026 return period, after IGST credit is exhausted, CGST and SGST credit can be applied to IGST liability in any order in GSTR-3B."
+    }
+   ],
+   "cases": [
+    {
+     "name": "M/s Spherion Solutions Pvt. Ltd. v. Additional Commissioner Adjudication, CGST Delhi North",
+     "court": "Delhi HC",
+     "date": "03.09.2026",
+     "cite": "W.P.(C) 3418/2026",
+     "held": "A Rule 86A restriction only prevents debit; the 10% pre-deposit cannot be appropriated from blocked credit. Petitioner left to seek removal of the restriction from the competent authority.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M/s Zigma Machinery & Equipment Solutions v. Assistant Commissioner, Coimbatore-I Division",
+     "court": "Madras HC",
+     "date": "25.08.2026",
+     "cite": "WP No. 32816 of 2026; 2026 LLBiz HC(MAD) 252",
+     "held": "The credit ledger can be blocked, including by a negative entry, to recover dues under s.79; a stay of recovery only bars debit of the disputed dues and does not undo the earlier blocking.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Union of India v. M/s K.K. Alloys",
+     "court": "Supreme Court",
+     "date": "18.06.2026",
+     "cite": "SLPs dismissed (from P&H HC)",
+     "held": "Declined to interfere with the P&H HC ruling that Rule 86A cannot create a negative balance or block future credit; excess credit must be recovered under ss.73/74/74A. Revenue left free to use other remedies.",
+     "status": "Binding"
+    },
+    {
+     "name": "Gurasees Sales Corporation v. Union of India",
+     "court": "Punjab & Haryana HC",
+     "date": "reported 19.11.2025",
+     "cite": "2026 taxguru.in 1886",
+     "held": "Rule 86A cannot be invoked to block credit beyond the balance available when the order is made.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Yasho Industries Ltd. v. Union of India",
+     "court": "Supreme Court",
+     "date": "19.05.2025",
+     "cite": "SLP by Revenue dismissed",
+     "held": "Left in place the Gujarat HC ruling that the s.107(6) pre-deposit may be paid from the electronic credit ledger.",
+     "status": "Binding"
+    },
+    {
+     "name": "DGGI v. Super Products",
+     "court": "Supreme Court",
+     "date": "19.05.2025",
+     "cite": "SLP (C) Diary No. 21064/2025",
+     "held": "Dismissed DGGI's SLP against the Delhi HC order quashing negative blocking; the HC had also held that pre-deposit need not be paid only in cash.",
+     "status": "Binding"
+    },
+    {
+     "name": "Deputy Director, DGGI v. Kings Security Guard Services (P.) Ltd.",
+     "court": "Supreme Court",
+     "date": "2025",
+     "cite": "[2025] 174 taxmann.com 982 (SC)",
+     "held": "SLP dismissed; the Delhi HC correctly applied Best Crop Science, and its order was consistent with ss.49A, 49B and 83.",
+     "status": "Binding"
+    },
+    {
+     "name": "Best Crop Science (P.) Ltd. v. Principal Commissioner, CGST",
+     "court": "Delhi HC",
+     "date": "2024",
+     "cite": "[2024] 166 taxmann.com 654",
+     "held": "Rule 86A presupposes credit available in the ledger; blocking beyond that balance is not permitted.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Union of India v. Bharti Airtel Ltd.",
+     "court": "Supreme Court",
+     "date": "28.10.2021",
+     "cite": "GST",
+     "held": "GSTR-3B is self-assessment; the electronic ledgers reflect what the taxpayer reports, and there is no general right to rectify outside the statute.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "PMT-06",
+     "use": "Challan for depositing money into the electronic cash ledger."
+    },
+    {
+     "form": "PMT-09",
+     "use": "Transfer of cash-ledger balance between heads or to a distinct person (s.49(10))."
+    },
+    {
+     "form": "GSTR-3B — Table 6.1",
+     "use": "Where tax is set off from the credit and cash ledgers in the Rule 88A order."
+    },
+    {
+     "form": "DRC-03",
+     "use": "Voluntary payment or payment against a notice; link it to the demand to avoid double demands."
+    },
+    {
+     "form": "PMT-03 / RFD-01",
+     "use": "Re-credit of rejected refund to the ledger; refund of ledger balances under s.49(6)."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Supreme Court upholds Gujarat HC: pre-deposit via electronic credit ledger valid for GST appeals",
+     "author": "Kavi Priya",
+     "source": "Taxscan",
+     "date": "19 May 2025",
+     "url": "https://www.taxscan.in/supreme-court-upholds-gujarat-hc-verdict-pre-deposit-via-electronic-credit-ledger-valid-for-gst-appeals-rejects-depts-slp/519402",
+     "gist": "Reports the dismissal of the Revenue's SLP in Yasho Industries and what it means for paying the appeal pre-deposit from credit."
+    },
+    {
+     "title": "Supreme Court dismisses DGGI's SLP in ECrL negative blocking case",
+     "author": "Mariya Paliwala",
+     "source": "Juris Hour",
+     "date": "26 Jun 2025",
+     "url": "https://www.jurishour.in/gst/supreme-court-dggi-ecrl-negative-blocking-case-delhi-hc-1426190/",
+     "gist": "Case note on Super Products: the Delhi HC's quashing of negative blocking survives, along with its view on pre-deposit."
+    },
+    {
+     "title": "Electronic credit ledger can be blocked for recovery of GST dues: Madras High Court",
+     "author": "Mehak Dhiman",
+     "source": "LiveLaw Biz",
+     "date": "3 Sep 2026",
+     "url": "https://www.livelawbiz.com/gst/high-court/electronic-credit-ledger-can-be-blocked-for-recovery-of-gst-dues-548455",
+     "gist": "Explains why the court treated s.79 recovery as separate from, and wider than, the provisional Rule 86A power."
+    },
+    {
+     "title": "Evolution of IGST/CGST/SGST utilisation: understanding the new rule from February 2026",
+     "author": "Vivek Jalan",
+     "source": "CAclubindia",
+     "date": "16 Apr 2026",
+     "url": "https://www.caclubindia.com/articles/evolution-of-igst-cgst-sgst-utilization-understanding-new-rule-from-february-2026-55066.asp",
+     "gist": "Traces the utilisation order from the 2017 Act through Rule 88A to the 2026 portal change, with a utilisation matrix."
+    },
+    {
+     "title": "GSTN allows flexible ITC utilisation for IGST from Feb 2026",
+     "author": "Taxmann editorial",
+     "source": "Taxmann",
+     "date": "28 Feb 2026",
+     "url": "https://www.taxmann.com/post/blog/gstn-allows-flexible-itc-utilisation-for-igst",
+     "gist": "Summarises the GSTN advisories: IGST credit first, then CGST and SGST credit in any order for remaining IGST."
+    }
+   ],
+   "checklist": [
+    "Before filing GSTR-3B, check the credit ledger for Rule 86A restrictions and negative entries.",
+    "Pay reverse-charge tax, interest, penalty and late fee only from the cash ledger.",
+    "If monthly taxable supplies exceed ₹50 lakh, test Rule 86B and its exceptions each month.",
+    "Use IGST credit fully before CGST/SGST credit; never set CGST against SGST or vice versa.",
+    "Challenge negative blocking by representation and, if needed, a writ citing K.K. Alloys and Best Crop Science; identify whether the officer used Rule 86A or s.79.",
+    "Pay the appeal pre-deposit from unblocked credit where convenient (Yasho Industries); blocked credit will not count.",
+    "Link every DRC-03 payment to the demand ID, and keep the debit entry numbers for appeals and s.128A claims.",
+    "Use PMT-09 to move surplus cash between heads or to a distinct person before filing a refund claim."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information portal (CGST Act and Rules)",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "Circular 172/04/2022-GST (GST Council)",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/cir-172-04-2022-cgst.pdf"
+    },
+    {
+     "t": "Circular 98/17/2019-GST (GST Council)",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-98-17-2019-gst.pdf"
+    },
+    {
+     "t": "Delhi HC — Spherion Solutions, W.P.(C) 3418/2026",
+     "url": "https://delhihighcourt.nic.in/app/showFileJudgment/75003092026CW34182026_135003.txt"
+    },
+    {
+     "t": "TaxO — SC dismisses SLPs in K.K. Alloys",
+     "url": "https://taxo.online/latest-news/22-06-2026-supreme-court-affirms-that-gst-authorities-cannot-negative-block-electronic-credit-ledger-beyond-available-itc-under-rule-86a/"
+    },
+    {
+     "t": "Taxmann — SC dismisses SLP on negative blocking (Kings Security)",
+     "url": "https://www.taxmann.com/post/blog/sc-dismisses-slp-on-negative-blocking-of-e-credit-ledger-under-gst"
+    }
+   ]
+  },
+  {
+   "id": "it-56-57",
+   "date": "2026-12-10",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "56–57",
+   "title": "Interest on bad or doubtful debts of specified financial institutions (s.56) and income from construction and service contracts (s.57)",
+   "chapter": "Chapter IV — Computation of Total Income (Profits and gains of business or profession)",
+   "old1961": "Section 43D (interest on bad or doubtful debts of public financial institutions, banks etc.) and section 43CB (construction and service contracts) of the Income-tax Act, 1961. The mapping follows published section-wise comparison tables; the case law below was decided under ss.43D and 43CB (or before them) and is carried over because the 2025 wording is the same in substance.",
+   "tags": [
+    "NPA interest",
+    "Receipt basis",
+    "Banks & NBFCs",
+    "Percentage of completion",
+    "ICDS",
+    "Retention money"
+   ],
+   "summary": "Two timing rules that override the mercantile system. Section 56 lets banks, public financial institutions, co-operative banks, State financial and industrial corporations and notified NBFCs pay tax on interest from bad or doubtful debts only when it is credited to the profit and loss account or received, whichever is earlier. Section 57 requires income from construction and service contracts to be computed on the percentage of completion method under ICDS, with fixed exceptions for short and indeterminate service contracts, and treats retention money as contract revenue.",
+   "glance": [
+    {
+     "k": "1961 equivalents",
+     "v": "s.56 ← s.43D; s.57 ← s.43CB"
+    },
+    {
+     "k": "s.56 timing rule",
+     "v": "NPA interest taxed in the tax year it is credited to P&L or actually received, whichever is earlier"
+    },
+    {
+     "k": "s.56 who qualifies",
+     "v": "Public financial institutions, scheduled banks, co-operative banks (not PACS/PCARDBs), SFCs, SIICs and notified classes of NBFCs"
+    },
+    {
+     "k": "s.57 default method",
+     "v": "Percentage of completion, per ICDS notified under s.276(2)"
+    },
+    {
+     "k": "s.57 exceptions",
+     "v": "Service contracts up to 90 days: project completion; indeterminate number of acts: straight line"
+    },
+    {
+     "k": "Read with",
+     "v": "ss.26–27 (method of accounting), s.276(2) (ICDS), s.29 (bad debts), Rules under the 2026 Rules prescribing NPA categories"
+    }
+   ],
+   "text": [
+    {
+     "sub": "56(1)",
+     "t": "[Paraphrase] Notwithstanding anything contained in any other provision of this Act, income by way of interest in relation to such categories of bad or doubtful debts as may be prescribed, of a specified financial institution, shall be chargeable to tax under the head 'Profits and gains of business or profession' in the tax year in which it is credited to its profit and loss account for that year or actually received, whichever is earlier."
+    },
+    {
+     "sub": "56(2)",
+     "t": "[Paraphrase] (a) 'Specified financial institution' means a public financial institution; a scheduled bank; a co-operative bank other than a primary agricultural credit society or a primary co-operative agricultural and rural development bank; a State financial corporation; a State industrial investment corporation; or such class of non-banking financial companies as the Central Government may notify. (b) 'Bad or doubtful debts' means such categories of debts as may be prescribed, having regard to the guidelines issued by the Reserve Bank of India."
+    },
+    {
+     "sub": "57(1)",
+     "t": "[Paraphrase] Subject to sub-section (2), profits and gains from a construction contract or a contract for providing services shall be determined on the basis of the percentage of completion method in accordance with the income computation and disclosure standards notified under section 276(2)."
+    },
+    {
+     "sub": "57(2)",
+     "t": "[Paraphrase] Profits and gains from a contract for providing services — (a) with a duration of not more than ninety days, shall be determined on the basis of the project completion method; (b) involving an indeterminate number of acts over a specified period, shall be determined on the basis of the straight line method."
+    },
+    {
+     "sub": "57(3)",
+     "t": "[Paraphrase] For the purposes of the percentage of completion method, project completion method or straight line method — (a) contract revenue shall include retention money; (b) contract costs shall not be reduced by any incidental income in the nature of interest, dividends or capital gains."
+    }
+   ],
+   "textNote": "Paraphrased from the Income Tax Department's pages for ss.56 and 57 of the Income-tax Act, 2025 (as amended by the Finance Act, 2026). The wording is condensed; read the official text before quoting it.",
+   "interpretation": [
+    {
+     "h": "1. Why two exceptions to the mercantile system sit side by side",
+     "p": [
+      "Both sections answer the same question — <i>in which tax year is income recognised?</i> — for businesses whose accounts follow sector rules. Lenders follow RBI prudential norms, which stop interest being booked on non-performing assets; contractors follow accounting standards that spread contract profit over the life of the contract. Without a statutory rule, the general accrual principle in s.27 (method of accounting) and the 'real income' doctrine pull in different directions. Sections 56 and 57 fix the answer by statute, one in favour of the taxpayer (NPA interest on receipt) and one in favour of the Revenue (early recognition of contract revenue, including retention money)."
+     ]
+    },
+    {
+     "h": "2. Section 56: what changed from s.43D",
+     "p": [
+      "The rule is the same: interest on prescribed categories of bad or doubtful debts is taxed when credited to P&L or received, whichever is earlier. Two drafting changes matter. First, the list of institutions is now in one definition in s.56(2)(a), ending with 'such class of NBFCs as may be notified' — so an NBFC must check whether its class is notified. The published list does not separately name housing finance public companies, which were a category in s.43D; whether they are covered now depends on the notified NBFC classes (verify). Second, s.56(2)(b) says the prescribed categories are to be framed <i>having regard to RBI guidelines</i>. During the Bill stage this was presented as a way to reduce disputes between RBI's NPA classification and the tax classification; the Select Committee asked for more clarity, and the final text still leaves the categories to the Rules.",
+      "<b>Not a deduction rule.</b> Section 56 decides only when interest is taxed. Provisions for NPAs remain governed by the bad-debt and provision rules for banks (successors to ss.36(1)(vii) and (viia)); RBI norms do not themselves create a deduction (<i>Southern Technologies</i>, SC 2010)."
+     ]
+    },
+    {
+     "h": "3. Lenders outside s.56: the real-income line",
+     "p": [
+      "Before NBFCs were brought in, courts held that NBFCs need not tax NPA interest on accrual even without s.43D, because income that is not realistically likely to be received is not 'real income': <i>Vasisth Chay Vyapar</i> (Del HC 2011, affirmed by the SC) and <i>Bajaj Finance</i> (Bom HC 2019). Tribunals continue to apply the real-income principle to interest on non-performing investments that fall outside the prescribed categories — the ITAT Mumbai in a State Bank of India appeal (reported 1 Oct 2026). For lenders not covered by s.56, or for debts outside the prescribed categories, this line remains the main argument. <i>UCO Bank</i> (SC 1999) supports the same approach where interest on doubtful advances is parked in a suspense account."
+     ]
+    },
+    {
+     "h": "4. Section 57: percentage of completion as a statutory rule",
+     "p": [
+      "ICDS III (construction contracts) and ICDS IV (revenue recognition) were notified for AY 2017-18. The Delhi High Court in <i>Chamber of Tax Consultants</i> (Nov 2017) struck down several ICDS provisions, including parts of ICDS III and IV, as inconsistent with the Act and with settled case law. Parliament responded with s.43CB (Finance Act, 2018, retrospective from AY 2017-18), which put percentage of completion, the 90-day and straight-line exceptions and the retention-money rule into the Act itself. Section 57 carries s.43CB forward, now pointing to ICDS notified under s.276(2).",
+      "<b>Effect on older case law.</b> The choice between completed-contract and percentage-of-completion methods recognised in <i>Bilahari Investment</i> (SC 2008) is no longer available for contracts covered by s.57. Rulings that retention money does not accrue until the contract conditions are met (for example <i>Simplex Concrete Piles</i>, Cal HC 1989) are displaced by s.57(3)(a) so far as revenue recognition goes. Commentators argue that taxing retention money that may never be received still has to meet the principle in <i>Excel Industries</i> (SC 2013) that hypothetical income is not taxed, so contract terms remain important — treat this as an open argument."
+     ]
+    },
+    {
+     "h": "5. Service contracts and the straight-line rule in practice",
+     "p": [
+      "Annual maintenance contracts, subscriptions and similar services involving an indeterminate number of acts over a period are recognised on a straight-line basis. The ITAT Chennai in <i>Johnson Lifts</i> (reported 14 Mar 2026, AY 2022-23) deleted an addition of about ₹4.27 crore made by taxing AMC fees in full in the year of signing, holding that spreading them over the contract period is what s.43CB requires; it noted that an earlier Madras HC ruling had been applied without regard to the later statutory change. Short service contracts (90 days or less) are taxed on completion."
+     ]
+    },
+    {
+     "h": "6. Transition and interaction",
+     "p": [
+      "For FY 2025-26 and earlier, ss.43D and 43CB of the 1961 Act continue to apply (s.536 savings). Contracts that span 1 April 2026 move into s.57 without a change of method, because the rule is the same; cumulative revenue and costs carry forward. Check: (i) whether ICDS have been re-notified with references to s.276(2) of the 2025 Act (verify the notification); (ii) the successor rules prescribing NPA categories in the Income-tax Rules, 2026 (successors to Rules 6EA and 6EB); (iii) the tax audit report, which requires ICDS-wise disclosures."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Banks and NBFCs: reconcile the RBI NPA list with the prescribed categories every year, and keep evidence of the notification that covers the NBFC's class. Contractors: maintain project-wise cost-to-complete workings, include retention money in revenue, and do not net interest on mobilisation advances against contract costs — s.57(3)(b) forbids it. AMC-type service providers: document why the contract involves an indeterminate number of acts if straight-line recognition is used."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Two timing rules in one place",
+    "left": {
+     "h": "Section 56 — NPA interest (banks, PFIs, notified NBFCs)",
+     "items": [
+      "Overrides accrual: taxed when credited to P&L or received, whichever is earlier",
+      "Applies only to prescribed categories of bad or doubtful debts",
+      "Categories framed with regard to RBI guidelines",
+      "Lenders outside the list rely on the real-income doctrine",
+      "Successor to s.43D (1961)"
+     ]
+    },
+    "right": {
+     "h": "Section 57 — construction and service contracts",
+     "items": [
+      "Mandatory percentage of completion under ICDS (s.276(2))",
+      "Service contracts of 90 days or less: project completion",
+      "Indeterminate number of acts: straight line",
+      "Retention money is contract revenue",
+      "Incidental interest, dividends, capital gains not netted from costs",
+      "Successor to s.43CB (1961)"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "matrix",
+     "title": "Which recognition method applies under s.57",
+     "cols": [
+      "Percentage of completion",
+      "Project completion",
+      "Straight line"
+     ],
+     "rows": [
+      {
+       "label": "Construction contract",
+       "v": [
+        "yes",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Service contract of 90 days or less",
+       "v": [
+        "no",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Service contract with an indeterminate number of acts over a period",
+       "v": [
+        "no",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Other service contracts",
+       "v": [
+        "yes",
+        "no",
+        "no"
+       ]
+      }
+     ],
+     "note": "From s.57(1)–(2). Retention money is included in revenue under all three methods (s.57(3)(a))."
+    },
+    {
+     "type": "timeline",
+     "title": "How the two timing rules developed",
+     "events": [
+      {
+       "date": "1999",
+       "label": "UCO Bank (SC): interest on doubtful advances in a suspense account not taxed until realised",
+       "tone": "good"
+      },
+      {
+       "date": "2008",
+       "label": "Bilahari Investment (SC): completed-contract or percentage-completion, if followed consistently",
+       "tone": "good"
+      },
+      {
+       "date": "2010",
+       "label": "Southern Technologies (SC): RBI norms do not override the Act on deductions",
+       "tone": "bad"
+      },
+      {
+       "date": "2011",
+       "label": "Vasisth Chay Vyapar (Del HC, later affirmed by SC): NBFC NPA interest not taxed on accrual",
+       "tone": "good"
+      },
+      {
+       "date": "Nov 2017",
+       "label": "Chamber of Tax Consultants (Del HC): parts of ICDS struck down",
+       "tone": "good"
+      },
+      {
+       "date": "2018",
+       "label": "Finance Act, 2018 inserts s.43CB retrospectively from AY 2017-18",
+       "tone": "bad"
+      },
+      {
+       "date": "Apr 2019",
+       "label": "Bajaj Finance (Bom HC): real-income rule protects NBFCs outside s.43D",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "ss.56 and 57 of the Income-tax Act, 2025 in force",
+       "tone": "key"
+      },
+      {
+       "date": "Mar 2026",
+       "label": "Johnson Lifts (ITAT Chennai): AMC income spread over the contract period under s.43CB",
+       "tone": "good"
+      },
+      {
+       "date": "Oct 2026",
+       "label": "SBI (ITAT Mumbai, as reported): NPA/NPI interest not taxed on accrual where recovery is uncertain",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.43D — interest on bad or doubtful debts",
+     "new": "s.56(1)",
+     "note": "Same credit-or-receipt rule"
+    },
+    {
+     "old": "s.43D institution list + Explanation",
+     "new": "s.56(2)(a)",
+     "note": "Single definition; housing finance public companies not separately named (verify)"
+    },
+    {
+     "old": "Rules 6EA / 6EB (1962 Rules) — categories",
+     "new": "s.56(2)(b) + 2026 Rules",
+     "note": "Categories now framed 'having regard to RBI guidelines'"
+    },
+    {
+     "old": "s.43CB(1) — percentage of completion; proviso (90 days / straight line)",
+     "new": "s.57(1)–(2)",
+     "note": "Unchanged in substance"
+    },
+    {
+     "old": "s.43CB(2) — retention money; incidental income",
+     "new": "s.57(3)",
+     "note": "Unchanged in substance"
+    },
+    {
+     "old": "s.145(2) — ICDS notification power",
+     "new": "s.276(2)",
+     "note": "Reference updated"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026 — NPA categories",
+     "title": "Successors to Rules 6EA and 6EB of the 1962 Rules",
+     "gist": "Prescribe the categories of bad or doubtful debts for banks, PFIs and notified NBFCs with regard to RBI guidelines (verify the rule numbers in the 2026 Rules)."
+    },
+    {
+     "ref": "ICDS III and IV",
+     "title": "Construction contracts; revenue recognition",
+     "gist": "Notified for AY 2017-18 under s.145(2) of the 1961 Act; s.57 now refers to ICDS notified under s.276(2) of the 2025 Act."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Finance Act, 2018",
+     "date": "29.03.2018",
+     "gist": "Inserted s.43CB (and validated ICDS) with retrospective effect from AY 2017-18, after the Chamber of Tax Consultants ruling."
+    },
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026, which carry the prescribed NPA categories and audit-report disclosures used with ss.56–57."
+    }
+   ],
+   "cases": [
+    {
+     "name": "State Bank of India (as reported)",
+     "court": "ITAT Mumbai",
+     "date": "reported 01.10.2026",
+     "cite": "2026 TAXSCAN (ITAT) 1392",
+     "held": "Interest on non-performing assets and investments cannot be taxed on accrual where recovery is uncertain; relied on the real-income principle and RBI prudential norms.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Johnson Lifts Pvt. Ltd. (as reported)",
+     "court": "ITAT Chennai",
+     "date": "reported 14.03.2026",
+     "cite": "AY 2022-23",
+     "held": "Recognising AMC income proportionately over the contract period is valid under s.43CB; addition of about ₹4.27 crore made by taxing it upfront deleted.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "PCIT v. Bajaj Finance Ltd.",
+     "court": "Bombay HC",
+     "date": "02.04.2019",
+     "cite": "ITA Nos. 237 and 485 of 2017",
+     "held": "Although s.43D did not then cover the NBFC, interest on NPAs was not taxable on accrual under the real-income theory.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Chamber of Tax Consultants v. Union of India",
+     "court": "Delhi HC",
+     "date": "08.11.2017",
+     "cite": "[2017] 299 CTR 137",
+     "held": "Several ICDS provisions, including parts of ICDS III and IV, struck down as contrary to the Act and binding precedent.",
+     "status": "Overridden"
+    },
+    {
+     "name": "CIT v. Excel Industries Ltd.",
+     "court": "Supreme Court",
+     "date": "2013",
+     "cite": "(2013) 358 ITR 295",
+     "held": "Income that has not really accrued — hypothetical income — cannot be taxed.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Vasisth Chay Vyapar Ltd.",
+     "court": "Delhi HC",
+     "date": "2011",
+     "cite": "(2011) 330 ITR 440; affirmed by SC",
+     "held": "An NBFC following RBI norms need not offer interest on NPAs on accrual; it is not real income.",
+     "status": "Binding"
+    },
+    {
+     "name": "Southern Technologies Ltd. v. JCIT",
+     "court": "Supreme Court",
+     "date": "2010",
+     "cite": "(2010) 320 ITR 577",
+     "held": "RBI prudential norms govern presentation of accounts but do not override the Income-tax Act in computing taxable income.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Bilahari Investment (P.) Ltd.",
+     "court": "Supreme Court",
+     "date": "2008",
+     "cite": "(2008) 299 ITR 1",
+     "held": "Completed-contract and percentage-of-completion methods were both recognised, if followed consistently. Choice now displaced by s.43CB / s.57.",
+     "status": "Overridden"
+    },
+    {
+     "name": "UCO Bank v. CIT",
+     "court": "Supreme Court",
+     "date": "1999",
+     "cite": "(1999) 237 ITR 889",
+     "held": "Interest on doubtful advances credited to a suspense account under CBDT guidance is not taxed until realised.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Simplex Concrete Piles (India) P. Ltd.",
+     "court": "Calcutta HC",
+     "date": "1989",
+     "cite": "[1989] 45 Taxman 370",
+     "held": "Retention money does not accrue until the conditions for its release are met. Revenue-recognition aspect displaced by s.43CB(2)(a) / s.57(3)(a).",
+     "status": "Overridden"
+    },
+    {
+     "name": "No reported ruling yet on ss.56–57 of the 2025 Act",
+     "court": "—",
+     "date": "as of 10.12.2026",
+     "cite": "",
+     "held": "Our search found no judgment construing these sections; the 1961 case law above should carry over.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Tax audit report (successor to Form 3CD)",
+     "use": "ICDS-wise disclosure of adjustments, including contract revenue and costs."
+    },
+    {
+     "form": "ITR for tax year 2026-27 — ICDS schedule",
+     "use": "Reports the effect of ICDS adjustments on profit."
+    },
+    {
+     "form": "Bank / NBFC tax computation",
+     "use": "Schedule of NPA interest credited or received during the year, by prescribed category."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Section 56 Income Tax Act 2025: when is interest on bad or doubtful debts taxable?",
+     "author": "AapTaxLaw team",
+     "source": "AapTaxLaw",
+     "date": "30 Nov 2026",
+     "url": "https://www.aaptaxlaw.com/income-tax-act-2025/section-56-income-tax-act-2025-interest-bad-doubtful-debts.html",
+     "gist": "Plain-language guide to the credit-or-receipt rule and why NBFCs must check whether their class is notified."
+    },
+    {
+     "title": "Section 57 Income Tax Act 2025: how is revenue recognised for construction and service contracts?",
+     "author": "AapTaxLaw team",
+     "source": "AapTaxLaw",
+     "date": "30 Nov 2026",
+     "url": "https://www.aaptaxlaw.com/income-tax-act-2025/section-57-income-tax-act-2025-construction-service-contract-revenue.html",
+     "gist": "Explains the three methods and warns not to confuse the new s.57 with the old s.57 (other-sources deductions)."
+    },
+    {
+     "title": "Retention money — is recognition as contract revenue sufficient to tax it early?",
+     "author": "Bharathi Krishnaprasad",
+     "source": "Lakshmikumaran & Sridharan",
+     "date": "27 Jun 2018 (updated 12 Jul 2026)",
+     "url": "https://www.lkslaw.com/insights/articles/retention-money-is-recognition-as-contract-revenue-sufficient-to-tax-it-early",
+     "gist": "Argues that including retention money in revenue does not by itself make it accrued income, citing the real-income cases."
+    },
+    {
+     "title": "Interest on NPAs cannot be taxed as notional income where recovery is uncertain: ITAT",
+     "author": "Ansha Dillu PK",
+     "source": "Taxscan",
+     "date": "1 Oct 2026",
+     "url": "https://www.taxscan.in/income-tax/interest-on-npas-cannot-be-taxed-as-notional-income-where-recovery-is-uncertain-us-43d-of-income-tax-act-itat-read-order",
+     "gist": "Reports the ITAT Mumbai order in SBI's appeal on interest from NPAs and non-performing investments."
+    },
+    {
+     "title": "Relief to Johnson Lifts: ITAT deletes addition on advance AMC charges",
+     "author": "Navasree A.M.",
+     "source": "Taxscan",
+     "date": "14 Mar 2026",
+     "url": "https://www.taxscan.in/top-stories/relief-to-johnson-lifts-itat-deletes-addition-on-advance-amc-charges-upholds-income-computation-method-us-43cb-1443915",
+     "gist": "Case note on straight-line recognition of AMC fees under s.43CB."
+    }
+   ],
+   "checklist": [
+    "Banks/NBFCs: confirm that the entity is a 'specified financial institution' — for NBFCs, identify the notification covering its class.",
+    "Map RBI NPA classifications to the prescribed tax categories each year; tax NPA interest only when credited to P&L or received.",
+    "For debts outside the prescribed categories, document why recovery is uncertain to support the real-income argument.",
+    "Contractors: compute revenue on percentage of completion with project-wise cost-to-complete workings.",
+    "Include retention money in contract revenue; keep the contract terms on release conditions on file.",
+    "Do not reduce contract costs by interest, dividends or capital gains earned on contract funds.",
+    "AMC and subscription services: apply straight-line recognition and document the indeterminate nature of the service.",
+    "For contracts spanning 1 April 2026, carry forward cumulative revenue and costs without a change of method."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, section 56",
+     "url": "https://www.incometaxindia.gov.in/w/section-56-146"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, section 57",
+     "url": "https://www.incometaxindia.gov.in/w/section-57-146"
+    },
+    {
+     "t": "Income Tax Department — section 43CB (1961 Act)",
+     "url": "https://www.incometaxindia.gov.in/w/section-43cb"
+    },
+    {
+     "t": "Section-wise comparison, 2025 Act vs 1961 Act (Chapter IV)",
+     "url": "https://www.aubsp.com/section-wise-comparison-between-income-tax-act-2025-and-income-tax-act-1961/4/"
+    },
+    {
+     "t": "itatonline — PCIT v. Bajaj Finance (Bom HC)",
+     "url": "https://itatonline.org/archives/pcit-vs-bajaj-finance-limited-bombay-high-court-s-43d-interest-on-npas-even-though-the-special-provision-in-s-43d-for-taxing-interest-income-on-npas-on-receipt-basis-does-not-apply-to-nbfcs-it-doe/"
+    }
+   ]
   }
  ],
  "updates": [
@@ -17397,11 +18431,38 @@
      "url": "https://www.jurishour.in/direct-tax/sandstone-cutting-polishing-s-80-ib-deduction/"
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Gujarat HC (Sangeeta K. Vishen and Utkarsh Thakorbhai Desai JJ., reported 9 Dec 2026; company not named in report — verify): s.54 does not bar a supplementary refund claim, and a claim cannot be rejected for portal limitations or because of a circular; rejection of a ₹96.32 lakh claim quashed and remanded for decision within six weeks.",
+     "url": "https://www.jurishour.in/gst/gst-refund-technical-glitches-portal-limitations/"
+    },
+    {
+     "t": "Jharkhand HC (Rajesh Shankar and Ram Sharma JJ., reported 9 Dec 2026): assessee allowed four weeks to appeal to the GST Appellate Tribunal under s.112 JGST Act, subject to pre-deposit; GSTAT must not reject it as time-barred and must apply the Supreme Court's COVID-19 limitation directions.",
+     "url": "https://www.jurishour.in/gst/gstat-appeal-limitation-covid-19-delay/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Bombay HC (B.P. Colabawalla and Farhan P. Dubash JJ., reported 9 Dec 2026, AY 2009-10; assessee not named in report — verify): Revenue's appeal dismissed; a director's statement in a s.133A survey could not by itself sustain an ₹8.40 crore bogus-purchase addition (following S. Khader Khan Son, SC).",
+     "url": "https://www.jurishour.in/direct-tax/director-survey-statement-bogus-purchase-addition/"
+    },
+    {
+     "t": "Telangana HC (Acting CJ P. Sam Koshy and Suddala Chalapathi Rao J., reported 9 Dec 2026): where a s.263 revision remands only specific issues, the jurisdictional AO may complete the fresh assessment under CBDT's 8 Dec 2020 guidelines; no prejudice from it not going to the faceless unit. Writ dismissed.",
+     "url": "https://www.jurishour.in/direct-tax/jurisdiction-local-ao-set-aside-faceless-assessment/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "49",
    "50",
    "51–52",
    "54",
@@ -17430,7 +18491,6 @@
    "171"
   ],
   "IT": [
-   "56–57",
    "58",
    "67",
    "68",
