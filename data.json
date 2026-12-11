@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-10",
+ "lastUpdated": "2026-12-11",
  "entries": [
   {
    "id": "gst-16",
@@ -17907,6 +17907,905 @@
      "url": "https://itatonline.org/archives/pcit-vs-bajaj-finance-limited-bombay-high-court-s-43d-interest-on-npas-even-though-the-special-provision-in-s-43d-for-taxing-interest-income-on-npas-on-receipt-basis-does-not-apply-to-nbfcs-it-doe/"
     }
    ]
+  },
+  {
+   "id": "gst-50",
+   "date": "2026-12-11",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "50",
+   "title": "Interest on delayed payment of tax",
+   "chapter": "Chapter X — Payment of Tax",
+   "tags": [
+    "Interest",
+    "Net cash liability",
+    "Rule 88B",
+    "Wrongly availed ITC",
+    "Electronic cash ledger",
+    "Retrospective amendment"
+   ],
+   "summary": "Section 50 makes interest automatic and self-assessed: tax paid late carries interest (notified at 18%) from the day after the due date, but for a return filed late before any s.73/74 proceedings, interest is charged only on the part of tax paid in cash. Interest on input tax credit arises only where credit is both wrongly availed and utilised. Rule 88B sets out the arithmetic, and a 2024 proviso stops interest on amounts already lying in the cash ledger by the due date — a proviso whose retrospectivity the Delhi High Court has just upheld (4 Dec 2026) while a GSTAT bench has refused it.",
+   "glance": [
+    {
+     "k": "Trigger",
+     "v": "Failure to pay tax (or any part) within the period prescribed — mainly the s.39 return due date"
+    },
+    {
+     "k": "Rate",
+     "v": "Not exceeding 18% p.a. under s.50(1); not exceeding 24% under s.50(3) — both notified at 18% (Notification 13/2017-CT, as amended)"
+    },
+    {
+     "k": "Net-cash rule",
+     "v": "Proviso to s.50(1): interest on a late return only on tax paid by debiting the cash ledger, unless the return is filed after s.73/74 proceedings begin; retrospective from 1 Jul 2017"
+    },
+    {
+     "k": "ITC interest",
+     "v": "s.50(3) (substituted by Finance Act, 2022 from 1 Jul 2017): only where ITC is wrongly availed AND utilised"
+    },
+    {
+     "k": "Computation",
+     "v": "Rule 88B(1) cash portion; 88B(2) other cases; 88B(3) utilisation test — with the 2024 cash-ledger proviso"
+    },
+    {
+     "k": "Read with",
+     "v": "ss.39, 49, 73/74/74A, 75(12), 79, 128A; Circular 192/04/2023-GST"
+    }
+   ],
+   "text": [
+    {
+     "sub": "50(1)",
+     "t": "[Paraphrase] Every person liable to pay tax who fails to pay the tax or any part of it to the Government within the prescribed period shall, on his own, pay interest for the period the tax remains unpaid, at a rate not exceeding eighteen per cent notified by the Government on the recommendations of the Council."
+    },
+    {
+     "sub": "50(1) proviso",
+     "t": "[Paraphrase] Interest on tax payable for supplies made during a tax period and declared in the return for that period, furnished after the due date under s.39, shall be payable only on the portion of tax paid by debiting the electronic cash ledger — except where the return is furnished after commencement of proceedings under s.73 or s.74 (and, after the Finance (No. 2) Act, 2024, s.74A — verify) for that period."
+    },
+    {
+     "sub": "50(2)",
+     "t": "[Paraphrase] Interest under sub-section (1) shall be calculated, in the prescribed manner, from the day succeeding the day on which the tax was due to be paid."
+    },
+    {
+     "sub": "50(3)",
+     "t": "[Paraphrase] Where input tax credit has been wrongly availed and utilised, the registered person shall pay interest on it at a rate not exceeding twenty-four per cent notified on the Council's recommendations, calculated in the prescribed manner."
+    }
+   ],
+   "textNote": "Paraphrased; read the official text on the CBIC tax-information portal before quoting. The proviso to s.50(1) was substituted by s.112 of the Finance Act, 2021 with effect from 1 July 2017 (section brought into force by Notification 16/2021-CT, 1 Jun 2021); s.50(3) was substituted by the Finance Act, 2022, also from 1 July 2017. The reference to s.74A follows the 2024 amendments — verify against the current text.",
+   "interpretation": [
+    {
+     "h": "1. Compensatory, automatic and self-assessed",
+     "p": [
+      "Section 50 is compensation for the time value of tax that reached the Government late. The words <i>on his own</i> make it self-assessed: no notice or order is needed to create the liability, and unpaid self-assessed interest is recoverable under s.75(12) read with s.79. That is why interest is often demanded by a letter or recovery notice without a full s.73/74 proceeding; where the computation itself is disputed, insist on a proper adjudication.",
+      "Because it is compensatory, interest follows the tax: where no tax was ultimately due, or the tax was in the Government's hands, there is nothing to compensate. That principle drives every current controversy below."
+     ]
+    },
+    {
+     "h": "2. Gross vs net: the 2021 retrospective proviso",
+     "p": [
+      "The original proviso allowed net-cash interest only for returns filed late <i>other than</i> after proceedings. Early decisions, led by <i>Megha Engineering</i> (Telangana HC, 2019 — verify), read the section as charging interest on the gross liability because credit was treated as availed only on filing. The GST Council then recommended charging interest on the net cash liability, and the Finance Act, 2021 substituted the proviso with effect from 1 July 2017. The Kerala HC in <i>A.M. Distributors</i> (29 Jul 2026) confirmed the benefit covers 2017-18 and 2018-19.",
+      "<b>The carve-out matters.</b> If the late return is filed after proceedings under s.73/74 for that period have begun, interest is on the gross tax. Practitioners should file pending returns before any notice issues."
+     ]
+    },
+    {
+     "h": "3. Wrongly availed ITC: availed and utilised",
+     "p": [
+      "Section 50(3), as substituted in 2022 retrospectively, charges interest only where credit is wrongly availed <i>and</i> utilised. Rule 88B(3) treats credit as utilised when the balance in the credit ledger falls below the wrongly availed amount, and only to the extent of the fall. Circular 192/04/2023-GST (17 Jul 2023) clarifies that the balance is the total of IGST, CGST and SGST credit together, excluding compensation cess.",
+      "Tribunals are applying this strictly: GSTAT Pune (<i>Shriram Filaments & Ropes</i>, reported 3 Dec 2026) set aside interest where the Department had not shown the credit was used, and refused to let it change the legal basis of the demand at the appeal stage."
+     ]
+    },
+    {
+     "h": "4. Money in the cash ledger: the live controversy",
+     "p": [
+      "Rule 88B(1) charges interest on the cash portion until the return is filed and the cash ledger debited. Taxpayers who deposited cash on time but filed GSTR-3B late argued that the Government already had the money. A proviso added by Notification 12/2024-CT (10 Jul 2024) excludes interest on amounts credited to the cash ledger by the due date and kept there until debited.",
+      "<b>Retrospective or not?</b> The Delhi HC in <i>Parmanand and Sons Food Products</i> (4 Dec 2026) held the proviso clarificatory and retrospective and remanded for recomputation; the Gujarat HC had already held in <i>Symphony Ltd</i> (12 Sep 2025) that no interest runs after the deposit. GSTAT Raipur (reported 30 Sep 2026) took the opposite view and treated the proviso as prospective relief. The Revenue relied on the Telangana HC's <i>Sri Uma Manpower Suppliers</i> (10 Sep 2026), which the Delhi HC distinguished. Expect the Revenue to test this further; outside Delhi and Gujarat, cite both HCs and preserve the point."
+     ]
+    },
+    {
+     "h": "5. Interaction with other sections",
+     "p": [
+      "<b>s.49:</b> interest can be paid only from the cash ledger. <b>s.73/74/74A:</b> the demand order must quantify interest; a show cause notice silent on interest is a common defence when interest is first demanded in the order. <b>s.128A:</b> interest on s.73 demands for 2017-18 to 2019-20 was waived where the tax was paid in time. <b>s.54/56:</b> interest on delayed refunds is a separate, Government-payable right at 6% or 9%."
+     ]
+    },
+    {
+     "h": "6. Practical risk",
+     "p": [
+      "Interest is the most frequent line in scrutiny and audit observations because the portal can compute it from filing dates. Keep a month-wise working showing (i) cash ledger balance on the due date, (ii) date of debit, (iii) credit-ledger balance for any reversed credit. Ask for the computation sheet in every interest demand, and check whether the period is pre- or post-July 2024 before conceding."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Working out s.50 interest on a late GSTR-3B",
+    "steps": [
+     {
+      "label": "Was the return filed after the s.39 due date?",
+      "ref": "s.39 · s.50(1)",
+      "fail": "Filed on time and paid in full — no interest"
+     },
+     {
+      "label": "Was it filed after s.73/74/74A proceedings began for that period?",
+      "ref": "Proviso to s.50(1)",
+      "fail": "Yes — interest on the gross tax, not just the cash portion"
+     },
+     {
+      "label": "Identify the tax paid by debiting the cash ledger",
+      "ref": "Rule 88B(1)",
+      "fail": "Tax paid from credit — no interest under the proviso"
+     },
+     {
+      "label": "Was that cash already in the cash ledger on the due date and kept there?",
+      "ref": "Proviso to Rule 88B(1) · Notification 12/2024-CT",
+      "fail": "No — interest runs till the debit date"
+     },
+     {
+      "label": "Period before 10 Jul 2024?",
+      "ref": "Parmanand (Del HC 2026) vs GSTAT Raipur",
+      "fail": "Contested: retrospective in Delhi/Gujarat, disputed elsewhere"
+     },
+     {
+      "label": "Compute at the notified rate from the day after the due date",
+      "ref": "s.50(2) · Notification 13/2017-CT",
+      "fail": "Pay in DRC-03 from the cash ledger"
+     }
+    ],
+    "end": "Self-assessed interest paid; any unpaid amount is recoverable under s.75(12) / s.79"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "How s.50 interest has been narrowed",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "GST in force; s.50 charges interest on tax paid late",
+       "tone": "key"
+      },
+      {
+       "date": "1 Jun 2021",
+       "label": "Finance Act, 2021 s.112 in force: net-cash proviso, deemed from 1 Jul 2017",
+       "tone": "good"
+      },
+      {
+       "date": "5 Jul 2022",
+       "label": "Rule 88B inserted (Notification 14/2022-CT); s.50(3) 'availed and utilised'",
+       "tone": "good"
+      },
+      {
+       "date": "17 Jul 2023",
+       "label": "Circular 192/04/2023-GST: total IGST+CGST+SGST balance tests utilisation",
+       "tone": "good"
+      },
+      {
+       "date": "10 Jul 2024",
+       "label": "Notification 12/2024-CT: no interest on cash already in ledger by due date",
+       "tone": "good"
+      },
+      {
+       "date": "12 Sep 2025",
+       "label": "Symphony Ltd (Guj HC): no interest after deposit in cash ledger",
+       "tone": "good"
+      },
+      {
+       "date": "29 Jul 2026",
+       "label": "A.M. Distributors (Ker HC): net-cash proviso covers 2017-19",
+       "tone": "good"
+      },
+      {
+       "date": "30 Sep 2026",
+       "label": "GSTAT Raipur (as reported): 2024 proviso prospective; interest upheld",
+       "tone": "bad"
+      },
+      {
+       "date": "4 Dec 2026",
+       "label": "Parmanand and Sons (Del HC): 2024 proviso clarificatory and retrospective",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "key",
+       "Statutory / landmark"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Does a timely cash-ledger deposit stop interest for pre-July 2024 periods?",
+     "cols": [
+      "Answer"
+     ],
+     "rows": [
+      {
+       "label": "Delhi HC — Parmanand and Sons (4 Dec 2026)",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Gujarat HC — Symphony Ltd (12 Sep 2025)",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "GSTAT Raipur (reported 30 Sep 2026)",
+       "v": [
+        "no"
+       ]
+      },
+      {
+       "label": "Telangana HC — Sri Uma Manpower (10 Sep 2026)",
+       "v": [
+        "mid"
+       ]
+      }
+     ],
+     "note": "'mid': relied on by the Revenue in Parmanand and distinguished by the Delhi HC; its exact holding has not been verified here."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 88B(1)",
+     "title": "Interest on delayed return — cash portion",
+     "gist": "Interest on tax paid through the cash ledger, from the day after the due date until the debit; proviso (2024) excludes cash already in the ledger by the due date."
+    },
+    {
+     "ref": "Rule 88B(2)",
+     "title": "Other cases",
+     "gist": "Interest on the tax unpaid from the day after the due date until payment."
+    },
+    {
+     "ref": "Rule 88B(3)",
+     "title": "Wrongly availed and utilised ITC",
+     "gist": "Credit is utilised when the credit-ledger balance falls below the wrongly availed amount; interest runs from utilisation (or the return due date, if later) until reversal or payment."
+    },
+    {
+     "ref": "Rule 87",
+     "title": "Electronic cash ledger",
+     "gist": "Deposit through PMT-06; the date of credit to the Government account is the date of deposit."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 13/2017-CT",
+     "date": "28 Jun 2017",
+     "gist": "Rates notified under s.50: 18% for s.50(1); the s.50(3) rate was later aligned to 18% (verify the amending notification)."
+    },
+    {
+     "ref": "Notification 16/2021-CT",
+     "date": "1 Jun 2021",
+     "gist": "Brings s.112 of the Finance Act, 2021 into force — net-cash proviso deemed from 1 Jul 2017.",
+     "url": "https://www.scconline.com/post/2021/06/02/section-112-of-finance-act-2021-which-amends-the-provision-relating-to-interest-for-delayed-gst-payments-comes-into-force/"
+    },
+    {
+     "ref": "Notification 14/2022-CT",
+     "date": "5 Jul 2022",
+     "gist": "Inserts Rule 88B with effect from 1 Jul 2017."
+    },
+    {
+     "ref": "Circular 192/04/2023-GST",
+     "date": "17 Jul 2023",
+     "gist": "Interest on wrongly availed IGST credit: no interest if the combined IGST, CGST and SGST balance never fell below the wrong credit; cess excluded.",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-192.pdf"
+    },
+    {
+     "ref": "Notification 12/2024-CT",
+     "date": "10 Jul 2024",
+     "gist": "Adds the proviso to Rule 88B(1) excluding interest on amounts credited to the cash ledger by the due date."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Parmanand and Sons Food Products Pvt. Ltd. v. Union of India (with Ajay Singh v. Union of India)",
+     "court": "Delhi High Court (Prateek Jalan and Bharat Parashar JJ.)",
+     "date": "4 Dec 2026",
+     "cite": "W.P.(C) 13049/2022 & 2878/2023",
+     "held": "Proviso to Rule 88B(1) is clarificatory and retrospective; no interest on tax credited to the cash ledger by the due date and kept there until debited. Interest demand of about ₹72.19 lakh remanded for recomputation.",
+     "status": "Binding"
+    },
+    {
+     "name": "Shriram Filaments & Ropes Pvt. Ltd. v. Commissioner of State Tax",
+     "court": "GSTAT Pune",
+     "date": "Reported 3 Dec 2026",
+     "cite": "—",
+     "held": "No s.50(3) interest where the unutilised ITC was refunded and reversed and the Department did not prove utilisation; a new legal basis cannot be introduced at the appeal stage.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Iron and steel manufacturer (not named in report) v. State Tax",
+     "court": "GSTAT Raipur",
+     "date": "Reported 30 Sep 2026",
+     "cite": "—",
+     "held": "Money in the cash ledger before the due date does not stop interest; the 2024 Rule 88B(1) proviso is prospective. Interest of about ₹28.6 lakh for 2017-19 upheld. Conflicts with Parmanand — verify the order.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sri Uma Manpower Suppliers",
+     "court": "Telangana High Court",
+     "date": "10 Sep 2026",
+     "cite": "—",
+     "held": "Relied on by the Revenue in Parmanand and distinguished by the Delhi HC. Its holding on the cash-ledger proviso is not verified here — verify.",
+     "status": "Pending"
+    },
+    {
+     "name": "A.M. Distributors v. Assistant Commissioner",
+     "court": "Kerala High Court (Ziyad Rahman A.A., J.)",
+     "date": "29 Jul 2026",
+     "cite": "WP(C) No. 9046 of 2020",
+     "held": "Proviso to s.50(1) is retrospective from 1 Jul 2017; interest on late returns for 2017-19 only on tax paid from the cash ledger, subject to checking credit balance.",
+     "status": "Binding"
+    },
+    {
+     "name": "Anas Enterprise",
+     "court": "Gujarat High Court",
+     "date": "16 Jul 2026",
+     "cite": "—",
+     "held": "Cited in Parmanand on interest where tax was deposited in the cash ledger; details not verified — verify.",
+     "status": "Related"
+    },
+    {
+     "name": "Symphony Ltd. v. Union of India",
+     "court": "Gujarat High Court",
+     "date": "12 Sep 2025",
+     "cite": "R/SCA 4464 of 2022 & 821 of 2023",
+     "held": "Interest cannot be demanded for the period after tax was deposited in the electronic cash ledger, even if the return or set-off came later.",
+     "status": "Binding"
+    },
+    {
+     "name": "Arya Cotton Industries v. Union of India",
+     "court": "Gujarat High Court",
+     "date": "2024",
+     "cite": "(2024) 130 GSTR 81 (Guj)",
+     "held": "Relied on in Symphony and Parmanand for the principle that a deposit in the cash ledger is payment to the Government for interest purposes.",
+     "status": "Binding"
+    },
+    {
+     "name": "RSB Transmissions (I) Ltd. v. Union of India",
+     "court": "Jharkhand High Court",
+     "date": "18 Oct 2022",
+     "cite": "—",
+     "held": "Discussed in Parmanand on deposits in the cash ledger and interest; read the judgment before relying on it.",
+     "status": "Related"
+    },
+    {
+     "name": "Megha Engineering & Infrastructures Ltd. v. Commissioner of Central Tax",
+     "court": "Telangana High Court",
+     "date": "2019 (verify)",
+     "cite": "—",
+     "held": "Read s.50 as charging interest on gross liability where returns were filed late; the basis was displaced by the retrospective Finance Act, 2021 proviso.",
+     "status": "Overridden"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GSTR-3B",
+     "use": "System-computed interest shown for the late return; pay with the return"
+    },
+    {
+     "form": "DRC-03",
+     "use": "Voluntary payment of interest (or tax with interest) outside the return"
+    },
+    {
+     "form": "PMT-06",
+     "use": "Deposit into the cash ledger — the date matters for the 2024 proviso"
+    },
+    {
+     "form": "DRC-01A / DRC-01",
+     "use": "Intimation / show cause notice quantifying interest"
+    },
+    {
+     "form": "DRC-07",
+     "use": "Summary of demand order including interest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "GST interest exclusion for timely cash-ledger deposits applies retrospectively: Delhi High Court",
+     "author": "Abhishek Raja",
+     "source": "CAclubindia",
+     "date": "10 Dec 2026",
+     "url": "https://www.caclubindia.com/articles/gst-interest-exclusion-for-timely-cash-ledger-deposits-applies-retrospectively-delhi-high-court-56854.asp",
+     "gist": "Walks through Parmanand: why the Court treated the 2024 proviso as clarificatory, the authorities it distinguished, and the remand for recomputation."
+    },
+    {
+     "title": "GSTAT Pune Sets Aside Interest on Erroneous GST Refund Without Proven ITC Utilisation",
+     "author": "Manohar Samal",
+     "source": "TaxGuru",
+     "date": "3 Dec 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gstat-pune-sets-interest-erroneous-gst-refund-without-proven-itc-utilisation.html",
+     "gist": "Shows how the 'availed and utilised' test in s.50(3) puts the burden of proving utilisation on the Department."
+    },
+    {
+     "title": "No GST Interest After Deposit in Electronic Cash Ledger: Gujarat HC",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "24 Oct 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/no-gst-interest-deposit-electronic-cash-ledger-gujarat-hc.html",
+     "gist": "Summary of Symphony Ltd: the Department's argument that only a ledger debit is payment was rejected."
+    },
+    {
+     "title": "Timely Cash Ledger Deposit Doesn't Stop GST Interest For Earlier Tax Periods: GSTAT",
+     "author": "Nikhil Bhandari",
+     "source": "Juris Hour",
+     "date": "30 Sep 2026",
+     "url": "https://www.jurishour.in/gst/cash-ledger-deposit-gst-interest-tax-periods/",
+     "gist": "The Revenue-friendly GSTAT Raipur view that the 2024 proviso is prospective — the counterpoint to Parmanand."
+    },
+    {
+     "title": "Retrospective Proviso to Section 50(1) Limits Interest on Belated Returns",
+     "author": "Ashwani Kumar",
+     "source": "TaxHeal",
+     "date": "3 Sep 2026",
+     "url": "https://www.taxheal.com/ziyad-rahman-a-a-j-38.html",
+     "gist": "Kerala HC in A.M. Distributors applies the net-cash proviso to 2017-19 and directs verification of credit balances."
+    }
+   ],
+   "checklist": [
+    "List every late GSTR-3B with due date, filing date, cash-ledger balance on the due date and debit date",
+    "Check whether any return was filed after s.73/74/74A proceedings began — gross interest risk",
+    "For pre-July 2024 periods, claim the Rule 88B(1) proviso citing Parmanand (Del) and Symphony (Guj)",
+    "For reversed ITC, prove the combined IGST+CGST+SGST balance never fell below the wrong credit (Circular 192)",
+    "Ask for the officer's interest computation sheet; check rate and day count",
+    "Confirm the show cause notice proposed interest before it appears in the order",
+    "Check s.128A waiver eligibility for 2017-18 to 2019-20 s.73 demands",
+    "Pay any admitted interest through DRC-03 from the cash ledger only"
+   ],
+   "sources": [
+    {
+     "t": "CBIC — CGST Act, 2017 (tax information portal)",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "Circular 192/04/2023-GST (GST Council)",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-192.pdf"
+    },
+    {
+     "t": "Finance Act, 2021 (GST Council copy)",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-04/finance_act_2021.pdf"
+    },
+    {
+     "t": "SCC Online — s.112 of Finance Act, 2021 notified",
+     "url": "https://www.scconline.com/post/2021/06/02/section-112-of-finance-act-2021-which-amends-the-provision-relating-to-interest-for-delayed-gst-payments-comes-into-force/"
+    },
+    {
+     "t": "CAclubindia — Parmanand and Sons (Del HC)",
+     "url": "https://www.caclubindia.com/articles/gst-interest-exclusion-for-timely-cash-ledger-deposits-applies-retrospectively-delhi-high-court-56854.asp"
+    },
+    {
+     "t": "Juris Hour — GSTAT Raipur on cash-ledger interest",
+     "url": "https://www.jurishour.in/gst/cash-ledger-deposit-gst-interest-tax-periods/"
+    }
+   ]
+  },
+  {
+   "id": "it-58",
+   "date": "2026-12-11",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "58",
+   "title": "Presumptive taxation of profits of certain businesses and professions",
+   "chapter": "Chapter IV — Computation of Total Income (Profits and gains of business or profession)",
+   "old1961": "Sections 44AD (small businesses), 44ADA (specified professions) and 44AE (goods carriages) of the Income-tax Act, 1961, now merged into one table in s.58. The case law below was decided under those sections and is carried over because the 2025 wording is the same in substance.",
+   "tags": [
+    "Presumptive taxation",
+    "44AD",
+    "44ADA",
+    "44AE",
+    "Cash deposits",
+    "Tax audit",
+    "Lock-in"
+   ],
+   "summary": "Section 58 lets small resident businesses, specified professionals and small transporters offer a deemed profit instead of keeping full books: 6% of digital receipts and 8% of the rest for businesses up to ₹2 crore (₹3 crore if cash receipts are within 5%), 50% of receipts for professionals up to ₹50 lakh (₹75 lakh), and a fixed monthly amount per goods carriage for owners of up to ten. In exchange, no expenses or losses can be set off, opting out within five years triggers a five-year lock-out, and declaring less than the deemed rate brings books and audit. The live disputes are whether the AO can still add cash deposits or purchases, and who counts as a 'professional'.",
+   "glance": [
+    {
+     "k": "1961 equivalents",
+     "v": "Table Sl.1 ← s.44AD; Sl.2 ← s.44AE; Sl.3 ← s.44ADA"
+    },
+    {
+     "k": "Business (Sl.1)",
+     "v": "Eligible assessee, turnover ≤ ₹2 crore (≤ ₹3 crore if cash receipts ≤ 5%); profit = 6% digital + 8% other receipts, or higher actual"
+    },
+    {
+     "k": "Goods carriages (Sl.2)",
+     "v": "Owner of ≤ 10 goods carriages; ₹1,000 per ton per month (heavy) or ₹7,500 per month (others) per vehicle, or higher actual"
+    },
+    {
+     "k": "Profession (Sl.3)",
+     "v": "Resident individual or non-LLP firm, receipts ≤ ₹50 lakh (≤ ₹75 lakh if cash ≤ 5%); profit = 50% of receipts, or higher actual"
+    },
+    {
+     "k": "Trade-offs",
+     "v": "No further deductions or losses (s.58(4)); WDV computed as if depreciation allowed (s.58(6)); five-year lock-out for Sl.1 (s.58(7))"
+    },
+    {
+     "k": "Read with",
+     "v": "s.62 (books), s.63 (tax audit), s.62(4) (specified professions), s.35(e) (partners' remuneration)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "58(1)",
+     "t": "[Paraphrase] Notwithstanding anything in sections 26 to 54, the profits of the businesses and professions specified in sub-section (2) shall be computed under this section."
+    },
+    {
+     "sub": "58(2) Table",
+     "t": "[Condensed] Sl.1 — any business other than Sl.2 of an eligible assessee with total turnover or gross receipts up to ₹2 crore (₹3 crore where cash receipts do not exceed 5%): higher of 6% of receipts by account-payee cheque, bank draft or electronic mode, plus 8% of other receipts, or the profit actually earned. Sl.2 — plying, hiring or leasing goods carriages by an assessee owning not more than ten at any time in the year: higher of ₹1,000 per ton of gross vehicle weight (or unladen weight) per month for each heavy goods vehicle and ₹7,500 per month for each other goods carriage, or actual profit. Sl.3 — specified profession under s.62(4) of a specified assessee with gross receipts up to ₹50 lakh (₹75 lakh where cash receipts do not exceed 5%): higher of 50% of gross receipts or actual profit."
+    },
+    {
+     "sub": "58(3)",
+     "t": "[Paraphrase] An assessee who claims that actual profits are lower than the deemed profits, and whose total income exceeds the maximum amount not chargeable to tax, shall keep books under s.62 and have them audited under s.63."
+    },
+    {
+     "sub": "58(4)–(6)",
+     "t": "[Paraphrase] No loss, allowance or deduction under the Act shall be set off against income computed under sub-section (2); a firm under Sl.2 may deduct partners' salary and interest subject to s.35(e); the written down value of assets is computed as if depreciation had been claimed and allowed in each year."
+    },
+    {
+     "sub": "58(7)–(8)",
+     "t": "[Paraphrase] An eligible assessee who declares profit under Sl.1 for a tax year and does not do so for any of the five succeeding tax years cannot use Sl.1 for the five tax years after that year, and must keep books and get them audited if total income exceeds the non-taxable limit."
+    },
+    {
+     "sub": "58(9)–(11)",
+     "t": "[Paraphrase] Receipts by cheque or draft that is not account-payee are cash receipts for Sl.1 and Sl.3; ss.62 and 63 do not apply to Sl.2 businesses; definitions — 'eligible assessee' is a resident individual, HUF or firm (not an LLP) that has not claimed specified deductions and does not carry on a specified profession or earn commission, brokerage or agency income; 'specified assessee' is a resident individual or firm (not an LLP); a hire-purchase holder of a goods carriage is treated as its owner."
+    }
+   ],
+   "textNote": "Condensed from the Income Tax Department's section page for s.58 of the Income-tax Act, 2025. The table and definitions are summarised; read the official text before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Why one section now does the work of three",
+     "p": [
+      "The 1961 Act had three presumptive regimes written at different times (44AD in 2009, 44AE earlier, 44ADA in 2016). Section 58 puts them in a single table with common machinery: an override of the normal computation in ss.26–54, a bar on further deductions, notional depreciation for WDV, and an audit trigger when a lower profit is claimed. The thresholds and rates are carried over unchanged from the 1961 Act as last amended, including the enhanced ₹3 crore and ₹75 lakh limits where cash receipts stay within 5%.",
+      "The purpose remains compliance relief: small taxpayers need not keep books under s.62 or obtain an audit under s.63 if they accept the deemed profit."
+     ]
+    },
+    {
+     "h": "2. Who is eligible — and the 'professional' boundary",
+     "p": [
+      "Sl.1 excludes anyone carrying on a specified profession, and anyone earning commission, brokerage or agency income; LLPs and companies are outside Sl.1 and Sl.3. Disputes arise at the edges. The ITAT Chandigarh (<i>Ocean Sharma</i>, reported 1 Dec 2026) held that calling a YouTuber's income 'professional fees' or deducting TDS under the professional-fees provision does not by itself push him into Sl.3; the activity must actually fall within the notified professions. The ITAT Delhi in <i>Ranu Gupta</i> (2 Jun 2025) allowed a CA's remuneration as a working partner to be assessed under the 50% scheme — contrary to a Madras HC view (<i>Anand Kumar</i>) cited by the Revenue, so treat it as contested.",
+      "Because the 2025 Act says a 'specified assessee' is an individual or firm, the partner question will turn on the same reasoning under s.58 — strict interpretation of a taxing statute (<i>Dilip Kumar & Co.</i>, SC Constitution Bench, 2018) cuts both ways."
+     ]
+    },
+    {
+     "h": "3. Can the AO still add cash deposits or purchases?",
+     "p": [
+      "The most litigated question. The dominant tribunal line, following <i>Surinder Pal Anand</i> (P&H HC, verify year), is that deposits forming part of declared turnover cannot be taxed again under the unexplained-money provisions, and expenses cannot be separately added for want of vouchers: ITAT Mumbai (reported 7 Sep 2026), ITAT Kolkata in <i>Dipyaman Dutt</i> (reported 19 Feb 2026) and ITAT Delhi in <i>Surender Singh</i> (reported Sep 2025).",
+      "<b>The limit:</b> the protection covers receipts that are genuinely turnover. Where deposits dwarf the declared turnover or the business is not proved, additions survive — ITAT Chennai upheld ₹7.10 crore against a goat trader who declared ₹92.10 lakh (reported 22 May 2026), and ITAT Mumbai in <i>Hemant Shah HUF</i> (30 Apr 2025) held that presumptive taxation does not shield sham purchases or cash credits. The unexplained-money deeming provisions continue in the 2025 Act, so this reasoning carries over to s.58."
+     ]
+    },
+    {
+     "h": "4. The lock-out and audit triggers",
+     "p": [
+      "Sub-section (7) is a five-year rule: opt in for Sl.1, opt out within the next five years by declaring lower profit, and Sl.1 is closed for the next five years, with books and audit required if income exceeds the basic exemption. Sub-section (3) separately requires books and audit whenever actual profit below the deemed rate is claimed and income exceeds the exemption limit. Small taxpayers often trip these by filing a normal return in a bad year without realising the consequence."
+     ]
+    },
+    {
+     "h": "5. Interaction with other sections",
+     "p": [
+      "<b>s.62/s.63:</b> books and audit, displaced only while the deemed profit is accepted. <b>s.58(4):</b> no loss, allowance or deduction can be set against the deemed profit itself; deductions from gross total income are a separate question, and Sl.1 is closed to those who claim the deductions listed in the 'eligible assessee' definition. <b>s.58(6):</b> notional depreciation means a later shift to regular computation starts from a reduced WDV. <b>Related-party transport:</b> ITAT Delhi (reported 4 Nov 2025) accepted that a payer claiming full expenses while the transporter related party pays tax under the 44AE scheme was legitimate tax planning."
+     ]
+    },
+    {
+     "h": "6. Practical risk",
+     "p": [
+      "Scrutiny flags are predictable: TDS under the professional-fees provision while filing under Sl.1; cash deposits out of proportion to turnover; cash receipts above 5% while using the enhanced limit; and a lower profit in the lock-in window. Keep bank-wise turnover reconciliations and a clear description of the business, and check the 5% cash test at year-end before claiming the ₹3 crore or ₹75 lakh limit."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Business (Sl.1) vs profession (Sl.3) under s.58",
+    "left": {
+     "h": "Sl.1 — business (old 44AD)",
+     "items": [
+      "Resident individual, HUF or non-LLP firm",
+      "Turnover ≤ ₹2 crore; ≤ ₹3 crore if cash receipts ≤ 5%",
+      "Deemed profit: 6% of digital receipts + 8% of others",
+      "Excludes specified professions, commission, brokerage, agency",
+      "Five-year lock-out if you opt out (s.58(7))"
+     ]
+    },
+    "right": {
+     "h": "Sl.3 — profession (old 44ADA)",
+     "items": [
+      "Resident individual or non-LLP firm (no HUF)",
+      "Gross receipts ≤ ₹50 lakh; ≤ ₹75 lakh if cash ≤ 5%",
+      "Deemed profit: 50% of gross receipts",
+      "Only professions specified under s.62(4)",
+      "No five-year lock-out; audit if lower profit claimed (s.58(3))"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Turnover / receipt limits under s.58",
+     "unit": "₹ lakh",
+     "data": [
+      {
+       "label": "Sl.1 business — basic",
+       "value": 200
+      },
+      {
+       "label": "Sl.1 business — cash ≤ 5%",
+       "value": 300
+      },
+      {
+       "label": "Sl.3 profession — basic",
+       "value": 50
+      },
+      {
+       "label": "Sl.3 profession — cash ≤ 5%",
+       "value": 75
+      }
+     ],
+     "note": "Limits as stated in s.58(2) of the Income-tax Act, 2025. Sl.2 (goods carriages) is limited by number of vehicles (≤ 10), not turnover."
+    },
+    {
+     "type": "matrix",
+     "title": "Who can use each limb",
+     "cols": [
+      "Resident individual",
+      "HUF",
+      "Firm (not LLP)",
+      "LLP",
+      "Company"
+     ],
+     "rows": [
+      {
+       "label": "Sl.1 — business",
+       "v": [
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Sl.3 — profession",
+       "v": [
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Sl.2 — goods carriages",
+       "v": [
+        "yes",
+        "yes",
+        "yes",
+        "mid",
+        "mid"
+       ]
+      }
+     ],
+     "note": "From the definitions in s.58(11). 'mid' for Sl.2: the table limits Sl.2 by vehicle count, not assessee type, but the section heading refers to 'certain residents' — verify before relying on it for an LLP or company."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.44AD(1) — 8%/6% deemed profit",
+     "new": "s.58(1)–(2) Table Sl.1",
+     "note": "Same rates and limits"
+    },
+    {
+     "old": "s.44AE(1)–(2) — goods carriages",
+     "new": "s.58(2) Table Sl.2",
+     "note": "Same per-vehicle amounts"
+    },
+    {
+     "old": "s.44ADA(1) — 50% of receipts",
+     "new": "s.58(2) Table Sl.3",
+     "note": "Same rate and limits"
+    },
+    {
+     "old": "ss.44AD(2), 44ADA(2), 44AE(3) — no further deductions",
+     "new": "s.58(4)",
+     "note": "Merged"
+    },
+    {
+     "old": "s.44AD(4)–(5) — five-year lock-out",
+     "new": "s.58(7)–(8)",
+     "note": "Unchanged in substance"
+    },
+    {
+     "old": "s.44AD(6) Explanation; s.44AA(1) professions",
+     "new": "s.58(11); s.62(4)",
+     "note": "Definitions consolidated"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "s.62(4) with Income-tax Rules, 2026",
+     "title": "Specified professions",
+     "gist": "Legal, medical, engineering, architecture, accountancy, technical consultancy, interior decoration and notified professions — the gateway to Sl.3 (verify the notified list)."
+    },
+    {
+     "ref": "s.63",
+     "title": "Tax audit",
+     "gist": "Required where a lower profit is claimed under s.58(3) or after the lock-out under s.58(8) and income exceeds the exemption limit."
+    }
+   ],
+   "notifications": [],
+   "cases": [
+    {
+     "name": "Ocean Sharma (Gamingpro Ocean) v. Assessing Officer",
+     "court": "ITAT Chandigarh",
+     "date": "Reported 1 Dec 2026",
+     "cite": "AY 2024-25",
+     "held": "A YouTuber's receipts are not 'professional' merely because they are called professional fees or suffered TDS as such; the AO could not force the 50% scheme on an assessee who declared under the business limb.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Manpower consultant (not named in report) v. ITO",
+     "court": "ITAT Mumbai (Anikesh Banerjee JM, Om Prakash Kant AM)",
+     "date": "Reported 7 Sep 2026",
+     "cite": "—",
+     "held": "Cash deposits forming part of turnover offered under 44AD cannot be added under s.69A, nor expenses under s.69C for want of vouchers; ₹20.39 lakh deleted.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Ranu Gupta v. ACIT",
+     "court": "ITAT Delhi",
+     "date": "2 Jun 2025",
+     "cite": "ITA 2224/Del/2025",
+     "held": "A CA's remuneration as a working partner can be assessed under 44ADA; ss.28(v) and 40(b) do not exclude the scheme. Contrary Madras HC view cited by Revenue — contested.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Mohamed Asmi (Asmi Agro Traders) v. ITO",
+     "court": "ITAT Chennai",
+     "date": "Reported 22 May 2026",
+     "cite": "2026 TAXSCAN (ITAT) 577; AY 2020-21",
+     "held": "₹7.10 crore cash deposits not explained by a 44AD return declaring ₹92.10 lakh turnover; addition upheld.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Dipyaman Dutt v. ITO",
+     "court": "ITAT Kolkata",
+     "date": "Reported 19 Feb 2026",
+     "cite": "AY 2014-15",
+     "held": "Once income is declared at 8% under 44AD, individual cash deposits need not be explained and cannot be added separately.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Related-party transporter (not named in report)",
+     "court": "ITAT Delhi",
+     "date": "Reported 4 Nov 2025",
+     "cite": "ABCAUS 4832 (2025) (11) abcaus.in ITAT",
+     "held": "Payer claiming full expenses while the related transporter declared profit under 44AE is legitimate tax planning; addition deleted.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Surender Singh v. ITO",
+     "court": "ITAT Delhi",
+     "date": "Reported 20 Sep 2025",
+     "cite": "AY 2012-13",
+     "held": "Cash deposits representing turnover accepted under 44AD cannot be taxed again as unexplained credits; ₹15.91 lakh deleted.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Hemant Shah HUF v. ACIT",
+     "court": "ITAT Mumbai",
+     "date": "30 Apr 2025",
+     "cite": "ITA 4516/Mum/2024",
+     "held": "Opting for 44AD does not bar s.68 additions or disallowance of sham purchases where the transactions are accommodation entries.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Commissioner of Customs v. Dilip Kumar & Co.",
+     "court": "Supreme Court (Constitution Bench)",
+     "date": "2018",
+     "cite": "—",
+     "held": "Taxing provisions and exemption conditions are read strictly; relied on in Ranu Gupta for the eligibility question.",
+     "status": "Related"
+    },
+    {
+     "name": "CIT-II v. Surinder Pal Anand",
+     "court": "Punjab & Haryana High Court",
+     "date": "2010 (verify)",
+     "cite": "—",
+     "held": "Where income is assessed on a presumptive basis, bank credits forming part of turnover cannot be added separately; followed by the ITAT Mumbai in 2026.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "ITR-4 (Sugam)",
+     "use": "Return for eligible individuals, HUFs and firms declaring presumptive income (verify the form for the tax year under the 2025 Act)"
+    },
+    {
+     "form": "ITR-3 / ITR-5",
+     "use": "Where a lower profit is claimed or other income disqualifies ITR-4"
+    },
+    {
+     "form": "Tax audit report under s.63",
+     "use": "Required where s.58(3) or s.58(8) applies (form number under the Income-tax Rules, 2026 — verify)"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Can AO Invoke Presumptive Taxation u/s 44ADA on YouTubers? ITAT Says Calling Receipts Professional Fees or Deducting TDS u/s 194J Not Sufficient",
+     "author": "Kavi Priya",
+     "source": "Taxscan",
+     "date": "1 Dec 2026",
+     "url": "https://www.taxscan.in/income-tax/can-ao-invoke-presumptive-taxation-us-44ada-on-youtubers-itat-says-calling-receipts-professional-fees-or-deducting-tds-us-194j-not-sufficient",
+     "gist": "The business-versus-profession boundary for content creators; labels and TDS sections do not decide it."
+    },
+    {
+     "title": "Separate Additions for Cash Deposits and Business Expenses Unjustified When Income Taxed U/s 44AD: ITAT",
+     "author": "Mariya Paliwala",
+     "source": "Juris Hour",
+     "date": "7 Sep 2026",
+     "url": "https://www.jurishour.in/direct-tax/separate-additions-cash-deposits-business-expenses-income/",
+     "gist": "ITAT Mumbai deletes both the deposit and the expense additions, following the P&H HC in Surinder Pal Anand."
+    },
+    {
+     "title": "Can a CA Claim Section 44ADA on Remuneration Received as a Working Partner? ITAT Delhi Says Yes",
+     "author": "editorial (theTAXTALK)",
+     "source": "theTAXTALK",
+     "date": "26 Aug 2026",
+     "url": "https://thetaxtalk.com/2026/08/can-a-ca-claim-section-44ada-on-remuneration-received-as-a-working-partner-itat-delhi-says-yes/",
+     "gist": "Explains Ranu Gupta and why the Tribunal found no express bar on partners using the professional scheme."
+    },
+    {
+     "title": "Taxpayer Made ₹7.10 Crore Cash Deposits Claiming it from Goat Trading: ITAT Upholds Addition Despite Presumptive Taxation u/s 44AD",
+     "author": "Kavi Priya",
+     "source": "Taxscan",
+     "date": "22 May 2026",
+     "url": "https://www.taxscan.in/top-stories/taxpayer-made-crore-cash-deposits-claiming-it-from-goat-trading-itat-upholds-addition-despite-presumptive-taxation-us-44ad-1446332",
+     "gist": "The limit of the presumptive shield: deposits far beyond declared turnover still need an explanation."
+    },
+    {
+     "title": "Cash Deposits Cannot Be Treated as Unexplained Under Presumptive Tax Scheme: ITAT Kolkata",
+     "author": "CA Ajay Kumar Agrawal",
+     "source": "TaxGuru",
+     "date": "19 Feb 2026",
+     "url": "https://taxguru.in/income-tax/cash-deposits-treated-unexplained-presumptive-tax-scheme-itat-kolkata.html",
+     "gist": "Dipyaman Dutt: no need to explain each entry once turnover is declared under the scheme."
+    }
+   ],
+   "checklist": [
+    "Confirm the assessee type: resident individual, HUF or non-LLP firm for Sl.1; individual or firm for Sl.3",
+    "Check the nature of income — professional, commission, brokerage or agency income excludes Sl.1",
+    "Test the 5% cash-receipt condition before using the ₹3 crore / ₹75 lakh limits; non-account-payee cheques count as cash",
+    "Reconcile bank deposits with declared turnover and keep the working",
+    "Check the five-year history before declaring a lower profit (s.58(7) lock-out)",
+    "If a lower profit is claimed and income exceeds the exemption limit, keep books and get the s.63 audit",
+    "For goods carriages, count vehicles owned at any time in the year, including hire-purchase vehicles",
+    "Update the WDV register as if depreciation had been allowed (s.58(6))"
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, s.58",
+     "url": "https://www.incometaxindia.gov.in/w/section-58-144"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "t": "Juris Hour — ITAT Mumbai on 44AD cash deposits",
+     "url": "https://www.jurishour.in/direct-tax/separate-additions-cash-deposits-business-expenses-income/"
+    },
+    {
+     "t": "Taxscan — ITAT Chandigarh on YouTuber income",
+     "url": "https://www.taxscan.in/income-tax/can-ao-invoke-presumptive-taxation-us-44ada-on-youtubers-itat-says-calling-receipts-professional-fees-or-deducting-tds-us-194j-not-sufficient"
+    },
+    {
+     "t": "theTAXTALK — Hemant Shah HUF (ITAT Mumbai)",
+     "url": "https://thetaxtalk.com/2025/05/no-immunity-from-addition-under-section-68-even-if-taxpayers-opts-for-presumptive-scheme-of-taxation-under-section-44ad/"
+    }
+   ]
   }
  ],
  "updates": [
@@ -18459,11 +19358,42 @@
      "url": "https://www.jurishour.in/direct-tax/jurisdiction-local-ao-set-aside-faceless-assessment/"
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Andhra Pradesh HC (Google Communications v. Assistant Commissioner of State Tax, Ninala Jayasurya and T.C.D. Sekhar JJ., reported 10 Dec 2026): penalty cannot exceed what the show cause notice proposed (25% proposed, 100% imposed); three hearing notices in two weeks were not a fair opportunity; six orders set aside and remanded.",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-penalty-cannot-exceed-show-notice-proposal-andhra-pradesh-hc.html"
+    },
+    {
+     "t": "GSTAT (reported 10 Dec 2026; party and bench not named in report — verify): an appeal cannot be dismissed only for non-appearance without deciding the merits.",
+     "url": "https://www.jurishour.in/gst/appellate-authority-gst-appeal-non-appearance-merits/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Notification 166/2026 (G.S.R. 1046(E), 9 Dec 2026): corrigendum to the Ninth Amendment Rules — Form 180A Part B Sl. 9 for the New Development Bank now asks for aggregate interest paid or credited in India instead of recipient-wise details.",
+     "url": "https://taxguru.in/income-tax/cbdt-revises-interest-reporting-requirement-form-180a-development-bank.html"
+    },
+    {
+     "t": "Supreme Court (reported 10 Dec 2026; parties not named in report — verify): sale of an industrial undertaking as a going concern is a slump sale under s.50B of the 1961 Act, not a sale of depreciable assets under s.50, even if stamp-duty values were assigned to land and buildings.",
+     "url": "https://www.jurishour.in/direct-tax/sale-of-industrial-undertaking-as-going-concern-taxable-as-slump-sale-u-s-50b-not-s-50-supreme-court/"
+    },
+    {
+     "t": "Delhi HC (reported 10 Dec 2026; parties not named — verify): a fresh assessment under s.153(3) of the 1961 Act must be completed within nine months; the extended period in s.153(6) cannot be invoked.",
+     "url": "https://www.jurishour.in/direct-tax/fresh-assessment-months-extended-limitation/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "50",
    "51–52",
    "54",
    "61",
@@ -18491,7 +19421,6 @@
    "171"
   ],
   "IT": [
-   "58",
    "67",
    "68",
    "69",
