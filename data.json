@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-11",
+ "lastUpdated": "2026-12-12",
  "entries": [
   {
    "id": "gst-16",
@@ -18806,6 +18806,1027 @@
      "url": "https://thetaxtalk.com/2025/05/no-immunity-from-addition-under-section-68-even-if-taxpayers-opts-for-presumptive-scheme-of-taxation-under-section-44ad/"
     }
    ]
+  },
+  {
+   "id": "gst-51-52",
+   "date": "2026-12-12",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "51–52",
+   "title": "Tax deduction at source (s.51) and collection of tax at source by e-commerce operators (s.52)",
+   "chapter": "Chapter XII — Assessment (Tax deduction and collection at source)",
+   "tags": [
+    "TDS",
+    "TCS",
+    "GSTR-7",
+    "GSTR-8",
+    "E-commerce operator",
+    "Scrap",
+    "Electronic cash ledger",
+    "Notification 07/2026-CT"
+   ],
+   "summary": "Two collection-at-source provisions. Section 51 makes notified recipients — government departments, local authorities, government agencies and notified persons — deduct 2% (1% CGST + 1% SGST, or 2% IGST) from payments to suppliers where the contract value exceeds ₹2.5 lakh. Section 52 makes e-commerce operators that collect consideration collect TCS, now 0.5% of net taxable supplies. The deducted or collected amount goes to the supplier's electronic cash ledger. From 1 November 2026, Notification 07/2026-CT extends TDS to registered buyers of several kinds of scrap, and the Karnataka HC (Hiveloop, March 2026) confirmed that s.52 applies only where the operator actually collects the consideration.",
+   "glance": [
+    {
+     "k": "Who deducts (s.51)",
+     "v": "Government departments and establishments, local authorities, government agencies, and persons notified under s.51(1)(d) — now including registered buyers of specified scrap"
+    },
+    {
+     "k": "TDS rate and threshold",
+     "v": "1% CGST + 1% SGST/UTGST (or 2% IGST) on taxable value, where the contract value exceeds ₹2.5 lakh"
+    },
+    {
+     "k": "Who collects (s.52)",
+     "v": "E-commerce operators (not acting as agents) that collect the consideration for supplies made through them"
+    },
+    {
+     "k": "TCS rate",
+     "v": "0.5% of net taxable value (0.25% + 0.25%, or 0.5% IGST) since 10 July 2024; it was 1% before"
+    },
+    {
+     "k": "Returns",
+     "v": "GSTR-7 (TDS) and GSTR-8 (TCS) by the 10th of the next month; GSTR-9B annual statement for TCS"
+    },
+    {
+     "k": "Hot issues (2026)",
+     "v": "Scrap TDS from 1 Nov 2026 (Notifications 06/07/2026-CT); Hiveloop (Kar HC, 9 Mar 2026); TCS cash-ledger refunds without the two-year bar (GSTAT Raipur, Dec 2026)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "51(1)",
+     "t": "Notwithstanding anything to the contrary contained in this Act, the Government may mandate,— (a) a department or establishment of the Central Government or State Government; or (b) local authority; or (c) Governmental agencies; or (d) such persons or category of persons as may be notified by the Government on the recommendations of the Council, (hereafter referred to as “the deductor”), to deduct tax at the rate of one per cent. from the payment made or credited to the supplier (hereafter referred to as “the deductee”) of taxable goods or services or both, where the total value of such supply, under a contract, exceeds two lakh and fifty thousand rupees."
+    },
+    {
+     "sub": "Proviso and Explanation to 51(1)",
+     "t": "[Condensed] No deduction where the location of the supplier and the place of supply are in a State or Union territory different from the State or Union territory of registration of the recipient. The value of supply is taken excluding the central tax, State tax, Union territory tax, integrated tax and cess shown in the invoice."
+    },
+    {
+     "sub": "51(2)–(3)",
+     "t": "[Condensed] The amount deducted is paid to the Government within ten days after the end of the month in which it is deducted. The deductor gives the deductee a certificate showing the contract value, rate, amount deducted and amount paid, in the prescribed manner (now generated on the portal from GSTR-7)."
+    },
+    {
+     "sub": "51(5)",
+     "t": "The deductee shall claim credit, in his electronic cash ledger, of the tax deducted and reflected in the return of the deductor furnished under sub-section (3) of section 39, in such manner as may be prescribed."
+    },
+    {
+     "sub": "51(6)–(8)",
+     "t": "[Condensed] A deductor who fails to pay the amount deducted pays interest under s.50(1) as well. The amount in default is determined under s.73, 74 or 74A. Refunds from excess or wrong deduction are dealt with under s.54, but no refund goes to the deductor once the amount has been credited to the deductee's cash ledger."
+    },
+    {
+     "sub": "52(1)",
+     "t": "Notwithstanding anything to the contrary contained in this Act, every electronic commerce operator (hereafter referred to as “the operator”), not being an agent, shall collect an amount calculated at such rate not exceeding one per cent., as may be notified by the Government on the recommendations of the Council, of the net value of taxable supplies made through it by other suppliers where the consideration with respect to such supplies is to be collected by the operator."
+    },
+    {
+     "sub": "Explanation to 52(1)",
+     "t": "[Condensed] “Net value of taxable supplies” is the total value of taxable supplies made through the operator by all registered persons in a month, other than services on which the operator itself pays tax under s.9(5), less the value of taxable supplies returned to the suppliers in that month."
+    },
+    {
+     "sub": "52(3)–(7)",
+     "t": "[Condensed] The operator pays the amount collected within ten days after the end of the month and files a monthly statement (GSTR-8) within the same ten days, plus an annual statement by 31 December after the financial year. Errors may be rectified, but not after 30 November after the financial year or the date the annual statement is filed, whichever is earlier. The supplier claims the amount in its electronic cash ledger."
+    },
+    {
+     "sub": "52(8)–(14)",
+     "t": "[Condensed] The supplier's outward supplies are matched with the operator's statement, and unreconciled differences can be added to the supplier's liability with interest. An officer not below Deputy Commissioner may require the operator to give details of supplies, stock and similar matters within fifteen working days. An operator who does not do so is liable to penalty under s.122."
+    }
+   ],
+   "textNote": "Sub-sections 51(1) and 51(5), and 52(1), are reproduced for study as amended to date to the best of our verification; all other parts are condensed in our own words. Former s.51(4), the late fee for the TDS certificate, has been omitted — verify the date of omission. The rates in the Act are the CGST ceilings; the actual rates are notified (see Notifications). Confirm the text on the CBIC Taxinformation portal before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: collection at source, not a separate tax",
+     "p": [
+      "Neither section creates a new levy. Each takes part of the supplier's own GST at the point of payment, either by the government buyer (s.51) or by the platform that handles the money (s.52), and credits it to the supplier's <b>electronic cash ledger</b>, not the credit ledger. The supplier still declares the full tax in GSTR-3B and uses the TDS or TCS credit to pay it. For the department, the gain is a trail of data: the deductor's GSTR-7 and the operator's GSTR-8 can be checked against the supplier's GSTR-1.",
+      "Both persons must register compulsorily whatever their turnover (s.24(vi) for deductors and s.24(x) for collectors), and they get a separate TDS or TCS registration in REG-07 or REG-01."
+     ]
+    },
+    {
+     "h": "2. Section 51: who deducts, on what, and when",
+     "p": [
+      "<b>Deductors.</b> Clauses (a) to (c) cover government departments, local authorities and government agencies. Clause (d) lets the Government notify others. Notification 50/2018-CT brought the scheme into force from 1 October 2018 and, using clause (d), added authorities and boards set up by the government, societies registered under the Societies Registration Act by the government, and public-sector undertakings. Notification 25/2024-CT (9 Oct 2024) added registered buyers of metal scrap (Chapters 72–81). <b>Notification 07/2026-CT (27 Oct 2026, from 1 Nov 2026)</b> recast clause (d) to cover registered buyers of used cooking oil, plastic waste, tyre waste, metal scrap and e-waste from registered suppliers. Notification 06/2026-CT took away the registration exemption for suppliers of these goods, and Notification 04/2026-CT(Rate) put supplies from unregistered persons under reverse charge.",
+      "<b>Threshold.</b> The ₹2.5 lakh test applies to the <i>total value of the supply under a contract</i>, without GST. Splitting the contract into invoices does not avoid it, and a contract that only reaches the limit through later orders is a common audit point. <b>Exclusions.</b> No TDS where the supplier is located in, and the place of supply is, a State other than the recipient's State of registration: here the supply would be IGST in one State and local tax in another, so the credit could not be matched. Exempt and non-taxable supplies are outside the section, and so are supplies on which the recipient pays tax under reverse charge, because the supplier pays no tax on them.",
+      "<b>Timing.</b> Tax is deducted when the payment is made or credited, whichever is earlier, and deposited by the 10th of the next month. Since the Finance (No. 2) Act, 2024 amended s.39(3), GSTR-7 must be filed for every month, including months with no deduction (as reported)."
+     ]
+    },
+    {
+     "h": "3. Section 52: when an operator must collect",
+     "p": [
+      "Three conditions: the person is an <b>e-commerce operator</b> (s.2(45)), it is <b>not acting as an agent</b> of the supplier, and the <b>consideration is collected by the operator</b>. The last condition decides most disputes. In <i>Hiveloop Technology v. Additional Director, DGGI</i> (Kar HC, 9 Mar 2026), the operator of the udaan B2B platform did not collect payment for the supplies, so the Court held that s.52 did not apply. It quashed a s.74 notice, noting that GST has no equivalent of the 'assessee in default' rule in s.201 of the Income-tax Act and that a non-supplier is not a 'person chargeable with tax'. The Court read Circular 194/06/2023-GST, which places the TCS duty on the supplier-side operator that releases payment in multi-operator models such as ONDC, as supporting that reading.",
+      "<b>Where s.9(5) applies</b> — for example passenger transport, accommodation, housekeeping and restaurant services through apps — the operator itself pays the tax as if it were the supplier, so those supplies are left out of the 'net value' and attract no TCS. The rate was cut from 1% to 0.5% by Notification 15/2024-CT with effect from 10 July 2024, after the 53rd Council meeting."
+     ]
+    },
+    {
+     "h": "4. The supplier's side: credit, mismatches and refunds",
+     "p": [
+      "The supplier gets the credit only when the deductor or operator files GSTR-7 or GSTR-8 and the supplier accepts it on the portal. Unclaimed amounts pile up in the cash ledger, and an operator's GSTR-8 often reports gross sales that do not match the seller's GSTR-1. That mismatch is now one of the commonest sources of scrutiny notices to online sellers.",
+      "<b>Latest position on refunds:</b> a GSTAT Raipur Bench (Pradeep Kumar Vyas and Chandra Bhushan Singh, reported 2 Dec 2026; party not named in the report — verify) held that unused TCS balances in the cash ledger are refundable under s.49(6) and that the two-year limit in s.54(1) does not apply to them. It ordered a refund of about ₹3.23 lakh with 6% interest. Section 51(8) itself sends excess or wrong deductions to s.54, and bars a refund to the deductor once the supplier has been credited — so the supplier, not the deductor, is the right claimant at that point."
+     ]
+    },
+    {
+     "h": "5. Defaults by deductors and operators",
+     "p": [
+      "A deductor who deducts but does not pay owes interest under s.50(1). Amounts in default are fixed through s.73, 74 or 74A (s.74A for periods from FY 2024-25), and s.122(1) provides penalty for failure to deduct or collect, or to pay over. Hiveloop limits this: proceedings for 'short collection' fail where the operator was never under a duty to collect. Separately, whether TDS deducted but not deposited can be denied to the supplier is unsettled under GST. In the income-tax context the Bombay HC (<i>Manohar Ramabtar Jhunjhunwala</i>, reported Aug 2026) held that credit cannot be refused to the deductee for the deductor's default. Courts may treat that as persuasive by analogy, but there is no GST ruling yet — <i>verify before relying on it</i>."
+     ]
+    },
+    {
+     "h": "6. Interaction with other provisions",
+     "p": [
+      "Read with s.24 (compulsory registration), s.39(3) and Rule 66 (GSTR-7 and the GSTR-7A certificate), s.52(4)–(5) and Rule 67 (GSTR-8 and GSTR-9B), s.49 (cash ledger), s.9(5) (operator as deemed supplier) and s.54 (refunds). For scrap, the TDS extension works alongside the reverse charge on supplies from unregistered persons, so a buyer can owe RCM on some purchases and TDS on others in the same month. Rate notifications under the IGST and UTGST Acts mirror the CGST ones."
+     ]
+    },
+    {
+     "h": "7. Practical risk map",
+     "p": [
+      "<b>Government contractors:</b> reconcile GSTR-7A credits every month and chase departments that deduct but do not file. <b>Scrap buyers from 1 Nov 2026:</b> obtain TDS registration, set up deduction at contract level, and check that suppliers are now registered. <b>Platforms:</b> record in the contract who collects the consideration; where the platform does not collect, keep evidence (escrow terms, payment-gateway flows) because Hiveloop turns on that fact. <b>Online sellers:</b> reconcile GSTR-8 with GSTR-1 every month and claim refunds of idle TCS balances."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "TDS under s.51 vs TCS under s.52",
+    "left": {
+     "h": "Section 51 — TDS",
+     "items": [
+      "Deducted by government departments, local authorities, government agencies and notified persons (including scrap buyers from 1 Nov 2026)",
+      "2% of taxable value (1% + 1%, or 2% IGST)",
+      "Only where the contract value exceeds ₹2.5 lakh",
+      "Not where supplier location and place of supply are both outside the recipient's State",
+      "Monthly GSTR-7 by the 10th; certificate GSTR-7A",
+      "Credit to the supplier's electronic cash ledger"
+     ]
+    },
+    "right": {
+     "h": "Section 52 — TCS",
+     "items": [
+      "Collected by e-commerce operators that collect the consideration and are not agents",
+      "0.5% of net taxable value since 10 Jul 2024 (1% before)",
+      "No contract threshold; net of returns in the month",
+      "Supplies taxed on the operator under s.9(5) are excluded",
+      "Monthly GSTR-8 by the 10th; annual GSTR-9B by 31 Dec",
+      "Credit to the supplier's electronic cash ledger"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "How TDS and TCS under GST have developed",
+     "events": [
+      {
+       "date": "1 Oct 2018",
+       "label": "TDS (Notification 50/2018-CT) and TCS (Notifications 51 and 52/2018-CT) come into force",
+       "tone": "key"
+      },
+      {
+       "date": "17 Jul 2023",
+       "label": "Circular 194/06/2023-GST: TCS in multi-operator models falls on the supplier-side operator that releases payment",
+       "tone": "warn"
+      },
+      {
+       "date": "10 Jul 2024",
+       "label": "TCS rate halved to 0.5% (Notification 15/2024-CT)",
+       "tone": "good"
+      },
+      {
+       "date": "9 Oct 2024",
+       "label": "TDS extended to registered buyers of metal scrap (Notification 25/2024-CT)",
+       "tone": "bad"
+      },
+      {
+       "date": "9 Mar 2026",
+       "label": "Hiveloop (Kar HC): no TCS where the operator does not collect consideration; s.74 notice quashed",
+       "tone": "good"
+      },
+      {
+       "date": "1 Nov 2026",
+       "label": "TDS extended to used cooking oil, plastic, tyre and e-waste scrap (Notification 07/2026-CT)",
+       "tone": "bad"
+      },
+      {
+       "date": "2 Dec 2026",
+       "label": "GSTAT Raipur (as reported): unused TCS cash balance refundable without the two-year limit",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours taxpayer"
+      ],
+      [
+       "bad",
+       "Widens the net"
+      ],
+      [
+       "warn",
+       "Clarification"
+      ],
+      [
+       "key",
+       "Start"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Rates at source under GST (total of CGST + SGST, or IGST)",
+     "unit": "% of taxable value",
+     "data": [
+      {
+       "label": "TDS under s.51",
+       "value": 2
+      },
+      {
+       "label": "TCS under s.52, until 9 Jul 2024",
+       "value": 1
+      },
+      {
+       "label": "TCS under s.52, from 10 Jul 2024",
+       "value": 0.5
+      }
+     ],
+     "note": "From Notifications 50/2018-CT, 52/2018-CT and 15/2024-CT and the matching IGST notifications."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 12",
+     "title": "Registration of deductors and collectors",
+     "gist": "TDS and TCS registration in FORM GST REG-07 (deductors) and REG-01 (operators); deductors under the new scrap entries must register separately (GSTN Advisory 684, 1 Nov 2026, as reported)."
+    },
+    {
+     "ref": "Rule 66",
+     "title": "Return for TDS",
+     "gist": "GSTR-7 by the 10th of the next month; the TDS certificate GSTR-7A is generated on the portal from it."
+    },
+    {
+     "ref": "Rule 67",
+     "title": "Statement for TCS",
+     "gist": "GSTR-8 monthly statement of supplies through the operator and TCS collected; the details flow to the supplier for acceptance."
+    },
+    {
+     "ref": "Rule 80(1)",
+     "title": "Annual statement of TCS",
+     "gist": "GSTR-9B annual statement by the operator under s.52(5), by 31 December after the financial year."
+    },
+    {
+     "ref": "Rule 87",
+     "title": "Electronic cash ledger",
+     "gist": "TDS and TCS accepted by the supplier are credited here and can be used to pay tax, interest, penalty or fees, or refunded under s.49(6) and s.54."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 50/2018-CT",
+     "date": "13.09.2018",
+     "gist": "Brought s.51 into force from 1 Oct 2018 and notified PSUs, government-set-up authorities, boards and societies as deductors under s.51(1)(d); clause (d) since substituted."
+    },
+    {
+     "ref": "Notifications 51/2018-CT and 52/2018-CT",
+     "date": "13.09.2018",
+     "gist": "Brought s.52 into force from 1 Oct 2018 and fixed TCS at 0.5% CGST (1% total)."
+    },
+    {
+     "ref": "Circular 65/39/2018-DOR",
+     "date": "14.09.2018",
+     "gist": "Guidelines for government drawing and disbursing officers on deduction and deposit of TDS."
+    },
+    {
+     "ref": "Circular 194/06/2023-GST",
+     "date": "17.07.2023",
+     "gist": "TCS where several operators take part in one supply (e.g. ONDC): the supplier-side operator that releases payment collects TCS."
+    },
+    {
+     "ref": "Notification 15/2024-CT",
+     "date": "10.07.2024",
+     "gist": "Cut the TCS rate to 0.25% CGST (0.5% total) from 10 Jul 2024."
+    },
+    {
+     "ref": "Notification 25/2024-CT",
+     "date": "09.10.2024",
+     "gist": "Added registered buyers of metal scrap (Chapters 72–81) as deductors under s.51."
+    },
+    {
+     "ref": "Notifications 06/2026-CT, 07/2026-CT and 04/2026-CT(Rate)",
+     "date": "27.10.2026",
+     "gist": "From 1 Nov 2026: TDS by registered buyers of used cooking oil, plastic, tyre and metal scrap and e-waste; registration exemption withdrawn for such suppliers; reverse charge on purchases from unregistered persons.",
+     "url": "https://a2ztaxcorp.net/tds-extended-to-registered-persons-receiving-supply-of-used-cooking-oil-waste-and-scrap-of-plastics-waste-and-scrap-of-tyres-metal-scrap-and-electrical-and-electronics-waste-and-scrap-from-register/"
+    }
+   ],
+   "cases": [
+    {
+     "name": "GSTAT Raipur Bench — TCS cash-ledger refund (party not named in report)",
+     "court": "GST Appellate Tribunal, Raipur",
+     "date": "reported 02.12.2026",
+     "cite": "Order-in-Appeal No. 10/GST/2025 set aside",
+     "held": "Unused TCS balance in the cash ledger is refundable under s.49(6); the two-year limit in s.54(1) does not apply; refund of ₹3,22,708 with 6% interest. Verify the party name and order date.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Hiveloop Technology Pvt. Ltd. v. Additional Director, DGGI",
+     "court": "Karnataka HC",
+     "date": "09.03.2026",
+     "cite": "W.P. No. 21130 of 2022 (T-RES); 2026 (5) TMI 568",
+     "held": "An operator that does not collect consideration is outside s.52; s.74 cannot be invoked against a non-supplier; no 'assessee in default' concept in GST; promotional activity not a free supply needing s.17(2) reversal. SCN quashed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "NCN Pearson Inc. v. Union of India",
+     "court": "High Court (as reported by TaxGuru)",
+     "date": "16.07.2025",
+     "cite": "W.P. No. 7635 of 2024",
+     "held": "Extended-period proceedings under s.74 need clear jurisdictional facts such as wilful suppression. Cited in TCS commentary; verify the court and holding before relying on it.",
+     "status": "Pending"
+    },
+    {
+     "name": "Manohar Ramabtar Jhunjhunwala v. PCIT",
+     "court": "Bombay HC",
+     "date": "reported 26.08.2026",
+     "cite": "Income-tax Act, 1961, ss.199 and 205",
+     "held": "Credit for tax actually deducted cannot be denied to the deductee because the deductor did not deposit it. Income-tax ruling, useful only by analogy for GST TDS under s.51(5).",
+     "status": "Related"
+    },
+    {
+     "name": "In re National Institute of Technology, Tiruchirappalli",
+     "court": "AAR Tamil Nadu",
+     "date": "18.06.2021",
+     "cite": "Order No. 22/AAR/2021",
+     "held": "A body set up by an Act of Parliament with more than 51% Central Government funding is a deductor under s.51 read with Notification 50/2018-CT and must deduct TDS. Binds only the applicant.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Union of India v. Bharti Airtel Ltd.",
+     "court": "Supreme Court",
+     "date": "28.10.2021",
+     "cite": "GST",
+     "held": "GSTR-3B is self-assessment and the electronic ledgers are the record of tax paid; no general right to rectify outside the statute — relevant to correcting GSTR-7 and GSTR-8 errors within the s.52(6) window.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "REG-07",
+     "use": "Registration as a tax deductor or collector; required for the new scrap deductors from 1 Nov 2026."
+    },
+    {
+     "form": "GSTR-7 / GSTR-7A",
+     "use": "Monthly TDS return by the 10th, including nil months; GSTR-7A is the certificate for the supplier."
+    },
+    {
+     "form": "GSTR-8",
+     "use": "Monthly TCS statement by the operator by the 10th."
+    },
+    {
+     "form": "GSTR-9B",
+     "use": "Annual TCS statement by 31 December after the financial year."
+    },
+    {
+     "form": "TDS/TCS credit received (portal)",
+     "use": "Where the supplier accepts or rejects TDS and TCS entries before they reach the cash ledger."
+    },
+    {
+     "form": "RFD-01",
+     "use": "Refund of excess cash-ledger balance, including unused TDS or TCS credit."
+    }
+   ],
+   "articles": [
+    {
+     "title": "No liability of TCS in GST on e-commerce operator not collecting consideration",
+     "author": "Bimal Jain",
+     "source": "TaxTMI",
+     "date": "13 May 2026",
+     "url": "https://www.taxtmi.com/article/detailed?id=16412",
+     "gist": "Case note on Hiveloop: explains why collection of the consideration is the trigger for s.52 and why the s.74 notice failed."
+    },
+    {
+     "title": "GST TDS under Section 51: the complete 2026 guide to scrap purchases, RCM, registration and compliance",
+     "author": "CA Surekha S Ahuja",
+     "source": "casahuja.com",
+     "date": "5 Nov 2026",
+     "url": "https://www.casahuja.com/2026/11/gst-tds-under-section-51-complete-2026.html",
+     "gist": "Walks through the 27 Oct 2026 notifications, the contract-level threshold and the interplay between TDS and the new reverse charge on scrap."
+    },
+    {
+     "title": "GST TCS under Section 52: e-commerce operators' tax compliance",
+     "author": "Kartika Mahi",
+     "source": "TaxGuru",
+     "date": "22 Sep 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-tcs-section-52-commerce-operators-tax-compliance.html",
+     "gist": "Explains net value, the rate history and multi-operator transactions under Circular 194/06/2023-GST."
+    },
+    {
+     "title": "TCS-derived cash ledger balance refundable without two-year limitation: GSTAT",
+     "author": "Nikhil Bhandari",
+     "source": "Juris Hour",
+     "date": "2 Dec 2026",
+     "url": "https://www.jurishour.in/gst/tcs-cash-ledger-balance-refundable-limitation/",
+     "gist": "Report of the GSTAT Raipur order allowing a refund of idle TCS balances with interest."
+    }
+   ],
+   "checklist": [
+    "Government contractors: reconcile GSTR-7A credits with receipts every month and accept them on the portal promptly.",
+    "Scrap buyers: from 1 Nov 2026, register in REG-07, deduct 2% where the contract value exceeds ₹2.5 lakh, and file GSTR-7 every month, including nil months.",
+    "Apply the threshold to the whole contract value without GST, not invoice by invoice.",
+    "Do not deduct where the supplier is located in, and the place of supply is, a State other than yours.",
+    "Platforms: document in the contract and payment flows whether the platform collects the consideration; that decides s.52 liability.",
+    "Exclude s.9(5) supplies from the TCS base and net off returns in the month.",
+    "Online sellers: reconcile GSTR-8 with GSTR-1 monthly and claim refunds of idle TCS balances in the cash ledger.",
+    "Correct GSTR-7 and GSTR-8 errors before 30 November after the financial year."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information portal — CGST Act, Rules and notifications",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "GSTN tutorial — GSTR-7 FAQ",
+     "url": "https://tutorial.gst.gov.in/userguide/returns/GSTR7_FAQ.htm"
+    },
+    {
+     "t": "CBIC FAQ on e-commerce operators (GST Council)",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/faq-e-commerc.pdf"
+    },
+    {
+     "t": "NACIN Visakhapatnam — e-Book on e-commerce operators and GST (Sep 2024)",
+     "url": "https://www.nacin.gov.in/ZCVisakhapatnam/Images/Documents/EBooks/e-Book%20on%20e-Commerce%20Operators%20and%20GST%20-%20NACIN%20Vizag%20(September,%202024).pdf"
+    },
+    {
+     "t": "A2Z Taxcorp — Hiveloop (Kar HC, 9 Mar 2026)",
+     "url": "https://a2ztaxcorp.net/no-liability-of-tcs-in-gst-on-e-commerce-operator-not-collecting-consideration/"
+    }
+   ]
+  },
+  {
+   "id": "it-67",
+   "date": "2026-12-12",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "67",
+   "title": "Capital gains",
+   "chapter": "Chapter IV — Computation of Total Income (Capital gains)",
+   "old1961": "Section 45 of the Income-tax Act, 1961: sub-sections (1), (1A), (1B), (2), (2A), (3), (4), (5), (5A) and (6). The case law below was decided under s.45 and is carried over because the 2025 wording is the same in substance; the sub-section mapping is our own reading.",
+   "tags": [
+    "Capital gains",
+    "Charging provision",
+    "Transfer",
+    "Conversion to stock",
+    "Firm / LLP",
+    "Reconstitution",
+    "JDA",
+    "Enhanced compensation"
+   ],
+   "summary": "The charging provision for capital gains. Gains from transferring a capital asset are taxed in the tax year of transfer, unless the Act says otherwise. The other 17 sub-sections carry over the special cases from s.45 of the 1961 Act, each with its own year of charge and deemed consideration: insurance money, ULIPs, conversion to stock-in-trade, depository holdings, contributions to and payments by firms on reconstitution, enhanced compensation, joint development agreements and repurchase of units. Courts in 2026 have so far dealt mainly with which years the 2017 and 2021 changes apply to, and the Supreme Court's Tiger Global ruling (15 Jan 2026) shapes the charge on non-residents.",
+   "glance": [
+    {
+     "k": "Core rule — s.67(1)",
+     "v": "Profits or gains from transfer of a capital asset are taxed under 'Capital gains' in the tax year of transfer, subject to ss.82–89"
+    },
+    {
+     "k": "Special timing",
+     "v": "Insurance and ULIP money — year of receipt; conversion to stock — year of sale; JDA — year of completion certificate; enhanced compensation — year of receipt"
+    },
+    {
+     "k": "Deemed consideration",
+     "v": "FMV (insurance, conversion), book value (contribution to firm), stamp-duty value plus cash (JDA), formula (reconstitution)"
+    },
+    {
+     "k": "Firms and LLPs",
+     "v": "s.67(10): payments to partners on reconstitution taxed in the firm's hands by formula; s.8 applies as well"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "Section 45 (all sub-sections) — see Mapping"
+    },
+    {
+     "k": "Read with",
+     "v": "ss.2 (transfer, capital asset), 8, 72 (computation), 82–89 (exemptions); s.50B-type slump sale rules"
+    }
+   ],
+   "text": [
+    {
+     "sub": "67(1)",
+     "t": "[Paraphrased] Any profits or gains arising from the transfer of a capital asset effected in a tax year are chargeable to income-tax under the head “Capital gains” and are deemed to be the income of that tax year, save as otherwise provided in sections 82 to 89."
+    },
+    {
+     "sub": "67(2)–(4)",
+     "t": "[Condensed] Money or other assets received from an insurer for damage to or destruction of a capital asset caused by flood, typhoon, hurricane, cyclone, earthquake or other convulsion of nature, riot or civil disturbance, accidental fire or explosion, or enemy action or action against an enemy are taxed as capital gains of the year of receipt. The money, or the fair market value of the asset on the date of receipt, is the full value of consideration for s.72. 'Insurer' has the Insurance Act, 1938 meaning."
+    },
+    {
+     "sub": "67(5)",
+     "t": "[Condensed] Amounts, including bonus, received under a unit linked insurance policy to which the exemption in Schedule II does not apply are taxed as capital gains of the year of receipt, computed in the prescribed manner."
+    },
+    {
+     "sub": "67(6)",
+     "t": "[Condensed] Where a capital asset is converted into, or treated as, stock-in-trade of a business, the gain is taxed in the year in which the stock-in-trade is sold or transferred, with the fair market value on the date of conversion as the full value of consideration."
+    },
+    {
+     "sub": "67(7)–(8)",
+     "t": "[Condensed] For securities held in a depository, gains are taxed in the hands of the beneficial owner, not the depository, and cost and period of holding are worked out on a first-in-first-out basis. The terms take their meaning from the Depositories Act, 1996."
+    },
+    {
+     "sub": "67(9)",
+     "t": "[Condensed] Transfer of a capital asset to a firm, AOP or BOI (other than a company or co-operative society) in which the transferor is or becomes a partner or member, by way of capital contribution or otherwise, is taxed in the year of transfer; the amount recorded in the entity's books is the full value of consideration."
+    },
+    {
+     "sub": "67(10)–(11)",
+     "t": "[Condensed] Money or capital assets received by a specified person from a specified entity on its reconstitution are taxed as capital gains of the entity, on a formula based on the money and fair market value of assets received less the balance in the capital account (not below nil); s.8 applies independently. Definitions follow s.8, and self-generated goodwill and assets are defined."
+    },
+    {
+     "sub": "67(12)–(13)",
+     "t": "[Condensed] Where compensation for compulsory acquisition, or consideration fixed or approved by the Central Government or RBI, is enhanced by a court, tribunal or other authority, the original gain is taxed in the year of first receipt and the enhancement in the year of receipt (amounts under an interim order in the year of the final order); a later reduction leads to recomputation. Cost of acquisition and improvement for the enhancement is nil, and a person who receives it because of the transferor's death or otherwise is taxed on it."
+    },
+    {
+     "sub": "67(14)–(16)",
+     "t": "[Condensed] For an individual or HUF transferring land or building under a registered development agreement for a share in the project, the gain is taxed in the year the competent authority issues the completion certificate; stamp-duty value of the share plus any cash received is the full value of consideration. This does not apply if the share is transferred on or before the date of the certificate."
+    },
+    {
+     "sub": "67(17)–(18)",
+     "t": "[Condensed] On repurchase of units referred to in s.80CCB(2) of the 1961 Act, or on termination of the plan, the excess of the repurchase price over the capital value (the amount invested) is deemed capital gains of the year of repurchase or termination."
+    }
+   ],
+   "textNote": "Sub-section (1) is paraphrased and sub-sections (2)–(18) are condensed in our own words from the text of the Income-tax Act, 2025 (as amended by the Finance Act, 2026) available on public portals. The official section page could not be opened from our tools today; confirm the wording on incometaxindia.gov.in before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose and structure",
+     "p": [
+      "Section 67 is the charge; the computation is in s.72, cost and exemptions are elsewhere. Sub-section (1) states the general rule — a <b>transfer</b> of a <b>capital asset</b> giving rise to a <b>gain</b> in a <b>tax year</b>. The other sub-sections deal with events that either are not a 'transfer' in the ordinary sense (insurance receipts, reconstitution payouts) or need a different year or a deemed value (conversion, JDA, enhanced compensation). Each special rule moves the year of charge, fixes the consideration, or taxes a different person.",
+      "<b>Old to new:</b> the 1961 s.45 had sub-sections (1), (1A), (1B), (2), (2A), (3), (4), (5), (5A) and (6). The 2025 Act renumbers them as eighteen sub-sections and replaces 'previous year' with 'tax year'. The CBDT mapping utility treats s.45 and s.67 as equivalents."
+     ]
+    },
+    {
+     "h": "2. The general charge and the 'transfer' gate",
+     "p": [
+      "Everything turns on whether there is a transfer and whether the gain can be computed. <i>CIT v. B.C. Srinivasa Setty</i> (SC, 1981) held that where the cost of an asset cannot be conceived (self-generated goodwill), the charge fails because the computation machinery fails. Parliament answered by fixing a nil cost for such assets, but the principle — charge and computation form one scheme — still guides cases where no deeming rule exists.",
+      "The Supreme Court has kept 'transfer' wide. In <i>PCIT v. Jupiter Capital</i> (SC, 2 Jan 2025) a reduction in share capital that proportionately extinguished the shareholder's rights was a transfer, so the loss was allowed even though the face value and the percentage holding stayed the same. For non-residents, <i>Tiger Global</i> (SC, 15 Jan 2026) held that a tax residency certificate is not conclusive and that an indirect transfer arranged mainly to obtain a treaty benefit could be denied treaty protection under GAAR, so the gain is charged in India. That ruling is under the 1961 Act but applies equally to the s.67 charge."
+     ]
+    },
+    {
+     "h": "3. Firms, LLPs and reconstitution — s.67(9) and (10)",
+     "p": [
+      "<b>Contribution:</b> <i>Sunil Siddharthbhai</i> (SC, 1985) held that contributing an asset to a firm produced no computable gain. Section 45(3), now s.67(9), overrode it by treating the value recorded in the firm's books as the consideration. Tribunals have held that the stamp-duty rule in s.50C does not override the book value (ITAT Ahmedabad, <i>Nareshbhai Ishwardas Patel</i>, 2023; ITAT Mumbai, <i>Amartara</i>, 2017).",
+      "<b>Payouts on reconstitution:</b> under the pre-2021 law, <i>CIT v. Mansukh Dyeing & Printing Mills</i> (SC, 2022) held that crediting a revaluation surplus to partners' capital accounts could be a taxable distribution. The Bombay HC in <i>PCIT v. Electroplast Engineers</i> (2019), following the Karnataka Full Bench in <i>Dynamic Enterprises</i> (2013), held that a retiring partner who takes cash brought in by new partners gives up a share in the partnership, not firm property, so no transfer arises. The Finance Act, 2021 replaced that law with a formula taxing the firm on money and assets paid to partners above their capital accounts, alongside s.9B (now s.8) for assets distributed. Commentators note that no reported decision has yet applied the new formula on its merits; the 2025–26 tribunal rulings (for example ITAT Chennai, <i>ACIT v. Manikandan</i>, 16 Feb 2026) only hold that it does not apply to earlier years."
+     ]
+    },
+    {
+     "h": "4. Joint development agreements — s.67(14)–(16)",
+     "p": [
+      "Before 2017 the tax year of a JDA depended on whether possession under s.53A of the Transfer of Property Act had passed. <i>CIT v. Balbir Singh Maini</i> (SC, 2017) held that an unregistered JDA, never acted on, was not a transfer and no gain accrued. Section 45(5A), now s.67(14), gives individuals and HUFs a fixed rule from tax year 2017-18 onwards (AY 2018-19): tax in the year of the completion certificate, on stamp-duty value of their share plus cash.",
+      "<b>Current position:</b> tribunals treat the rule as prospective. ITAT Bangalore in <i>Lakkanna Durgappa</i> (reported 16 May 2026) refused to apply it to a JDA made before 1 April 2018. The rule is not available to companies, firms or LLPs, and it is lost if the owner sells the share before the certificate, so the owner should not sell the share before the certificate if it wants the deferral."
+     ]
+    },
+    {
+     "h": "5. Conversion, insurance, enhanced compensation",
+     "p": [
+      "<b>Conversion (s.67(6)):</b> the gain is fixed at FMV on conversion but taxed only on sale, and the further profit is business income — two heads, one transaction. <b>Insurance (s.67(2)–(4)):</b> the old rule in <i>Vania Silk Mills</i> (SC, 1991), that destruction of an asset was not a transfer, is overridden for the listed events; events outside the list remain arguable. <b>Enhanced compensation (s.67(12)–(13)):</b> <i>CIT v. Ghanshyam (HUF)</i> (SC, 2009) held that interest under s.28 of the Land Acquisition Act forms part of the enhanced compensation and is taxed with it, while interest under s.34 is interest income. A recent ITAT Delhi order (20 Nov 2026, noted in Updates on 28 Nov 2026) follows that line."
+     ]
+    },
+    {
+     "h": "6. Interaction with other sections and the transition",
+     "p": [
+      "Read s.67 with the definitions of 'capital asset' and 'transfer', s.72 (computation), s.8 (distribution on reconstitution), and ss.82–89 (the reinvestment exemptions formerly in ss.54–54GB), which displace the charge to the extent of reinvestment. Under s.536, transfers made in FY 2025-26 or earlier remain under s.45 of the 1961 Act even if the special year of charge (for example a completion certificate issued after 1 April 2026) falls later — <i>verify how the savings clause treats such split events</i>; we found no ruling on the point."
+     ]
+    },
+    {
+     "h": "7. Practical risk map",
+     "p": [
+      "Common exposure points: (i) firms and LLPs paying retiring partners for revalued assets or goodwill — compute the s.67(10) amount and the matching attribution under the rules; (ii) JDAs — track the completion certificate date and stamp-duty value; (iii) conversion of land or shares into stock — keep a valuation report on the conversion date; (iv) capital reductions, buy-backs and restructurings — test for 'transfer' and loss claims after Jupiter Capital; (v) non-resident exits through holding companies — after Tiger Global, a tax residency certificate alone will not secure treaty relief."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Which year, whose hands, what consideration? A route through s.67",
+    "steps": [
+     {
+      "label": "Is there a capital asset and a transfer (or a listed deemed event)?",
+      "ref": "s.2 definitions · s.67(1) · Jupiter Capital (SC 2025)",
+      "fail": "No transfer and no deeming → no capital gains charge"
+     },
+     {
+      "label": "Is it insurance or ULIP money?",
+      "ref": "s.67(2)–(5)",
+      "fail": "Yes → tax in the year of receipt; money or FMV is the consideration"
+     },
+     {
+      "label": "Was the asset converted into stock-in-trade?",
+      "ref": "s.67(6)",
+      "fail": "Yes → tax when the stock is sold; FMV on conversion is the consideration"
+     },
+     {
+      "label": "Is it a contribution to, or payout by, a firm, LLP or AOP?",
+      "ref": "s.67(9)–(11) · s.8",
+      "fail": "Contribution → book value; reconstitution payout → formula, taxed on the entity"
+     },
+     {
+      "label": "Is it compulsory acquisition with enhanced compensation?",
+      "ref": "s.67(12)–(13)",
+      "fail": "Original amount in the year of first receipt; enhancement when received, at nil cost"
+     },
+     {
+      "label": "Is it a registered JDA by an individual or HUF?",
+      "ref": "s.67(14)–(16)",
+      "fail": "Yes → tax in the year of completion certificate (unless share sold earlier)"
+     },
+     {
+      "label": "Is an exemption available?",
+      "ref": "ss.82–89",
+      "fail": "Reinvestment exemption reduces or removes the gain"
+     }
+    ],
+    "end": "Gain computed under s.72 and charged for the right tax year in the right hands"
+   },
+   "charts": [
+    {
+     "type": "matrix",
+     "title": "Special rules in s.67 at a glance",
+     "cols": [
+      "Taxed in year of transfer?",
+      "Special deemed consideration?",
+      "Taxed on someone other than the transferor?"
+     ],
+     "rows": [
+      {
+       "label": "(1) General rule",
+       "v": [
+        "yes",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "(2)–(4) Insurance money for destroyed asset",
+       "v": [
+        "no",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "(5) ULIP receipts not exempt",
+       "v": [
+        "no",
+        "mid",
+        "no"
+       ]
+      },
+      {
+       "label": "(6) Conversion into stock-in-trade",
+       "v": [
+        "no",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "(7) Securities held in a depository",
+       "v": [
+        "yes",
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "(9) Contribution to a firm / AOP",
+       "v": [
+        "yes",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "(10) Payout on reconstitution of a firm / LLP",
+       "v": [
+        "yes",
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "(12)–(13) Enhanced compensation",
+       "v": [
+        "mid",
+        "yes",
+        "mid"
+       ]
+      },
+      {
+       "label": "(14)–(16) JDA by individual / HUF",
+       "v": [
+        "no",
+        "yes",
+        "no"
+       ]
+      }
+     ],
+     "note": "yes = ✔, no = ✘, mid = partly (for example, ULIP gains are computed as prescribed; enhanced compensation is taxed on the heir where it goes to them). Our reading of the text; check each sub-section before advising."
+    },
+    {
+     "type": "timeline",
+     "title": "Firms and JDAs: how the law moved",
+     "events": [
+      {
+       "date": "1979",
+       "label": "Malabar Fisheries (SC) — distribution of assets on dissolution is not a transfer",
+       "tone": "good"
+      },
+      {
+       "date": "1985",
+       "label": "Sunil Siddharthbhai (SC) — no computable gain on contributing an asset to a firm",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 1988",
+       "label": "Finance Act, 1987 — s.45(3) and s.45(4) override both rulings",
+       "tone": "bad"
+      },
+      {
+       "date": "2017",
+       "label": "Balbir Singh Maini (SC) — unregistered JDA not acted on is not a transfer",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2018",
+       "label": "s.45(5A) — JDA gains of individuals/HUFs taxed in the year of completion certificate",
+       "tone": "key"
+      },
+      {
+       "date": "2021",
+       "label": "Finance Act, 2021 — s.45(4) recast with a formula; s.9B inserted",
+       "tone": "bad"
+      },
+      {
+       "date": "2022",
+       "label": "Mansukh Dyeing (SC) — revaluation credited to partners can be a taxable distribution (old law)",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 — rules carried into s.67(9)–(16) and s.8",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours assessee"
+      ],
+      [
+       "bad",
+       "Favours Revenue"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.45(1) — general charge",
+     "new": "s.67(1)",
+     "note": "'Previous year' becomes 'tax year'; exemptions now ss.82–89 (formerly ss.54–54GB)"
+    },
+    {
+     "old": "s.45(1A) — insurance money",
+     "new": "s.67(2)–(4)",
+     "note": "List of events and 'insurer' set out in separate sub-sections"
+    },
+    {
+     "old": "s.45(1B) — ULIP receipts",
+     "new": "s.67(5)",
+     "note": "Exemption now in Schedule II"
+    },
+    {
+     "old": "s.45(2) — conversion into stock-in-trade",
+     "new": "s.67(6)",
+     "note": "Same"
+    },
+    {
+     "old": "s.45(2A) — depository holdings",
+     "new": "s.67(7)–(8)",
+     "note": "FIFO rule kept"
+    },
+    {
+     "old": "s.45(3) — contribution to firm / AOP",
+     "new": "s.67(9)",
+     "note": "Same"
+    },
+    {
+     "old": "s.45(4) — reconstitution payouts (2021 version); s.9B",
+     "new": "s.67(10)–(11); s.8",
+     "note": "Formula kept"
+    },
+    {
+     "old": "s.45(5) — enhanced compensation",
+     "new": "s.67(12)–(13)",
+     "note": "Same"
+    },
+    {
+     "old": "s.45(5A) — JDA",
+     "new": "s.67(14)–(16)",
+     "note": "Same"
+    },
+    {
+     "old": "s.45(6) — repurchase of units (s.80CCB plan)",
+     "new": "s.67(17)–(18)",
+     "note": "Same"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026",
+     "title": "Computation rules for s.67",
+     "gist": "Prescribe the computation for ULIP gains (s.67(5)) and attribution of s.67(10) gains to remaining assets — successors to Rules 8AD and 8AB of the 1962 Rules. Verify the new rule numbers before citing them."
+    },
+    {
+     "ref": "Rule 8AB (1962 Rules)",
+     "title": "Attribution of reconstitution gains",
+     "gist": "Allocates the s.45(4) gain to the firm's remaining capital assets for computing later gains; continues to apply to tax year 2025-26 and earlier."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "CBDT Circular 14/2021",
+     "date": "02.07.2021",
+     "gist": "Guidelines on applying s.9B and the recast s.45(4) to reconstitution of firms and LLPs (1961 Act)."
+    },
+    {
+     "ref": "Press Release, CBDT",
+     "date": "01.04.2026",
+     "gist": "Income-tax Act, 2025 in force; tax year 2026-27 is the first year charged under s.67."
+    },
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026 — carry the computation rules used with s.67."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Tiger Global International II, III and IV Holdings (AAR matters)",
+     "court": "Supreme Court",
+     "date": "15.01.2026",
+     "cite": "Civil Appeal Nos. 262–264 of 2026",
+     "held": "A tax residency certificate is not conclusive; the sale of Singapore-company shares by Mauritian entities was prima facie an impermissible avoidance arrangement under GAAR, so the treaty exemption was not available and the gain is taxable in India. Decided under the 1961 Act; carried over.",
+     "status": "Binding"
+    },
+    {
+     "name": "ACIT v. Manikandan",
+     "court": "ITAT Chennai",
+     "date": "16.02.2026",
+     "cite": "ITA No. 2986/Chny/2025",
+     "held": "Change in profit-sharing ratio on reconstitution before AY 2021-22 not taxable; the 2021 amendments to s.45(4) and s.9B are prospective (as summarised in commentary).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Lakkanna Durgappa (ITAT Bangalore)",
+     "court": "ITAT Bangalore",
+     "date": "reported 16.05.2026",
+     "cite": "",
+     "held": "s.45(5A) applies from 1 April 2018 and does not govern JDAs made earlier; the gain cannot be taxed in the year of the occupancy certificate. Verify the case number and order date.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "PCIT v. Jupiter Capital Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "02.01.2025",
+     "cite": "2025 INSC 38; SLP (C) No. 63 of 2025",
+     "held": "Reduction of share capital that proportionately extinguishes a shareholder's rights is a transfer under s.2(47); capital loss allowed though face value and percentage holding were unchanged.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Mansukh Dyeing & Printing Mills",
+     "court": "Supreme Court",
+     "date": "2022",
+     "cite": "(2022) 449 ITR 439",
+     "held": "Crediting a revaluation surplus to partners' capital accounts can be a distribution taxable under the pre-2021 s.45(4); review dismissed in 2023.",
+     "status": "Binding"
+    },
+    {
+     "name": "PCIT v. Electroplast Engineers",
+     "court": "Bombay HC",
+     "date": "26.03.2019",
+     "cite": "ITA No. 137 of 2017",
+     "held": "Where new partners bring cash and retiring partners take cash and leave, there is no transfer of a capital asset and the pre-2021 s.45(4) does not apply.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Balbir Singh Maini",
+     "court": "Supreme Court",
+     "date": "2017",
+     "cite": "(2017) 398 ITR 531",
+     "held": "An unregistered JDA, not acted on, is not a transfer under s.2(47)(v); no capital gain accrued. Backdrop to s.45(5A), now s.67(14).",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Ghanshyam (HUF)",
+     "court": "Supreme Court",
+     "date": "2009",
+     "cite": "(2009) 315 ITR 1",
+     "held": "Interest under s.28 of the Land Acquisition Act is part of enhanced compensation taxable under s.45(5); interest under s.34 is interest income.",
+     "status": "Binding"
+    },
+    {
+     "name": "Sunil Siddharthbhai v. CIT",
+     "court": "Supreme Court",
+     "date": "1985",
+     "cite": "(1985) 156 ITR 509",
+     "held": "Contribution of an asset to a firm produced no computable capital gain; overridden by s.45(3) (now s.67(9)).",
+     "status": "Overridden"
+    },
+    {
+     "name": "CIT v. B.C. Srinivasa Setty",
+     "court": "Supreme Court",
+     "date": "1981",
+     "cite": "(1981) 128 ITR 294",
+     "held": "Charging section and computation provisions form one scheme; where cost cannot be conceived (self-generated goodwill), no gain is chargeable. Partly overtaken by nil-cost rules for such assets.",
+     "status": "Related"
+    },
+    {
+     "name": "Malabar Fisheries Co. v. CIT",
+     "court": "Supreme Court",
+     "date": "1979",
+     "cite": "(1979) 120 ITR 49",
+     "held": "Distribution of assets on dissolution of a firm is not a transfer; overridden by s.45(4) from 1 April 1988.",
+     "status": "Overridden"
+    }
+   ],
+   "forms": [
+    {
+     "form": "ITR forms for tax year 2026-27 — capital gains schedule",
+     "use": "Reporting of gains charged under s.67, by asset type and holding period; first returns due in 2027."
+    },
+    {
+     "form": "Tax audit / firm's return",
+     "use": "Firms and LLPs report s.67(10) gains and their attribution to remaining assets."
+    },
+    {
+     "form": "ITR for AY 2026-27 (FY 2025-26)",
+     "use": "Transfers up to 31 March 2026 are still reported under s.45 of the 1961 Act."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Firm and LLP reconstitution: section 9B, section 45(4) and the disputes",
+     "author": "CA Sunil Maloo",
+     "source": "sunilmaloo.com",
+     "date": "23 Sep 2026",
+     "url": "https://www.sunilmaloo.com/article-firm-llp-reconstitution-section-9b-section-45-4.html",
+     "gist": "Survey of the case law before and after 2021; notes that no decision has yet applied the new formula on its merits and lists the 2025–26 tribunal rulings on prospectivity."
+    },
+    {
+     "title": "S.45(5A) has no retrospective application to JDAs executed before 01.04.2018: ITAT",
+     "author": "Ansha Dillu PK",
+     "source": "Taxscan",
+     "date": "16 May 2026",
+     "url": "https://www.taxscan.in/top-stories/s-455a-of-income-tax-has-no-retrospective-application-to-jdas-executed-before-01042018-itat-1446118",
+     "gist": "Report of the ITAT Bangalore ruling that the completion-certificate rule does not reach older development agreements."
+    },
+    {
+     "title": "Supreme Court rules on tax treaty eligibility and taxation of an indirect transfer of shares",
+     "author": "EY editorial",
+     "source": "EY Tax Alert",
+     "date": "19 Jan 2026",
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/alerts-hub/2026/01/supreme-court-of-india-rules-on-tax-treaty-eligibility-and-taxation-of-an-indirect-transfer-of-shares.pdf",
+     "gist": "Explains the Tiger Global ruling: limited value of a TRC, GAAR at the threshold, and what it means for exits by treaty residents."
+    }
+   ],
+   "checklist": [
+    "Fix the date and nature of the transfer first; for capital reductions and buy-backs, test 'transfer' after Jupiter Capital.",
+    "Identify whether a special sub-section changes the year or the consideration before computing the gain.",
+    "Conversion into stock: obtain a valuation as on the conversion date and track the sale year.",
+    "Firms and LLPs: compute the s.67(10) amount for every payout above a partner's capital account and attribute it to remaining assets.",
+    "JDAs: register the agreement, record the completion-certificate date and stamp-duty value, and avoid selling the share before the certificate if deferral is wanted.",
+    "Enhanced compensation: split s.28 and s.34 interest (Ghanshyam) and tax each amount in the year of receipt.",
+    "Non-resident exits: do not rely on a TRC alone; document commercial substance (Tiger Global).",
+    "For transfers up to 31 March 2026, use s.45 of the 1961 Act and say expressly when 1961-Act precedents are carried over."
+   ],
+   "sources": [
+    {
+     "t": "Income-tax Act, 2025 — Section 67 (official)",
+     "url": "https://www.incometaxindia.gov.in/w/section-67-124"
+    },
+    {
+     "t": "Income-tax Act, 1961 — Section 45 (official)",
+     "url": "https://www.incometaxindia.gov.in/w/section-45-64"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://incometaxindia.gov.in/income-tax-act-2025"
+    },
+    {
+     "t": "Supreme Court — Jupiter Capital, 2025 INSC 38 (PDF)",
+     "url": "https://api.sci.gov.in/supremecourt/2024/39934/39934_2024_15_15_58197_Judgement_02-Jan-2025.pdf"
+    },
+    {
+     "t": "itatonline — PCIT v. Electroplast Engineers (Bom HC)",
+     "url": "https://itatonline.org/archives/pcit-vs-electroplast-engineers-bombay-high-court-s-454-if-new-partners-come-into-the-partnership-and-bring-cash-by-way-of-capital-contribution-and-the-retiring-partners-take-cash-and-retire-the-r/"
+    }
+   ]
   }
  ],
  "updates": [
@@ -19390,11 +20411,46 @@
      "url": "https://www.jurishour.in/direct-tax/fresh-assessment-months-extended-limitation/"
     }
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "act": "GST",
+   "items": [
+    {
+     "t": "GSTAT Mumbai State Bench (reported 11 Dec 2026; party not named in report — verify): amounts paid through DRC-03 during an investigation, before any adjudication, cannot be retained as tax; refund of about ₹1.30 crore ordered with 6% interest from the dates of deposit.",
+     "url": "https://www.jurishour.in/gst/drc-03-payments-investigation-adjudication-unlawful/"
+    },
+    {
+     "t": "Allahabad HC (reported 11 Dec 2026; party not named in report — verify): excess stock found during an inspection does not by itself justify proceedings under s.130.",
+     "url": "https://www.jurishour.in/gst/detection-excess-stock-gst-inspecting-proceedings/"
+    },
+    {
+     "t": "GSTAT (reported 11 Dec 2026; coal trader, bench not named — verify): road freight paid by the buyer cannot be taxed under reverse charge in the seller's hands; ₹45.98 lakh demand quashed.",
+     "url": "https://www.jurishour.in/gst/buyer-paid-road-freight-tax-rcm-seller-hands/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Notification 165/2026 (S.O. 6663(E), 8 Dec 2026): under s.159(1) of the 2025 Act, CBDT rescinds Notification S.O. 96(E) of 7 Jan 2009 that had notified the India–Montenegro DTAA; actions taken before rescission are saved.",
+     "url": "https://studycafe.in/cbdt-rescinds-2009-notification-notifying-india-montenegro-dtaa-effective-december-2026-428010.html"
+    },
+    {
+     "t": "Notifications 163/2026 and 164/2026 (4 Dec 2026): under s.258(1)(b) of the 2025 Act, aggregate PAN-wise return and income data to be shared with the Department of Economic Affairs (PPF and Sukanya Samriddhi review) and ITR-filing flags with the Government of West Bengal (welfare-scheme screening).",
+     "url": "https://a2ztaxcorp.net/cbdt-enables-income-tax-data-sharing-for-review-of-ppf-and-sukanya-samriddhi-accounts-and-identification-of-eligible-welfare-scheme-beneficiaries/"
+    },
+    {
+     "t": "Allahabad HC (reported 11 Dec 2026; party not named in report — verify): the 1 April 2017 amendment to s.115BBE (1961 Act) cannot be applied to transactions of FY 2016-17.",
+     "url": "https://www.jurishour.in/direct-tax/s-115bbe-amendment-effective-fy-2016-17-transactions/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "51–52",
    "54",
    "61",
    "62–63",
@@ -19421,7 +20477,6 @@
    "171"
   ],
   "IT": [
-   "67",
    "68",
    "69",
    "80",
