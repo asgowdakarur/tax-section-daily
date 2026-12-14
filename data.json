@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-13",
+ "lastUpdated": "2026-12-14",
  "entries": [
   {
    "id": "gst-16",
@@ -20759,6 +20759,821 @@
      "url": "https://www.fglawkit.com/case-briefs/taxation-law/n-bagavathy-ammal-v-cit-jt-20031-sc-363"
     }
    ]
+  },
+  {
+   "id": "gst-61",
+   "date": "2026-12-14",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "61",
+   "title": "Scrutiny of returns",
+   "chapter": "Chapter XII — Assessment",
+   "tags": [
+    "Scrutiny",
+    "ASMT-10",
+    "Rule 99",
+    "Return discrepancies",
+    "Natural justice",
+    "Section 73",
+    "Section 74A",
+    "SOP"
+   ],
+   "summary": "Section 61 lets the proper officer examine a registered person's returns, point out discrepancies in Form ASMT-10 (Rule 99) and ask for an explanation within 30 days. If the explanation is accepted (ASMT-12), the matter ends; if not, or if the taxpayer accepts the discrepancy but does not correct it, the officer may move to audit, special audit, search or a demand under s.73, 74 or 74A. The live question in 2026 is whether an ASMT-10 is a mandatory first step. Several High Courts (Madras in Mandarina, 2024; Gauhati in PepsiCo and R Ess Iron and Steel, 2026; Calcutta in Amex Services, 2026) have quashed return-mismatch demands issued without one. But the Gauhati HC held scrutiny is not needed where the demand rests on search evidence, and the Allahabad HC held it is not an invariable pre-condition for a s.74A notice. The Supreme Court stayed that Allahabad ruling on 6 Oct 2026 in Neelkanth Entrepreneurs, so the question is now before it.",
+   "glance": [
+    {
+     "k": "Who and what — s.61(1)",
+     "v": "Proper officer scrutinises the return and related particulars to verify correctness, and informs the taxpayer of discrepancies"
+    },
+    {
+     "k": "Notice and reply",
+     "v": "ASMT-10 notice; reply in ASMT-11 within 30 days or such further period as the officer allows (Rule 99)"
+    },
+    {
+     "k": "Closure — s.61(2)",
+     "v": "Explanation accepted → ASMT-12; no further action on that discrepancy"
+    },
+    {
+     "k": "Escalation — s.61(3)",
+     "v": "No satisfactory reply, or accepted discrepancy not corrected → s.65, 66 or 67, or demand under s.73, 74 or 74A"
+    },
+    {
+     "k": "Departmental SOP",
+     "v": "Instruction 02/2022-GST (FY 2017-18, 2018-19) and Instruction 02/2023-GST of 26 May 2023 (FY 2019-20 onwards)"
+    },
+    {
+     "k": "Open question",
+     "v": "Is ASMT-10 mandatory before a return-mismatch demand? HCs mostly say yes; SC has stayed a contrary Allahabad ruling (Neelkanth, Oct 2026)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "61(1)",
+     "t": "The proper officer may scrutinize the return and related particulars furnished by the registered person to verify the correctness of the return and inform him of the discrepancies noticed, if any, in such manner as may be prescribed and seek his explanation thereto."
+    },
+    {
+     "sub": "61(2)",
+     "t": "In case the explanation is found acceptable, the registered person shall be informed accordingly and no further action shall be taken in this regard."
+    },
+    {
+     "sub": "61(3)",
+     "t": "In case no satisfactory explanation is furnished within a period of thirty days of being informed by the proper officer or such further period as may be permitted by him or where the registered person, after accepting the discrepancies, fails to take the corrective measure in his return for the month in which the discrepancy is accepted, the proper officer may initiate appropriate action including those under section 65 or section 66 or section 67, or proceed to determine the tax and other dues under section 73 or section 74 [or section 74A]."
+    }
+   ],
+   "textNote": "Text as we understand it stands today. The reference to s.74A in sub-section (3) was added with the new s.74A framework (applicable from FY 2024-25); verify the amending provision and wording on the CBIC Tax Information portal before quoting. Rule 99 and Forms ASMT-10, ASMT-11 and ASMT-12 supply the procedure.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a desk check, not an assessment",
+     "p": [
+      "Section 61 sits in the assessment chapter but it does not assess anything. It is a verification step: the officer compares the return with other data already on the system (GSTR-1, GSTR-2A/2B, GSTR-3B, GSTR-9, e-way bills) and asks the taxpayer to explain the gaps. The section ends either in closure (s.61(2)) or in a decision to escalate (s.61(3)). Any tax is determined later under s.73, 74 or 74A. Closure has teeth: the Gujarat HC has held (reported 28 Nov 2026; party not named in the report — <i>verify</i>) that once the officer accepts the explanation, s.73 proceedings cannot be started on the same issue.",
+      "The word <i>may</i> in s.61(1) means the officer is not obliged to scrutinise every return. The argument in the courts is about what happens <i>once</i> the department chooses this route, or relies on return data alone."
+     ]
+    },
+    {
+     "h": "2. The procedure under Rule 99 and the CBIC SOP",
+     "p": [
+      "Rule 99 requires the discrepancies to be communicated in <b>ASMT-10</b>, with the tax, interest and other amounts quantified where possible. The taxpayer may accept the discrepancy and pay through DRC-03, or explain it in <b>ASMT-11</b>. An accepted explanation is recorded in <b>ASMT-12</b>.",
+      "For Central Tax officers, Instruction 02/2023-GST (26 May 2023) sets the workflow for FY 2019-20 onwards: GSTINs are picked by DGARM on risk parameters and appear on the ACES-GST scrutiny dashboard; ASMT-10 is to issue in the scheduled month; officers should normally rely on data already available and not ask for documents before ASMT-10; ASMT-12 within 30 days of an acceptable reply; and action under s.73/74 within 15 days after the 30-day window if no reply comes, or within 30 days of an unacceptable reply. State officers follow their own instructions, which broadly mirror this."
+     ]
+    },
+    {
+     "h": "3. Is ASMT-10 a mandatory first step? The High Court line",
+     "p": [
+      "Where the demand is built only on return mismatches, the weight of High Court authority treats the s.61 / Rule 99 process as a safeguard that cannot be skipped. The Madras HC in <i>Mandarina Apartment Owners Welfare Association</i> (16 Jul 2024) set aside orders where scrutiny findings were relied on without an ASMT-10. The Gauhati HC in <i>PepsiCo India Holdings</i> (reported Jul 2026) and <i>R Ess Iron and Steel</i> (4 Nov 2026) quashed demands for the same reason, holding that replying to the later s.73 notice did not cure the omission and that the availability of an appeal did not bar the writ. The Calcutta HC in <i>Amex Services</i> (reported Sep 2026) held that not serving the ASMT-10 denied the taxpayer a proper chance to answer and vitiated a s.73(9) order.",
+      "In each case the court left the department free to start again after following s.61, subject to limitation. So a win on this point is usually procedural, and the limitation period under s.73(10) or 74A(10) becomes the real prize."
+     ]
+    },
+    {
+     "h": "4. The other line: scrutiny is not the only gateway",
+     "p": [
+      "The Gauhati HC itself held in the DGGI Guwahati matter (<i>Detailing Bull</i>, reported 8 Sep 2026) that s.61 is not needed where the demand rests on evidence gathered in a search under s.67. The Allahabad HC (Lucknow Bench) in <i>Neelkanth Entrepreneurs</i> (9 Sep 2026) went further for s.74A: the phrase 'where it appears to the proper officer' is not tied to any one source, so scrutiny is not an invariable pre-condition, though it may be mandatory where the officer has nothing but return data.",
+      "<b>The Supreme Court stayed that judgment on 6 Oct 2026</b> (SLP (C) No. 34742 of 2026) and issued notice. Until it decides, the safest reading is: (i) return-mismatch-only demand without ASMT-10 — strong ground of challenge; (ii) demand based on audit, search, intelligence or third-party data — s.61 is unlikely to be required; (iii) mixed cases — argue that the return-based limb needed scrutiny. <i>Verify</i> the listing status of the SLP before relying on it."
+     ]
+    },
+    {
+     "h": "5. Interaction with other sections",
+     "p": [
+      "Section 61(3) is the bridge to <b>s.65</b> (departmental audit), <b>s.66</b> (special audit), <b>s.67</b> (inspection and search) and the demand sections <b>73, 74 and 74A</b>. Section 61 does not extend limitation: the clock under s.73(10), 74(10) or 74A(10) keeps running during scrutiny. Section 62 (best-judgment assessment of non-filers) and s.63 (unregistered persons) are separate routes and need no ASMT-10.",
+      "Interest and tax paid in response to ASMT-10 through DRC-03 count towards the s.73(5)/(8) or 74A(8) benefits if the demand later issues, so an early, quantified acceptance can reduce penalty exposure."
+     ]
+    },
+    {
+     "h": "6. Practical risk and how to reply",
+     "p": [
+      "Most ASMT-10s in 2025–26 flag the same four gaps: GSTR-3B ITC above GSTR-2A/2B, outward supply in GSTR-1 above GSTR-3B, e-way bill value above declared turnover, and RCM liability not discharged. A good ASMT-11 reconciles figure by figure, attaches the supporting statements, and states clearly which items are accepted and paid. A bare 'will reconcile later' reply is the usual reason for escalation.",
+      "If a demand arrives without any ASMT-10 and is based only on returns, raise the point at the first reply and again in appeal; courts have refused to treat participation as waiver, but raising it early avoids that argument altogether."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Scrutiny under s.61 and Rule 99",
+    "steps": [
+     {
+      "label": "Return selected (DGARM risk parameters / officer's schedule)",
+      "ref": "s.61(1); Instruction 02/2023-GST",
+      "fail": "Not selected → no scrutiny; other routes remain open"
+     },
+     {
+      "label": "Discrepancies communicated in ASMT-10, quantified where possible",
+      "ref": "Rule 99(1)",
+      "fail": "No ASMT-10 before a return-based demand → ground of challenge (Mandarina, PepsiCo, R Ess)"
+     },
+     {
+      "label": "Taxpayer replies in ASMT-11 within 30 days, or accepts and pays via DRC-03",
+      "ref": "s.61(3); Rule 99(2)",
+      "fail": "No reply → action within 15 days after the window (SOP)"
+     },
+     {
+      "label": "Officer evaluates the explanation",
+      "ref": "s.61(2)",
+      "fail": "Accepted → ASMT-12; proceedings close"
+     },
+     {
+      "label": "Unsatisfactory reply or accepted gap not corrected",
+      "ref": "s.61(3)",
+      "fail": "Escalation to s.65, 66, 67 or demand under s.73/74/74A"
+     }
+    ],
+    "end": "Limitation under s.73(10)/74(10)/74A(10) keeps running throughout"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Section 61: key developments",
+     "events": [
+      {
+       "date": "22 Mar 2022",
+       "label": "Instruction 02/2022-GST: first SOP for scrutiny (FY 2017-18, 2018-19)",
+       "tone": "key"
+      },
+      {
+       "date": "26 May 2023",
+       "label": "Instruction 02/2023-GST: revised SOP for FY 2019-20 onwards; ACES-GST module",
+       "tone": "key"
+      },
+      {
+       "date": "16 Jul 2024",
+       "label": "Mandarina (Mad HC): scrutiny without ASMT-10 vitiated",
+       "tone": "good"
+      },
+      {
+       "date": "Jul 2026",
+       "label": "PepsiCo India Holdings (Gau HC): demand void without ASMT-10",
+       "tone": "good"
+      },
+      {
+       "date": "8 Sep 2026",
+       "label": "Detailing Bull (Gau HC, reported): s.61 not needed for search-based demand",
+       "tone": "bad"
+      },
+      {
+       "date": "9 Sep 2026",
+       "label": "Neelkanth (All HC): scrutiny not an invariable pre-condition for s.74A",
+       "tone": "bad"
+      },
+      {
+       "date": "6 Oct 2026",
+       "label": "Supreme Court stays Neelkanth and issues notice",
+       "tone": "warn"
+      },
+      {
+       "date": "4 Nov 2026",
+       "label": "R Ess Iron and Steel (Gau HC): replying to s.73 SCN does not cure missing ASMT-10",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "bad",
+       "Pro-revenue"
+      ],
+      [
+       "warn",
+       "Pending in the Supreme Court"
+      ],
+      [
+       "key",
+       "Departmental milestone"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Instruction 02/2023-GST: time limits in the scrutiny workflow",
+     "unit": "days",
+     "data": [
+      {
+       "label": "Taxpayer's reply to ASMT-10 (extendable)",
+       "value": 30
+      },
+      {
+       "label": "ASMT-12 after an acceptable reply",
+       "value": 30
+      },
+      {
+       "label": "Action after the reply window if no reply",
+       "value": 15
+      },
+      {
+       "label": "Action after an unacceptable reply",
+       "value": 30
+      },
+      {
+       "label": "Referral to audit/anti-evasion if no explanation (from ASMT-10)",
+       "value": 45
+      }
+     ],
+     "note": "Figures from Instruction 02/2023-GST (26 May 2023) for Central Tax officers. These are internal targets; only the 30-day reply period appears in s.61(3) itself."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 99",
+     "title": "Scrutiny of returns",
+     "gist": "ASMT-10 to communicate discrepancies with quantification; taxpayer may accept and pay or explain in ASMT-11 within 30 days or extended period; ASMT-12 where the explanation is accepted."
+    },
+    {
+     "ref": "Rule 142(2)",
+     "title": "Voluntary payment",
+     "gist": "Payment of tax and interest through DRC-03 before a notice, which can be used to accept ASMT-10 discrepancies."
+    },
+    {
+     "ref": "Rule 88C / 88D",
+     "title": "System-generated intimations",
+     "gist": "DRC-01B (liability mismatch) and DRC-01C (ITC mismatch) are separate automated alerts; they are not ASMT-10 and do not replace s.61 scrutiny."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Instruction 02/2023-GST",
+     "date": "26.05.2023",
+     "gist": "Revised SOP for scrutiny of returns for FY 2019-20 onwards: DGARM selection, ACES-GST module, timelines for ASMT-10, ASMT-12 and escalation.",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-06/ins-gst-no-02-2023.pdf"
+    },
+    {
+     "ref": "Instruction 02/2022-GST",
+     "date": "22.03.2022",
+     "gist": "First SOP for scrutiny of returns (FY 2017-18 and 2018-19); continues for those years.",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/instruction-no-022022-gst-dated-22032022.pdf"
+    }
+   ],
+   "cases": [
+    {
+     "name": "M/s Neelkanth Entrepreneurs Pvt. Ltd. v. State of U.P.",
+     "court": "Supreme Court",
+     "date": "06.10.2026",
+     "cite": "SLP (C) No. 34742 of 2026",
+     "held": "Notice issued (returnable 20 Nov 2026) and the Allahabad HC judgment stayed. The question whether s.61 scrutiny must precede a s.74A notice is now before the Court; verify current status.",
+     "status": "Pending"
+    },
+    {
+     "name": "Taxpayer (not named in report) v. State Tax Officer",
+     "court": "Gujarat HC",
+     "date": "2026 (reported 28.11.2026)",
+     "cite": "Reported in Juris Hour Tax Law Daily Bulletin, 28 Nov 2026",
+     "held": "Once the proper officer accepts the explanation in s.61 scrutiny, s.73 proceedings cannot be initiated on the same issue (s.61(2)). Verify parties and order before citing.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M/s R Ess Iron and Steel Pvt. Ltd. (Assam)",
+     "court": "Gauhati HC",
+     "date": "04.11.2026",
+     "cite": "Reported by Juris Hour, 6 Nov 2026",
+     "held": "DRC-01 and order quashed: a demand based on return comparison needs a prior ASMT-10; replying to the s.73 notice or taking part does not cure the defect; writ maintainable despite s.107 appeal. Fresh action allowed subject to limitation.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Amex Services v. Deputy Commissioner",
+     "court": "Calcutta HC",
+     "date": "2026 (reported 29.09.2026)",
+     "cite": "2026 taxguru.in 14275",
+     "held": "Non-service of ASMT-10 denied a proper chance to answer the SCN; s.73(9) order of 29 Dec 2023 kept in abeyance and ASMT-10 to be supplied with a fresh hearing.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M/s Neelkanth Entrepreneurs Pvt. Ltd. v. State of U.P.",
+     "court": "Allahabad HC (Lucknow Bench)",
+     "date": "09.09.2026",
+     "cite": "Writ Tax No. 1024 of 2026",
+     "held": "s.61 scrutiny is not an invariable pre-condition for a s.74A notice, though it may be mandatory where only return data is relied on; writ against SCN not entertained. Stayed by the Supreme Court on 6 Oct 2026.",
+     "status": "Pending"
+    },
+    {
+     "name": "Detailing Bull (partnership firm) v. DGGI Guwahati",
+     "court": "Gauhati HC",
+     "date": "2026 (reported 08.09.2026)",
+     "cite": "Reported by Juris Hour",
+     "held": "Where a demand rests on search evidence under s.67, s.61 scrutiny is not a mandatory first step; other objections left to the adjudicating authority.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "PepsiCo India Holdings Pvt. Ltd. v. Union of India",
+     "court": "Gauhati HC",
+     "date": "2026 (reported 25.07.2026)",
+     "cite": "WP(C) No. 6960 of 2023",
+     "held": "Authorities cannot bypass s.61 during return scrutiny; failure to issue ASMT-10 before demand proceedings made the adjudication unsustainable. Fresh proceedings allowed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Mandarina Apartment Owners Welfare Association v. Commercial Tax Officer",
+     "court": "Madras HC",
+     "date": "16.07.2024",
+     "cite": "[2024] 164 taxmann.com 803 (Mad); W.P. Nos. 15307 and 15330 of 2024",
+     "held": "Once a return is selected for scrutiny, ASMT-10 under Rule 99 must issue; findings without it cannot be relied on. Orders set aside and remanded.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Taxpayer (not named in report) v. Assistant Commissioner",
+     "court": "Karnataka HC (B.M. Shyam Prasad J.)",
+     "date": "2026 (reported 19.11.2026)",
+     "cite": "Reported by Juris Hour",
+     "held": "FY 2018-19 GSTR-3B vs 2A mismatch order under s.73 and recovery notice set aside; fresh reply allowed on deposit of 10%. Shows how mismatch demands are being remanded; s.61 not discussed in the report.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST ASMT-10",
+     "use": "Notice of discrepancies found on scrutiny of returns."
+    },
+    {
+     "form": "GST ASMT-11",
+     "use": "Taxpayer's reply: explanation, or acceptance with payment details."
+    },
+    {
+     "form": "GST ASMT-12",
+     "use": "Order accepting the reply and closing the scrutiny."
+    },
+    {
+     "form": "GST DRC-03",
+     "use": "Voluntary payment of tax and interest on accepted discrepancies."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Supreme Court stays Allahabad High Court ruling that Section 61 scrutiny is not a pre-condition for a Section 74A SCN",
+     "author": "Bimal Jain",
+     "source": "CAclubindia",
+     "date": "25 Nov 2026",
+     "url": "https://www.caclubindia.com/judiciary/supreme-court-stays-allahabad-high-court-ruling-that-section-61-scrutiny-is-not-a-pre-condition-for-a-section-74a-scn-7282.asp",
+     "gist": "Sets out the Allahabad HC reasoning and the SC stay, and argues that s.61 is not the only route to a notice."
+    },
+    {
+     "title": "GST Demand Based On Return Scrutiny Requires Prior ASMT-10 Notice: Gauhati High Court",
+     "author": "Nikhil Bhandari",
+     "source": "Juris Hour",
+     "date": "6 Nov 2026",
+     "url": "https://www.jurishour.in/gst/gst-demand-return-scrutiny-asmt-10-notice/",
+     "gist": "Reports R Ess Iron and Steel: missing ASMT-10 not cured by a later reply; fresh action left open."
+    },
+    {
+     "title": "Non-Service of GST ASMT-10 Violates Natural Justice: Calcutta High Court",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "29 Sep 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/non-service-gst-asmt-10-violates-natural-justice-calcutta-high-court.html",
+     "gist": "Summarises Amex Services, where the order was put in abeyance until ASMT-10 was supplied."
+    },
+    {
+     "title": "Gauhati HC: GST Demand Invalid Without ASMT-10 Notice U/S 61",
+     "author": "Arpit Kulshrestha",
+     "source": "SAG Infotech",
+     "date": "25 Jul 2026",
+     "url": "https://blog.saginfotech.com/gauhati-hc-gst-demand-invalid-asmt-10-notice-us-61",
+     "gist": "Explains the PepsiCo ruling and the department's liberty to restart after following s.61."
+    },
+    {
+     "title": "Mandatory Notice in GST Adjudications: Madras High Court Clarifies ASMT-10 Requirement",
+     "author": "Onam Singhal",
+     "source": "Metalegal Advocates",
+     "date": "25 Jul 2024",
+     "url": "https://www.metalegal.in/post/mandatory-notice-in-gst-adjudications-madras-high-court-clarifies-asmt-10-requirement",
+     "gist": "Discusses Mandarina and the caveat that a taxpayer who ignores a later SCN may still face adjudication."
+    }
+   ],
+   "checklist": [
+    "Check the GST portal's notices tab weekly; the 30-day ASMT-11 clock runs from the date of communication.",
+    "Reconcile each flagged figure (3B vs 2A/2B, 1 vs 3B, e-way bills, RCM) and attach working papers to the reply.",
+    "Split the reply into accepted items (pay through DRC-03 with interest) and disputed items (explain with evidence).",
+    "Ask for an extension in writing if the data cannot be assembled in 30 days; s.61(3) allows it.",
+    "Ask for ASMT-12 once the reply is accepted, so the closure is on record.",
+    "If a return-based demand arrives without an ASMT-10, object at the first reply and preserve the point for appeal or writ.",
+    "Track limitation: scrutiny does not stop the s.73(10)/74A(10) clock, which matters if an order is quashed for procedure.",
+    "Watch Neelkanth Entrepreneurs in the Supreme Court; it will decide how far the ASMT-10 argument survives for s.74A notices."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information portal — CGST Act and Rules",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "Instruction 02/2023-GST (GST Council website)",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-06/ins-gst-no-02-2023.pdf"
+    },
+    {
+     "t": "Instruction 02/2022-GST (GST Council website)",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/instruction-no-022022-gst-dated-22032022.pdf"
+    },
+    {
+     "t": "CAclubindia — SC stay in Neelkanth Entrepreneurs",
+     "url": "https://www.caclubindia.com/judiciary/supreme-court-stays-allahabad-high-court-ruling-that-section-61-scrutiny-is-not-a-pre-condition-for-a-section-74a-scn-7282.asp"
+    },
+    {
+     "t": "Juris Hour — R Ess Iron and Steel (Gauhati HC)",
+     "url": "https://www.jurishour.in/gst/gst-demand-return-scrutiny-asmt-10-notice/"
+    },
+    {
+     "t": "Juris Hour — search-based demand (Gauhati HC)",
+     "url": "https://www.jurishour.in/gst/gst-search-based-demand-return-scrutiny/"
+    }
+   ]
+  },
+  {
+   "id": "it-69",
+   "date": "2026-12-14",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "69",
+   "title": "Capital gains on purchase by company of its own shares or other specified securities",
+   "chapter": "Chapter IV — Computation of Total Income (Capital gains)",
+   "old1961": "Section 46A of the Income-tax Act, 1961, read with the buy-back provisions that replaced it in practice: s.115QA (company-level buy-back tax, 1 June 2013 to 30 Sep 2024) and s.2(22)(f) with the nil-consideration proviso to s.46A (1 Oct 2024 to 31 Mar 2026). Sub-section (1) carries s.46A forward; the promoter's additional tax in sub-section (2) has no 1961 counterpart. The case law below was decided under the 1961 provisions and is carried over for the principles only.",
+   "tags": [
+    "Buy-back",
+    "Capital gains",
+    "Promoter",
+    "Additional tax",
+    "Section 115QA",
+    "Deemed dividend",
+    "Finance Act 2026",
+    "Section 56(2)(x)"
+   ],
+   "summary": "Section 69 decides how a shareholder is taxed when a company buys back its own shares or other specified securities. From 1 April 2026 the buy-back is again a capital gains event: the gain is the consideration received less the cost of acquisition, computed under s.72 and taxed in the year of the buy-back at the normal capital gains rates. Promoters pay more: where the buy-back is under s.68 of the Companies Act, 2013, sub-section (2) adds a further tax of 2% (short-term) or 9.5% (long-term) for a domestic-company promoter and 10% or 17.5% for other promoters, which the Government described as an effective burden of about 22% and 30%. This ends the 18-month regime (1 Oct 2024 to 31 Mar 2026) under which the whole payment was a dividend and the cost became a separate capital loss. On the company side, the Delhi HC held in Globe Capital Market (Apr 2026) that a company buying back its shares receives no 'property', so the gift-tax rule in s.56(2)(x) does not apply.",
+   "glance": [
+    {
+     "k": "Charge — s.69(1)",
+     "v": "Consideration received on a buy-back, less cost of acquisition, is capital gains in the year of the buy-back (subject to s.72)"
+    },
+    {
+     "k": "Promoter surcharge — s.69(2)",
+     "v": "Additional tax for promoters on buy-backs under s.68, Companies Act: domestic company 2% STCG / 9.5% LTCG; others 10% / 17.5%"
+    },
+    {
+     "k": "Effective burden (Govt figures)",
+     "v": "About 22% for corporate promoters and 30% for non-corporate promoters; non-promoters pay normal rates"
+    },
+    {
+     "k": "Promoter — s.69(3)",
+     "v": "Listed company: SEBI Buy-back Regulations definition; otherwise Companies Act, 2013 definition, or a holder of more than 10%"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.46A, with s.115QA and s.2(22)(f) history — see Mapping"
+    },
+    {
+     "k": "Read with",
+     "v": "s.72 (computation), ss.196–198 (capital gains rates), s.2(40) (dividend); Companies Act, 2013 s.68"
+    }
+   ],
+   "text": [
+    {
+     "sub": "69(1)",
+     "t": "[Paraphrased] Where a shareholder or holder of other specified securities receives consideration from a company on its purchase of its own shares or other specified securities, the difference between the cost of acquisition and the consideration received is deemed to be capital gains of the holder for the tax year in which the company purchases them, subject to section 72."
+    },
+    {
+     "sub": "69(2)",
+     "t": "[Paraphrased] Where the purchase is made under section 68 of the Companies Act, 2013 and the holder is a promoter, an additional income-tax is payable on such capital gains, in addition to the tax otherwise payable: for short-term gains taxed under section 196, 2% if the promoter is a domestic company and 10% otherwise; for long-term gains taxed under section 197 or 198, 9.5% if the promoter is a domestic company and 17.5% otherwise."
+    },
+    {
+     "sub": "69(3)",
+     "t": "[Condensed] Defines 'promoter' (for a listed company, as in the SEBI buy-back regulations; in other cases, as in the Companies Act, 2013 or a person holding more than 10% of the company) and 'specified securities' (as in Explanation 1 to section 68 of the Companies Act, 2013)."
+    }
+   ],
+   "textNote": "All three sub-sections are paraphrased in our own words from the summary on the Income Tax Department's portal and third-party reproductions; sub-section (3) is condensed. The section is shown as amended by the Finance Act, 2026 with effect from 1 April 2026 (verify the exact amending clause and the definitions on incometaxindia.gov.in before quoting).",
+   "interpretation": [
+    {
+     "h": "1. Purpose: back to capital gains, with a promoter top-up",
+     "p": [
+      "Buy-backs have been taxed three different ways in thirteen years. From 1 June 2013 the company paid tax under s.115QA on the excess over the issue price and the shareholder was exempt. From 1 October 2024 the company paid nothing and the shareholder was taxed on the <i>entire</i> payment as dividend under s.2(22)(f), with the cost left as a separate capital loss. Section 69, as it stands from 1 April 2026, taxes the shareholder on the real gain — consideration minus cost — under the capital gains head.",
+      "Sub-section (2) is the policy counterweight. Because capital gains rates are lower than slab rates on dividends, promoters could otherwise prefer buy-backs to dividends. The additional tax brings their burden to about 22% (corporate) and 30% (non-corporate), on the Government's own figures, so that a buy-back is not a cheaper way to take profits out."
+     ]
+    },
+    {
+     "h": "2. Computing the gain under s.69(1)",
+     "p": [
+      "The full value of consideration is what the company pays. Cost of acquisition, indexation where available, and holding period follow the general rules in s.72 and the related cost provisions. A buy-back below cost gives a capital loss, which is set off and carried forward under the ordinary rules. Rates follow ss.196–198 (the 2025 Act's counterparts of 1961 ss.111A, 112 and 112A), so listed equity shares bought back through the exchange route or tender offer need a check on whether the securities transaction tax conditions are met.",
+      "Unlike the 2024–26 regime, there is no deemed-dividend leg and no nil-consideration deeming. Commentators note that whether a stranded capital loss from a 1961 Act year can be carried into 2025 Act years is still unsettled (<i>verify</i> the transition rules in s.536)."
+     ]
+    },
+    {
+     "h": "3. The promoter's additional tax under s.69(2)",
+     "p": [
+      "The extra tax applies only where (i) the buy-back is under s.68 of the Companies Act, 2013 and (ii) the seller is a 'promoter'. For listed companies the SEBI buy-back regulations decide who is a promoter; for others it is the Companies Act definition or any holder of more than 10%. The 10% limb can catch financial investors in unlisted companies who would never call themselves promoters.",
+      "Two points to watch: the condition is tied to s.68 of the Companies Act, so a reduction of capital under s.66 or a scheme under ss.230–232 may fall outside sub-section (2) (but see the anti-avoidance cases below); and the additional tax is computed on the gain, so a high-cost promoter pays little extra."
+     ]
+    },
+    {
+     "h": "4. Leading cases carried over from the 1961 Act",
+     "p": [
+      "<b>Form versus substance.</b> In <i>Goldman Sachs (India) Securities v. ITO</i> (Mumbai ITAT, 12 Feb 2016) a buy-back from a treaty-country parent was accepted as a genuine s.46A transaction, not a disguised dividend. By contrast, in <i>Cognizant Technology Solutions India v. ACIT</i> (Chennai ITAT, AY 2017-18) a court-sanctioned scheme of buy-back was treated as a colourable device and the payment as a distribution of accumulated profits liable to dividend distribution tax; the Tribunal held s.46A applies only to buy-backs under the company-law buy-back section. In <i>Seaview Developers v. DCIT</i> (Delhi ITAT, reported Jul 2026) the Tribunal went the other way on its facts: a High Court-approved capital reduction is different from a buy-back and cannot be recharacterised as one. These cases will matter again under s.69(2), because the promoter tax depends on the s.68 route.",
+      "<b>Below-issue-price buy-backs.</b> <i>Rukmani Wires v. DCIT</i> (Delhi ITAT, 29 Aug 2024, AY 2015-16) held that where the buy-back price was below the issue price there was no 'distributed income', so neither s.115QA nor the s.10(34A) exemption applied and the shareholder's capital loss could not be denied (decided in penalty proceedings)."
+     ]
+    },
+    {
+     "h": "5. The company's side: no deemed gift on a buy-back",
+     "p": [
+      "In <i>Pr. CIT v. Globe Capital Market Ltd.</i> (Delhi HC, ITA 364/2024, AY 2018-19) the department added ₹16.33 crore under s.56(2)(x), saying the company had acquired its own shares below fair market value. The High Court upheld the deletion: shares bought back are extinguished, so the company receives no 'property'. The reasoning carries over to the corresponding provision of the 2025 Act and removes a risk for companies doing buy-backs at a discount to fair value."
+     ]
+    },
+    {
+     "h": "6. Practical risk",
+     "p": [
+      "For tax year 2026-27 onwards: (i) identify promoters early, including 10% holders in unlisted companies; (ii) model the after-tax return of a buy-back against a dividend for each class of holder; (iii) keep evidence of cost and holding period, since the computation is now gain-based; (iv) for non-residents, check the treaty article on capital gains, which may now apply in place of the dividend article; and (v) for buy-backs completed between 1 Oct 2024 and 31 Mar 2026, the old dividend-plus-loss treatment still governs those years."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Buy-back taxation: 2024–26 regime vs s.69 from 1 April 2026",
+    "left": {
+     "h": "1 Oct 2024 – 31 Mar 2026 (1961 Act)",
+     "items": [
+      "Whole payment is dividend under s.2(22)(f), taxed at slab rates",
+      "No deduction of cost or expenses against the dividend",
+      "Cost becomes a capital loss (s.46A proviso deems consideration nil)",
+      "Loss usable only against capital gains; may lapse",
+      "TDS on dividend under s.194 for residents",
+      "Same treatment for promoters and others"
+     ]
+    },
+    "right": {
+     "h": "From 1 Apr 2026 (s.69, 2025 Act)",
+     "items": [
+      "Consideration minus cost is capital gains (s.69(1))",
+      "Normal STCG/LTCG rates under ss.196–198",
+      "Real gain taxed; buy-back below cost gives a capital loss",
+      "No deemed-dividend leg",
+      "Promoters pay additional 2%/9.5% (domestic co.) or 10%/17.5% (others)",
+      "Effective about 22% / 30% for promoters on Government figures"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "How buy-backs have been taxed",
+     "events": [
+      {
+       "date": "1 Jun 2013",
+       "label": "s.115QA: company pays tax on buy-back gains; shareholder exempt",
+       "tone": "key"
+      },
+      {
+       "date": "1 Oct 2024",
+       "label": "Whole payment taxed as dividend in shareholder's hands (s.2(22)(f)); cost becomes capital loss",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Feb 2026",
+       "label": "Budget proposes capital gains treatment with promoter additional tax",
+       "tone": "key"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force; s.69 taxes buy-backs as capital gains",
+       "tone": "good"
+      },
+      {
+       "date": "Apr 2026",
+       "label": "Globe Capital (Del HC): no s.56(2)(x) addition on the company",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Relief"
+      ],
+      [
+       "bad",
+       "Restrictive"
+      ],
+      [
+       "key",
+       "Legislative milestone"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Promoter's additional tax under s.69(2)",
+     "unit": "% of capital gains",
+     "data": [
+      {
+       "label": "Domestic company — short-term",
+       "value": 2
+      },
+      {
+       "label": "Domestic company — long-term",
+       "value": 9.5
+      },
+      {
+       "label": "Other promoter — short-term",
+       "value": 10
+      },
+      {
+       "label": "Other promoter — long-term",
+       "value": 17.5
+      }
+     ],
+     "note": "Additional to the tax otherwise payable on the gain. The Government put the resulting effective burden at about 22% (corporate promoters) and 30% (non-corporate promoters)."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.46A — buy-back consideration less cost is capital gains",
+     "new": "s.69(1)",
+     "note": "Computation now under s.72; same substance as pre-Oct 2024 s.46A"
+    },
+    {
+     "old": "Proviso to s.46A (from 1 Oct 2024) — consideration deemed nil",
+     "new": "—",
+     "note": "No counterpart; loss arises only if consideration is below cost"
+    },
+    {
+     "old": "s.2(22)(f) — buy-back payment as dividend",
+     "new": "—",
+     "note": "Not carried forward for buy-backs from 1 Apr 2026 (verify s.2(40))"
+    },
+    {
+     "old": "s.115QA — company-level buy-back tax",
+     "new": "—",
+     "note": "Omitted for buy-backs from 1 Oct 2024"
+    },
+    {
+     "old": "No equivalent",
+     "new": "s.69(2)–(3)",
+     "note": "New additional tax on promoters and definitions"
+    },
+    {
+     "old": "ss.111A, 112, 112A — rates",
+     "new": "ss.196, 197, 198",
+     "note": "Referred to in s.69(2)"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Companies Act, 2013 s.68 and SEBI (Buy-back of Securities) Regulations",
+     "title": "Company-law route",
+     "gist": "The additional tax in s.69(2) is triggered only for buy-backs under s.68; the SEBI regulations also define 'promoter' for listed companies."
+    }
+   ],
+   "notifications": [],
+   "cases": [
+    {
+     "name": "Pr. CIT v. Globe Capital Market Ltd.",
+     "court": "Delhi HC",
+     "date": "2026 (reported 16.04.2026)",
+     "cite": "ITA 364/2024; 2026 LLBiz HC (DEL) 379",
+     "held": "Buy-back extinguishes the shares and reduces capital; the company receives no 'property', so s.56(2)(x) cannot apply to a buy-back below FMV. ₹16.33 crore addition (AY 2018-19) deleted.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Seaview Developers Pvt. Ltd. v. DCIT",
+     "court": "ITAT Delhi",
+     "date": "2026 (EY alert 15.07.2026)",
+     "cite": "[TS-1036-ITAT-2026-DEL]",
+     "held": "A Bombay HC-sanctioned capital reduction cannot be recharacterised as a buy-back; taxing it as buy-back after DDT was paid would be double taxation.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Rukmani Wires Pvt. Ltd. v. DCIT",
+     "court": "ITAT Delhi",
+     "date": "29.08.2024",
+     "cite": "ITA No. 5481/Del/2019 (AY 2015-16)",
+     "held": "Buy-back below issue price produced no distributed income; s.115QA and s.10(34A) did not apply and denial of the shareholder's capital loss was wrong; penalty deleted.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Cognizant Technology Solutions India Pvt. Ltd. v. ACIT",
+     "court": "ITAT Chennai",
+     "date": "2023",
+     "cite": "[2023] 108 ITR(T) 492 (Chennai Trib.); ITA No. 269/Chny/2022 (AY 2017-18)",
+     "held": "Scheme-based buy-back treated as a colourable device; payment taxed as distribution of accumulated profits under s.2(22) with DDT; s.46A limited to company-law buy-backs. Verify the status of any further appeal.",
+     "status": "Pending"
+    },
+    {
+     "name": "Goldman Sachs (India) Securities Pvt. Ltd. v. ITO (International Taxation)",
+     "court": "ITAT Mumbai",
+     "date": "12.02.2016",
+     "cite": "ITA No. 3726/Mum/2015 (AY 2011-12); [2016] 70 taxmann.com 46 (Mum Trib.)",
+     "held": "Buy-back from the Mauritius parent was not deemed dividend under s.2(22)(d) and not a colourable device; the gain was capital gains under s.46A, so the company was not an assessee in default for not deducting tax.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Capgemini India (P.) Ltd., In re",
+     "court": "Bombay HC",
+     "date": "2016",
+     "cite": "[2016] 67 taxmann.com 1 (Bom)",
+     "held": "Company-law case: a company may return capital through a scheme of reduction instead of the buy-back section. Relied on by taxpayers and distinguished by the Revenue in later buy-back disputes.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Return of income — Schedule Capital Gains",
+     "use": "Report buy-back consideration, cost and gain for tax year 2026-27 onwards (forms under the 2025 Act; verify the notified form)."
+    },
+    {
+     "form": "Company's buy-back filings under Companies Act / SEBI",
+     "use": "Evidence that the buy-back was under s.68 — relevant to whether s.69(2) applies."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Buyback tax: how India changed the rules three times in 18 months",
+     "author": "Business Today Desk",
+     "source": "Business Today",
+     "date": "3 Sep 2026",
+     "url": "https://www.businesstoday.in/markets/story/buyback-tax-how-india-changed-the-rules-three-times-in-18-months-and-what-investors-need-to-know-553004-2026-09-03",
+     "gist": "Traces the move from s.115QA to deemed dividend to the s.69 capital gains model, with promoter effective rates."
+    },
+    {
+     "title": "Buy-back, 1 October 2024 to 31 March 2026: dividend and a stranded loss",
+     "author": "CA Sunil Maloo",
+     "source": "sunilmaloo.com",
+     "date": "8 Nov 2026",
+     "url": "https://www.sunilmaloo.com/article-buy-back-deemed-dividend-section-2-22-f-section-46a.html",
+     "gist": "Explains the interim regime, the stranded-loss problem and open transition questions into the 2025 Act."
+    },
+    {
+     "title": "Finance Act 2026: share buyback taxation analysis",
+     "author": "Arbind Singh",
+     "source": "SCC Online Blog",
+     "date": "16 Jul 2026",
+     "url": "https://www.scconline.com/blog/post/2026/07/16/finance-act-2026-share-buyback-taxation-analysis/",
+     "gist": "Critiques the promoter definition as both too wide and too narrow."
+    },
+    {
+     "title": "Budget 2026: buyback taxation — capital gains treatment and additional tax on promoters",
+     "author": "CA Varun Gupta",
+     "source": "TaxGuru",
+     "date": "17 Mar 2026",
+     "url": "https://taxguru.in/income-tax/budget-2026-buyback-taxation-capital-gains-treatment-shareholders-additional-tax-promoters.html",
+     "gist": "Sets out the Finance Bill proposal, the additional rates and a worked comparison with the dividend regime."
+    },
+    {
+     "title": "Share Buyback Not Acquisition Of Property: Delhi High Court Deletes ₹16.33 Crore Tax Addition Against Globe Capital",
+     "author": "Manu Sharma",
+     "source": "LiveLaw Biz",
+     "date": "16 Apr 2026",
+     "url": "https://www.livelawbiz.com/income-tax/delhi-high-court-buyback-reduces-share-capital-not-a-capital-asset-purchase-at-lower-than-market-rate-530488",
+     "gist": "Reports the Delhi HC's reasoning that bought-back shares are extinguished, not received."
+    }
+   ],
+   "checklist": [
+    "Confirm the buy-back date: before 1 Oct 2024, 1 Oct 2024–31 Mar 2026, or from 1 Apr 2026 — each has a different regime.",
+    "For buy-backs from 1 Apr 2026, compute gain as consideration minus cost under s.72; keep purchase evidence.",
+    "Check whether each seller is a 'promoter' under s.69(3), including 10% holders in unlisted companies.",
+    "Confirm the buy-back is under s.68 of the Companies Act; a capital reduction or scheme may be treated differently.",
+    "Apply the correct rate section (196, 197 or 198) and add the s.69(2) additional tax for promoters.",
+    "For non-resident holders, review the treaty's capital gains article and withholding requirements.",
+    "Track any capital loss from the 2024–26 regime and verify whether it can be carried into 2025 Act years.",
+    "On the company side, rely on Globe Capital if the department invokes the deemed-gift rule on a discounted buy-back."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 69, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-69-127"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://incometaxindia.gov.in/income-tax-act-2025"
+    },
+    {
+     "t": "Finance Bill 2026 (incometaxindia.gov.in)",
+     "url": "https://incometaxindia.gov.in/Budgets%20and%20Bills/2026/Finance_Bill-2026.pdf"
+    },
+    {
+     "t": "TaxTMI — Section 46A, Income-tax Act, 1961",
+     "url": "https://www.taxtmi.com/acts?id=3603"
+    },
+    {
+     "t": "LiveLaw Biz — Globe Capital (Delhi HC)",
+     "url": "https://www.livelawbiz.com/income-tax/delhi-high-court-buyback-reduces-share-capital-not-a-capital-asset-purchase-at-lower-than-market-rate-530488"
+    },
+    {
+     "t": "EY — Seaview Developers (Delhi ITAT)",
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/technical/alerts-hub/documents/2026/07/delhi-tribunal-rules-that-court-approved-capital-reduction-cannot-be-re-characterized-as-buy-back.pdf"
+    }
+   ]
   }
  ],
  "updates": [
@@ -21411,11 +22226,34 @@
      "url": "https://www.jurishour.in/direct-tax/cit-enhance-income-beyond-scope-s-154-rectification-appeal/"
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "act": "GST",
+   "items": [
+    {
+     "t": "GSTAT, State Bench Mumbai (reported 12 Dec 2026; parties not named in report — verify): ITC cannot be denied mechanically to a bona fide purchaser for supplier defaults without first pursuing recovery from the defaulting suppliers; appeal partly allowed.",
+     "url": "https://www.jurishour.in/gst/itc-mechanically-defaulting-suppliers/"
+    },
+    {
+     "t": "Bombay HC (reported 13 Dec 2026; accused not named — verify): bail granted in a ₹6.13 crore fake-ITC case booked by DGGI Pune, as the investigation was at an advanced stage and no prosecution complaint had been filed.",
+     "url": "https://www.jurishour.in/gst/prolonged-custody-advanced-stage-dggi-investigation/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Karnataka HC (reported 13 Dec 2026; parties not named — verify): Revenue's appeal dismissed; foreign-exchange gain or loss without a direct nexus to the international transaction is not operating profit under TNMM.",
+     "url": "https://www.jurishour.in/direct-tax/forex-gain-loss-international-transaction-operating-profit-tnmm/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "61",
    "62–63",
    "65",
    "67",
@@ -21440,7 +22278,6 @@
    "171"
   ],
   "IT": [
-   "69",
    "80",
    "92",
    "102",
