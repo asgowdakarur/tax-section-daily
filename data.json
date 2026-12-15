@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-14",
+ "lastUpdated": "2026-12-15",
  "entries": [
   {
    "id": "gst-16",
@@ -21574,6 +21574,934 @@
      "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/technical/alerts-hub/documents/2026/07/delhi-tribunal-rules-that-court-approved-capital-reduction-cannot-be-re-characterized-as-buy-back.pdf"
     }
    ]
+  },
+  {
+   "id": "gst-62-63",
+   "date": "2026-12-15",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "62–63",
+   "title": "Assessment of non-filers of returns (s.62) and assessment of unregistered persons (s.63)",
+   "chapter": "Chapter XII — Assessment",
+   "tags": [
+    "Best judgment assessment",
+    "Non-filers",
+    "GSTR-3A",
+    "ASMT-13",
+    "ASMT-14",
+    "Deemed withdrawal",
+    "Unregistered persons",
+    "Section 46"
+   ],
+   "summary": "Sections 62 and 63 are the two best-judgment powers in the CGST Act. Section 62 lets the officer estimate the tax of a registered person who has not filed GSTR-3B (or the final return) even after a GSTR-3A notice under s.46; if the person files a valid return within 60 days of the ASMT-13 order (or within a further 60 days with an extra late fee of ₹100 a day), the order is deemed withdrawn. Section 63 lets the officer assess a person who should have registered but did not, or whose registration was cancelled under s.29(2), after an ASMT-14 notice and a hearing. Both must be completed within five years of the annual-return due date. The 2025–26 case law is strongly pro-taxpayer: the Madras, Andhra Pradesh and Allahabad High Courts treat a s.62 order as gone once the returns are filed with tax, late fee and interest, even after the window, and bar recovery on it; the Orissa and J&K High Courts have quashed s.63 orders based on unverified portal data or against persons who were in fact registered; and the Madras HC (Oct 2026) has said an unregistered person must be proceeded against under s.63 rather than by a direct s.74 notice.",
+   "glance": [
+    {
+     "k": "s.62 — trigger",
+     "v": "Registered person fails to file the s.39 or s.45 return even after a s.46 notice (GSTR-3A)"
+    },
+    {
+     "k": "s.62 — order",
+     "v": "Best-judgment assessment in ASMT-13 with summary in DRC-07 (Rule 100(1)); within 5 years of the annual-return due date"
+    },
+    {
+     "k": "s.62(2) — escape route",
+     "v": "Valid return within 60 days of service → order deemed withdrawn; further 60 days with ₹100/day extra late fee (from 1 Oct 2023)"
+    },
+    {
+     "k": "s.63 — who",
+     "v": "Person liable to register who did not, or whose registration was cancelled under s.29(2) but who was liable to pay tax"
+    },
+    {
+     "k": "s.63 — procedure",
+     "v": "ASMT-14 notice with 15 days to reply, hearing, order in ASMT-15 (Rule 100(2)–(3)); 5-year limit"
+    },
+    {
+     "k": "Current judicial trend",
+     "v": "Late filing still wipes out s.62 orders (Mad, AP, All HCs); s.63 needs verified data and a hearing, and comes before s.74 for unregistered persons (Mad HC, Oct 2026)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "62(1)",
+     "t": "Notwithstanding anything to the contrary contained in section 73 or section 74 or section 74A, where a registered person fails to furnish the return under section 39 or section 45, even after the service of a notice under section 46, the proper officer may proceed to assess the tax liability of the said person to the best of his judgement taking into account all the relevant material which is available or which he has gathered and issue an assessment order within a period of five years from the date specified under section 44 for furnishing of the annual return for the financial year to which the tax not paid relates."
+    },
+    {
+     "sub": "62(2)",
+     "t": "Where the registered person furnishes a valid return within sixty days of the service of the assessment order under sub-section (1), the said assessment order shall be deemed to have been withdrawn but the liability for payment of interest under sub-section (1) of section 50 or for payment of late fee under section 47 shall continue."
+    },
+    {
+     "sub": "62(2) proviso",
+     "t": "[Condensed] If no valid return is furnished within sixty days, it may be furnished within a further sixty days on payment of an additional late fee of one hundred rupees for each day of delay beyond the first sixty days; a valid return in this extended period also deems the order withdrawn, with interest under s.50(1) and late fee under s.47 continuing."
+    },
+    {
+     "sub": "63",
+     "t": "Notwithstanding anything to the contrary contained in section 73 or section 74 or section 74A, where a taxable person fails to obtain registration even though liable to do so or whose registration has been cancelled under sub-section (2) of section 29 but who was liable to pay tax, the proper officer may proceed to assess the tax liability of such taxable person to the best of his judgement for the relevant tax periods and issue an assessment order within a period of five years from the date specified under section 44 for furnishing of the annual return for the financial year to which the tax not paid relates."
+    },
+    {
+     "sub": "63 proviso",
+     "t": "Provided that no such assessment order shall be passed without giving the person an opportunity of being heard."
+    }
+   ],
+   "textNote": "Text as we understand it stands today: the words 'or section 74A' were inserted in both sections by the Finance (No. 2) Act, 2024 (ss.130–131), and s.62(2) was amended (30 → 60 days, plus the proviso) by s.148 of the Finance Act, 2023 with effect from 1 Oct 2023 (Notification 28/2023-CT). The s.62(2) proviso is condensed. Verify the wording on the CBIC Tax Information portal before quoting. Procedure is in Rule 68 (GSTR-3A) and Rule 100 (ASMT-13, ASMT-14, ASMT-15, DRC-07).",
+   "interpretation": [
+    {
+     "h": "1. Purpose: two best-judgment powers for two kinds of silence",
+     "p": [
+      "Both sections deal with a taxpayer who has given the department nothing to work with. Section 62 is for the <b>registered person who stops filing</b>: the officer may estimate the tax from whatever material is available or gathered (GSTR-1, e-way bills, GSTR-2A/2B of buyers, bank or third-party data). Section 63 is for the person who is <b>outside the register</b>: someone who should have registered and did not, or whose registration was cancelled by the officer under s.29(2) while tax remained payable.",
+      "Both open with a <i>non obstante</i> clause over ss.73, 74 and 74A. That clause lets the officer bypass the show-cause-notice machinery of those sections, but it does not dispense with fairness: the s.46 notice in s.62, and the express hearing proviso in s.63, are the built-in safeguards. A best-judgment order is still a judicial-type act and must rest on relevant material, not guesswork."
+     ]
+    },
+    {
+     "h": "2. Section 62: the GSTR-3A gate and the five-year limit",
+     "p": [
+      "The power arises only after a notice under s.46 in <b>GSTR-3A</b> (Rule 68), which gives 15 days to file. CBIC's SOP for non-filers (Circular 129/48/2019-GST, 24 Dec 2019) sets out the sequence: system alerts, GSTR-3A, then ASMT-13, then recovery. The order must issue within five years from the due date of the annual return for the year concerned.",
+      "Section 62 covers only returns under <b>s.39</b> (GSTR-3B and the like) and <b>s.45</b> (final return). It cannot be used for a missing annual return (s.44), and it is not a tool for disputing a return that <i>was</i> filed: that is s.61 scrutiny followed by s.73/74/74A. In practice ASMT-13 orders often tax gross outward supply without any input tax credit, which is why the withdrawal route in s.62(2) matters so much."
+     ]
+    },
+    {
+     "h": "3. Deemed withdrawal: is the 60 + 60 day window a hard limit?",
+     "p": [
+      "Read literally, s.62(2) withdraws the order only if a <i>valid return</i> (s.2(117): tax fully paid) is filed within 60 days, extendable by 60 more days on an additional late fee of ₹100 a day (before 1 Oct 2023 the window was 30 days with no extension). The Government itself relaxed the window once: Notification 6/2023-CT (31 Mar 2023), extended by Notification 24/2023-CT to <b>31 Aug 2023</b>, let orders passed up to 28 Feb 2023 be treated as withdrawn if the returns were filed by that date with interest and late fee.",
+      "The High Courts have gone further. The Madras HC in <i>Helmet House</i> (2024), the Andhra Pradesh HC in <i>Brothers Engineering and Erectors</i> and <i>Indubaala Enterprises</i> (reported Dec 2025), and a Madurai Bench ruling reported in Nov 2025 treat the time limit as directory: once the returns are filed with tax, interest and late fee, the estimated order cannot survive, recovery must stop, and amounts already collected must be adjusted. The department may still raise any real shortfall through a fresh notice under s.73/74. The Allahabad HC in <i>SMM Infratech</i> (16 Oct 2025) held that bank attachments under s.79 on a withdrawn order were illegal. We have not found a Supreme Court ruling on the point; treat the outer limit as still contested and file at the earliest."
+     ]
+    },
+    {
+     "h": "4. Section 63: who can be assessed as unregistered",
+     "p": [
+      "Two classes only: (i) a person <b>liable to register</b> under s.22/24 who did not, and (ii) a person whose registration was <b>cancelled under s.29(2)</b> (by the officer) but who was liable to pay tax. A person whose registration was cancelled on his own application under s.29(1) is not named; the department usually treats post-cancellation supplies of such a person as those of an unregistered person liable to register, which brings it back to class (i). Rule 100(2) requires an <b>ASMT-14</b> notice giving 15 days to reply, and the order is in <b>ASMT-15</b>.",
+      "Recent rulings police the threshold facts. The Orissa HC in <i>Srikant Das</i> (22 Jan 2026) quashed a s.63 order built on works-contract and income-tax portal data that belonged to a different registered contractor with the same name. The J&K and Ladakh HC in <i>DRF Infra Builders</i> (reported 3 Feb 2026) set aside a s.63 order against an entity whose own show cause notice showed a valid GSTIN. The lesson: s.63 cannot be run on unverified data, and a registered person cannot be assessed as unregistered."
+     ]
+    },
+    {
+     "h": "5. Section 63 versus a direct s.73/74 notice",
+     "p": [
+      "Can the department skip s.63 and issue an ordinary demand notice to an unregistered person? The Madras HC (Madurai Bench) in <i>Managing Director v. Union of India</i> (Queen Mira International School, reported 18 Oct 2026) quashed a s.74 notice to an unregistered school and gave liberty to start afresh under s.63 with an ASMT-14 notice. Other courts have allowed s.73/74 proceedings against unregistered persons where the facts were investigated and a proper notice issued, so the question is not settled; <i>verify</i> the latest position in your High Court before raising it.",
+      "The practical difference is real: s.63 is limited to <b>best-judgment tax</b> with a five-year limit and a hearing, while s.74 carries penalty equal to tax and, for FY 2024-25 onwards, the s.74A regime applies. A wrongly chosen route is a jurisdictional defect worth taking at the writ stage."
+     ]
+    },
+    {
+     "h": "6. Interaction with other provisions",
+     "p": [
+      "<b>s.46/Rule 68</b> (GSTR-3A) is the pre-condition for s.62. <b>s.47 and s.50</b> survive a withdrawal: late fee and interest remain payable. <b>s.61</b> scrutiny applies to filed returns, not to non-filers. <b>s.29(2)(c)</b> (cancellation for non-filing) is often run in parallel; a cancelled person who later files may need revocation under s.30 as well. <b>ss.78–79</b> govern recovery once an ASMT-13/15 order stands. <b>s.107</b> appeal lies against both orders, and <b>s.161</b> rectification has been used where the officer ignored returns filed in time."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "For a non-filer the cheapest defence is speed: file every pending GSTR-3B with tax, interest and late fee within 60 days of the ASMT-13, and keep proof of filing and payment; then write to the officer citing s.62(2) and ask for withdrawal to be recorded and any attachment lifted. If you are outside 120 days, rely on <i>Indubaala</i>, <i>Helmet House</i> and <i>SMM Infratech</i> in a writ or appeal.",
+      "For an ASMT-14 notice, first contest the threshold: were you really liable to register (aggregate turnover, exempt supplies, identity of the person)? Ask for the data relied on, reply within 15 days and insist on a hearing. Watch the appeal limitation — the J&K case shows how an appeal dismissed as time-barred can leave the taxpayer only the writ route."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Best judgment under s.62 vs s.63",
+    "left": {
+     "h": "Section 62 — registered non-filer",
+     "items": [
+      "Registered person who has not filed the s.39 or s.45 return",
+      "Pre-condition: GSTR-3A notice under s.46 (15 days)",
+      "Order in ASMT-13 with DRC-07 summary (Rule 100(1))",
+      "No separate show cause notice in the section",
+      "Deemed withdrawal if valid return filed within 60 days (+60 days with ₹100/day)",
+      "Five years from annual-return due date"
+     ]
+    },
+    "right": {
+     "h": "Section 63 — unregistered person",
+     "items": [
+      "Person liable to register who did not, or registration cancelled under s.29(2)",
+      "Pre-condition: ASMT-14 notice with 15 days to reply (Rule 100(2))",
+      "Order in ASMT-15 after a hearing (proviso to s.63)",
+      "Must rest on verified data about the right person (Orissa HC, 2026)",
+      "No deemed-withdrawal route; remedy is appeal or writ",
+      "Five years from annual-return due date"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Sections 62 and 63: key developments",
+     "events": [
+      {
+       "date": "24 Dec 2019",
+       "label": "Circular 129/48/2019-GST: SOP for non-filers (GSTR-3A, ASMT-13)",
+       "tone": "key"
+      },
+      {
+       "date": "3 Mar 2021",
+       "label": "Bihar Risk Management (Patna HC): s.62 order quashed for breach of natural justice",
+       "tone": "good"
+      },
+      {
+       "date": "31 Mar 2023",
+       "label": "Notification 6/2023-CT: amnesty for s.62 orders up to 28 Feb 2023",
+       "tone": "good"
+      },
+      {
+       "date": "17 Jul 2023",
+       "label": "Notification 24/2023-CT: amnesty deadline extended to 31 Aug 2023",
+       "tone": "good"
+      },
+      {
+       "date": "1 Oct 2023",
+       "label": "Window becomes 60 days + 60 days with ₹100/day (Finance Act 2023)",
+       "tone": "key"
+      },
+      {
+       "date": "16 Aug 2024",
+       "label": "Finance (No. 2) Act 2024 adds s.74A to the non obstante clauses",
+       "tone": "key"
+      },
+      {
+       "date": "16 Oct 2025",
+       "label": "SMM Infratech (All HC): no s.79 recovery on a withdrawn s.62 order",
+       "tone": "good"
+      },
+      {
+       "date": "Dec 2025",
+       "label": "Indubaala (AP HC): late returns still wipe out the s.62 order",
+       "tone": "good"
+      },
+      {
+       "date": "22 Jan 2026",
+       "label": "Srikant Das (Ori HC): s.63 order on wrong-person data quashed",
+       "tone": "good"
+      },
+      {
+       "date": "Oct 2026",
+       "label": "Queen Mira School (Mad HC): s.63 first, not a direct s.74 notice",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "key",
+       "Legislative or departmental milestone"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Statutory time windows in ss.46, 62 and 63",
+     "unit": "days",
+     "data": [
+      {
+       "label": "GSTR-3A: time to file after s.46 notice",
+       "value": 15
+      },
+      {
+       "label": "s.62(2): file valid return for deemed withdrawal",
+       "value": 60
+      },
+      {
+       "label": "s.62(2) proviso: further window (₹100/day extra late fee)",
+       "value": 60
+      },
+      {
+       "label": "ASMT-14: time to reply (Rule 100(2))",
+       "value": 15
+      }
+     ],
+     "note": "From 1 Oct 2023. Before that the s.62(2) window was 30 days with no extension."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 68",
+     "title": "Notice to non-filers",
+     "gist": "Notice under s.46 in GSTR-3A to a person who has not filed returns, giving 15 days to file."
+    },
+    {
+     "ref": "Rule 100(1)",
+     "title": "Order under s.62",
+     "gist": "Best-judgment order in ASMT-13, with a summary uploaded in DRC-07."
+    },
+    {
+     "ref": "Rule 100(2)–(3)",
+     "title": "Notice and order under s.63",
+     "gist": "ASMT-14 notice with 15 days to reply; order in ASMT-15 with summary in DRC-07."
+    },
+    {
+     "ref": "Section 47 and Section 50(1)",
+     "title": "Late fee and interest",
+     "gist": "Continue to apply even after a s.62 order is deemed withdrawn."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 06/2023-Central Tax",
+     "date": "31.03.2023",
+     "gist": "One-time amnesty: s.62 orders passed up to 28 Feb 2023 deemed withdrawn if the returns were filed with interest and late fee by the cut-off date, even after 30 days.",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/06_eng.pdf"
+    },
+    {
+     "ref": "Notification 24/2023-Central Tax",
+     "date": "17.07.2023",
+     "gist": "Extends the amnesty cut-off under Notification 6/2023 from 30 Jun 2023 to 31 Aug 2023.",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/24_eng.pdf"
+    },
+    {
+     "ref": "Notification 28/2023-Central Tax",
+     "date": "31.07.2023",
+     "gist": "Brings s.148 of the Finance Act, 2023 (60-day window and extended period in s.62(2)) into force from 1 Oct 2023."
+    },
+    {
+     "ref": "Circular 129/48/2019-GST",
+     "date": "24.12.2019",
+     "gist": "Standard operating procedure for action against non-filers of returns: alerts, GSTR-3A, best-judgment assessment and recovery."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Managing Director (Queen Mira International School) v. Union of India",
+     "court": "Madras HC (Madurai Bench)",
+     "date": "2026 (reported 18.10.2026)",
+     "cite": "2026 taxguru.in 16196 (verify)",
+     "held": "Section 74 notice to an unregistered educational institution quashed; the department must first proceed under s.63 with an ASMT-14 notice and a hearing. Liberty to start afresh; exemption claim left open.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M/s DRF Infra Builders Pvt. Ltd. v. (respondent not named in report)",
+     "court": "J&K and Ladakh HC",
+     "date": "2026 (reported 03.02.2026)",
+     "cite": "2026 TAXSCAN (HC) 277",
+     "held": "Section 63 assessment against an entity treated as unregistered set aside: the show cause notice itself showed a valid GSTIN and no proper hearing was given. Appellate order rejecting the appeal as time-barred also quashed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Srikant Das v. Joint Commissioner of State Tax (Appeal), Ganjam",
+     "court": "Orissa HC",
+     "date": "22.01.2026",
+     "cite": "—",
+     "held": "Section 63 order based on WAMIS and income-tax portal turnover that belonged to a different registered contractor with the same name quashed, with the appellate order; mechanical reliance on portal data without verifying identity is not permissible.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Indubaala Enterprises LLP v. Deputy Commissioner (ST)",
+     "court": "Andhra Pradesh HC (DB)",
+     "date": "2025 (reported 08.12.2025)",
+     "cite": "W.P. Nos. 31323, 31324 & 31330 of 2025; 2025 LiveLaw (AP) 177",
+     "held": "A s.62 best-judgment order is deemed withdrawn once the pending returns are filed with tax and late fee, even after the statutory window; the orders and DRC-07 demands are non est and no recovery can be made.",
+     "status": "Binding"
+    },
+    {
+     "name": "M/s SMM Infratech Pvt. Ltd. v. State of U.P.",
+     "court": "Allahabad HC",
+     "date": "16.10.2025",
+     "cite": "—",
+     "held": "Returns filed and tax paid within 60 days: ASMT-13 orders deemed withdrawn, so bank recovery and liens under s.79 were illegal. Department free to issue a fresh notice for any separate dues such as interest.",
+     "status": "Binding"
+    },
+    {
+     "name": "Brothers Engineering and Erectors Ltd. v. State of Andhra Pradesh",
+     "court": "Andhra Pradesh HC",
+     "date": "2025",
+     "cite": "(2025) 34 Centax 39 (A.P.)",
+     "held": "Followed Helmet House: once valid returns are filed, the best-judgment order cannot survive; the time limit in s.62(2) is not a bar to withdrawal.",
+     "status": "Binding"
+    },
+    {
+     "name": "Helmet House v. Deputy State Tax Officer",
+     "court": "Madras HC",
+     "date": "2024",
+     "cite": "(2024) 23 Centax 57 (Mad.)",
+     "held": "Best-judgment orders set aside where returns were filed after the 30-day window; the department may proceed on the filed returns.",
+     "status": "Binding"
+    },
+    {
+     "name": "Bihar Risk Management Consultancy Pvt. Ltd. v. State of Bihar",
+     "court": "Patna HC",
+     "date": "03.03.2021",
+     "cite": "CWJC No. 2097 of 2021",
+     "held": "Section 62(1) order and the appellate order quashed for breach of natural justice and remanded; appellate authority could not condone delay beyond the statutory period.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GSTR-3A",
+     "use": "Notice under s.46 to a non-filer — the pre-condition for a s.62 order."
+    },
+    {
+     "form": "ASMT-13",
+     "use": "Best-judgment assessment order under s.62."
+    },
+    {
+     "form": "ASMT-14",
+     "use": "Show cause notice under s.63 to an unregistered person (15 days to reply)."
+    },
+    {
+     "form": "ASMT-15",
+     "use": "Assessment order under s.63."
+    },
+    {
+     "form": "DRC-07",
+     "use": "Summary of the demand uploaded with the ASMT-13 or ASMT-15 order; basis for recovery."
+    },
+    {
+     "form": "GSTR-3B",
+     "use": "Filing the pending returns (with tax, interest and late fee) triggers deemed withdrawal under s.62(2)."
+    }
+   ],
+   "articles": [
+    {
+     "title": "CGST: Andhra Pradesh High Court holds best judgment assessment under Section 62 deemed withdrawn once returns filed",
+     "author": "Rajnandini Dutta",
+     "source": "LiveLaw",
+     "date": "8 Dec 2025",
+     "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/cgst-andhra-pradesh-high-court-holds-best-judgment-assessment-under-section-62-deemed-withdrawn-once-returns-filed-312559",
+     "gist": "Reports the Indubaala ruling: late filing with late fee wipes out ASMT-13 orders, and the court relied on Brothers Engineering and Helmet House."
+    },
+    {
+     "title": "Section 63 Assessment Required Before GST Recovery From Unregistered Persons: Madras HC",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "18 Oct 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/section-63-assessment-required-gst-recovery-unregistered-persons-madras-hc.html",
+     "gist": "Summarises the Queen Mira School ruling quashing a s.74 notice and sending the department back to the s.63 route."
+    },
+    {
+     "title": "J&K HC sets aside S. 63 GST Assessment Passed against Registered Entity Treated as Unregistered",
+     "author": "Navasree A.M.",
+     "source": "Taxscan",
+     "date": "3 Feb 2026",
+     "url": "https://www.taxscan.in/top-stories/jk-hc-sets-aside-s-63-gst-assessment-passed-against-registered-entity-treated-as-unregistered-1442684",
+     "gist": "A registered entity cannot be assessed as unregistered; the appellate rejection on limitation fell with the assessment."
+    },
+    {
+     "title": "Best judgment assessment u/s 63 cannot be invoked mechanically merely on the basis of portal-based data without proper verification of the identity of the taxpayer: Orissa High Court",
+     "author": "editorial",
+     "source": "TaxO",
+     "date": "30 Jan 2026",
+     "url": "https://taxo.online/latest-news/30-01-2026-best-judgment-assessment-u-s-63-cannot-be-invoked-mechanically-merely-on-the-basis-of-portal-based-data-without-proper-verification-of-the-identity-of-the-taxpayer-orissa-high-court/",
+     "gist": "Facts and outcome of Srikant Das: a same-name mix-up in WAMIS data led to the order being quashed."
+    },
+    {
+     "title": "Belated filing of GST return automatically nullifies best judgment assessment issued u/s 62: Madras HC",
+     "author": "Advika Dwivedi",
+     "source": "Taxscan",
+     "date": "23 Nov 2025",
+     "url": "https://www.taxscan.in/top-stories/belated-filing-of-gst-return-automatically-nullifies-best-judgment-assessment-issued-us-62-madras-hc-1438117",
+     "gist": "Madurai Bench directs adjustment of amounts collected and lifting of bank attachment once returns were filed late."
+    }
+   ],
+   "checklist": [
+    "On receiving GSTR-3A, file the pending return within 15 days — it removes the s.62 trigger altogether.",
+    "If an ASMT-13 order issues, note the date of service and file every pending GSTR-3B with full tax within 60 days (or within the next 60 days with ₹100/day extra late fee).",
+    "Pay interest under s.50(1) and late fee under s.47 — withdrawal does not cover them.",
+    "Write to the officer recording the deemed withdrawal and seek release of any bank attachment under s.79; cite SMM Infratech and Indubaala if refused.",
+    "Check the five-year limit from the annual-return due date for both s.62 and s.63 orders.",
+    "For an ASMT-14 notice, test the threshold: liability to register, correct identity, correct turnover data; ask for the data relied on.",
+    "Reply to ASMT-14 within 15 days and insist on a personal hearing before ASMT-15.",
+    "If a s.73/74 notice goes straight to an unregistered person, consider the Queen Mira (Mad HC) objection and file any appeal within limitation."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — GST (Acts, Rules, notifications)",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "CBIC Tax Information portal",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "GST Council — Notification 06/2023-Central Tax",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/06_eng.pdf"
+    },
+    {
+     "t": "GST Council — Notification 24/2023-Central Tax",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/24_eng.pdf"
+    },
+    {
+     "t": "BharatTax — Section 62 with amendment notes",
+     "url": "https://bharattax.co/gst/cgst-act/section/62"
+    },
+    {
+     "t": "BharatTax — Section 63 with amendment notes",
+     "url": "https://bharattax.co/gst/cgst-act/section/63"
+    },
+    {
+     "t": "LiveLaw — Indubaala Enterprises (AP HC)",
+     "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/cgst-andhra-pradesh-high-court-holds-best-judgment-assessment-under-section-62-deemed-withdrawn-once-returns-filed-312559"
+    },
+    {
+     "t": "TaxO — SMM Infratech (Allahabad HC)",
+     "url": "https://taxo.online/latest-news/04-11-2025-withdrawal-of-best-judgment-assessment-under-section-622-nullifies-recovery-under-section-79-allahabad-high-court/"
+    },
+    {
+     "t": "Patna HC — Bihar Risk Management Consultancy (Indian Kanoon)",
+     "url": "https://future.indiankanoon.org/doc/117704049/"
+    }
+   ]
+  },
+  {
+   "id": "it-80",
+   "date": "2026-12-15",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "80",
+   "title": "Fair market value deemed to be full value of consideration in certain cases",
+   "chapter": "Chapter IV — Computation of Total Income (Capital gains)",
+   "old1961": "Section 50D of the Income-tax Act, 1961 (inserted by the Finance Act, 2012 with effect from AY 2013-14). The wording is carried over in substance. The case law below was decided under s.50D, or under ss.45 and 48 before s.50D existed, and is carried over on that basis.",
+   "tags": [
+    "Capital gains",
+    "Full value of consideration",
+    "Fair market value",
+    "Section 50D",
+    "Joint development",
+    "Exchange",
+    "Computation failure",
+    "Section 72"
+   ],
+   "summary": "Section 80 fills a gap in the capital gains computation: if the consideration for transferring a capital asset is not ascertainable or cannot be determined, the asset's fair market value on the date of transfer is deemed to be the full value of consideration. It carries forward s.50D of the 1961 Act, which Parliament added in 2012 after Advance Rulings such as Amiantit, Dana Corporation and Goodyear held that transfers with no determinable consideration escaped tax because the s.48 computation failed (the B.C. Srinivasa Setty principle). It is a narrow rule: it does not let the officer replace a stated price with market value (Gujarat Fluorochemicals, ITAT Ahmedabad), which is the job of specific provisions such as s.78 (land and buildings) and s.79 (unquoted shares). Its main modern use is consideration in kind, especially joint development agreements, where the Karnataka HC (Shankar Vittal Motor, 2021) and ITAT Bengaluru (L.K. Trust, Jun 2026) have used fair market value or guideline value, not the developer's construction cost.",
+   "glance": [
+    {
+     "k": "Trigger",
+     "v": "Consideration received or accruing on transfer of a capital asset is not ascertainable or cannot be determined"
+    },
+    {
+     "k": "Deeming",
+     "v": "Fair market value of the asset on the date of transfer = full value of consideration"
+    },
+    {
+     "k": "Head",
+     "v": "Only for computing income under 'Capital gains' (computation under s.72)"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.50D (from AY 2013-14) — see Mapping"
+    },
+    {
+     "k": "What it does not do",
+     "v": "Does not replace a stated but low price — that is s.78 (stamp value) or s.79 (unquoted shares)"
+    },
+    {
+     "k": "Typical uses",
+     "v": "Barter or exchange, joint development for built-up area, transfers in kind in reorganisations"
+    }
+   ],
+   "text": [
+    {
+     "sub": "80",
+     "t": "If the consideration received or accruing from the transfer of a capital asset is not ascertainable or cannot be determined, its fair market value on the date of transfer shall be deemed to be the full value of consideration received or accruing as a result of such transfer for the purposes of computing income under the head \"Capital gains\"."
+    }
+   ],
+   "textNote": "Reproduced from the section page on the Income Tax Department's portal, as read on 15 Dec 2026; the section has no sub-sections or Explanation. The 1961 version (s.50D) spoke of a transfer 'by an assessee' and of 'the said asset'; the substance is unchanged. Fair market value takes its meaning from the definitions section of the 2025 Act (1961: s.2(22B)) — verify the clause number before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: rescuing the computation, not policing the price",
+     "p": [
+      "Capital gains are computed as full value of consideration minus cost (s.72; 1961: s.48). Since <i>B.C. Srinivasa Setty</i> (SC, 1981), if any element of that computation cannot be worked out, the charge itself fails. Before 2012, Advance Rulings applied this to the consideration side: in <i>Amiantit</i>, <i>Dana Corporation</i> and <i>Goodyear</i>, transfers in group reorganisations for no determinable consideration were held not taxable. The Memorandum to the Finance Bill 2012 proposed s.50D to close that gap by substituting fair market value where consideration is unascertainable.",
+      "The section therefore answers one question only — <b>what is the consideration when none can be fixed?</b> It does not touch the cost side, so a computation can still fail where cost is truly indeterminable (as with self-generated assets not covered by the deemed-nil cost rules)."
+     ]
+    },
+    {
+     "h": "2. 'Not ascertainable or cannot be determined' — the narrow gateway",
+     "p": [
+      "The trigger is unascertainability, not inadequacy. <i>George Henderson</i> (SC, 1967) holds that 'full value of consideration' means the full price actually received, not market value. Following that, ITAT Ahmedabad in <i>Gujarat Fluorochemicals</i> refused to apply s.50D to a stated ₹1 crore sale of a business to a subsidiary even though the buyer revalued the assets two days later: a stated consideration existed, so FMV could not be substituted.",
+      "Where Parliament wanted market value to override a stated price, it said so specifically: stamp-duty value for land and buildings (s.78; 1961: s.50C), FMV for unquoted shares (s.79; 1961: s.50CA), and FMV rules for slump sales (s.77; 1961: s.50B). Section 80 should be read as the residual rule for the cases those provisions do not reach."
+     ]
+    },
+    {
+     "h": "3. Consideration in kind: exchanges and joint development",
+     "p": [
+      "The commonest real use is consideration received in kind — shares, bonds, another asset, or built-up area. In a joint development agreement the owner gives land and receives flats. The Karnataka HC in <i>Shankar Vittal Motor</i> (2021) held, for years before s.50D, that the developer's construction cost is not the measure and that guideline value is an appropriate proxy; it said s.50D 'throws some light' on the approach. ITAT Bengaluru in <i>L.K. Trust</i> (9 Jun 2026) applied s.50D with s.43CA and s.45(2) to value built-up space at FMV and accepted the assessee's figure. ITAT Visakhapatnam in <i>Sitha Mahalakshmi Katamaneni</i> (reported Nov 2026) also rejected construction cost and accepted FMV on the transfer date.",
+      "<i>Whose</i> value? The section says 'its fair market value' — the FMV of the asset transferred. In an exchange, the value of what is received is often used as evidence of that FMV. Keep a valuation of the asset given up as of the transfer date; that is what the section measures."
+     ]
+    },
+    {
+     "h": "4. Nil consideration and reorganisations",
+     "p": [
+      "Does s.80 reach a transfer for <b>nil</b> consideration? The better view is that nil is an ascertained figure, not an unascertainable one, so the section does not apply as such; transfers that are gifts are excluded from 'transfer' anyway (s.70; 1961: s.47(iii)), and the recipient may be taxed under the income-from-other-sources rules. The department has argued that 'consideration' in a group restructuring includes unquantified commercial benefits; s.80 is its tool where it can show some consideration exists but cannot be measured. This remains fact-specific and largely untested in the higher courts.",
+      "Exchanges of an undertaking for bonds or shares (the <i>Bharat Bijlee</i> line, where s.50B was held not to apply because there was no 'sale') are the classic computation-failure cases. After s.50D, and now s.80, the department will argue the FMV of the undertaking supplies the missing consideration; the counter is that the specific slump-sale code in s.77 governs undertakings. <i>Verify</i> the current treatment of slump exchange under s.77 before advising."
+     ]
+    },
+    {
+     "h": "5. Interaction with other provisions",
+     "p": [
+      "<b>s.67</b> (charge) and <b>s.72</b> (computation) supply the frame. <b>s.78/s.79</b> displace stated consideration for land, buildings and unquoted shares; s.80 operates only where there is no ascertainable figure to compare. <b>s.77</b> (slump sale) has its own FMV mechanism. Specific deeming provisions on firms and LLPs (the 1961 s.45(3)/(4) and s.9B successors) prevail over the general rule. In the transferee's hands, the deemed FMV is not automatically its cost — check the cost-of-acquisition rules in s.73 and s.90."
+     ]
+    },
+    {
+     "h": "6. Practical risk",
+     "p": [
+      "The main risk is the officer invoking s.80 where a price exists but looks low; resist it on <i>George Henderson</i> and <i>Gujarat Fluorochemicals</i> and steer the debate to s.78/79 if they apply. The second risk is the officer using the developer's construction cost or a later-year value in JDA cases; <i>Shankar Vittal Motor</i>, <i>L.K. Trust</i> and <i>Sitha Mahalakshmi</i> support FMV or guideline value on the transfer date. Get a registered valuer's report dated to the transfer, and document why the consideration could not be fixed."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Does s.80 replace the consideration?",
+    "steps": [
+     {
+      "label": "Is there a transfer of a capital asset?",
+      "ref": "ss.2, 67, 70",
+      "fail": "No transfer (e.g. gift or exempt transfer under s.70) → no capital gains computation"
+     },
+     {
+      "label": "Is the consideration ascertainable in money?",
+      "ref": "s.72; George Henderson",
+      "fail": "Yes → use actual consideration; s.80 does not apply (Gujarat Fluorochemicals)"
+     },
+     {
+      "label": "Does a specific rule already fix the value?",
+      "ref": "ss.77, 78, 79",
+      "fail": "Yes → apply slump-sale, stamp-value or unquoted-share rule instead"
+     },
+     {
+      "label": "Determine FMV of the asset on the date of transfer",
+      "ref": "s.80; definition of FMV",
+      "fail": "No reliable evidence → obtain a valuation report; guideline value is a common proxy"
+     }
+    ],
+    "end": "FMV is the full value of consideration; deduct cost and expenses under s.72"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "From computation failure to deemed FMV",
+     "events": [
+      {
+       "date": "1967",
+       "label": "George Henderson (SC): full value of consideration means price actually received",
+       "tone": "key"
+      },
+      {
+       "date": "1981",
+       "label": "B.C. Srinivasa Setty (SC): if computation fails, no charge",
+       "tone": "good"
+      },
+      {
+       "date": "2010–2011",
+       "label": "AAR in Amiantit, Dana Corporation, Goodyear: no determinable consideration, no tax",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2013",
+       "label": "s.50D in force (AY 2013-14): FMV deemed consideration",
+       "tone": "bad"
+      },
+      {
+       "date": "Sep 2018",
+       "label": "Gujarat Fluorochemicals (ITAT Ahd): s.50D cannot override a stated price",
+       "tone": "good"
+      },
+      {
+       "date": "1 Dec 2021",
+       "label": "Shankar Vittal Motor (Kar HC): guideline value, not construction cost, in JDA",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force; s.80 carries over s.50D",
+       "tone": "key"
+      },
+      {
+       "date": "9 Jun 2026",
+       "label": "L.K. Trust (ITAT Bang): s.50D used to value JDA space at FMV",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "bad",
+       "Pro-revenue"
+      ],
+      [
+       "key",
+       "Legislative or leading-case milestone"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Which rule values the consideration?",
+     "cols": [
+      "Consideration fixed in money",
+      "s.80 can apply",
+      "Specific rule may apply"
+     ],
+     "rows": [
+      {
+       "label": "Sale at stated price below market (land/building)",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Sale at stated price below market (unquoted shares)",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Sale at stated price below market (other assets)",
+       "v": [
+        "yes",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Exchange of an asset for another asset",
+       "v": [
+        "no",
+        "yes",
+        "—"
+       ]
+      },
+      {
+       "label": "Land given under JDA for built-up area",
+       "v": [
+        "no",
+        "yes",
+        "mid"
+       ]
+      },
+      {
+       "label": "Undertaking transferred for shares or bonds",
+       "v": [
+        "no",
+        "mid",
+        "mid"
+       ]
+      },
+      {
+       "label": "Transfer for nil consideration (not a gift)",
+       "v": [
+        "mid",
+        "mid",
+        "mid"
+       ]
+      }
+     ],
+     "note": "Our reading of the section and the case law, not an official classification. 'mid' = contested or depends on facts (e.g. s.43CA for stock-in-trade, s.77 for slump transfers)."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.50D — FMV deemed full value of consideration",
+     "new": "s.80",
+     "note": "Substance unchanged; wording simplified"
+    },
+    {
+     "old": "s.48 — mode of computation",
+     "new": "s.72",
+     "note": "Computation frame within which s.80 operates"
+    },
+    {
+     "old": "s.50C — stamp duty value for land or building",
+     "new": "s.78",
+     "note": "Specific rule for stated but low consideration"
+    },
+    {
+     "old": "s.50CA — FMV for unquoted shares",
+     "new": "s.79",
+     "note": "Specific rule for stated but low consideration"
+    },
+    {
+     "old": "s.50B — slump sale",
+     "new": "s.77",
+     "note": "Own valuation mechanism for undertakings"
+    },
+    {
+     "old": "s.45 — charge",
+     "new": "s.67",
+     "note": "Charging section"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026 — valuation rules",
+     "title": "Fair market value",
+     "gist": "Rules prescribing FMV for shares, securities and other property (1962 Rules: rule 11UA) are relevant evidence of FMV; verify the corresponding rule number in the 2026 Rules."
+    }
+   ],
+   "notifications": [],
+   "cases": [
+    {
+     "name": "L.K. Trust v. Deputy Commissioner of Income-tax",
+     "court": "ITAT Bengaluru ('A' Bench)",
+     "date": "09.06.2026",
+     "cite": "IT Appeal Nos. 1147 & 1375 (Bang) of 2025; AY 2018-19",
+     "held": "In a JDA, the consideration is the built-up space received valued at FMV, not the developer's construction cost; s.50D read with ss.43CA and 45(2) applied, and the assessee's FMV accepted. Revenue's appeal dismissed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sitha Mahalakshmi Katamaneni v. ITO",
+     "court": "ITAT Visakhapatnam",
+     "date": "2026 (reported 01.11.2026)",
+     "cite": "AY 2015-16",
+     "held": "Capital gains on a JDA computed on FMV of the property at the transfer date; developer's later construction expenditure rejected and ₹2.29 crore addition deleted. Section 50D not shown as discussed in the report.",
+     "status": "Related"
+    },
+    {
+     "name": "Pr. CIT v. M/s Shankar Vittal Motor Co. Ltd.",
+     "court": "Karnataka HC",
+     "date": "01.12.2021",
+     "cite": "ITA No. 11 of 2017 (with ITA No. 653 of 2016)",
+     "held": "For pre-2013 years, guidance value adopted as consideration for land given under JDA; construction cost rejected. Section 50D, though not applicable, 'throws some light' on the computation.",
+     "status": "Binding"
+    },
+    {
+     "name": "Gujarat Fluorochemicals Ltd. v. (Revenue)",
+     "court": "ITAT Ahmedabad",
+     "date": "2018 (reported 04.09.2018)",
+     "cite": "ITA No. 805/Ahd/2017 and 2744/Ahd/2017",
+     "held": "Section 50D cannot replace a stated consideration with FMV unless the consideration is indeterminate or unascertainable; buyer's later revaluation irrelevant.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Goodyear Tire & Rubber Co., In re",
+     "court": "AAR",
+     "date": "2011",
+     "cite": "(2011) 334 ITR 69 (AAR)",
+     "held": "A notional or indeterminable gain is not chargeable; transfer of shares for no consideration in a reorganisation not taxable. One of the rulings that prompted s.50D.",
+     "status": "Overridden"
+    },
+    {
+     "name": "Amiantit International Holding Ltd., In re",
+     "court": "AAR",
+     "date": "2010",
+     "cite": "(2010) 322 ITR 678 (AAR)",
+     "held": "Transfer of shares to a group company without consideration: hoped-for business benefits are not ascertainable consideration, so ss.45 and 48 do not apply. Legislative response: s.50D.",
+     "status": "Overridden"
+    },
+    {
+     "name": "Dana Corporation, In re",
+     "court": "AAR",
+     "date": "2010",
+     "cite": "(2010) 321 ITR 178 (AAR)",
+     "held": "Transfer of shares in a group reorganisation for no determinable consideration not chargeable to capital gains. Legislative response: s.50D.",
+     "status": "Overridden"
+    },
+    {
+     "name": "Sunil Siddharthbhai v. CIT",
+     "court": "Supreme Court",
+     "date": "1985",
+     "cite": "(1985) 156 ITR 509 (SC)",
+     "held": "Contribution of shares to a firm as capital: the consideration was not determinable at the time, so no capital gain arose. Overridden for firms by the 1961 s.45(3) from AY 1988-89.",
+     "status": "Overridden"
+    },
+    {
+     "name": "CIT v. B.C. Srinivasa Setty",
+     "court": "Supreme Court",
+     "date": "1981",
+     "cite": "(1981) 128 ITR 294 (SC)",
+     "held": "Sections 45 and 48 are an integrated code; where the computation cannot be made (there, cost of self-generated goodwill), the charge fails. Still governs failures on the cost side.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. George Henderson & Co. Ltd.",
+     "court": "Supreme Court",
+     "date": "1967",
+     "cite": "(1967) 66 ITR 622 (SC)",
+     "held": "'Full value of consideration' means the full price actually received, not the market value of the asset — the basis for limiting s.80 to unascertainable consideration.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Return of income — Schedule Capital Gains",
+     "use": "Report the deemed FMV as full value of consideration where s.80 applies (forms under the 2025 Act; verify the notified form for tax year 2026-27)."
+    },
+    {
+     "form": "Valuation report from a registered valuer",
+     "use": "Evidence of FMV of the asset on the date of transfer."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Analysis of provisions of section 50D of Income Tax Act, 1961",
+     "author": "FCS Deepak P. Singh",
+     "source": "itatonline.org",
+     "date": "27 Aug 2022",
+     "url": "https://itatonline.org/digest/articles/analysis-of-provisions-of-section-50d-of-income-tax-act-1961/",
+     "gist": "Traces the AAR rulings that led to s.50D and discusses how it interacts with s.50C and the deemed-nil cost rules."
+    },
+    {
+     "title": "Consideration for transfer cannot be replaced by fair market value by invoking provisions of section 50D unless the same is indeterminate or unascertainable",
+     "author": "Nexdigm",
+     "source": "Mondaq",
+     "date": "4 Sep 2018",
+     "url": "https://www.mondaq.com/india/tax-authorities/732872/consideration-for-transfer-cannot-be-replaced-by-fair-market-value-by-invoking-provisions-of-section-50d-unless-the-same-is-indeterminate-or-unascertainable",
+     "gist": "Explains Gujarat Fluorochemicals: a stated price blocks s.50D even in a related-party transfer."
+    },
+    {
+     "title": "JDA Capital Gains Must Reflect Fair Market Value on Transfer Date: ITAT Visakhapatnam",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "1 Nov 2026",
+     "url": "https://taxguru.in/income-tax/jda-capital-gains-reflect-fair-market-transfer-date-itat-visakhapatnam.html",
+     "gist": "Reports a 2026 ruling rejecting the developer's later construction cost as the measure of consideration in a JDA."
+    },
+    {
+     "title": "Fair Market Value Of JDA Built-Up Area Determines Consideration",
+     "author": "editorial",
+     "source": "TaxHeal",
+     "date": "19 Aug 2026",
+     "url": "https://www.taxheal.com/and-waseem-ahmed-accountant-member-15.html",
+     "gist": "Reproduces and summarises L.K. Trust, where s.50D was applied to value built-up area received under a JDA."
+    },
+    {
+     "title": "Mumbai Tribunal: No capital gains on conversion to LLP if computation mechanism fails",
+     "author": "editorial",
+     "source": "Up North Advisors",
+     "date": "17 Jun 2025",
+     "url": "https://upnorthadvisors.in/mumbai-tribunal-no-capital-gains-on-conversion-to-llp-if-computation-mechanism-fails/",
+     "gist": "A computation-failure ruling on a company-to-LLP conversion, with a note that s.50D was not addressed."
+    }
+   ],
+   "checklist": [
+    "First ask whether a consideration is stated or fixable in money; if yes, s.80 does not apply.",
+    "If the asset is land or a building, unquoted shares or an undertaking, check s.78, s.79 or s.77 before s.80.",
+    "For exchanges and JDAs, identify the date of transfer (possession under the agreement, s.2(47)-type tests) — FMV is taken on that date.",
+    "Obtain a registered valuer's report or guideline value for the asset transferred, dated to the transfer.",
+    "Resist use of the developer's construction cost or later-year values; cite Shankar Vittal Motor and L.K. Trust.",
+    "Record why consideration could not be determined (contract terms, contingent or in-kind consideration).",
+    "For group reorganisations with no stated price, check exemptions under s.70 before computing anything.",
+    "Report the deemed consideration correctly in the capital gains schedule of the return."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 80, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-80-115"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://incometaxindia.gov.in/income-tax-act-2025"
+    },
+    {
+     "t": "Section-wise comparison of the 2025 and 1961 Acts (Chapter IV)",
+     "url": "https://www.aubsp.com/section-wise-comparison-between-income-tax-act-2025-and-income-tax-act-1961/4/"
+    },
+    {
+     "t": "Karnataka HC — Shankar Vittal Motor (CaseMine)",
+     "url": "https://www.casemine.com/judgement/in/61c2a8329fca1942b75d806a"
+    },
+    {
+     "t": "itatonline — Analysis of s.50D",
+     "url": "https://itatonline.org/digest/articles/analysis-of-provisions-of-section-50d-of-income-tax-act-1961/"
+    },
+    {
+     "t": "TaxHeal — L.K. Trust (ITAT Bengaluru)",
+     "url": "https://www.taxheal.com/and-waseem-ahmed-accountant-member-15.html"
+    }
+   ]
   }
  ],
  "updates": [
@@ -22250,11 +23178,20 @@
      "url": "https://www.jurishour.in/direct-tax/forex-gain-loss-international-transaction-operating-profit-tnmm/"
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Karnataka HC (reported 14 Dec 2026; parties and bench not named in report — verify): GST adjudication order and bank attachment notices against the legal heirs of a deceased registered taxpayer set aside; the heirs must first get a proper chance to answer the specific grounds on which they are asked to pay.",
+     "url": "https://www.jurishour.in/gst/gst-demand-bank-attachment-against-legal-heirs/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "62–63",
    "65",
    "67",
    "73",
@@ -22278,7 +23215,6 @@
    "171"
   ],
   "IT": [
-   "80",
    "92",
    "102",
    "106",
