@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-15",
+ "lastUpdated": "2026-12-16",
  "entries": [
   {
    "id": "gst-16",
@@ -22502,6 +22502,1047 @@
      "url": "https://www.taxheal.com/and-waseem-ahmed-accountant-member-15.html"
     }
    ]
+  },
+  {
+   "id": "gst-65",
+   "date": "2026-12-16",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "65",
+   "title": "Audit by tax authorities",
+   "chapter": "Chapter XIII — Audit",
+   "tags": [
+    "Departmental audit",
+    "ADT-01",
+    "ADT-02",
+    "Rule 101",
+    "Same-officer bar",
+    "Cancelled registration",
+    "Limitation",
+    "Section 74A"
+   ],
+   "summary": "Section 65 lets the Commissioner, or an officer he authorises, audit any registered person at the business premises or in the tax office. The fixed points are 15 working days' notice (ADT-01), completion within three months of 'commencement' (extendable by up to six months), and findings within 30 days of conclusion (ADT-02). An audit finding is not a demand: tax can be recovered only after action under s.73, 74 or 74A. Three questions dominate the 2026 rulings. Who may adjudicate: the Karnataka HC has repeatedly held that the audit officer cannot decide the resulting demand (Amit Engineering Works, 30 Oct 2026; Ravikumar Kattimani, 23 Nov 2026). When the three months start: the Gujarat HC (Hubergroup) and Kerala HC (Alleppey Company) count from the actual start at the premises where that is later. And whether a cancelled registrant can be audited: the Bombay and Delhi HCs say yes, the Madras HC said no.",
+   "glance": [
+    {
+     "k": "Who and where — s.65(1), (2)",
+     "v": "Commissioner or an officer authorised by general or specific order; at the place of business or in the officer's office"
+    },
+    {
+     "k": "Notice — s.65(3)",
+     "v": "At least 15 working days before the audit, in Form GST ADT-01 (Rule 101(2))"
+    },
+    {
+     "k": "Time limit — s.65(4)",
+     "v": "3 months from commencement; Commissioner may extend by up to 6 months with written reasons"
+    },
+    {
+     "k": "Commencement (Explanation)",
+     "v": "Later of (a) records being made available and (b) actual institution of audit at the place of business"
+    },
+    {
+     "k": "Findings — s.65(6)",
+     "v": "Within 30 days of conclusion, with reasons and the taxpayer's rights and obligations, in Form GST ADT-02 (Rule 101(5))"
+    },
+    {
+     "k": "Consequence — s.65(7)",
+     "v": "Action under s.73, 74 or 74A may follow; ADT-02 by itself creates no recoverable demand"
+    }
+   ],
+   "text": [
+    {
+     "sub": "65(1)",
+     "t": "The Commissioner or any officer authorised by him, by way of a general or a specific order, may undertake audit of any registered person for such period, at such frequency and in such manner as may be prescribed."
+    },
+    {
+     "sub": "65(2)",
+     "t": "The officers referred to in sub-section (1) may conduct audit at the place of business of the registered person or in their office."
+    },
+    {
+     "sub": "65(3)",
+     "t": "The registered person shall be informed by way of a notice not less than fifteen working days prior to the conduct of audit in such manner as may be prescribed."
+    },
+    {
+     "sub": "65(4)",
+     "t": "[Condensed] The audit shall be completed within three months from the date of commencement of the audit. Proviso: where the Commissioner is satisfied that it cannot be completed in that time, he may, for reasons recorded in writing, extend the period by not more than six months. Explanation: 'commencement of audit' means the date on which the records and other documents called for are made available by the registered person, or the actual institution of audit at the place of business, whichever is later."
+    },
+    {
+     "sub": "65(5)",
+     "t": "[Condensed] During the audit, the authorised officer may require the registered person (i) to give him the necessary facility to verify books of account or other documents; and (ii) to furnish information and render assistance for timely completion of the audit."
+    },
+    {
+     "sub": "65(6)",
+     "t": "[Condensed] On conclusion of the audit, the proper officer shall, within thirty days, inform the registered person whose records are audited about the findings, his rights and obligations and the reasons for the findings."
+    },
+    {
+     "sub": "65(7)",
+     "t": "[Condensed] Where the audit results in detection of tax not paid or short paid or erroneously refunded, or input tax credit wrongly availed or utilised, the proper officer may initiate action under section 73 or section 74 [or section 74A]."
+    }
+   ],
+   "textNote": "The CBIC portal could not be opened for this study, so sub-sections (4) to (7) are condensed and the wording of (1) to (3) should be checked against the linked CBIC page before quoting. The reference to s.74A follows the Finance (No. 2) Act, 2024 changes (FY 2024-25 onwards).",
+   "interpretation": [
+    {
+     "h": "1. Purpose: verification in a self-assessed tax",
+     "p": [
+      "GST runs on self-assessment, so the Act gives the department four ways to check a return: scrutiny (s.61), departmental audit (s.65), special audit by a nominated chartered or cost accountant (s.66), and inspection or search (s.67). Section 65 is the planned, books-based check. It needs no suspicion of evasion, but in return the taxpayer gets notice, a time limit and reasoned findings.",
+      "Rule 101(1) fixes the period of audit as a financial year, part of one, or multiples. The Model All India GST Audit Manual 2023, prepared by a Committee of Officers, recommends risk-based selection with a random element. It is guidance for officers, not law."
+     ]
+    },
+    {
+     "h": "2. When does the three-month clock start?",
+     "p": [
+      "The Explanation picks the <b>later</b> of two dates: records made available, or actual institution of the audit at the place of business. In <i>Hubergroup India</i> (Gujarat HC, reported Oct 2026) the first ADT-01 was issued in June 2022, records were given in 2022, the visit took place on 19 Jun 2024 and ADT-02 was issued on 2 Aug 2024. The Court counted from the visit, held the audit in time and declined to quash eight s.74 notices. It did observe that missing documents should be pointed out promptly. <i>Alleppey Company</i> (Kerala HC, reported Oct 2026) also counted from the first day at the premises, 24 May 2024.",
+      "The practical result is uncomfortable: a slow department can start the clock late. The taxpayer's protection is paper. A dated, itemised acknowledgement of records, and a letter asking the officer to list anything still pending, limits any later claim that records were incomplete. The outer limit is nine months, and the extension needs the Commissioner's recorded reasons, so ask for a copy."
+     ]
+    },
+    {
+     "h": "3. Draft observations must be answered before findings are final",
+     "p": [
+      "Rule 101(4) lets the officer inform the taxpayer of discrepancies, and requires the reply to be considered before findings are finalised. In <i>Alleppey Company</i> the department issued a show cause notice on 31 Jul 2024, while the taxpayer's request for more time was undecided and before the final report of 3 Sep 2024. The Kerala HC quashed both the notice and the final report and sent the audit back to the stage of objections.",
+      "So the sequence is: draft observations, reply, consideration, ADT-02, and only then a notice under s.73, 74 or 74A. A notice that comes before ADT-02 is open to challenge."
+     ]
+    },
+    {
+     "h": "4. Can the audit officer also adjudicate?",
+     "p": [
+      "The Karnataka HC has built a consistent line: the officer who raised the audit objections should not decide them. It starts from <i>Presidency Builders</i> (W.P. 28539/2025, 10 Nov 2025) and continues in <i>Sali Basavaraj</i>, <i>Amit Engineering Works</i> (30 Oct 2026) and <i>Ravikumar Nagappa Kattimani</i> (23 Nov 2026). The basis is natural justice: no one should judge his own cause. In <i>Amit Engineering</i> the point succeeded even though it had not been raised before the appellate authority.",
+      "<b>Limits of the argument.</b> The usual relief is a remand to a different officer from the stage of replying to the notice, with all merits open, and in several cases a deposit of 10% of the tax. It is not a final win. The rulings concern State officers in Karnataka; nothing in s.65 itself states the bar, and other High Courts may see it differently. We found no Supreme Court ruling on the point."
+     ]
+    },
+    {
+     "h": "5. Audit after cancellation of registration",
+     "p": [
+      "Section 65(1) speaks of 'any registered person'. The Madras HC in <i>Tvl. Raja Stores</i> (2023) read this literally and quashed an audit notice issued after cancellation, leaving assessment under ss.73 and 74 open. The Bombay HC in <i>LJ-Victoria Properties</i> (19 Nov 2024) disagreed: s.29(3) preserves liabilities for earlier periods, so years in which the person was registered can be audited. The Delhi HC in <i>Oyster Steel and Iron</i> (30 Oct 2026) went further and upheld an audit notice running to 31 Mar 2021 although cancellation took effect from 31 Dec 2019, adding that the audit does not itself establish liability for the later period.",
+      "Outside Tamil Nadu, the weight of authority now favours the department. A taxpayer who has closed the business should still keep records for the retention period under s.36."
+     ]
+    },
+    {
+     "h": "6. ADT-02 is not a demand",
+     "p": [
+      "Section 65(7) says the officer 'may initiate action' under the demand sections. In <i>SVS Aqua Technologies</i> (Bombay HC, reported Sep 2026) the department accepted, and the Court recorded, that an ADT-02 communication only informs the taxpayer of findings and that further action under the Act must follow. A recovery letter based only on audit paras can be answered with this case.",
+      "Payment at the ADT-02 stage still has value. Voluntary payment through DRC-03 before a notice can close an item with lower or no penalty, depending on whether s.73, 74 or 74A applies. Accept only what is truly payable: say item by item what is accepted and what is disputed, so a payment is not read as a general admission."
+     ]
+    },
+    {
+     "h": "7. Interaction and practical risk",
+     "p": [
+      "Audit does not extend limitation. For FY 2023-24 and earlier, the clocks in ss.73(10) and 74(10) keep running; for FY 2024-25 onwards, s.74A sets its own limits for notice and order. Audits that end close to the deadline often produce rushed notices, which is where natural justice and wrong-section objections (s.74 without fraud) usually succeed.",
+      "The largest avoidable risk is inconsistency: different figures given to the GST auditor, the statutory auditor and the income-tax department. Reconcile GSTR-1, 3B, 9 and 9C with the financial statements before the first visit. Multi-State groups should align replies across GSTINs, because one State's audit para often travels to the others."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "A s.65 audit from notice to demand",
+    "steps": [
+     {
+      "label": "ADT-01 served at least 15 working days before the audit",
+      "ref": "s.65(3); Rule 101(2)",
+      "fail": "Short notice → object in writing and ask for a new date"
+     },
+     {
+      "label": "Records given and audit instituted: the later date starts the clock",
+      "ref": "s.65(4) Explanation; Hubergroup",
+      "fail": "No acknowledgement of records → dispute over the start date"
+     },
+     {
+      "label": "Draft observations, taxpayer's reply, reply considered",
+      "ref": "Rule 101(4); Alleppey Company",
+      "fail": "Reply not considered, or notice issued first → findings and notice open to challenge"
+     },
+     {
+      "label": "Audit completed within 3 months (up to 9 with extension)",
+      "ref": "s.65(4)",
+      "fail": "No recorded extension → raise limitation"
+     },
+     {
+      "label": "ADT-02 with findings and reasons within 30 days",
+      "ref": "s.65(6); Rule 101(5)",
+      "fail": "No discrepancy → audit closes"
+     },
+     {
+      "label": "Notice under s.73, 74 or 74A, decided by a different officer",
+      "ref": "s.65(7); Presidency Builders; Amit Engineering",
+      "fail": "Same officer adjudicates → remand likely in Karnataka"
+     }
+    ],
+    "end": "Tax is recoverable only after an adjudication order, not on ADT-02"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Section 65 in the High Courts",
+     "events": [
+      {
+       "date": "2023",
+       "label": "Tvl. Raja Stores (Mad HC): no audit once registration is cancelled",
+       "tone": "good"
+      },
+      {
+       "date": "19 Nov 2024",
+       "label": "LJ-Victoria Properties (Bom HC): cancelled registrant can be audited for registered years",
+       "tone": "bad"
+      },
+      {
+       "date": "10 Nov 2025",
+       "label": "Presidency Builders (Kar HC): audit officer should not adjudicate own objections",
+       "tone": "good"
+      },
+      {
+       "date": "Sep 2026 (reported)",
+       "label": "SVS Aqua (Bom HC): ADT-02 only communicates findings; further action needed",
+       "tone": "key"
+      },
+      {
+       "date": "Oct 2026 (reported)",
+       "label": "Alleppey Company (Ker HC): notice issued before final findings quashed",
+       "tone": "good"
+      },
+      {
+       "date": "Oct 2026 (reported)",
+       "label": "Hubergroup (Guj HC): three months run from the actual visit",
+       "tone": "bad"
+      },
+      {
+       "date": "30 Oct 2026",
+       "label": "Oyster Steel (Del HC): retrospective cancellation does not defeat audit",
+       "tone": "bad"
+      },
+      {
+       "date": "30 Oct 2026",
+       "label": "Amit Engineering Works (Kar HC): same-officer point allowed though not raised in appeal",
+       "tone": "good"
+      },
+      {
+       "date": "23 Nov 2026",
+       "label": "Ravikumar Kattimani (Kar HC): demand and second notice set aside",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "bad",
+       "Pro-revenue"
+      ],
+      [
+       "key",
+       "Clarification"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Four verification routes compared",
+     "cols": [
+      "Scrutiny s.61",
+      "Audit s.65",
+      "Special audit s.66",
+      "Search s.67"
+     ],
+     "rows": [
+      {
+       "label": "Needs 'reasons to believe' evasion",
+       "v": [
+        "no",
+        "no",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Advance notice built into the section",
+       "v": [
+        "no",
+        "yes",
+        "mid",
+        "no"
+       ]
+      },
+      {
+       "label": "Time limit to finish in the section",
+       "v": [
+        "no",
+        "yes",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Done by an outside professional",
+       "v": [
+        "no",
+        "no",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Creates a tax demand by itself",
+       "v": [
+        "no",
+        "no",
+        "no",
+        "no"
+       ]
+      }
+     ],
+     "note": "Our reading of ss.61, 65, 66 and 67. 'mid': special audit starts with a written direction to the taxpayer (ADT-03), not a notice period."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 101(1)–(2)",
+     "title": "Period and notice",
+     "gist": "Audit covers a financial year, part of one or multiples; notice in Form GST ADT-01."
+    },
+    {
+     "ref": "Rule 101(3)–(4)",
+     "title": "Conduct and draft observations",
+     "gist": "Officer verifies books, turnover, exemptions, rates, ITC and refunds; may communicate discrepancies; the reply is to be considered before findings are finalised."
+    },
+    {
+     "ref": "Rule 101(5)",
+     "title": "Findings",
+     "gist": "Findings communicated in Form GST ADT-02. The published analysis we read of the 2026 amendment rules (Notification 05/2026-CT) does not list Rule 101 among the changes; verify against the gazette."
+    },
+    {
+     "ref": "Rule 142",
+     "title": "After the audit",
+     "gist": "Pre-notice intimation (DRC-01A), notice summary (DRC-01), voluntary payment (DRC-03) and order summary (DRC-07)."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Model All India GST Audit Manual 2023",
+     "date": "2023",
+     "gist": "Prepared by the Committee of Officers on GST Audits. Covers selection, desk review, audit plan, draft and final audit report. Guidance, not binding on taxpayers.",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-03/model-all-india-gst-audit-manual_final.pdf"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Ravikumar Nagappa Kattimani v. State of Karnataka",
+     "court": "Karnataka HC (Kalaburagi)",
+     "date": "23.11.2026",
+     "cite": "W.P. No. 204216 of 2026; 2026 LLBiz HC (KAR) 255",
+     "held": "Officer who raised audit objections cannot issue the notice and adjudicate; order and second notice for the same year set aside; remand to another officer on 10% deposit.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Amit Engineering Works v. Joint Commissioner of Commercial Taxes (Appeal)",
+     "court": "Karnataka HC (Dharwad)",
+     "date": "30.10.2026",
+     "cite": "NC: 2026:KHC-D:17881",
+     "held": "Same officer did the s.65 audit, notice and order for FY 2017-18; set aside and remanded to a different officer on 10% deposit. Not raising the point in appeal was no bar.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Oyster Steel and Iron Pvt. Ltd. v. Assistant Commissioner, CGST Audit I",
+     "court": "Delhi HC",
+     "date": "30.10.2026",
+     "cite": "W.P.(C) 15619/2023; 2026 taxguru.in 17459",
+     "held": "Retrospective cancellation does not invalidate an audit notice or cut the audit period short at the cancellation date; the audit does not itself fix liability for the later period.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Hubergroup India Pvt. Ltd. v. Union of India",
+     "court": "Gujarat HC",
+     "date": "2026 (reported 29.10.2026)",
+     "cite": "2026 taxguru.in 17361",
+     "held": "Three months run from the later of complete records or actual institution at the premises; audit begun 19 Jun 2024 and reported 2 Aug 2024 was in time; s.74 notices not quashed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Alleppey Company Ltd. v. Assistant Commissioner",
+     "court": "Kerala HC",
+     "date": "2026 (reported 10.10.2026)",
+     "cite": "WP(C) No. 30354 of 2024; 2026 LLBiz HC(KER) 194",
+     "held": "Notice based on draft observations, issued before findings were final, is unsustainable; Rule 101(4) reply must be considered. Notice and final report quashed; limitation plea rejected.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sali Basavaraj v. State of Karnataka",
+     "court": "Karnataka HC",
+     "date": "2026 (reported 22.09.2026)",
+     "cite": "2026 taxguru.in 13567",
+     "held": "s.73(9) order of 30 Mar 2026 quashed because the audit officer adjudicated; followed Rajapur Minerals. The report lists the court inconsistently, so verify before citing.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "SVS Aqua Technologies LLP v. Superintendent",
+     "court": "Bombay HC",
+     "date": "2026 (reported 21.09.2026)",
+     "cite": "2026 taxguru.in 13458",
+     "held": "ADT-02 under Rule 101(5) only informs the taxpayer of findings; fear of direct recovery was misplaced because further action under the Act must follow. Writ disposed of.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Presidency Builders and Developers v. Deputy Commissioner of Commercial Taxes, Mangalore",
+     "court": "Karnataka HC",
+     "date": "10.11.2025",
+     "cite": "W.P. No. 28539/2025",
+     "held": "Not appropriate for the officer who raised audit objections to call for an explanation and adjudicate; matter to be assigned to another officer. Followed in later Karnataka rulings.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "LJ-Victoria Properties Pvt. Ltd. v. Union of India",
+     "court": "Bombay HC",
+     "date": "19.11.2024",
+     "cite": "2024:BHC-OS:18689-DB",
+     "held": "'Registered person' covers a person registered in the audit year even if later cancelled; s.29(3) preserves liability. Disagreed with Raja Stores.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Tvl. Raja Stores v. Assistant Commissioner (ST)",
+     "court": "Madras HC",
+     "date": "2023",
+     "cite": "[2023] 153 taxmann.com 657 (Madras)",
+     "held": "s.65 applies to a registered person, so audit cannot be started after cancellation; ss.73 and 74 remain open. Not followed by the Bombay HC.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST ADT-01",
+     "use": "Notice of audit, at least 15 working days in advance."
+    },
+    {
+     "form": "GST ADT-02",
+     "use": "Audit report communicating the findings under s.65(6)."
+    },
+    {
+     "form": "GST DRC-01A / DRC-01",
+     "use": "Pre-notice intimation and summary of the show cause notice that may follow."
+    },
+    {
+     "form": "GST DRC-03",
+     "use": "Voluntary payment of accepted audit items."
+    }
+   ],
+   "articles": [
+    {
+     "title": "GST Audit Officer Cannot Adjudicate His Own Audit Findings: Karnataka High Court",
+     "author": "Bimal Jain",
+     "source": "TaxGuru",
+     "date": "12 Dec 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-audit-officer-cannot-adjudicate-audit-findings-karnataka-high-court.html",
+     "gist": "Covers Amit Engineering Works and the earlier Karnataka rulings on separating audit from adjudication."
+    },
+    {
+     "title": "GST Officer Cannot Raise Audit Objections And Adjudicate Same Proceedings: Karnataka High Court",
+     "author": "Mehak Dhiman",
+     "source": "LiveLawBiz",
+     "date": "27 Nov 2026",
+     "url": "https://www.livelawbiz.com/gst/high-court/gst-audit-officer-cannot-act-as-adjudicating-authority-in-proceedings-arising-from-own-audit-560291",
+     "gist": "Reports Ravikumar Kattimani, including the order to reassign the case and the 10% deposit."
+    },
+    {
+     "title": "High Court Holds GST Audit Within Limitation And Declines to Quash Show-Cause Notice",
+     "author": "Saima",
+     "source": "Studycafe",
+     "date": "29 Oct 2026",
+     "url": "https://studycafe.in/high-court-holds-gst-audit-within-limitation-and-declines-to-quash-show-cause-notice-427606.html",
+     "gist": "Sets out the Hubergroup dates and how the Court read the Explanation to s.65(4)."
+    },
+    {
+     "title": "Kerala High Court Quashes GST Notice Issued Before Audit Findings Were Finalised",
+     "author": "Rajnandini Dutta",
+     "source": "LiveLawBiz",
+     "date": "10 Oct 2026",
+     "url": "https://www.livelawbiz.com/gst/high-court/kerala-high-court-quashes-gst-notice-issued-before-audit-findings-were-finalised-554030",
+     "gist": "Explains why a notice based on draft observations failed in Alleppey Company."
+    },
+    {
+     "title": "Retrospective GST registration cancellation and audit under s.65 (Delhi HC)",
+     "author": "Nikhil Bhandari",
+     "source": "Juris Hour",
+     "date": "31 Oct 2026",
+     "url": "https://www.jurishour.in/gst/retrospective-gst-registration-cancellation-audit-period/",
+     "gist": "Covers the Delhi ruling that an audit can extend past the effective date of cancellation."
+    }
+   ],
+   "checklist": [
+    "On receiving ADT-01, check the 15-working-day gap, the officer's authority and the financial years covered.",
+    "Reconcile GSTR-1, 3B, 2B, 9 and 9C with the audited accounts before the first visit.",
+    "Hand over records against a dated, itemised acknowledgement, and ask in writing for a list of anything pending.",
+    "Diarise three months from commencement; if it passes, ask for the Commissioner's written extension.",
+    "Answer draft observations para by para within time, and insist the reply is considered before ADT-02.",
+    "Pay only accepted items through DRC-03, stating clearly which items are disputed.",
+    "When the notice arrives, compare the issuing and adjudicating officer with the audit officer and object at the first reply.",
+    "If recovery is threatened on ADT-02 alone, reply that s.65(7) requires action under s.73, 74 or 74A first."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information portal — Section 65, CGST Act (link found, page not readable for this study)",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter13/section65_v1.00.html"
+    },
+    {
+     "t": "CBIC Tax Information portal — Rule 101, CGST Rules (link found, page not readable for this study)",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter11/rule101_v1.00.html"
+    },
+    {
+     "t": "GST Council — Model All India GST Audit Manual 2023",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-03/model-all-india-gst-audit-manual_final.pdf"
+    },
+    {
+     "t": "Karnataka HC judgment — Ravikumar Nagappa Kattimani (PDF)",
+     "url": "https://www.livelawbiz.com/pdf_upload/2026/11/27/ravikumar-714658.pdf"
+    },
+    {
+     "t": "BharatTax — Section 65 text and commentary",
+     "url": "https://bharattax.co/gst/cgst-act/section/65"
+    },
+    {
+     "t": "TaxGuru — Oyster Steel and Iron (Delhi HC)",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-audit-valid-retrospective-registration-cancellation-delhi-hc.html"
+    },
+    {
+     "t": "TaxGuru — SVS Aqua Technologies (Bombay HC)",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-audit-findings-not-trigger-recovery-without-cgst-action-bombay-hc.html"
+    },
+    {
+     "t": "Taxmann — Tvl. Raja Stores (Madras HC)",
+     "url": "https://taxmann.com/post/blog/dept-cant-conduct-gst-audit-after-approving-cancellation-of-gst-registration-madras-hc"
+    }
+   ]
+  },
+  {
+   "id": "it-92",
+   "date": "2026-12-16",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "92",
+   "title": "Income from other sources",
+   "chapter": "Chapter IV — Computation of Total Income (Income from other sources)",
+   "old1961": "Section 56 of the Income-tax Act, 1961. The structure is carried over: a residuary charge, a list of specific items and the gift and inadequate-consideration rule of s.56(2)(x), now s.92(2)(m). The 'angel tax' clause, s.56(2)(viib), is not carried over. The case law below was decided under s.56 and is carried over on that basis.",
+   "tags": [
+    "Other sources",
+    "Section 56",
+    "Gifts",
+    "Stamp duty value",
+    "Section 92(2)(m)",
+    "Relative",
+    "Rights issue",
+    "Leasehold rights"
+   ],
+   "summary": "Section 92 charges income that is taxable but belongs to no other head, and lists items that always fall here: dividends, winnings, forfeited advances, interest on enhanced compensation, certain insurance receipts and, most litigated, money or property received free or too cheaply (s.92(2)(m), old s.56(2)(x)). That clause taxes the recipient once the benefit passes ₹50,000, and for land or buildings once the stamp value gap exceeds the higher of ₹50,000 and 10% of the price. Recent rulings read it strictly. The Bombay HC in Grasim Industries (22 Oct 2026) held that proportionate rights shares issued below fair market value are not caught, and ITAT benches in Delhi, Jaipur and Mumbai have kept leasehold and tenancy rights outside 'land or building'. From 1 April 2026, s.93(2) also bars any deduction against dividend income.",
+   "glance": [
+    {
+     "k": "Residuary charge — s.92(1)",
+     "v": "Income not excluded from total income and not chargeable under the heads in s.13(a) to (d)"
+    },
+    {
+     "k": "Specific items — s.92(2)(a)–(l)",
+     "v": "Dividends, winnings, forfeited advances, interest on compensation, termination compensation, business-trust sums, certain life insurance receipts and others"
+    },
+    {
+     "k": "Gift rule — s.92(2)(m)",
+     "v": "Money or property received without, or for inadequate, consideration is taxed in the recipient's hands"
+    },
+    {
+     "k": "Thresholds",
+     "v": "₹50,000; for immovable property bought below stamp value, the gap must exceed the higher of ₹50,000 and 10% of consideration"
+    },
+    {
+     "k": "Exclusions — s.92(3)",
+     "v": "Relatives, marriage, will or inheritance, contemplation of death, specified bodies and trusts, classes in Rule 58"
+    },
+    {
+     "k": "Deductions — s.93",
+     "v": "Expenditure wholly and exclusively for earning the income, but none against dividends or specified fund income from 1 Apr 2026"
+    }
+   ],
+   "text": [
+    {
+     "sub": "92(1)",
+     "t": "[Condensed] Income of every kind which is not to be excluded from total income under this Act is chargeable under the head 'Income from other sources' if it is not chargeable under any of the heads in section 13(a) to (d)."
+    },
+    {
+     "sub": "92(2)(a)–(e)",
+     "t": "[Condensed] Without prejudice to the generality of (1), these are chargeable here: (a) dividends; (b) winnings from lotteries, crossword puzzles, races, card games and other games, gambling or betting; (c) employees' contributions to welfare funds, if not business income; (d) sums under a Keyman insurance policy including bonus, if not business income or salary; (e) interest on securities, if not business income."
+    },
+    {
+     "sub": "92(2)(f)–(h)",
+     "t": "[Condensed] (f) income from letting machinery, plant or furniture, if not business income; (g) income from letting these together with buildings where the lettings are inseparable, if not business income; (h) an advance or other sum received in negotiations for transfer of a capital asset, if forfeited and the transfer does not take place."
+    },
+    {
+     "sub": "92(2)(i)–(l)",
+     "t": "[Condensed] (i) interest on compensation or enhanced compensation referred to in section 278(1); (j) compensation on termination of employment or change of its terms; (k) specified sums received by a unit holder from a business trust, computed by formula; (l) sums under a life insurance policy (other than a unit-linked policy) exceeding premiums paid and not claimed as a deduction."
+    },
+    {
+     "sub": "92(2)(m)",
+     "t": "[Condensed] Where a person receives in a tax year from any person: (i) money without consideration exceeding ₹50,000 in aggregate, the whole; (ii) immovable property without consideration with stamp duty value above ₹50,000, the stamp duty value; or for consideration, the excess of stamp duty value over consideration where it is more than the higher of ₹50,000 and 10% of the consideration; (iii) other property without consideration with aggregate fair market value above ₹50,000, the whole value; or for consideration, the excess of fair market value where it is more than ₹50,000."
+    },
+    {
+     "sub": "92(3)",
+     "t": "[Condensed] Clause (m) does not apply to receipts from a relative; on the marriage of the individual; under a will or by inheritance; in contemplation of death of the payer; from a local authority; from or by specified registered non-profit bodies (with exceptions); by way of certain transactions not regarded as transfer under section 70; by a trust created solely for the benefit of a relative; and by such class of persons as may be prescribed (Rule 58)."
+    },
+    {
+     "sub": "92(4)",
+     "t": "[Condensed] Where the agreement and registration dates differ, the stamp duty value on the agreement date may be taken if the consideration or part of it was paid by the permitted banking modes on or before that date. If the assessee disputes the stamp duty value, the Assessing Officer may refer it to a Valuation Officer."
+    },
+    {
+     "sub": "92(5)",
+     "t": "[Condensed] Definitions, including 'property' (listed capital assets: land or building, shares and securities, jewellery, archaeological collections, drawings, paintings, sculptures, works of art, bullion and virtual digital assets) and 'relative' (for an individual: spouse; brother or sister of self, spouse or either parent; lineal ascendants and descendants of self or spouse; and spouses of these persons; for an HUF: any member)."
+    }
+   ],
+   "textNote": "Every sub-section is condensed. The department's page for s.92 could not be opened for this study, so the summary relies on two published section-wise reproductions and the 1961 wording. Read the official text before quoting, especially the provisos on mode of payment in (4) and the non-profit exceptions in (3).",
+   "interpretation": [
+    {
+     "h": "1. A residuary head, not a second chance",
+     "p": [
+      "Section 92(1) needs two things: the receipt must be <b>income</b>, and it must fall under no other head. In <i>D.P. Sandhu Bros. Chembur</i> (2005) the Supreme Court refused to let the department tax a tenancy surrender receipt as other-sources income merely because the capital gains computation had failed. A capital receipt that belongs to another head does not drop into the residuary head.",
+      "The reverse also holds. <i>Tuticorin Alkali Chemicals</i> (SC, 1997) taxed interest on surplus borrowed funds, parked in deposits before business began, under this head. The first question in every case is therefore the source of the receipt, not the convenience of the head."
+     ]
+    },
+    {
+     "h": "2. The specific list in s.92(2)",
+     "p": [
+      "Many clauses give way to business income ('if not chargeable under profits and gains'), so securities interest of a dealer or machine hire by a hiring business stays under the business head. Dividends and winnings carry no such exception. Forfeited advances (clause (h)) are taxed in the year of forfeiture and do not reduce cost of the asset.",
+      "<b>What changed in 2026.</b> Share buy-back consideration, which had been treated as dividend, moved to capital gains from 1 April 2026 under the Finance Act, 2026. The same Act replaced s.93(2): the earlier deduction of interest up to 20% of dividend or specified fund income is gone, and no deduction is allowed against such income. Investors who borrow to hold dividend-paying shares should rework their advance tax."
+     ]
+    },
+    {
+     "h": "3. Section 92(2)(m): gifts and bargains",
+     "p": [
+      "The clause taxes the <b>recipient</b>, whoever the recipient is: individual, firm, company or trust. Money counts in aggregate for the tax year: ₹50,000 is free, but ₹50,001 is taxable in full. Each immovable property is tested separately. For other property the test is on aggregate fair market value.",
+      "<b>Example.</b> Land bought for ₹80 lakh with stamp value ₹87 lakh: the gap is ₹7 lakh and the tolerance is ₹8 lakh (10% of ₹80 lakh), so nothing is taxed. With stamp value ₹90 lakh the gap is ₹10 lakh, which exceeds the tolerance, and the <i>whole</i> ₹10 lakh is taxed, not only the part above ₹8 lakh. The seller may face s.78 on the same sale, so one stamp value can cause two additions."
+     ]
+    },
+    {
+     "h": "4. What is 'property'? Strict reading in recent rulings",
+     "p": [
+      "The definition is a closed list. ITAT Delhi in <i>Mukesh Sharma</i> (13 Nov 2026) upheld deletion of ₹3.17 crore on leasehold rights, ITAT Jaipur in <i>Mama Foods</i> deleted ₹3.89 crore on a RIICO leasehold, and ITAT Mumbai in <i>Ashok Narendra Mehta</i> kept tenancy rights out. The reasoning is that a deeming rule covering 'land or building' does not cover lesser rights in them.",
+      "<b>Caution.</b> The point is not settled. The Bombay HC in <i>Vidarbha Veneer Industries</i> (1 Apr 2025) applied s.50C to leasehold rights. That is a seller's provision, but the department will press it by analogy. Disclose the position and keep the lease chain on file."
+     ]
+    },
+    {
+     "h": "5. Shares: rights, bonus and the end of angel tax",
+     "p": [
+      "In <i>Grasim Industries</i> (22 Oct 2026) the department sought to tax ₹329.03 crore, the gap between the ₹12.50 rights price of Vodafone Idea shares and a value of ₹13.925. The Bombay HC held that a <b>proportionate</b> rights allotment below value gives no taxable benefit by itself: the holding percentage stays the same and no existing shares are acquired from another person. The reassessment also failed on limitation, because the information behind the notice was supplied too late. The Karnataka HC had taken a similar approach to bonus shares in <i>Dr. Ranjan Pai</i> (2021).",
+      "The ruling leaves <b>disproportionate</b> allotments exposed, for instance where other shareholders renounce to a family member or promoter. On the issuer side, s.56(2)(viib) ended from AY 2025-26 and has no counterpart in s.92, so premium above value is no longer taxed as such. The officer can still test the source and genuineness of the money as an unexplained credit."
+     ]
+    },
+    {
+     "h": "6. Agreement date, delay and proof",
+     "p": [
+      "Section 92(4) protects a buyer whose registration came late. The condition is payment of at least part of the price through banking channels on or before the agreement date. ITAT Lucknow in <i>Kamlesh Chandra</i> directed use of the August 2010 value for a June 2017 registration. ITAT Surat in <i>Rajesh Shantilal Patel</i> held that an unregistered agreement can be relied on, subject to verification. ITAT Mumbai deleted an addition where a 2019 registration completed a 2009 allotment after a court decree.",
+      "These cases turned on paper: dated agreement, bank trail and a consistent story among co-owners. Cash part-payments do not satisfy the condition."
+     ]
+    },
+    {
+     "h": "7. Relatives, and where practice goes wrong",
+     "p": [
+      "'Relative' is tested from the <b>recipient's</b> side. An uncle's gift to a nephew is exempt, because he is a parent's brother. A nephew's gift to the uncle is not, because a sibling's child is not in the list. Cousins and friends are never relatives. For an HUF, a member is a relative of the family, but a gift from the HUF to a member is not clearly covered by the words and has been litigated.",
+      "The marriage exclusion covers the individual who marries, not the parents. Exempt gifts still need proof of identity, capacity and genuineness, and clubbing rules may bring later income back to the donor. <b>Transition:</b> receipts up to 31 March 2026 remain under s.56 of the 1961 Act; s.92 applies from tax year 2026-27."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Is a gift or bargain taxable under s.92(2)(m)?",
+    "steps": [
+     {
+      "label": "Is it money, or an asset in the 'property' list?",
+      "ref": "s.92(5); Mukesh Sharma; Ashok Narendra Mehta",
+      "fail": "No (e.g. tenancy rights) → clause (m) does not apply"
+     },
+     {
+      "label": "Is it outside every exclusion?",
+      "ref": "s.92(3); Rule 58",
+      "fail": "Relative, marriage, will, inheritance, prescribed class → not taxed"
+     },
+     {
+      "label": "Was it received free or below value?",
+      "ref": "s.92(2)(m); Rule 57",
+      "fail": "Full value paid → nothing to tax"
+     },
+     {
+      "label": "Immovable property: can the agreement-date value be used?",
+      "ref": "s.92(4); Kamlesh Chandra",
+      "fail": "No bank payment by that date → registration-date stamp value"
+     },
+     {
+      "label": "Does the benefit cross the threshold?",
+      "ref": "₹50,000, or higher of ₹50,000 and 10% of price",
+      "fail": "Within the limit → not taxed"
+     }
+    ],
+    "end": "Whole benefit is taxed in the recipient's hands as income from other sources"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "From s.56 to s.92",
+     "events": [
+      {
+       "date": "1997",
+       "label": "Tuticorin Alkali (SC): pre-business deposit interest is other-sources income",
+       "tone": "bad"
+      },
+      {
+       "date": "31 Jan 2005",
+       "label": "D.P. Sandhu Bros. (SC): failed capital gains charge cannot be shifted to s.56",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2017",
+       "label": "s.56(2)(x) extends the gift rule to all persons",
+       "tone": "key"
+      },
+      {
+       "date": "AY 2025-26",
+       "label": "Angel tax, s.56(2)(viib), ends",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "s.92 in force; no deduction against dividends; buy-back moves to capital gains",
+       "tone": "key"
+      },
+      {
+       "date": "22 Oct 2026",
+       "label": "Grasim (Bom HC): proportionate rights shares not caught",
+       "tone": "good"
+      },
+      {
+       "date": "13 Nov 2026",
+       "label": "Mukesh Sharma (ITAT Del): leasehold rights outside s.56(2)(x)",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "bad",
+       "Pro-revenue"
+      ],
+      [
+       "key",
+       "Legislative change"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Common receipts under s.92(2)(m)",
+     "cols": [
+      "Within the clause",
+      "Excluded by s.92(3)",
+      "Taxable above limit"
+     ],
+     "rows": [
+      {
+       "label": "Cash gift from a friend",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Gift from father's brother",
+       "v": [
+        "yes",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Gift from brother's son",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Flat bought below stamp value",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Leasehold or tenancy rights bought below value",
+       "v": [
+        "mid",
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "Proportionate rights shares below value",
+       "v": [
+        "mid",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Disproportionate rights allotment",
+       "v": [
+        "yes",
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "Virtual digital assets received free",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      }
+     ],
+     "note": "Our reading of the section and the rulings cited here, assuming the donor is a resident individual. 'mid' means contested or dependent on facts."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.56(1) — residuary charge",
+     "new": "s.92(1)",
+     "note": "Same principle"
+    },
+    {
+     "old": "s.56(2)(i), (ib) — dividends, winnings",
+     "new": "s.92(2)(a), (b)",
+     "note": "Buy-back receipts moved to capital gains from 1 Apr 2026"
+    },
+    {
+     "old": "s.56(2)(viii), (ix), (xi) — compensation interest, forfeited advance, termination compensation",
+     "new": "s.92(2)(i), (h), (j)",
+     "note": "Renumbered"
+    },
+    {
+     "old": "s.56(2)(xii), (xiii) — business trust sums, life insurance receipts",
+     "new": "s.92(2)(k), (l)",
+     "note": "Renumbered"
+    },
+    {
+     "old": "s.56(2)(x) — gifts and inadequate consideration",
+     "new": "s.92(2)(m), with (3), (4) and (5)",
+     "note": "Provisos and Explanation split into separate sub-sections"
+    },
+    {
+     "old": "s.56(2)(viib) — angel tax",
+     "new": "Not carried over",
+     "note": "Ended from AY 2025-26"
+    },
+    {
+     "old": "s.57 — deductions",
+     "new": "s.93",
+     "note": "s.93(2) replaced from 1 Apr 2026: no deduction against dividends or specified fund income"
+    },
+    {
+     "old": "s.58 — amounts not deductible",
+     "new": "s.94",
+     "note": "No expenses against winnings, except owners of race horses"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 57, Income-tax Rules, 2026",
+     "title": "Determination of fair market value",
+     "gist": "Methods for jewellery and art, quoted shares, unquoted equity shares (adjusted net-asset formula), other securities, land or buildings (stamp value) and other property. Successor to Rule 11UA."
+    },
+    {
+     "ref": "Rule 58, Income-tax Rules, 2026",
+     "title": "Prescribed class of persons",
+     "gist": "Takes out five classes, including residents of regularised Delhi colonies, shareholders under an NCLT-approved resolution plan, Yes Bank reconstruction investors, strategic disinvestment and fund relocation."
+    }
+   ],
+   "notifications": [],
+   "cases": [
+    {
+     "name": "ACIT v. Mukesh Sharma",
+     "court": "ITAT Delhi ('B' Bench)",
+     "date": "13.11.2026",
+     "cite": "ITA No. 4645/Del/2025; AY 2020-21",
+     "held": "Deletion of ₹3.17 crore under s.56(2)(x) upheld; 'immovable property' there means land or building, so leasehold rights fall outside.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Grasim Industries Ltd. v. CIT",
+     "court": "Bombay HC",
+     "date": "22.10.2026",
+     "cite": "2026 SCC OnLine Bom 17400; AY 2020-21",
+     "held": "Proportionate rights shares priced below fair market value do not attract s.56(2)(x) where no disproportionate benefit is shown; reassessment also time-barred because the information was supplied after limitation.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Rajesh Shantilal Patel (assessee)",
+     "court": "ITAT Surat",
+     "date": "2026 (reported 20.11.2026)",
+     "cite": "2026 TAXSCAN (ITAT) 1549; AY 2018-19",
+     "held": "An unregistered agreement can support the agreement-date stamp value; ₹1.68 crore addition remanded to verify the agreement and bank payments.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Kamlesh Chandra v. DCIT/ACIT",
+     "court": "ITAT Lucknow",
+     "date": "2026 (reported 25.11.2026)",
+     "cite": "2026 taxguru.in 19723",
+     "held": "Where the price was fixed by an earlier agreement and part was paid by cheque before it, the August 2010 stamp value applies, not the June 2017 value.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Mama Foods v. ACIT",
+     "court": "ITAT Jaipur",
+     "date": "2026 (reported 13.10.2026)",
+     "cite": "2026 taxguru.in 15594; AY 2019-20",
+     "held": "Purchase of RIICO leasehold rights is not purchase of land or building; ₹3.89 crore addition deleted, taking the view favourable to the assessee among conflicting rulings.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "ACIT v. Ashok Narendra Mehta",
+     "court": "ITAT Mumbai",
+     "date": "2026 (reported 07.10.2026)",
+     "cite": "2026 taxguru.in 14911; AY 2018-19",
+     "held": "Tenancy rights are not 'property' under s.56(2)(x); ₹1.97 crore addition deleted on a strict reading of the deeming rule.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Vidarbha Veneer Industries Ltd. v. ITO",
+     "court": "Bombay HC",
+     "date": "01.04.2025",
+     "cite": "ITA No. 34 of 2022; [2025] 174 taxmann.com 223",
+     "held": "Leasehold rights are a capital asset and s.50C applies to their transfer. A seller-side ruling that the department uses against the leasehold argument.",
+     "status": "Related"
+    },
+    {
+     "name": "PCIT v. Dr. Ranjan Pai",
+     "court": "Karnataka HC",
+     "date": "2021",
+     "cite": "(2021) 431 ITR 250 (Karn)",
+     "held": "Bonus shares are only a capitalisation of reserves; nothing passes to the shareholder for s.56(2)(vii)(c).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. D.P. Sandhu Bros. Chembur (P.) Ltd.",
+     "court": "Supreme Court",
+     "date": "31.01.2005",
+     "cite": "(2005) 273 ITR 1 (SC)",
+     "held": "Receipt on surrender of tenancy is a capital receipt; if capital gains cannot be computed, it cannot be taxed under the residuary head.",
+     "status": "Binding"
+    },
+    {
+     "name": "Tuticorin Alkali Chemicals & Fertilizers Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "1997",
+     "cite": "(1997) 227 ITR 172 (SC)",
+     "held": "Interest on surplus borrowed funds deposited before business starts is taxable under income from other sources.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Return of income — Schedule OS",
+     "use": "Report each item under its own line, including receipts under s.92(2)(m); verify the form notified for tax year 2026-27."
+    },
+    {
+     "form": "Valuation report (Rule 57)",
+     "use": "Evidence of fair market value for unquoted shares, jewellery, art and other property."
+    },
+    {
+     "form": "Gift deed or declaration",
+     "use": "Not a prescribed form, but the basic proof of relationship, source and date for an exempt gift."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Bombay HC on Section 56(2)(x) rights issue",
+     "author": "Sunaina",
+     "source": "SCC Times",
+     "date": "12 Nov 2026",
+     "url": "https://www.scconline.com/blog/post/2026/11/12/bom-hc-s-56-2x-rights-issue-tax/",
+     "gist": "Explains both limbs of Grasim: late supply of information and why proportionate rights shares give no taxable benefit."
+    },
+    {
+     "title": "ITAT Jaipur Deletes ₹3.89 Crore Section 56(2)(x) Addition on Leasehold Rights",
+     "author": "CA Vijayakumar Shetty",
+     "source": "TaxGuru",
+     "date": "13 Oct 2026",
+     "url": "https://taxguru.in/income-tax/itat-jaipur-deletes-rs-3-89-crore-section-56-2-addition-leasehold-rights.html",
+     "gist": "Summarises Mama Foods and the Tribunal's choice between conflicting views."
+    },
+    {
+     "title": "ACIT Vs Mukesh Sharma YEIDA: No 56(2)(x) On Leasehold Rights",
+     "author": "editorial",
+     "source": "TaxBizMantra",
+     "date": "9 Dec 2026",
+     "url": "https://taxbizmantra.com/acit-vs-mukesh-sharma-yeida-leasehold-56-2-x/",
+     "gist": "Analyses the Delhi order and points out the unaddressed tension with Vidarbha Veneer."
+    },
+    {
+     "title": "Share Premium Tax Above FMV: End of Section 56(2)(viib), Section 92(2)(m) Continues, Tax Gap Emerges",
+     "author": "CA Raghav Mundra",
+     "source": "TaxGuru",
+     "date": "5 May 2026",
+     "url": "https://taxguru.in/?p=1041525",
+     "gist": "Argues that the new Act taxes cheap receipts but not overpayment, and expects disputes to move to genuineness."
+    },
+    {
+     "title": "Income from Other Sources: Gifts, Interest, Dividends and Winnings (Income-tax Act, 2025)",
+     "author": "CA Prateek Agarwal",
+     "source": "Finexo",
+     "date": "10 Nov 2026",
+     "url": "https://finexo.in/blog/income-tax-act-2025/income-from-other-sources-gifts-interest-income-tax-act-2025",
+     "gist": "Clause-by-clause guide to ss.92 to 95, including the 2026 change to s.93."
+    }
+   ],
+   "checklist": [
+    "Ask first whether the receipt is income at all, and whether another head claims it, before using s.92.",
+    "For every property purchase, compare price with stamp value and test the gap against the higher of ₹50,000 and 10% of the price.",
+    "If registration is delayed, collect the dated agreement and proof of bank payment on or before its date.",
+    "Check 'relative' from the recipient's side and keep proof of relationship, the donor's source and the bank trail.",
+    "For rights issues, record each holder's entitlement and any renunciation; flag disproportionate allotments.",
+    "For leasehold or tenancy rights, take the strict-reading position with disclosure, and note Vidarbha Veneer as contrary risk.",
+    "Remove interest claims against dividend and specified fund income from tax year 2026-27 (s.93(2)).",
+    "Use Rule 57 methods and the correct valuation date for unquoted shares; keep the working papers."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 92, Income-tax Act, 2025 (link found, page not readable for this study)",
+     "url": "https://wm.incometaxindia.gov.in/w/section-92-109"
+    },
+    {
+     "t": "Income Tax Department — Rule 57, fair market value",
+     "url": "https://www.incometaxindia.gov.in/w/rule-57-4"
+    },
+    {
+     "t": "Income Tax Department — Rule 58, prescribed class of persons",
+     "url": "https://www.incometaxindia.gov.in/w/rule-58-4"
+    },
+    {
+     "t": "EZTax — Section 92 reproduction",
+     "url": "https://eztax.in/income-tax-act-2025/section-92"
+    },
+    {
+     "t": "BharatTax — Section 92 commentary and 1961 mapping",
+     "url": "https://bharattax.co/income-tax/act-2025/section/92"
+    },
+    {
+     "t": "TaxGuru — Finance Act 2026: key income-tax amendments",
+     "url": "https://taxguru.in/chartered-accountant/finance-act-2026-56-key-amendments-related-icnome-tax.html"
+    },
+    {
+     "t": "itatonline — D.P. Sandhu Bros. (SC)",
+     "url": "https://itatonline.org/digest/cit-v-d-p-sandhu-bros-chembur-p-ltd-2005-273-itr-1-142-taxman-713-193-ctr-578-185-taxation-471-sc"
+    },
+    {
+     "t": "Juris Hour — delayed registration after court decree (ITAT Mumbai)",
+     "url": "https://www.jurishour.in/direct-tax/addition-stamp-value-registration-property-deal/"
+    }
+   ]
   }
  ],
  "updates": [
@@ -23188,11 +24229,42 @@
      "url": "https://www.jurishour.in/gst/gst-demand-bank-attachment-against-legal-heirs/"
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "act": "GST",
+   "items": [
+    {
+     "t": "GSTAT Rajkot (reported 15 Dec 2026; party not named in report — verify): confiscation order and penalty of ₹22.32 lakh under s.130 set aside because the final order (MOV-11) was passed on the same day as the notice, without time to reply or a hearing.",
+     "url": "https://www.jurishour.in/gst/same-day-mov-11-order-hearing-invalid-gst-confiscation/"
+    },
+    {
+     "t": "GSTAT Rajkot (reported 15 Dec 2026; party not named in report — verify): export turnover cannot be left out when computing an inverted-duty refund under Rule 89(5), even where IGST was paid on the exports; refund upheld.",
+     "url": "https://www.jurishour.in/gst/export-turnover-inverted-duty-structure-itc-refund-igst/"
+    },
+    {
+     "t": "GSTAT Bengaluru (reported 14 Dec 2026, from a news digest; party not named — verify): penalty can be levied only on the tax still unpaid after 30 days, not on the entire liability.",
+     "url": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-14-2026-562555"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Notification 167/2026 (14 Dec 2026), Income-tax (Twelfth Amendment) Rules, 2026: new Rule 281C and Form 173C for foreign companies claiming the data-centre exemption (Schedule IV), and Rule 281D and Form 173D for specified data centres; both filed electronically every tax year by the s.263(1)(c) return due date.",
+     "url": "https://blog.saginfotech.com/cbdt-introduces-new-reporting-forms-173c-173d-foreign-companies-specified-data-centres"
+    },
+    {
+     "t": "Gujarat HC (reported 15 Dec 2026; party not named in report — verify): reassessment over alleged on-money of ₹29.42 lakh in a land deal quashed, as the PCIT's sanction was without jurisdiction under s.151 of the 1961 Act.",
+     "url": "https://www.jurishour.in/direct-tax/pcit-sanction-jurisdiction-income-tax-reassessment-money/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "65",
    "67",
    "73",
    "74",
@@ -23215,7 +24287,6 @@
    "171"
   ],
   "IT": [
-   "92",
    "102",
    "106",
    "123",
