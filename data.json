@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-16",
+ "lastUpdated": "2026-12-17",
  "entries": [
   {
    "id": "gst-16",
@@ -23543,6 +23543,1059 @@
      "url": "https://www.jurishour.in/direct-tax/addition-stamp-value-registration-property-deal/"
     }
    ]
+  },
+  {
+   "id": "gst-67",
+   "date": "2026-12-17",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "67",
+   "title": "Power of inspection, search and seizure",
+   "chapter": "Chapter XIV — Inspection, Search, Seizure and Arrest",
+   "tags": [
+    "Search",
+    "Seizure",
+    "Reasons to believe",
+    "Cash seizure",
+    "INS-01",
+    "Rule 139",
+    "Six-month limit",
+    "Voluntary payment"
+   ],
+   "summary": "Section 67 gives GST officers three separate powers: inspection of business premises, search and seizure of goods, documents and things, and follow-up powers such as sealing and test purchase. Each needs 'reasons to believe' formed by an officer not below Joint Commissioner. Seized goods must go back if no notice is given within six months, extendable by up to six more. The 2026 rulings are mostly about cash. The Bombay HC (Smurti Waghdhare, 10 Mar 2026) and the Rajasthan HC (Shiv Shankar Oil Udyog, 15 Apr 2026; Bhagwan Tirthani) ordered seized cash returned, following the Delhi line in Deepak Khandelwal. The MP HC took the opposite view in 2020 and the question is reported to be still before the Supreme Court. On 28 Sep 2026 the Supreme Court also issued notice in Puneet Batra, on the search of an advocate's office.",
+   "glance": [
+    {
+     "k": "Who can authorise",
+     "v": "Proper officer not below Joint Commissioner, in writing, in Form GST INS-01 (Rule 139(1))"
+    },
+    {
+     "k": "Inspection — s.67(1)",
+     "v": "Places of business of a taxable person, transporter, warehouse or godown operator, on reasons to believe evasion"
+    },
+    {
+     "k": "Search and seizure — s.67(2)",
+     "v": "Goods liable to confiscation, or documents, books or things useful or relevant to proceedings, that are secreted in any place"
+    },
+    {
+     "k": "Return of goods — s.67(7)",
+     "v": "If no notice is given within 6 months of seizure; extendable by up to 6 months on sufficient cause"
+    },
+    {
+     "k": "Return of records — s.67(3)",
+     "v": "Documents not relied on in the notice go back within 30 days of its issue"
+    },
+    {
+     "k": "Provisional release — s.67(6)",
+     "v": "On bond and security, or on payment of tax, interest and penalty (Rule 140, INS-04)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "67(1)",
+     "t": "[Condensed] Where the proper officer, not below Joint Commissioner, has reasons to believe that (a) a taxable person has suppressed a supply or stock, claimed excess input tax credit, or contravened the Act or rules to evade tax, or (b) a transporter, warehouse, godown or other place is keeping goods that escaped tax, or accounts or goods in a manner likely to cause evasion, he may authorise in writing any other central tax officer to inspect the places of business concerned."
+    },
+    {
+     "sub": "67(2)",
+     "t": "[Condensed] Where such an officer, after an inspection or otherwise, has reasons to believe that goods liable to confiscation, or documents, books or things which in his opinion will be useful for or relevant to any proceedings, are secreted in any place, he may authorise in writing another officer to search and seize, or do so himself. Provisos: if seizure of goods is not practicable, an order not to remove or deal with them may be served; documents, books or things may be kept only as long as necessary for examination and for the inquiry or proceedings."
+    },
+    {
+     "sub": "67(3)",
+     "t": "[Condensed] Documents, books or things not relied on for issue of notice must be returned within thirty days of the issue of that notice."
+    },
+    {
+     "sub": "67(4)–(5)",
+     "t": "[Condensed] (4) The authorised officer may seal or break open the door of premises, or break open any almirah, electronic device, box or receptacle where access is denied. (5) The person from whom documents are seized may make copies or take extracts in the officer's presence, unless this may prejudice the investigation."
+    },
+    {
+     "sub": "67(6)",
+     "t": "[Condensed] Seized goods are to be released provisionally on a bond and security as prescribed, or on payment of the applicable tax, interest and penalty."
+    },
+    {
+     "sub": "67(7)",
+     "t": "[Condensed] Where goods are seized under (2) and no notice in respect of them is given within six months of the seizure, the goods shall be returned to the person from whose possession they were seized. Proviso: the proper officer may, on sufficient cause being shown, extend the period by up to six months."
+    },
+    {
+     "sub": "67(8)–(9)",
+     "t": "[Condensed] The Government may notify perishable or hazardous goods, or goods losing value with time or short of storage space, for early disposal; an inventory of them must be prepared."
+    },
+    {
+     "sub": "67(10)",
+     "t": "[Condensed] The provisions of the Code of Criminal Procedure, 1973 on search and seizure apply, so far as may be, with the Commissioner read in place of the Magistrate in section 165(5)."
+    },
+    {
+     "sub": "67(11)–(12)",
+     "t": "[Condensed] (11) The officer may, for recorded reasons, seize accounts or documents produced before him and give a receipt. (12) The Commissioner may have test purchases made to check whether tax invoices are issued; the price is refunded when the goods are returned."
+    }
+   ],
+   "textNote": "Every sub-section is condensed. The reference in s.67(10) is to the 1973 Code, now replaced by the Bharatiya Nagarik Suraksha Sanhita, 2023. Read the official text before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Inspection, search and seizure are three different steps",
+     "p": [
+      "<b>Inspection</b> under s.67(1) is a visit to a place of business. <b>Search</b> under s.67(2) can reach any place, including a home, but needs more: a belief that confiscable goods or relevant material are <i>secreted</i> there. <b>Seizure</b> needs a third satisfaction, that the specific thing found is goods liable to confiscation or is useful or relevant to proceedings.",
+      "Read INS-01 first. It shows which power was authorised, for which premises and person. An inspection authorisation does not allow officers to search a residence."
+     ]
+    },
+    {
+     "h": "2. 'Reasons to believe': a real threshold",
+     "p": [
+      "In <i>R.J. Trading Co.</i> (2021) the Delhi HC set aside a search of a cigarette trader, with the seizure and prohibition orders that followed. It treated reasons to believe as a substantive safeguard and not a formality. The Bombay HC in <i>Smurti Waghdhare</i> applied the same idea to cash, asking for a rational link between the thing seized and GST proceedings.",
+      "Courts are slower to step in while an investigation is running. The Gauhati HC in the <i>Detailing Bull</i> matter (reported 8 Sep 2026) left reasons to believe and the missing-DIN point to the adjudicating authority, and held that s.61 scrutiny is not a required first step where the demand rests on search evidence. A challenge is strongest where the seizure itself has no statutory basis, and weaker where it only disputes the facts.",
+      "<b>Are the reasons disclosed?</b> Usually not at the time of search. Ask for them in writing. In <i>Puneet Batra</i> the department's stand is that they are on file and need be shown only to the court."
+     ]
+    },
+    {
+     "h": "3. Cash, jewellery and 'things'",
+     "p": [
+      "Section 2(52) excludes money from 'goods', so the department relies on the word 'things'. The Delhi HC in <i>Deepak Khandelwal</i> (17 Aug 2023) refused: the section is not meant for seizing unaccounted wealth. The Supreme Court dismissed the Revenue's SLP on 14 Aug 2024 and later its review petition. In <i>Shabu George</i> the Kerala HC ordered return of cash that was not stock-in-trade, and the SLP was dismissed on 31 Jul 2023.",
+      "In 2026 the Bombay HC released ₹1 crore with interest and also faulted the hand-over of the cash to the Income Tax Department. The Rajasthan HC compared the CGST Act with the Customs and Income-tax Acts, which expressly mention money, and treated the silence as deliberate. It refused interest in <i>Shiv Shankar Oil Udyog</i> but allowed it in <i>Bhagwan Tirthani</i>.",
+      "<b>Caution.</b> The MP HC in <i>Kanishka Matta</i> (2020) held that cash is a 'thing'. A Calcutta HC order reported on 18 Aug 2026 declined to settle the point because the Supreme Court is considering it (SLP Diary 44061/2024, notice issued, no stay — verify). An SLP dismissed without reasons does not by itself declare the law."
+     ]
+    },
+    {
+     "h": "4. The six-month clock in s.67(7)",
+     "p": [
+      "The Delhi HC in <i>Kashish Optics</i> (3 Mar 2025) read s.67(7) with s.110 of the Customs Act. An extension is not automatic: the owner must get notice and a chance to object <i>before</i> the first six months end. An internal file note was not enough.",
+      "In <i>Abubakar Mines and Minerals</i> (Bombay HC, 2 Sep 2026) a prohibition order dated 26 Sep 2024 was held to have ended on its own when the extended period ran out. The Gujarat HC, in the <i>Reevan Creation</i> matter, ordered release of gold and cash seized in March 2022 and an inquiry into the officers.",
+      "<b>Limit of the argument.</b> Expiry returns the goods; it does not end the case. <i>Best Crop Science</i> (Delhi HC, 2023) held that a later demand notice remains valid. The six-month rule in s.67(7) speaks of goods. For records, use the second proviso to s.67(2) and s.67(3)."
+     ]
+    },
+    {
+     "h": "5. Payments made during a search",
+     "p": [
+      "CBIC Instruction 01/2022-23 says there is no 'recovery' during search; tax may be recovered only after notice and an order. A payment through DRC-03 must be the taxpayer's own choice. In <i>J. Ramesh Chand</i> (13 Oct 2025) the Karnataka HC ordered refund of ₹10 crore with 6% interest, finding that it was not a voluntary or self-ascertained payment.",
+      "The other side: the Rajasthan HC (reported 8 Dec 2026) refused to presume coercion in a DRC-03 payment without evidence and sent the taxpayer to the s.54 refund route. Write to the Commissioner within days if a payment was forced. Silence for months is the department's best evidence."
+     ]
+    },
+    {
+     "h": "6. Excess stock found in a search",
+     "p": [
+      "Officers often convert a stock difference straight into confiscation under s.130. The Allahabad HC has repeatedly said that the tax must be determined under s.73 or 74 instead, and the Supreme Court dismissed the Revenue's SLP in <i>Dayal Product</i> (reported Sep 2025). For periods from FY 2024-25 the corresponding route is s.74A.",
+      "Challenge the count as well as the law: eye estimates, missing weighment sheets and goods held for job work or approval are common faults. Put objections into the panchnama or in a letter soon after."
+     ]
+    },
+    {
+     "h": "7. Lawyers, devices and confidential data",
+     "p": [
+      "The Delhi HC in <i>Puneet Batra</i> (2026) upheld the search of an advocate's cabin, holding that privilege belongs to the client and does not cover the advocate's own alleged conduct. It limited officers to a cloned copy and to the one client's material. On 28 Sep 2026 the Supreme Court issued notice and asked who should decide what is privileged. One report says the High Court ruling was stayed; LiveLaw's report mentions only notice and a direction to appear, so verify the order.",
+      "Tax professionals should keep client data separated by client, and state any privilege claim in the panchnama at the time of search."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Is this search and seizure lawful?",
+    "steps": [
+     {
+      "label": "Written authorisation by an officer not below Joint Commissioner, carrying a DIN?",
+      "ref": "s.67(1), (2); Rule 139; Circular 122/41/2019",
+      "fail": "No → challenge the authority for the search"
+     },
+     {
+      "label": "Recorded reasons to believe, linked to this person and place?",
+      "ref": "R.J. Trading Co.",
+      "fail": "Only suspicion → search open to challenge"
+     },
+     {
+      "label": "Is the thing seized within s.67(2)?",
+      "ref": "Deepak Khandelwal; Smurti Waghdhare",
+      "fail": "Cash or personal valuables → seek release"
+     },
+     {
+      "label": "Seizure order, inventory and panchnama given?",
+      "ref": "INS-02 or INS-03; Instruction 01/2020-21",
+      "fail": "Missing → record the objection in writing"
+     },
+     {
+      "label": "Notice within 6 months, or a valid extension after hearing the owner?",
+      "ref": "s.67(7); Kashish Optics",
+      "fail": "No → goods must be returned"
+     }
+    ],
+    "end": "Seizure can stand; the dispute moves to adjudication under s.73, 74 or 74A"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Cash and time limits under s.67",
+     "events": [
+      {
+       "date": "26 Aug 2020",
+       "label": "Kanishka Matta (MP HC): cash is a 'thing' and can be seized",
+       "tone": "bad"
+      },
+      {
+       "date": "31 Jul 2023",
+       "label": "Shabu George: SC dismisses SLP on cash that was not stock-in-trade",
+       "tone": "good"
+      },
+      {
+       "date": "17 Aug 2023",
+       "label": "Deepak Khandelwal (Del HC): no seizure of unaccounted wealth",
+       "tone": "good"
+      },
+      {
+       "date": "14 Aug 2024",
+       "label": "SC dismisses the Revenue's SLP in Deepak Khandelwal",
+       "tone": "good"
+      },
+      {
+       "date": "3 Mar 2025",
+       "label": "Kashish Optics (Del HC): extension needs notice to the owner",
+       "tone": "good"
+      },
+      {
+       "date": "10 Mar 2026",
+       "label": "Smurti Waghdhare (Bom HC): ₹1 crore cash released with interest",
+       "tone": "good"
+      },
+      {
+       "date": "15 Apr 2026",
+       "label": "Shiv Shankar Oil Udyog (Raj HC): no power to seize cash",
+       "tone": "good"
+      },
+      {
+       "date": "2 Sep 2026",
+       "label": "Abubakar Mines (Bom HC): prohibition order lapses on expiry",
+       "tone": "good"
+      },
+      {
+       "date": "28 Sep 2026",
+       "label": "Puneet Batra: SC issues notice on search of an advocate's office",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "bad",
+       "Pro-revenue"
+      ],
+      [
+       "warn",
+       "Pending"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "What can be seized under s.67(2)?",
+     "cols": [
+      "Within s.67(2)",
+      "Six-month return rule",
+      "Provisional release"
+     ],
+     "rows": [
+      {
+       "label": "Goods liable to confiscation",
+       "v": [
+        "yes",
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Books, documents, invoices",
+       "v": [
+        "yes",
+        "no",
+        "—"
+       ]
+      },
+      {
+       "label": "Computers and phones with relevant data",
+       "v": [
+        "yes",
+        "mid",
+        "—"
+       ]
+      },
+      {
+       "label": "Cash kept at home or office",
+       "v": [
+        "mid",
+        "mid",
+        "—"
+       ]
+      },
+      {
+       "label": "Personal jewellery or silver, not stock",
+       "v": [
+        "no",
+        "mid",
+        "—"
+       ]
+      },
+      {
+       "label": "Excess stock, otherwise recorded business",
+       "v": [
+        "mid",
+        "yes",
+        "yes"
+       ]
+      }
+     ],
+     "note": "Our reading of the section and the rulings cited here. 'mid' means contested or dependent on facts; cash is 'mid' only because of the contrary MP HC view and the pending Supreme Court matter."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 139",
+     "title": "Inspection, search and seizure",
+     "gist": "Authorisation in INS-01; seizure order in INS-02; goods may be left with the owner on trust; prohibition order in INS-03 where seizure is not practicable; inventory signed by the person searched."
+    },
+    {
+     "ref": "Rule 140",
+     "title": "Bond and security for release",
+     "gist": "Provisional release on a bond for the value of goods in INS-04 and security by bank guarantee for tax, interest and penalty. The security is encashed if the goods are not produced when called for."
+    },
+    {
+     "ref": "Rule 141",
+     "title": "Perishable or hazardous goods",
+     "gist": "Release in INS-05 on paying the lower of market price or the tax, interest and penalty payable; otherwise the Commissioner may dispose of them."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Instruction No. 01/2023-24-GST (Inv.)",
+     "date": "30 Mar 2024",
+     "gist": "Principal Commissioner's approval to start an investigation; investigation to end within one year; panchnama uploaded to the e-file, which goes to the Additional or Joint Commissioner within 4 working days.",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/instruction-no-01-2023-24-inv.pdf"
+    },
+    {
+     "ref": "Instruction No. 01/2022-23 (GST-Investigation)",
+     "date": "25 May 2022",
+     "gist": "No recovery of tax during search, inspection or investigation; voluntary DRC-03 payment allowed; complaints of coercion to be inquired into.",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/instructuon-no-01-2022-23-inv.pdf"
+    },
+    {
+     "ref": "Instruction No. 01/2020-21 (GST-Investigation)",
+     "date": "2 Feb 2021",
+     "gist": "Search procedure: DIN on the authorisation, independent witnesses, a woman officer for residences, and a truthful panchnama with a copy to the person in charge.",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/instructions_01-2020-21.pdf"
+    },
+    {
+     "ref": "Circular No. 122/41/2019-GST",
+     "date": "5 Nov 2019",
+     "gist": "Search authorisations, summons, arrest memos and inspection notices must carry a DIN; without one, and outside two stated exceptions, they are treated as never issued.",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-122.pdf"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Puneet Batra v. Union of India",
+     "court": "Supreme Court",
+     "date": "28.09.2026 (notice)",
+     "cite": "SLP(C) No. 34115-34116/2026",
+     "held": "Notice issued against the Delhi HC ruling (W.P.(C) 11021/2025) that upheld the search of an advocate's cabin. The Court asked who decides what seized material is privileged. Reports differ on whether the ruling is stayed — verify.",
+     "status": "Pending"
+    },
+    {
+     "name": "Bhagwan Tirthani v. Principal Commissioner, Jaipur",
+     "court": "Rajasthan HC (DB)",
+     "date": "14 Sep 2026 (year inferred; reported 15.10.2026)",
+     "cite": "D.B. CWP 2128/2025; 2026 LLBiz HC(RAJ) 55",
+     "held": "Cash cannot be seized merely on suspicion that it is proceeds of unaccounted sales; ₹47.45 lakh to be released with interest.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Abubakar Mines and Minerals v. Additional Commissioner (AE), CGST, Kolhapur",
+     "court": "Bombay HC",
+     "date": "02.09.2026",
+     "cite": "2026-VIL-1012-BOM",
+     "held": "A prohibition order under s.67(2) ends automatically when the extended s.67(7) period expires; goods released without affecting the investigation.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Shiv Shankar Oil Udyog v. ADG, DGGI",
+     "court": "Rajasthan HC (DB)",
+     "date": "15.04.2026",
+     "cite": "Lead matter of six writ petitions (number not in report)",
+     "held": "No power to seize cash or securities under s.67(2); reading 'things' to include money would undo the exclusion in s.2(52). Interest and compensation refused.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Smurti Waghdhare v. Joint Director, DGGI",
+     "court": "Bombay HC (DB)",
+     "date": "10.03.2026",
+     "cite": "2026 (3) TMI 582",
+     "held": "Seizure of ₹1 crore in cash set aside; no rational link to GST proceedings; amount to be released with interest.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "J. Ramesh Chand v. Union of India",
+     "court": "Karnataka HC",
+     "date": "13.10.2025",
+     "cite": "W.P. No. 9890/2023; 2025:KHC:40313",
+     "held": "₹10 crore collected during search was not a voluntary or self-ascertained payment; refund with 6% interest.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Additional Commissioner Grade-2 v. Dayal Product",
+     "court": "Supreme Court",
+     "date": "2025 (reported 09.09.2025)",
+     "cite": "2025 TAXSCAN (SC) 267",
+     "held": "SLP dismissed against the Allahabad HC view that s.130 cannot be used merely for stock differences found in a search or survey.",
+     "status": "Related"
+    },
+    {
+     "name": "Kashish Optics Ltd. v. Commissioner, CGST Delhi West",
+     "court": "Delhi HC",
+     "date": "03.03.2025",
+     "cite": "W.P.(C) 7741/2022; 2025 (3) TMI 479; 2025 LiveLaw (Del) 294",
+     "held": "Extension under s.67(7) needs notice to the owner and sufficient cause within the first six months; s.110 Customs Act principles apply.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Radhika Agarwal v. Union of India",
+     "court": "Supreme Court",
+     "date": "27.02.2025",
+     "cite": "W.P.(Crl.) 336/2018; 2025 INSC 272",
+     "held": "Mainly on arrest powers; also separates voluntary payment from payment taken by force or coercion.",
+     "status": "Binding"
+    },
+    {
+     "name": "Deepak Khandelwal v. Commissioner of CGST, Delhi West",
+     "court": "Delhi HC; SLP dismissed by Supreme Court 14.08.2024",
+     "date": "17.08.2023",
+     "cite": "W.P.(C) 6739/2021; SLP Diary No. 31886/2024",
+     "held": "s.67(2) does not allow seizure of cash and silver bars merely because they are unaccounted. The Revenue's review petition was also dismissed (2025).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "State Tax Officer (IB) v. Shabu George",
+     "court": "Supreme Court (from Kerala HC, W.A. 514/2023)",
+     "date": "31.07.2023",
+     "cite": "SLP Diary No. 27670/2023",
+     "held": "Court declined to interfere with return of cash that was admittedly not stock-in-trade; SLP dismissed.",
+     "status": "Related"
+    },
+    {
+     "name": "Kanishka Matta v. Union of India",
+     "court": "Madhya Pradesh HC",
+     "date": "26.08.2020",
+     "cite": "W.P. 8204/2020; 2020 SCC OnLine MP 4564",
+     "held": "Contrary view: 'things' in s.67(2) includes cash; seizure of ₹66.43 lakh upheld.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST INS-01",
+     "use": "Authorisation for inspection or search. Ask to see it, check name, place, power and DIN, and sign with date and time."
+    },
+    {
+     "form": "GST INS-02",
+     "use": "Order of seizure of goods, documents, books or things, with inventory."
+    },
+    {
+     "form": "GST INS-03",
+     "use": "Order of prohibition where goods cannot practicably be seized."
+    },
+    {
+     "form": "GST INS-04",
+     "use": "Bond for provisional release of seized goods."
+    },
+    {
+     "form": "GST INS-05",
+     "use": "Release order for perishable or hazardous goods."
+    },
+    {
+     "form": "GST DRC-03",
+     "use": "Voluntary payment only; never required as a condition for ending a search."
+    }
+   ],
+   "articles": [
+    {
+     "title": "GST Search Under Section 67(2): Suspicion Cannot Replace Statutory Authority",
+     "author": "S. Prasad",
+     "source": "TaxGuru",
+     "date": "23 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-search-section-67-2-suspicion-cannot-replace-statutory-authority.html",
+     "gist": "Walks through nine rulings on cash, forced payments and excess stock, including the contrary MP view."
+    },
+    {
+     "title": "Power to Seize Is Not Power to Retain Indefinitely: Section 67(7) of the CGST Act",
+     "author": "Raj Jaggi",
+     "source": "CAclubindia",
+     "date": "17 Sep 2026",
+     "url": "https://www.caclubindia.com/articles/power-to-seize-is-not-power-to-retain-indefinitely-section-67-7-of-the-cgst-act-56236.asp",
+     "gist": "Compares Abubakar Mines, Kashish Optics and Best Crop Science on what expiry does and does not do."
+    },
+    {
+     "title": "Supreme Court Questions If GST Authorities Can Decide What Material Seized From Advocate's Office Is Privileged",
+     "author": "Kirit Singhania",
+     "source": "LiveLaw Biz",
+     "date": "28 Sep 2026",
+     "url": "https://www.livelawbiz.com/top-stories/supreme-court-questions-if-gst-authorities-can-decide-what-material-seized-from-advocates-office-is-privileged-552070",
+     "gist": "Reports the hearing in Puneet Batra and both sides' case on disclosure of reasons and cloned data."
+    },
+    {
+     "title": "GST Officers Can't Seize Cash During Search U/s 67(2): Rajasthan High Court",
+     "author": "Mariya Paliwala",
+     "source": "Juris Hour",
+     "date": "29 Sep 2026",
+     "url": "https://www.jurishour.in/gst/gst-officers-cant-seize-cash-during-search/",
+     "gist": "Summarises Shiv Shankar Oil Udyog and its comparison with Customs and income-tax seizure powers."
+    }
+   ],
+   "checklist": [
+    "Ask for INS-01 at the door; note the authorising officer's rank, the premises named, the power used and the DIN.",
+    "Verify officers' identity, and insist on independent witnesses and, for a residence, a woman officer.",
+    "Keep a copy of the panchnama, the seizure or prohibition order and the inventory; record objections the same day.",
+    "Diarise six months from the seizure date. Object in writing to any extension made without notice.",
+    "For cash or jewellery, seek release at once, citing Deepak Khandelwal, the Bombay and Rajasthan rulings, and disclose Kanishka Matta.",
+    "Do not pay under pressure. If a DRC-03 was forced, write to the Commissioner within days and claim a refund.",
+    "For stock differences, ask for the weighment or counting sheets and contest the use of s.130 in place of s.73, 74 or 74A.",
+    "Apply for copies of seized records under s.67(5) and for return of unused records under s.67(3)."
+   ],
+   "sources": [
+    {
+     "t": "GST Council — e-flyer on inspection, search, seizure and arrest",
+     "url": "https://gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Inspection_Search_Seizure.pdf"
+    },
+    {
+     "t": "CBIC Instruction 01/2020-21 — search procedure",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/instructions_01-2020-21.pdf"
+    },
+    {
+     "t": "CBIC Instruction 01/2022-23 — payment during search",
+     "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/instructuon-no-01-2022-23-inv.pdf"
+    },
+    {
+     "t": "Supreme Court order in Shabu George (copy on TaxGuru)",
+     "url": "https://taxguru.in/wp-content/uploads/2023/08/State-Tax-Officer-IB-ORS.-Vs-Shabu-George-ANR.-Supreme-Court-of-India.pdf"
+    },
+    {
+     "t": "AdvocateKhoj — bare text of s.67",
+     "url": "https://www.advocatekhoj.com/library/bareacts/centralgstact/67.php"
+    },
+    {
+     "t": "ClearTax — Rules 139 to 141",
+     "url": "https://cleartax.in/s/cgst-rules-chapter-17-inspection-search-and-seizure"
+    },
+    {
+     "t": "LiveLaw Biz — Bhagwan Tirthani",
+     "url": "https://www.livelawbiz.com/gst/high-court/gst-authorities-cannot-seize-cash-under-the-cgst-act-merely-on-the-suspicion-that-it-represents-proceeds-from-unaccounted-sales-554818"
+    },
+    {
+     "t": "Juris Hour — Calcutta HC on cash as a 'thing'",
+     "url": "https://www.jurishour.in/gst/cash-can-be-seized-thing-section-67/"
+    },
+    {
+     "t": "LawChakra — Puneet Batra, stay report",
+     "url": "https://lawchakra.in/latest-news/supreme-court-stays-delhi-high-court-gst-search-advocate-office-puneet-batra/"
+    }
+   ]
+  },
+  {
+   "id": "it-102",
+   "date": "2026-12-17",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "102",
+   "title": "Unexplained credits",
+   "chapter": "Chapter VI — Aggregation of income",
+   "old1961": "Section 68 of the Income-tax Act, 1961. The main rule and the three provisos are carried over as four sub-sections. One word differs: s.68 said the sum 'may' be charged, s.102 says it 'shall' be. The case law below was decided under s.68 and is carried over on that basis.",
+   "tags": [
+    "Cash credits",
+    "Section 68",
+    "Section 195",
+    "Section 115BBE",
+    "Share capital",
+    "Source of source",
+    "Misreporting penalty",
+    "Form 161"
+   ],
+   "summary": "Section 102 taxes a sum credited in the assessee's books when its nature and source are not explained, or not explained to the Assessing Officer's satisfaction. For loans, and for share money in closely held companies, the lender or resident investor must also explain the source in its own hands. The assessee must show three things: identity, creditworthiness and genuineness. The cost has changed from tax year 2026-27. The Finance Act, 2026 cut the s.195 rate from 60% to 30%, dropped the separate s.443 penalty and treated income added by the officer as misreporting, with a 200% penalty or waiver at 120%. In the latest rulings the Delhi HC refused to reopen findings on a ₹2 crore loan from a brother (Pawan Chowdhri), and the P&H HC quashed a ₹133.92 crore share premium addition for want of a fair hearing (Wingreens Farms).",
+   "glance": [
+    {
+     "k": "Trigger — s.102(1)",
+     "v": "A sum credited in the assessee's books for a tax year, with no explanation or an unsatisfactory one"
+    },
+    {
+     "k": "Result",
+     "v": "The sum 'shall be charged' to tax as income of that tax year (s.68 said 'may')"
+    },
+    {
+     "k": "Loans — s.102(2)",
+     "v": "The lender must also explain the nature and source, to the officer's satisfaction"
+    },
+    {
+     "k": "Share money — s.102(3)",
+     "v": "Same rule for closely held companies, where the sum stands in the name of a resident"
+    },
+    {
+     "k": "Tax — ss.107 and 195",
+     "v": "30% from 1 Apr 2026 (earlier 60%), plus 25% surcharge and 4% cess; no expenses, allowances or loss set-off"
+    },
+    {
+     "k": "Penalty — ss.439 and 440",
+     "v": "200% as misreporting if the officer determines it; waiver on paying additional tax of 120%"
+    }
+   ],
+   "text": [
+    {
+     "sub": "102(1)",
+     "t": "[Condensed] Where a sum is found credited in the books of an assessee maintained for any tax year, and the assessee offers no explanation about its nature and source, or the explanation is not satisfactory in the opinion of the Assessing Officer, the sum so credited shall be charged to income-tax as the income of the assessee of that tax year."
+    },
+    {
+     "sub": "102(2)",
+     "t": "[Condensed] Where the sum is a loan or borrowing or any such amount, the assessee's explanation shall be deemed to be not satisfactory unless the person in whose name the credit is recorded also explains the nature and source of the sum, and the Assessing Officer finds that explanation satisfactory."
+    },
+    {
+     "sub": "102(3)",
+     "t": "[Condensed] Where the assessee is a company in which the public are not substantially interested, and the sum is share application money, share capital, share premium or a similar amount, the company's explanation shall be deemed to be not satisfactory unless the resident in whose name the credit is recorded also explains its nature and source, and the Assessing Officer finds that explanation satisfactory."
+    },
+    {
+     "sub": "102(4)",
+     "t": "[Condensed] Sub-sections (2) and (3) do not apply if the person in whose name the sum is recorded is a venture capital fund or venture capital company referred to in Schedule V (Table: Sl. No. 6)."
+    },
+    {
+     "sub": "195 (linked)",
+     "t": "[Condensed] Where total income includes income referred to in sections 102 to 106, whether (a) reflected in the return or (b) determined by the Assessing Officer, tax is 30% on that income plus normal tax on the rest. No deduction for expenditure or allowance and no set-off of loss is allowed against it."
+    }
+   ],
+   "textNote": "Condensed from the department's pages for ss.102 and 195. Check the official text, with the Finance Act, 2026 changes, before quoting.",
+   "interpretation": [
+    {
+     "h": "1. What has to be shown",
+     "p": [
+      "The test has three parts: <b>identity</b> of the creditor, <b>creditworthiness</b>, and <b>genuineness</b> of the transaction. The first burden is on the assessee. <i>Kale Khan Mohammad Hanif</i> (SC, 1963) allowed unexplained credits to be taxed even where business income had already been estimated.",
+      "Once primary evidence is in, the burden shifts. In <i>Orissa Corporation</i> (SC, 1986) the assessee gave names and addresses, the creditors were on the department's records, and the Revenue did not pursue them, so the deletion stood. The Telangana HC followed the same path in <i>Agarwal Industries</i> (reported Aug 2026). The lender ignored a summons, but a confirmation, PAN, returns and bank trail for ₹5.25 crore were enough."
+     ]
+    },
+    {
+     "h": "2. 'May' has become 'shall'",
+     "p": [
+      "Under s.68 the sum 'may' be charged, and taxpayers argued that the officer kept a discretion even after rejecting the explanation. Section 102(1) says 'shall'. We expect the department to argue that the discretion is gone.",
+      "The change is narrower than it looks. The officer must still <b>form an opinion</b> on the explanation, and that opinion must rest on evidence and inquiry. We found no ruling yet on the new word, so treat this as an open point."
+     ]
+    },
+    {
+     "h": "3. Loans: the source of the source",
+     "p": [
+      "The Finance Act, 2022 added the lender's duty to explain from AY 2023-24, and s.102(2) carries it on. For earlier years the Delhi HC in <i>KRBL Infrastructure</i> (2025) held that an assessee who proves the three elements need not prove where the lender got the money.",
+      "For current years the lender's bank statement alone is weak proof. <b>Example.</b> A company borrows ₹50 lakh from a director's friend whose account received ₹50 lakh the day before. The company must now have the friend explain that earlier deposit as well. Collect this with the loan, not years later.",
+      "Speed of repayment is not proof of a sham: in <i>Sperry Plast</i> (Delhi HC, 2026) repayment of ₹1.85 crore within two days did not show a paper entry."
+     ]
+    },
+    {
+     "h": "4. Share capital and premium",
+     "p": [
+      "In <i>NRA Iron & Steel</i> (SC, 5 Mar 2019) investors with little income paid a premium of ₹190 on ₹10 shares. Several could not be found at their addresses. The Court restored the addition of about ₹17.6 crore and said that filing PAN and returns is not enough for private placements. The older rule in <i>Lovely Exports</i>, which sent the department after the shareholders, has had little room since the 2012 proviso, now s.102(3).",
+      "A high premium alone does not prove a bogus credit. The MP HC said so in <i>Chain House International</i>, and the SLP was dismissed on 18 Feb 2019. With angel tax gone, s.102 is the department's main tool against doubtful premium. Sub-section (3) speaks of a <b>resident</b> investor; for non-residents, the basic test in sub-section (1) still applies."
+     ]
+    },
+    {
+     "h": "5. 'Credited in the books'",
+     "p": [
+      "The section needs an entry in books maintained by the assessee. In <i>Bhaichand H. Gandhi</i> (1982) the Bombay HC held that a bank pass book is the bank's record, not the assessee's book. For people who keep no books, the officer should look to the unexplained-asset provisions instead (ss.103 to 106).",
+      "Opening balances and returned advances are also outside. In <i>Sunanda Polymers</i> (reported Nov 2026) the Delhi HC left undisturbed the deletion of additions on ₹26 crore received back from a short-term deposit and on old loan balances. Recorded cash sales already offered as income raise a similar double-taxation objection."
+     ]
+    },
+    {
+     "h": "6. The new cost: s.195, penalty and waiver",
+     "p": [
+      "<b>Worked example</b> on ₹10 lakh added by the officer for tax year 2026-27. Tax at 30% is ₹3 lakh; with 25% surcharge and 4% cess, ₹3.90 lakh. Under the earlier 60% rate the figure was ₹7.80 lakh. Section 439(11)(g) now treats such income as misreporting, and 200% of the ₹3 lakh tax is a further ₹6 lakh. Whether surcharge and cess enter the penalty base should be checked on the order.",
+      "<b>Waiver.</b> Section 440 allows an application within one month from the end of the month in which the order is received. The assessee pays tax, interest and additional tax of 120% in lieu of penalty, and files no appeal. On these figures that is ₹3.6 lakh instead of ₹6 lakh. Compare this with the strength of an appeal before the month runs out.",
+      "Income <b>shown in the return</b> falls under s.195(1)(a), not (b), so the misreporting clause does not cover it. Years governed by the 1961 Act stay under s.115BBE."
+     ]
+    },
+    {
+     "h": "7. Process is often the best ground",
+     "p": [
+      "CBDT's letter of 29 May 2026, issued after a C&AG audit, tells officers to inquire (including by notices under s.133(6)), choose the correct section and not use one provision mechanically. Quote it where the notice cites ss.68, 69 and 69A together.",
+      "In <i>Wingreens Farms</i> the company got a notice on a Saturday afternoon with a reply due on a Monday that was Holi. The High Court quashed the order and sent the matter back. But facts must be won early: in <i>Pawan Chowdhri</i> the Delhi HC would not re-weigh findings on a brother's loan under s.260A.",
+      "The same credit can trigger GST questions. An income-tax addition does not by itself prove a taxable supply, yet it invites a notice, so keep both explanations consistent."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can this credit be taxed under s.102?",
+    "steps": [
+     {
+      "label": "Is the sum credited in the assessee's own books for this tax year?",
+      "ref": "s.102(1); Bhaichand H. Gandhi; Sunanda Polymers",
+      "fail": "Pass book only, or an opening balance → s.102 does not fit"
+     },
+     {
+      "label": "Are identity, creditworthiness and genuineness shown?",
+      "ref": "NRA Iron & Steel; Orissa Corporation",
+      "fail": "Not shown → sum is taxed"
+     },
+     {
+      "label": "Loan, or share money in a closely held company: has the creditor explained its own source?",
+      "ref": "s.102(2), (3)",
+      "fail": "No → explanation is deemed unsatisfactory"
+     },
+     {
+      "label": "Or is the creditor a Schedule V venture capital fund or company?",
+      "ref": "s.102(4)",
+      "fail": "Yes → only the basic test in (1) applies"
+     },
+     {
+      "label": "Did the officer inquire and give a fair hearing?",
+      "ref": "CBDT letter 29 May 2026; Wingreens Farms",
+      "fail": "No → addition open to challenge"
+     }
+    ],
+    "end": "Satisfactory explanation → no addition. Otherwise tax under s.195 and penalty under s.439"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Cost of ₹100 of unexplained income added by the officer",
+     "unit": "₹",
+     "data": [
+      {
+       "label": "Tax at the earlier 60% rate, with surcharge and cess",
+       "value": 78
+      },
+      {
+       "label": "Tax at 30% from 1 Apr 2026, with surcharge and cess",
+       "value": 39
+      },
+      {
+       "label": "Misreporting penalty: 200% of the 30% tax",
+       "value": 60
+      },
+      {
+       "label": "Waiver route: 120% of the 30% tax",
+       "value": 36
+      }
+     ],
+     "note": "Our arithmetic: 60 × 1.25 × 1.04 = 78 and 30 × 1.25 × 1.04 = 39. Penalty and waiver are shown on the 30% tax alone and are in addition to the tax. Interest is left out."
+    },
+    {
+     "type": "timeline",
+     "title": "From s.68 to s.102",
+     "events": [
+      {
+       "date": "8 Feb 1963",
+       "label": "Kale Khan (SC): assessee must explain the source of credits",
+       "tone": "bad"
+      },
+      {
+       "date": "19 Mar 1986",
+       "label": "Orissa Corporation (SC): burden shifts once creditors are identified",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2013",
+       "label": "Proviso on share money in closely held companies takes effect",
+       "tone": "key"
+      },
+      {
+       "date": "5 Mar 2019",
+       "label": "NRA Iron & Steel (SC): papers alone do not prove share premium",
+       "tone": "bad"
+      },
+      {
+       "date": "AY 2023-24",
+       "label": "Lender must explain its own source",
+       "tone": "key"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "s.102 in force; rate 30%; s.443 penalty dropped",
+       "tone": "key"
+      },
+      {
+       "date": "29 May 2026",
+       "label": "CBDT letter: inquire first, no mechanical use",
+       "tone": "warn"
+      },
+      {
+       "date": "20 Nov 2026",
+       "label": "Wingreens Farms (P&H HC): ₹133.92 crore addition quashed",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "bad",
+       "Pro-revenue"
+      ],
+      [
+       "key",
+       "Legislative change"
+      ],
+      [
+       "warn",
+       "Administrative"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.68, main part",
+     "new": "s.102(1)",
+     "note": "'May be charged' is now 'shall be charged'"
+    },
+    {
+     "old": "s.68, first proviso — loans and borrowings",
+     "new": "s.102(2)",
+     "note": "Same rule"
+    },
+    {
+     "old": "s.68, second proviso — share money, closely held company",
+     "new": "s.102(3)",
+     "note": "Same rule; resident creditor"
+    },
+    {
+     "old": "s.68, third proviso — VCF and VCC under s.10(23FB)",
+     "new": "s.102(4)",
+     "note": "Reference is now to Schedule V (Sl. No. 6)"
+    },
+    {
+     "old": "s.115BBE — special rate",
+     "new": "ss.107 and 195",
+     "note": "60% cut to 30% by the Finance Act, 2026 (clause 55)"
+    },
+    {
+     "old": "s.271AAC — separate penalty",
+     "new": "s.443, now omitted",
+     "note": "Moved into misreporting: s.439(11)(g)"
+    },
+    {
+     "old": "s.270AA — immunity",
+     "new": "s.440",
+     "note": "Now covers misreporting: 100% additional tax, or 120% for unexplained income"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 231, Income-tax Rules, 2026",
+     "title": "Application for waiver of penalty",
+     "gist": "Amended by the Sixth Amendment Rules (8 Oct 2026) to cover waiver as well as immunity; application in the revised Form 161."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification No. 134/2026, G.S.R. 871(E)",
+     "date": "8 Oct 2026",
+     "gist": "Income-tax (Sixth Amendment) Rules, 2026: Rule 231 amended and Form 161 substituted for waiver applications under s.440(2), including the 120% category.",
+     "url": "https://www.skmassociates.com/post/cbdt-form-161-penalty-waiver-section-440-income-tax-act-2025"
+    },
+    {
+     "ref": "CBDT letter F.No. 225/26/2026-ITA.II",
+     "date": "29 May 2026",
+     "gist": "After C&AG findings on ss.68 to 69D and 115BBE: inquire into nature and source, choose the correct section, apply s.115BBE and fill the computation sheet correctly.",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/cag-draft-report-29-5-26-pdf"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Pawan Chowdhri v. ITO",
+     "court": "Delhi HC (DB)",
+     "date": "2026 (reported 30.11.2026)",
+     "cite": "ITA 961/2026; 2026 LLBiz HC (DEL) 1296; AY 2016-17",
+     "held": "₹2 crore loan from a brother added under s.68; concurrent findings cannot be re-weighed under s.260A unless perverse. Assessee's appeal dismissed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Wingreens Farms Pvt. Ltd. v. NFAC",
+     "court": "Punjab & Haryana HC (DB)",
+     "date": "20.11.2026",
+     "cite": "CWP 8548 of 2024; 2026 LLBiz HC (PNH) 71; AY 2022-23",
+     "held": "₹133.92 crore securities premium added under s.68 after a reply window over a weekend and Holi; order quashed and matter remitted for a fair hearing.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "PCIT v. Sunanda Polymers LLP",
+     "court": "Delhi HC",
+     "date": "2026 (reported 23.11.2026)",
+     "cite": "ITA 894/2026; 2026 LLBiz HC (DEL) 1247; AY 2018-19",
+     "held": "Return of a short-term deposit and old loan balances are not unexplained credits of the year; no question of law.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "PCIT (Central)-2 v. Dwarka Prasad Aggarwal",
+     "court": "Supreme Court",
+     "date": "Order date not in report (reported 08.12.2026)",
+     "cite": "SLP number not in report — verify",
+     "held": "Revenue's SLP dismissed against deletion of s.68 and deemed dividend additions. A dismissal without reasons lays down no law.",
+     "status": "Related"
+    },
+    {
+     "name": "Agarwal Industries Pvt. Ltd. v. DCIT",
+     "court": "Telangana HC",
+     "date": "2026 (reported 20.08.2026)",
+     "cite": "2026 taxguru.in 11215; AY 2010-11",
+     "held": "₹5.25 crore loan explained by confirmation, PAN, returns and bank trail; the lender's failure to answer a summons did not defeat it.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Income Tax Department v. Sperry Plast Ltd.",
+     "court": "Delhi HC",
+     "date": "2026 (reported 07.02.2026)",
+     "cite": "2026 TAXSCAN (HC) 302",
+     "held": "Repayment of a ₹1.85 crore loan within two days does not alone show a paper entry.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "PCIT-4 v. KRBL Infrastructure Ltd.",
+     "court": "Delhi HC (DB)",
+     "date": "2025 (reported 25.11.2025)",
+     "cite": "ITA 494/2024; 2025 LiveLaw (Del) 1581",
+     "held": "No duty to prove the source of the source for periods before the Finance Act, 2022 change.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "PCIT v. NRA Iron & Steel Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "05.03.2019",
+     "cite": "(2019) 412 ITR 161 (SC); AY 2009-10",
+     "held": "Identity, creditworthiness and genuineness must all be proved; papers alone do not support high-premium private placements where inquiry shows doubtful investors.",
+     "status": "Binding"
+    },
+    {
+     "name": "PCIT v. Chain House International (P) Ltd.",
+     "court": "Supreme Court (from MP HC)",
+     "date": "18.02.2019",
+     "cite": "SLP Diary No. 1992/2019",
+     "held": "SLP dismissed. The High Court had held that premium is a commercial decision and s.68 fails once the three elements are proved.",
+     "status": "Related"
+    },
+    {
+     "name": "CIT v. Lovely Exports (P) Ltd.",
+     "court": "Supreme Court",
+     "date": "2008",
+     "cite": "216 CTR 195 (SC)",
+     "held": "Where share applicants are identified, the department should proceed against them. Largely overtaken for closely held companies by the 2012 proviso, now s.102(3).",
+     "status": "Overridden"
+    },
+    {
+     "name": "CIT v. Orissa Corporation (P) Ltd.",
+     "court": "Supreme Court",
+     "date": "19.03.1986",
+     "cite": "(1986) 159 ITR 78 (SC)",
+     "held": "Burden discharged where creditors were identified as assessees and the Revenue did not pursue them.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Bhaichand H. Gandhi",
+     "court": "Bombay HC",
+     "date": "12.02.1982",
+     "cite": "[1983] 53 Comp Cas 400 (Bom)",
+     "held": "A bank pass book is not a book maintained by the assessee, so a credit found only there is outside s.68.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 161",
+     "use": "Application under s.440(2) for waiver of penalty and immunity from prosecution; file within one month from the end of the month in which the order is received."
+    },
+    {
+     "form": "Return of income",
+     "use": "Income shown under ss.102 to 106 is taxed under s.195(1)(a); verify the schedule in the form notified for tax year 2026-27."
+    },
+    {
+     "form": "Creditor confirmation file",
+     "use": "Not a prescribed form: signed confirmation, PAN, return, bank statement and the creditor's own source note."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Unexplained Credits May Attract Both Income Tax and GST",
+     "author": "CA Karkala Keshava Dongre",
+     "source": "TaxGuru",
+     "date": "13 Dec 2026",
+     "url": "https://taxguru.in/income-tax/unexplained-credits-attract-income-tax-gst.html",
+     "gist": "Points out the move from 'may' to 'shall' and uses a GSTAT Prayagraj order to show how bank deposits feed both taxes."
+    },
+    {
+     "title": "Tax Rate on Unexplained Income: 30% Under Section 195 of the Income Tax Act 2025",
+     "author": "CA Prateek Agarwal",
+     "source": "Finexo",
+     "date": "10 Nov 2026",
+     "url": "https://finexo.in/blog/income-tax-act-2025/tax-rate-on-unexplained-income-income-tax-act-2025",
+     "gist": "Explains the rate cut, the bar on deductions and losses, and the link to the misreporting penalty."
+    },
+    {
+     "title": "Master Guide to Sections 68 to 69D of Income-tax Act & Key Judicial Principles",
+     "author": "CA (Adv) Sikander Sachdeva",
+     "source": "TaxGuru",
+     "date": "18 Jul 2026",
+     "url": "https://taxguru.in/income-tax/master-guide-sections-68-69d-income-tax-act-key-judicial-principles.html",
+     "gist": "Tabulates the leading cases for each unexplained-income section."
+    },
+    {
+     "title": "Unexplained Credit Relief? The Finance Act 2026 Gives with One Hand, Takes Away with the Other",
+     "author": "editorial",
+     "source": "The Tax Talk",
+     "date": "15 May 2026",
+     "url": "https://thetaxtalk.com/2026/05/unexplained-credit-relief-the-finance-act-2026-gives-with-one-hand-takes-away-with-the-other/",
+     "gist": "Argues that the 200% penalty takes back much of the rate cut and puts the combined cost at 90% before surcharge and cess."
+    },
+    {
+     "title": "Taxability of Bogus Share Capital U/s 68: Impact of Supreme Court Judgment in NRA Iron & Steel",
+     "author": "Dharan V. Gandhi",
+     "source": "itatonline.org",
+     "date": "11 May 2019",
+     "url": "https://itatonline.org/articles_new/taxability-of-bogus-share-capital-u-s-68-impact-of-supreme-court-judgment-in-nra-iron-steel-412-itr-161/",
+     "gist": "Argues that the ruling turned on its facts and should not be applied to every share capital case."
+    }
+   ],
+   "checklist": [
+    "Collect PAN, confirmation, return and bank statement when the money comes in, not when a notice arrives.",
+    "For every new loan, also get the lender's own source note and proof, as s.102(2) requires.",
+    "For share issues by closely held companies, keep investor financials, board papers, the valuation and proof of address and existence.",
+    "Separate opening balances, returned deposits and recorded sales from fresh credits in the reply.",
+    "Check the section cited. If there are no books, or the entry is only in a pass book, object to s.102.",
+    "Ask the officer to issue notices to creditors who do not respond, and record the request in writing.",
+    "On an adverse order, compute tax, 200% penalty and the 120% waiver, and decide between Form 161 and appeal within the month.",
+    "Check the year: s.102 with s.195 from tax year 2026-27; s.68 with s.115BBE for earlier years."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 102, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-102-59"
+    },
+    {
+     "t": "Income Tax Department — Section 195",
+     "url": "https://www.incometaxindia.gov.in/w/section-195-78"
+    },
+    {
+     "t": "Income Tax Department — Section 439",
+     "url": "https://www.incometaxindia.gov.in/w/section-439-6"
+    },
+    {
+     "t": "Income Tax Department — Section 440",
+     "url": "https://www.incometaxindia.gov.in/w/section-440-6"
+    },
+    {
+     "t": "Income Tax Department — Section 68, Income-tax Act, 1961",
+     "url": "https://www.incometaxindia.gov.in/w/section-68-64"
+    },
+    {
+     "t": "Finance Act, 2026 (gazette copy on Taxo) — clauses 55 and 98 to 100",
+     "url": "https://cdn.taxo.online/wp-content/uploads/2026/03/FinanceAct2026.pdf"
+    },
+    {
+     "t": "A2Z Taxcorp — CBDT letter of 29 May 2026",
+     "url": "https://a2ztaxcorp.net/cbdt-directs-field-offices-to-ensure-correct-application-of-sections-68-69a-69b-69c-and-69d-read-with-section-115bbe-in-light-of-cag-audit-findings/"
+    },
+    {
+     "t": "LiveLaw Biz — Wingreens Farms",
+     "url": "https://www.livelawbiz.com/income-tax/high-court/a-portal-that-is-open-round-the-clock-does-not-turn-a-weekend-and-public-holiday-into-working-time-560099"
+    },
+    {
+     "t": "itatonline — NRA Iron & Steel (SC)",
+     "url": "https://itatonline.org/archives/pcit-vs-nra-iron-steel-pvt-ltd-supreme-court-s-68-bogus-share-capital-premium-the-practice-of-conversion-of-un-accounted-money-through-cloak-of-share-capital-premium-must-be-subjected-to-careful-sc/"
+    }
+   ]
   }
  ],
  "updates": [
@@ -24261,11 +25314,46 @@
      "url": "https://www.jurishour.in/direct-tax/pcit-sanction-jurisdiction-income-tax-reassessment-money/"
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Supreme Court (reported 16 Dec 2026; taxpayer not named in report — verify): dismisses the Delhi GST department's SLP; deficiencies in a refund application must be raised within the statutory time limits.",
+     "url": "https://www.jurishour.in/gst/gst-refund-deficiencies-must-be-raised-within-statutory-timelines-supreme-court-dismisses-gst-dept-s-slp/"
+    },
+    {
+     "t": "Bombay HC (reported 16 Dec 2026; party not named in report — verify): omitted Rule 89(4B) cannot be applied to refund proceedings that were pending; partial rejection of a claim of about ₹87.21 lakh quashed, with interest under s.56.",
+     "url": "https://www.jurishour.in/gst/omitted-rule-89-4b-applied-refund-proceedings/"
+    },
+    {
+     "t": "Himachal Pradesh HC (reported 16 Dec 2026; party not named in report — verify): a s.74 notice that only repeats the words fraud, wilful misstatement or suppression, without stating the facts, is quashed.",
+     "url": "https://www.jurishour.in/gst/gst-notice-failure-fraud-suppression-facts/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Supreme Court (reported 16 Dec 2026; party not named in report — verify): a written request for a video hearing in faceless assessment cannot be rejected only because the assessee did not click the portal button.",
+     "url": "https://www.jurishour.in/direct-tax/video-conferencing-hearing-faceless-assessment-reject-button/"
+    },
+    {
+     "t": "ITAT Surat (reported 16 Dec 2026; party not named in report — verify): reassessment invalid because the Additional CIT and the PCIT recorded satisfaction on the same s.151 approval form (1961 Act).",
+     "url": "https://www.jurishour.in/direct-tax/reassessment-invalid-defective-s-151-approval-form/"
+    },
+    {
+     "t": "ITAT Mumbai (reported 16 Dec 2026; parties not named in report — verify): undisclosed foreign assets cannot automatically be treated as black money without proof of ownership.",
+     "url": "https://www.jurishour.in/direct-tax/undisclosed-foreign-assets-black-money-proof-ownership/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "67",
    "73",
    "74",
    "74A",
@@ -24287,7 +25375,6 @@
    "171"
   ],
   "IT": [
-   "102",
    "106",
    "123",
    "125–127",
