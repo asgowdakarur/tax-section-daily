@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-17",
+ "lastUpdated": "2026-12-18",
  "entries": [
   {
    "id": "gst-16",
@@ -24596,6 +24596,1056 @@
      "url": "https://itatonline.org/archives/pcit-vs-nra-iron-steel-pvt-ltd-supreme-court-s-68-bogus-share-capital-premium-the-practice-of-conversion-of-un-accounted-money-through-cloak-of-share-capital-premium-must-be-subjected-to-careful-sc/"
     }
    ]
+  },
+  {
+   "id": "gst-73",
+   "date": "2026-12-18",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "73",
+   "title": "Demand of tax in non-fraud cases (periods up to FY 2023-24)",
+   "chapter": "Chapter XV — Demands and Recovery",
+   "tags": [
+    "Show cause notice",
+    "Limitation",
+    "Three-month rule",
+    "Section 168A",
+    "DRC-01",
+    "10% penalty",
+    "Multi-year notice",
+    "FY 2022-23 deadline"
+   ],
+   "summary": "Section 73 is the normal route for demanding GST that was unpaid, short paid, wrongly refunded or wrongly claimed as credit, where there is no fraud, wilful misstatement or suppression. It now covers only periods up to FY 2023-24; s.74A takes over from FY 2024-25. The order must come within three years of the annual return due date and the notice at least three months before that. For FY 2022-23 the last date for orders is 31 December 2026. Three limitation questions are before the Supreme Court: how to count the three months (Surya Business, notice of 8 Oct 2026), whether the s.168A extensions are valid (HCC-SEW-MEIL), and whether one notice can cover several years. In Tata Steel (25 Aug 2026) the Court confirmed that a late s.73 demand cannot be rescued by a s.74 notice that states no facts.",
+   "glance": [
+    {
+     "k": "When it applies",
+     "v": "Tax not paid, short paid, erroneously refunded, or ITC wrongly availed or utilised, for any reason other than fraud, wilful misstatement or suppression"
+    },
+    {
+     "k": "Periods covered",
+     "v": "Up to FY 2023-24 only (s.73(12)); s.74A applies from FY 2024-25"
+    },
+    {
+     "k": "Order — s.73(10)",
+     "v": "Within 3 years of the annual return due date, or of the erroneous refund"
+    },
+    {
+     "k": "Notice — s.73(2)",
+     "v": "At least 3 months before the last date for the order"
+    },
+    {
+     "k": "Penalty — s.73(9)",
+     "v": "10% of tax or ₹10,000, whichever is higher; nil if tax and interest are paid before notice or within 30 days of it"
+    },
+    {
+     "k": "Live deadline",
+     "v": "FY 2022-23: notices closed on 30 Sep 2026; orders by 31 Dec 2026"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Where it appears to the proper officer that tax has not been paid, is short paid or erroneously refunded, or input tax credit has been wrongly availed or utilised, for a reason other than fraud, wilful misstatement or suppression of facts to evade tax, he shall serve a notice asking the person to show cause why he should not pay the amount with interest under s.50 and penalty."
+    },
+    {
+     "sub": "(2)",
+     "t": "The notice must be issued at least three months before the time limit in sub-section (10) for the order."
+    },
+    {
+     "sub": "(3)–(4)",
+     "t": "For other periods, the officer may serve a statement of the tax due. It counts as a notice if the grounds are the same as in the earlier notice."
+    },
+    {
+     "sub": "(5)–(7)",
+     "t": "A person may pay the tax with interest before a notice or statement, on his own or the officer's working, and inform the officer in writing. No notice then issues for that tax or any penalty on it. If the amount is short, a notice issues for the shortfall."
+    },
+    {
+     "sub": "(8)",
+     "t": "If tax and interest are paid within thirty days of issue of the notice, no penalty is payable and all proceedings in respect of the notice are deemed concluded."
+    },
+    {
+     "sub": "(9)",
+     "t": "After considering the representation, the officer determines the tax, interest and a penalty equal to ten per cent of the tax or ten thousand rupees, whichever is higher, and issues an order."
+    },
+    {
+     "sub": "(10)",
+     "t": "The order is to be issued within three years from the due date of the annual return for the year concerned, or from the date of the erroneous refund."
+    },
+    {
+     "sub": "(11)",
+     "t": "Despite sub-sections (6) and (8), the penalty in sub-section (9) is payable where self-assessed tax, or an amount collected as tax, is not paid within thirty days of its due date."
+    },
+    {
+     "sub": "(12)",
+     "t": "The section applies to tax for periods up to Financial Year 2023-24."
+    }
+   ],
+   "textNote": "Condensed and paraphrased; not the verbatim text. The heading was changed and sub-section (12) added by the Finance (No. 2) Act, 2024 from 1 November 2024 (Notification 17/2024-Central Tax). Check the official text before quoting.",
+   "interpretation": [
+    {
+     "h": "1. What the section is for",
+     "p": [
+      "Section 73 deals with honest error, dispute and oversight. Section 74 deals with intent to evade. The difference decides three things: the time limit (three years against five), the penalty (10% against up to 100%) and what the notice must say.",
+      "The section has closed for new years. A notice for FY 2024-25 onwards must be under <b>s.74A</b>, which has a single time limit for both kinds of case. So check the tax period in the notice before anything else: a s.73 notice for FY 2024-25 is under the wrong section."
+     ]
+    },
+    {
+     "h": "2. Counting the three years",
+     "p": [
+      "Time runs from the <b>due date</b> of the annual return, not the date it was filed. <b>Example.</b> For FY 2022-23 the annual return was due on 31 Dec 2023. Orders must be issued by 31 Dec 2026, and notices by 30 Sep 2026 on the usual count. For FY 2023-24 the dates are 31 Dec 2027 and 30 Sep 2027.",
+      "We found no extension for FY 2022-23 in our searches. Expect a rush of orders this month. Circular 258/04/2026-GST (26 Oct 2026) itself tells officers not to leave notices and orders to the last days. An order passed in a hurry, without dealing with the reply or giving a hearing, can be attacked on that ground as well.",
+      "The <b>order</b> has to be issued in time, and the notice has its own limit. In <i>Sikka Motors</i> (reported 27 Oct 2026) the Delhi HC struck down a notice that was generated within time but uploaded to the portal after it. Keep a dated screenshot of the portal."
+     ]
+    },
+    {
+     "h": "3. 'At least three months': two separate disputes",
+     "p": [
+      "<b>First, counting back from the limit.</b> For FY 2020-21 the limit for orders was 28 Feb 2025. The Andhra Pradesh HC in <i>Cotton Corporation of India</i> (5 Feb 2025) quashed a notice of 30 Nov 2024, taking 28 Nov 2024 as the last date. The Delhi HC in <i>Tata Play</i> (29 Jul 2025) disagreed: December, January and February are three full calendar months, so 30 Nov was in time. The Gauhati HC took a similar view on a notice of 29 Nov 2024 in <i>Surya Business</i>. The Supreme Court issued notice there on 8 Oct 2026, without a stay, and listed it with SLP (C) 18994/2026.",
+      "<b>Second, the gap between notice and order.</b> The Bombay HC (Nagpur) in <i>A.M. Marketplaces</i> (Jan 2026) said three months must separate the two, and quashed a notice of 15 May 2024 and an order of 9 July 2024. The Madras HC in <i>Raj Machine Tools</i> (17 Jul 2026) read the section differently: the three months are measured from the last date in s.73(10), not from the actual order. On the wording of s.73(2) the Madras reading looks closer to the text, but a short gap can still support a natural justice argument.",
+      "For FY 2022-23, look closely at any notice issued on 30 September 2026. Plead limitation in the reply and in the appeal so that the point is preserved."
+     ]
+    },
+    {
+     "h": "4. The s.168A extensions",
+     "p": [
+      "For FYs 2017-18 to 2019-20 the Government extended the limits using s.168A, through Notifications 13/2022, 9/2023 and 56/2023-Central Tax. High Courts are split. Allahabad, Patna and Telangana upheld extensions. Gauhati struck down 56/2023 because the GST Council had not recommended it first. Madras in <i>Tata Play</i> (12 Jun 2025) held 9/2023 and 56/2023 bad.",
+      "The issue is before the Supreme Court in <i>HCC-SEW-MEIL-AAG JV</i> (notice on 21 Feb 2025). We found no final ruling. On 30 Nov 2026 the Court dismissed an SLP from Delhi where the taxpayer had been sent to appeal, with the benefit of the pending decision reserved.",
+      "One passage needs care. In <i>Tata Steel</i> the Court worked out the s.73 limits for FYs 2018-19 and 2019-20 by leaving out the COVID period (15 Mar 2020 to 28 Feb 2022) and arrived at 28 Feb 2025. The department may cite this to defend older orders. The validity of the notifications was not the question decided there."
+     ]
+    },
+    {
+     "h": "5. Can a s.74 notice rescue a late s.73 demand?",
+     "p": [
+      "Not by using the words alone. In <i>G.R. Infra Projects</i> (Aug 2026) and <i>Tata Steel</i> (25 Aug 2026) the Supreme Court held that the notice must itself state the facts that point to fraud or suppression. Both notices were dated 13 June 2025, after the s.73 limit had passed.",
+      "Where a s.74 charge fails in appeal, s.75(2) sends the tax question back to be decided as if the notice were under s.73(1). The GSTAT Principal Bench in <i>Sterling & Wilson</i> (11 Feb 2026) held that the proper officer, not the appellate authority, must do this. <b>Then check time:</b> if the original notice was issued after the s.73 date for that year, argue that nothing survives to be re-determined."
+     ]
+    },
+    {
+     "h": "6. Penalty: paying early, and the trap in (11)",
+     "p": [
+      "<b>Example.</b> Short payment of ₹8 lakh through a classification error. Pay tax and interest before the notice: no notice and no penalty. Pay within 30 days of the notice: no penalty. Wait for the order: penalty of ₹80,000. On a tax of ₹40,000 the penalty would be ₹10,000, because the minimum applies.",
+      "Sub-section (11) takes away this relief where <b>self-assessed tax</b> or tax collected from customers is more than 30 days late. The Kerala HC applied it in <i>Global Plasto Wares</i> (2023). A GSTAT ruling reported on 17 Dec 2026 limits the cost: the 10% applies only to the tax that was paid more than 30 days late, not to the whole liability, and it sent the case back for fresh computation.",
+      "Late GSTR-3B filing is the common example. A tax demand found by the officer on a disputed issue is different, as it was never self-assessed."
+     ]
+    },
+    {
+     "h": "7. One notice for several years",
+     "p": [
+      "The time limit runs separately for each year, so a combined notice can hide a time-barred year. The Bombay HC (<i>Milroc</i>, 9 Oct 2025) and the Andhra Pradesh HC quashed such notices. The Karnataka HC in <i>Chimney Hills</i> (DB, 23 Apr 2026) allowed them, but required limitation to be tested for each year, with any barred year cut out. Delhi also allows them.",
+      "The Supreme Court has issued notice in the Revenue's appeals from Andhra Pradesh and Bombay (lead SLP (C) 6232/2026). For a Karnataka taxpayer, <i>Chimney Hills</i> governs for now: ask for a year-wise table of tax and limitation. Circular 258 also expects year-wise figures."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Is this s.73 demand in time and in order?",
+    "steps": [
+     {
+      "label": "Is the period FY 2023-24 or earlier?",
+      "ref": "s.73(12)",
+      "fail": "No → s.74A applies, not s.73"
+     },
+     {
+      "label": "Was the notice issued and uploaded at least 3 months before the s.73(10) date?",
+      "ref": "s.73(2); Sikka Motors; Cotton Corporation",
+      "fail": "No → time-barred; plead it at once"
+     },
+     {
+      "label": "Does the notice give grounds and year-wise figures?",
+      "ref": "Circular 258/04/2026-GST; Chimney Hills",
+      "fail": "No → object; test each year separately"
+     },
+     {
+      "label": "Was the reply considered and a hearing given?",
+      "ref": "ss.73(9), 75(4)",
+      "fail": "No → natural justice ground"
+     },
+     {
+      "label": "Was the order issued within 3 years of the annual return due date?",
+      "ref": "s.73(10)",
+      "fail": "No → no order can be passed for that year"
+     }
+    ],
+    "end": "Demand is procedurally sound; contest the merits, or appeal under s.107 within three months"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Last dates and key rulings under s.73",
+     "events": [
+      {
+       "date": "31 Dec 2023",
+       "label": "Order date for FY 2017-18, as extended under s.168A",
+       "tone": "key"
+      },
+      {
+       "date": "30 Apr 2024",
+       "label": "Order date for FY 2018-19, as extended (validity disputed)",
+       "tone": "warn"
+      },
+      {
+       "date": "31 Aug 2024",
+       "label": "Order date for FY 2019-20, as extended (validity disputed)",
+       "tone": "warn"
+      },
+      {
+       "date": "5 Feb 2025",
+       "label": "Cotton Corporation (AP HC): three-month limit is mandatory",
+       "tone": "good"
+      },
+      {
+       "date": "28 Feb 2025",
+       "label": "Order date for FY 2020-21",
+       "tone": "key"
+      },
+      {
+       "date": "29 Jul 2025",
+       "label": "Tata Play (Del HC): 30 Nov 2024 notice in time",
+       "tone": "bad"
+      },
+      {
+       "date": "31 Dec 2025",
+       "label": "Order date for FY 2021-22",
+       "tone": "key"
+      },
+      {
+       "date": "25 Aug 2026",
+       "label": "Tata Steel (SC): no rescue through a bare s.74 notice",
+       "tone": "good"
+      },
+      {
+       "date": "8 Oct 2026",
+       "label": "Surya Business: SC to decide how three months are counted",
+       "tone": "warn"
+      },
+      {
+       "date": "31 Dec 2026",
+       "label": "Order date for FY 2022-23",
+       "tone": "key"
+      },
+      {
+       "date": "31 Dec 2027",
+       "label": "Order date for FY 2023-24, the last year under s.73",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Statutory date"
+      ],
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "bad",
+       "Pro-revenue"
+      ],
+      [
+       "warn",
+       "Pending or disputed"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "What you pay at each stage",
+     "cols": [
+      "Tax + interest",
+      "10% penalty",
+      "Proceedings end"
+     ],
+     "rows": [
+      {
+       "label": "Paid before any notice — s.73(5), (6)",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Paid within 30 days of notice — s.73(8)",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Paid after 30 days, before the order",
+       "v": [
+        "yes",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Confirmed by order — s.73(9)",
+       "v": [
+        "yes",
+        "yes",
+        "—"
+       ]
+      },
+      {
+       "label": "Self-assessed tax over 30 days late — s.73(11)",
+       "v": [
+        "yes",
+        "yes",
+        "mid"
+       ]
+      }
+     ],
+     "note": "Our reading of the section. 'mid': sub-section (11) overrides (6) and (8), so penalty can still be pursued after payment. Penalty is the higher of 10% and ₹10,000."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 142(1A)",
+     "title": "Pre-notice intimation",
+     "gist": "The officer may first send the tax, interest and penalty worked out by him in Part A of DRC-01A; the taxpayer pays or replies in Part B. Circular 258 speaks of sending it where feasible."
+    },
+    {
+     "ref": "Rule 142(1) to (4)",
+     "title": "Notice, payment and reply",
+     "gist": "Summary of notice in DRC-01 and of a statement in DRC-02; payment in DRC-03; conclusion in DRC-05; reply in DRC-06."
+    },
+    {
+     "ref": "Rule 142(5) to (7)",
+     "title": "Order and rectification",
+     "gist": "Summary of the order in DRC-07, which is treated as the recovery notice; rectification in DRC-08."
+    },
+    {
+     "ref": "Rule 80",
+     "title": "Annual return",
+     "gist": "Fixes the due date from which the three years in s.73(10) are counted."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Circular 258/04/2026-GST",
+     "date": "26.10.2026",
+     "gist": "Guidelines on notices, hearings, orders and appeals: neutral language, year-wise figures, no routine fraud charge, reasoned orders, and action well before the limitation date. Officers are told not to cite it in notices or orders.",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-demand-adjudication-appeal-guidelines-clarified-cbic.html"
+    },
+    {
+     "ref": "Notification 17/2024-Central Tax",
+     "date": "27.09.2024",
+     "gist": "Brought into force from 1 Nov 2024 the change limiting s.73 to periods up to FY 2023-24."
+    },
+    {
+     "ref": "Notification 56/2023-Central Tax",
+     "date": "28.12.2023",
+     "gist": "Order dates for FY 2018-19 and FY 2019-20 moved to 30 Apr 2024 and 31 Aug 2024. Struck down by the Gauhati and Madras HCs; pending in the Supreme Court."
+    },
+    {
+     "ref": "Notification 9/2023-Central Tax",
+     "date": "31.03.2023",
+     "gist": "Earlier extension: FY 2017-18 to 31 Dec 2023, FY 2018-19 to 31 Mar 2024, FY 2019-20 to 30 Jun 2024."
+    },
+    {
+     "ref": "Circular 31/05/2018-GST",
+     "date": "09.02.2018",
+     "gist": "Monetary limits that decide which rank of central tax officer may issue notices and orders under ss.73 and 74; check for later amendments."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Taxpayer (reports give Manjunatha Engineering Industries; verify) — GSTAT on s.73(11)",
+     "court": "GSTAT (Bengaluru per the order details; headline says Agra — verify)",
+     "date": "reported 17.12.2026",
+     "cite": "2026 taxguru.in 21126",
+     "held": "Penalty under s.73(11) read with s.73(9) is 10% of only the tax paid more than 30 days late. It cannot be invoked where the delay is 30 days or less. Penalty set aside and remanded for computation.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "SLP against Delhi HC order (petitioner not named in report)",
+     "court": "Supreme Court",
+     "date": "30.11.2026",
+     "cite": "Reported by Juris Hour, 1 Dec 2026",
+     "held": "SLP dismissed. The Delhi HC had sent the taxpayer to appeal under s.107 against s.73 orders resting on Notification 56/2023, with the benefit of the pending Supreme Court decision. Verify parties.",
+     "status": "Related"
+    },
+    {
+     "name": "Sikka Motors Pvt. Ltd. v. Union of India",
+     "court": "Delhi HC (DB)",
+     "date": "reported 27.10.2026",
+     "cite": "W.P.(C) 5076/2025; 2026 LLBiz HC(DEL) 1172",
+     "held": "A notice generated in time but uploaded to the portal after the s.73(2) date is time-barred. A technical glitch is no answer where no other mode of service was tried.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Surya Business Private Limited v. State of Assam",
+     "court": "Supreme Court",
+     "date": "08.10.2026 (notice)",
+     "cite": "SLP (C) No. 34476 of 2026, with SLP (C) No. 18994 of 2026",
+     "held": "To decide how the three months in s.73(2) are counted. The Gauhati HC had accepted a notice of 29 Nov 2024 against a limit of 28 Feb 2025. No stay.",
+     "status": "Pending"
+    },
+    {
+     "name": "Tata Steel Limited v. Union of India",
+     "court": "Supreme Court",
+     "date": "25.08.2026",
+     "cite": "2026 INSC 920; CA @ SLP (C) No. 16859 of 2026",
+     "held": "The longer period in s.74 needs foundational facts in the notice itself. With the s.73 limit already over on 28 Feb 2025, the notice of 13 Jun 2025 and the order were set aside. Fresh s.74 action allowed on proper facts, with the order before 28 Feb 2027.",
+     "status": "Binding"
+    },
+    {
+     "name": "G.R. Infra Projects Limited v. State of Madhya Pradesh",
+     "court": "Supreme Court",
+     "date": "19.08.2026 (order date from the court file name; reported 24.08.2026)",
+     "cite": "2026 LiveLaw (SC) 852",
+     "held": "A bland statement of fraud does not extend limitation. The s.73 time for FY 2018-19 had passed, and a counter-affidavit cannot add what the notice left out.",
+     "status": "Binding"
+    },
+    {
+     "name": "Raj Machine Tools v. Assistant Commissioner (ST)",
+     "court": "Madras HC",
+     "date": "17.07.2026",
+     "cite": "2026-VIL-757-MAD; W.P. Nos. 25946 and 25947 of 2026",
+     "held": "Section 73(2) does not fix a three-month gap between notice and order; the notice must be three months ahead of the last date in s.73(10). Orders set aside on another ground, on payment of 25%.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Commissioner of Central Tax v. Chimney Hills Education Society",
+     "court": "Karnataka HC (DB)",
+     "date": "23.04.2026",
+     "cite": "W.A. No. 1751 of 2024; 2026 (5) TMI 125",
+     "held": "One notice may cover several years, but limitation is tested year by year and a barred part can be severed. The wider issue is pending in the Supreme Court in SLP (C) No. 6232/2026.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sterling & Wilson Pvt. Ltd. v. Commissioner",
+     "court": "GSTAT Principal Bench",
+     "date": "11.02.2026",
+     "cite": "APL/1/PB/2026",
+     "held": "Once the s.74 charge fails, the appellate authority cannot decide the s.73 liability itself; the matter goes to the proper officer under s.75(2).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "A.M. Marketplaces Pvt. Ltd. v. Union of India",
+     "court": "Bombay HC (Nagpur)",
+     "date": "17.01.2026",
+     "cite": "W.P. No. 7941 of 2025; 2026-VIL-54-BOM",
+     "held": "A three-month gap between notice and final order is mandatory; notice and order quashed and remanded. The Madras HC has read the section differently.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Tata Play Ltd. v. Sales Tax Officer",
+     "court": "Delhi HC (DB)",
+     "date": "29.07.2025",
+     "cite": "W.P.(C) 4781/2025",
+     "held": "Three months means three calendar months; a notice of 30 Nov 2024 for FY 2020-21 was in time. Disagreed with Cotton Corporation.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "HCC-SEW-MEIL-AAG JV v. Assistant Commissioner of State Tax",
+     "court": "Supreme Court",
+     "date": "21.02.2025 (notice)",
+     "cite": "SLP (C) No. 4240/2025",
+     "held": "Lead matter on whether limitation for s.73 orders could be extended by notifications under s.168A. No final ruling found; verify status.",
+     "status": "Pending"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST DRC-01A",
+     "use": "Intimation before notice; a chance to pay without penalty or object in Part B."
+    },
+    {
+     "form": "GST DRC-01 / DRC-02",
+     "use": "Summary of the notice, or of a statement for a further period on the same grounds."
+    },
+    {
+     "form": "GST DRC-03",
+     "use": "Payment of tax and interest before notice, or within 30 days of it. State the section, period and ‘under protest’ if so."
+    },
+    {
+     "form": "GST DRC-06",
+     "use": "Reply to the notice. Put limitation first and ask for a hearing in writing."
+    },
+    {
+     "form": "GST DRC-07",
+     "use": "Summary of the order. The date of issue on the portal decides the s.73(10) question."
+    },
+    {
+     "form": "GST APL-01",
+     "use": "Appeal under s.107 within three months of communication of the order, with pre-deposit."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Supreme Court to Settle the Three-Month Countdown for Section 73 Order",
+     "author": "CA Bimal Jain",
+     "source": "Online Tax Update",
+     "date": "8 Nov 2026",
+     "url": "https://onlinetaxupdate.com/supreme-court-to-settle-the-three-month-countdown-for-section-73-order/",
+     "gist": "Sets out the two ways of counting in Surya Business and advises taxpayers to plead limitation now."
+    },
+    {
+     "title": "GST Limitation Guide: Section 73, 74 & 74A Timelines for SCNs, Orders & Record Retention",
+     "author": "Mukesh Sikarwar",
+     "source": "TaxGuru",
+     "date": "7 Aug 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-limitation-guide-section-73-74-74a-timelines-scns-orders-record-retention.html",
+     "gist": "Year-wise tables of the last dates under all three sections."
+    },
+    {
+     "title": "GST Notice Timing: Three Months Before Limitation, Not Three Months Before Order",
+     "author": "Raj Jaggi",
+     "source": "CAclubindia",
+     "date": "31 Jul 2026",
+     "url": "https://www.caclubindia.com/articles/gst-notice-timing-three-months-before-limitation-not-three-months-before-order-56013.asp",
+     "gist": "Explains Raj Machine Tools and why the Madras HC did not follow the Bombay approach."
+    },
+    {
+     "title": "Can GST Authorities Club Multiple Years in One SCN? SC to Settle the Debate",
+     "author": "S Prasad",
+     "source": "TaxGuru",
+     "date": "4 Jun 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-authorities-club-multiple-years-scn-sc-settle-debate.html",
+     "gist": "Compares the High Court positions on combined notices while the Supreme Court considers the issue."
+    },
+    {
+     "title": "Section 168A GST Dispute: Four High Courts, Four Views on Limitation Extension",
+     "author": "Bijoy Das",
+     "source": "TaxGuru",
+     "date": "27 Apr 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/section-168a-gst-dispute-four-high-courts-four-views-limitation-extension.html",
+     "gist": "Compares the Gauhati, Madras, Telangana and Patna rulings on the extension notifications."
+    }
+   ],
+   "checklist": [
+    "Check the tax period first: s.73 stops at FY 2023-24.",
+    "For each year, write down the annual return due date, the last date for the order and the last date for the notice.",
+    "For FY 2022-23, check the portal daily until 31 December 2026, including the Additional Notices tab, and save dated screenshots.",
+    "Compare the date on the notice with the date it was uploaded or served.",
+    "Raise limitation as the first ground in DRC-06 and again in APL-01, even where your High Court is against you.",
+    "Where the point is lost on merits, pay tax and interest within 30 days of the notice to avoid the 10% penalty.",
+    "If the 10% penalty is for late GSTR-3B, ask for it to be worked out only on tax paid more than 30 days late.",
+    "For a combined notice, ask for year-wise figures and test limitation for each year."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — tax repository page for s.74A (successor provision)",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter15/Section74A_v1.00.html"
+    },
+    {
+     "t": "India Code — CGST Act, 2017",
+     "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/15689/1/A2017-12.pdf"
+    },
+    {
+     "t": "Supreme Court — Tata Steel judgment, 25 Aug 2026",
+     "url": "https://api.sci.gov.in/supremecourt/2026/28063/28063_2026_6_1502_73760_Judgement_25-Aug-2026.pdf"
+    },
+    {
+     "t": "s.73 with amendment footnotes (cggst.com)",
+     "url": "https://www.cggst.com/uploads/document/1752488514-section-73.pdf"
+    },
+    {
+     "t": "TaxGuru — Circular 258/04/2026-GST",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-demand-adjudication-appeal-guidelines-clarified-cbic.html"
+    },
+    {
+     "t": "Delhi HC — Tata Play judgment (copy)",
+     "url": "https://a2ztaxcorp.net/wp-content/uploads/2025/08/TATA-PLAY-LTD-DHC.pdf"
+    },
+    {
+     "t": "LiveLaw Biz — Sikka Motors",
+     "url": "https://www.livelawbiz.com/gst/high-court/timely-generated-gst-notice-uploaded-after-deadline-is-time-barred-delhi-high-court-556184"
+    },
+    {
+     "t": "A2Z Taxcorp — multi-year notices before the Supreme Court",
+     "url": "https://a2ztaxcorp.net/one-gst-scn-for-multiple-financial-years-permissible-sc-to-settle-this-gst-battle/"
+    },
+    {
+     "t": "TaxGuru — GSTAT on s.73(11) penalty",
+     "url": "https://taxguru.in/goods-and-service-tax/outstanding-gst-interest-cannot-automatically-justify-penalty-entire-tax-gstat-agra.html"
+    },
+    {
+     "t": "ICAI presentation on adjudication orders, 8 Sep 2026",
+     "url": "https://icaitv.com/uploads/presentations/1789626124_GST_Adjudication_Orders_SK_Presentation_08.09.2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "it-106",
+   "date": "2026-12-18",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "106",
+   "title": "Amount borrowed or repaid through negotiable instrument, hundi, etc.",
+   "chapter": "Chapter VI — Aggregation of income",
+   "old1961": "Section 69D of the Income-tax Act, 1961. The old section covered only hundis. Section 106 also covers negotiable instruments and any mode the Board specifies. The case law below was decided under s.69D and is carried over on that basis; parts of it may not survive the wider wording.",
+   "tags": [
+    "Hundi",
+    "Promissory note",
+    "Negotiable instrument",
+    "Deemed income",
+    "Account payee cheque",
+    "Section 195",
+    "Form 26",
+    "Cash loans"
+   ],
+   "summary": "Section 106 taxes a loan itself as income when it is taken or repaid through a negotiable instrument or hundi other than an account payee cheque. It does not ask whether the loan is genuine or its source explained. The old s.69D was confined to hundis, and taxpayers often won by showing that the paper was a promissory note. The 2025 Act adds negotiable instruments, so that defence is much weaker from 1 April 2026. There is no minimum amount. Tax is 30% under s.195 with no deduction or loss set-off, and the new tax audit report (Form 26) has two separate items on it. We found no ruling yet on s.106, nor any notification of further modes by the Board.",
+   "glance": [
+    {
+     "k": "What triggers it",
+     "v": "Borrowing or repaying through a negotiable instrument or hundi, other than an account payee cheque, or through a mode the Board specifies"
+    },
+    {
+     "k": "Whose income",
+     "v": "The person borrowing or repaying, for the tax year of the borrowing or repayment"
+    },
+    {
+     "k": "Amount",
+     "v": "The amount borrowed or repaid, including interest"
+    },
+    {
+     "k": "Threshold",
+     "v": "None (compare ₹20,000 in ss.185 and 188)"
+    },
+    {
+     "k": "Relief on repayment",
+     "v": "s.106(2): a sum already taxed when borrowed is not taxed again when repaid"
+    },
+    {
+     "k": "Rate and reporting",
+     "v": "30% plus surcharge and cess under s.195; Form 26, items 24 and 25"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Where any amount, including interest, is borrowed or repaid through a negotiable instrument or hundi, otherwise than by an account payee cheque, or through any mode specified by the Board, the amount so borrowed or repaid, including interest paid, is deemed to be the income of the person borrowing or repaying it for the tax year in which it was borrowed or repaid."
+    },
+    {
+     "sub": "(2)",
+     "t": "Where an amount borrowed has been deemed to be the income of a person under sub-section (1), that person is not liable to be assessed again on the same amount when it is repaid."
+    }
+   ],
+   "textNote": "Paraphrased from the department's page for s.106; check the official wording before quoting. The charge at 30% comes from s.195, not from this section.",
+   "interpretation": [
+    {
+     "h": "1. Why the section exists",
+     "p": [
+      "Section 69D came in from 1 April 1977, through the Taxation Laws (Amendment) Act, 1975, to stop unaccounted money moving through hundis, the traditional bills of exchange of Indian trade. Its sanction is unusual: the <b>loan</b>, which is not income in any ordinary sense, is treated as income only because of the way it was taken or repaid.",
+      "That makes it different from its neighbours in ss.102 to 105. Those ask for an explanation. This one does not. A fully proved loan from an identified lender can still be caught."
+     ]
+    },
+    {
+     "h": "2. The big change: negotiable instruments",
+     "p": [
+      "Under s.69D most taxpayers won on one point: the paper was not a hundi. The Madras HC in <i>Paranjothi Salt</i> (1994), <i>Madura Devakottai Transports</i> (1997) and <i>K.P. Abdullah</i> (1998) looked at the contents and found a <b>promise</b> to pay, which is a promissory note, not an <b>order</b> to pay. The Andhra Pradesh HC in <i>Dexan Pharmaceuticals</i> (1995) added that a hundi normally has three parties and passes without endorsement.",
+      "Promissory notes, bills of exchange and cheques payable to order or bearer are all negotiable instruments under s.13 of the Negotiable Instruments Act, 1881. On the plain words of s.106, the note that saved those taxpayers is now one of the triggers. We have found no ruling on this, so treat it as our reading.",
+      "What is left of the old defence? A document that is neither a hundi nor negotiable, such as a plain loan agreement, a ledger confirmation or a note that is not payable to order or bearer, is still outside the words."
+     ]
+    },
+    {
+     "h": "3. 'Otherwise than an account payee cheque'",
+     "p": [
+      "The exception names one mode only. A loan by bearer cheque, by a crossed cheque that is not marked account payee, or by endorsing a third party's bill is exposed.",
+      "<b>An open point: bank transfers.</b> Suppose a lender sends ₹10 lakh by RTGS and the borrower signs a demand promissory note. Was the amount borrowed ‘through’ the note, or through the bank transfer? We think the sensible answer is the bank transfer, with the note only as evidence, as the purpose is to catch untraceable money. But the section does not mention electronic modes, while ss.185 and 188 do. A CBDT clarification would help.",
+      "The <b>mode specified by the Board</b> is best read as a further trigger and not as a further exemption, because it follows the word ‘or’ in the charging words. Some commentary reads it the other way. We found no notification under it."
+     ]
+    },
+    {
+     "h": "4. What counts as borrowing: the 1977 circular",
+     "p": [
+      "CBDT Circular 221 (6 June 1977) says three kinds of <b>darshani</b> (sight) hundi involve no borrowing: one bought for payment to remit money; one drawn between buyer and seller to settle a price; and one drawn on an indigenous banker under an existing credit facility. Other cases turn on their facts.",
+      "The reasoning is about the word ‘borrowed’, which s.106 keeps, so it should still help with trade bills and bill discounting. Circular 208 (15 Nov 1976) is reported to have kept bank and co-operative society loans outside on the footing that the section dealt only with hundis. With negotiable instruments added, that footing is less secure for loans backed by demand promissory notes. The ICAI guidance on the new tax audit still cites both circulars.",
+      "Business payments are not borrowings. In a 2025 Tribunal ruling (2025 (3) TMI 1490) an addition of ₹8.62 crore as a cash loan on hundi failed because the money related to a sale of property."
+     ]
+    },
+    {
+     "h": "5. The instrument must be found",
+     "p": [
+      "In <i>Pukhraj Soni</i> (ITAT Indore, 21 Sep 2016) a search produced Excel sheets and a diary but no hundi. The Tribunal held that s.69D could not be used without one. The same evidence point should carry over: the officer must show a negotiable instrument or hundi, not only a note of a cash loan.",
+      "In <i>Capital Flour Mills</i> (25 Jul 2007) the Delhi HC refused to support a reopening based on a photocopy with an unknown signatory. If the instrument is missing, the department's other routes are s.102 for unexplained credits and the penalty provisions for cash loans."
+     ]
+    },
+    {
+     "h": "6. What it costs, and what overlaps",
+     "p": [
+      "<b>Example.</b> A trader borrows ₹5 lakh in cash against a promissory note in June 2026. Income of ₹5 lakh is deemed. Tax at 30% is ₹1.5 lakh, or ₹1.95 lakh with 25% surcharge and 4% cess. Current business losses cannot be set off against it. If the officer finds it and it is not in the return, the misreporting penalty of 200% of tax in s.439 may follow.",
+      "Separately, s.185 bars a cash loan of ₹20,000 or more, and s.450 allows a penalty equal to the loan. Cash repayment is dealt with by ss.188 and 453 in the same way. Those penalties are worded ‘may’. Section 106 is not a penalty and has no such discretion.",
+      "<b>Repayment.</b> If the ₹5 lakh was already taxed when borrowed, s.106(2) protects the principal on repayment. Interest is a new amount and is not protected. If the loan was taken by account payee cheque but repaid in cash on the note, the whole repayment is exposed."
+     ]
+    },
+    {
+     "h": "7. Is there any defence of genuineness?",
+     "p": [
+      "The Madras Bench in <i>Grahalakshmi & Co.</i> (1982) said, as a second reason, that a genuine and recorded transaction with a known party should not be taxed for a mere slip in the mode. The High Courts decided later cases on whether the paper was a hundi and did not need to settle this point. Commentators describe the section as working without regard to genuineness.",
+      "So use genuineness as a second argument, not the first. Lead with these: no negotiable instrument, no borrowing, or payment in fact by account payee cheque. For loans taken before 1 April 2026, the narrower s.69D and its case law continue to apply to that year; a <b>repayment</b> after that date falls to be tested under s.106."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Section 69D and section 106",
+    "left": {
+     "h": "Section 69D (1961 Act)",
+     "items": [
+      "Hundi only",
+      "Promissory note held to be outside",
+      "No power to add other modes",
+      "Sum taxed when borrowed and when repaid, with a proviso against taxing it twice",
+      "Interest added by an Explanation",
+      "Reported in Form 3CD, clause 30"
+     ]
+    },
+    "right": {
+     "h": "Section 106 (2025 Act)",
+     "items": [
+      "Hundi and any negotiable instrument",
+      "Promissory note, bill and bearer cheque on the plain words",
+      "Board may specify further modes",
+      "Same scheme; protection now in sub-section (2)",
+      "Interest written into the main rule",
+      "Reported in Form 26, items 24 and 25"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Possible cost of a ₹5 lakh cash loan on a promissory note",
+     "unit": "₹ lakh",
+     "data": [
+      {
+       "label": "Tax under s.195 with surcharge and cess",
+       "value": 1.95
+      },
+      {
+       "label": "Misreporting penalty: 200% of the 30% tax",
+       "value": 3
+      },
+      {
+       "label": "s.450 penalty for taking a cash loan (maximum)",
+       "value": 5
+      },
+      {
+       "label": "s.453 penalty if also repaid in cash (maximum)",
+       "value": 5
+      }
+     ],
+     "note": "Our arithmetic: 5 × 30% × 1.25 × 1.04 = 1.95. The bars are separate exposures, not a total: penalties depend on the facts and on the officer's order, and interest on the loan is left out."
+    },
+    {
+     "type": "matrix",
+     "title": "Is the loan exposed under s.106?",
+     "cols": [
+      "Old s.69D",
+      "New s.106"
+     ],
+     "rows": [
+      {
+       "label": "Cash loan on a three-party hundi",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Cash loan on a promissory note payable to order",
+       "v": [
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Loan by bearer cheque",
+       "v": [
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "RTGS loan with a promissory note as security",
+       "v": [
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "Account payee cheque loan with a hundi",
+       "v": [
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Sight hundi drawn only to settle a trade bill",
+       "v": [
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "Cash loan with no instrument",
+       "v": [
+        "no",
+        "no"
+       ]
+      }
+     ],
+     "note": "Our reading; no ruling on s.106 yet. 'mid' means arguable. A 'no' here does not clear the loan under ss.102, 185 or 188."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.69D, main part",
+     "new": "s.106(1)",
+     "note": "Widened from hundi to negotiable instrument or hundi, and to modes the Board specifies"
+    },
+    {
+     "old": "s.69D, proviso",
+     "new": "s.106(2)",
+     "note": "Same protection on repayment"
+    },
+    {
+     "old": "s.69D, Explanation (interest)",
+     "new": "s.106(1)",
+     "note": "Interest is now part of the main rule"
+    },
+    {
+     "old": "s.115BBE",
+     "new": "s.195",
+     "note": "30%; no deduction and no set-off of losses"
+    },
+    {
+     "old": "s.269SS / s.271D",
+     "new": "ss.185 / 450",
+     "note": "Cash loans of ₹20,000 or more"
+    },
+    {
+     "old": "s.269T / s.271E",
+     "new": "ss.188 / 453",
+     "note": "Cash repayment of ₹20,000 or more"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 47, Income-tax Rules, 2026",
+     "title": "Tax audit report",
+     "gist": "Prescribes Form 26, which replaces Forms 3CA, 3CB and 3CD and carries items 24 and 25 on s.106."
+    },
+    {
+     "ref": "Rule 48, Income-tax Rules, 2026",
+     "title": "Electronic modes",
+     "gist": "As reported, lists electronic modes such as UPI, NEFT, RTGS and net banking for ss.185 to 188. Section 106 does not refer to them."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "CBDT Circular No. 221",
+     "date": "06.06.1977",
+     "gist": "Three kinds of sight (darshani) hundi do not involve borrowing and fall outside s.69D; others are judged on their facts.",
+     "url": "https://www.incometaxindia.gov.in/w/221-circular-no.-221-dated-06-06-1977"
+    },
+    {
+     "ref": "CBDT Circular No. 208",
+     "date": "15.11.1976",
+     "gist": "Explains the new s.69D, notes that the Act does not define hundi and lists its usual features. Content taken from secondary reports; read the circular before relying on it."
+    },
+    {
+     "ref": "CBDT letter to field officers",
+     "date": "29.05.2026",
+     "gist": "After an audit by the C&AG: make inquiries, choose the correct section among ss.68 to 69D and do not apply them mechanically. Useful where s.69D is added as an afterthought."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Matter concerning Sanjay Suganchand Kasliwal (full case name not shown in report — verify)",
+     "court": "ITAT",
+     "date": "2025",
+     "cite": "2025 (3) TMI 1490",
+     "held": "₹8,61,80,284 could not be taxed as a cash loan against hundi under s.69D; the dealings were a sale of property, and the Revenue relied only on a police statement. Reassessment was also quashed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "ITO v. Pukhraj Soni",
+     "court": "ITAT Indore",
+     "date": "21.09.2016",
+     "cite": "ITA No. 585/Ind/2015 (AY 2009-10)",
+     "held": "Section 69D needs an existing hundi. None was found in the search and the borrowings were on promissory notes, so the addition failed. The promissory note part may not help under s.106.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Kunj Behari v. ITO",
+     "court": "ITAT Delhi",
+     "date": "25.02.2011",
+     "cite": "ITA No. 3428/Del/2010 (AY 1998-99)",
+     "held": "Three Hindi documents for loans of ₹15 lakh were two-party papers and not negotiable on their face, so not hundis. The finding that they were not negotiable remains useful under s.106.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Capital Flour Mills Pvt. Ltd.",
+     "court": "Delhi HC (DB)",
+     "date": "25.07.2007",
+     "cite": "ITA No. 112 of 2006; 2007:DHC:812-DB",
+     "held": "A photocopied two-party paper with an unknown signatory was not a hundi; with no valid basis, the reopening failed as well.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. K.P. Abdullah",
+     "court": "Madras HC (DB)",
+     "date": "18.06.1998",
+     "cite": "(1999) 240 ITR 947 (year of volume to be verified)",
+     "held": "The contents decide, not the language. A promise to pay a named person or order after fixed days is a promissory note, not a hundi. On the same facts s.106 could now apply.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Madura Devakottai Transports (P.) Ltd.",
+     "court": "Madras HC",
+     "date": "03.11.1997",
+     "cite": "238 ITR 1003",
+     "held": "Promises to pay a person or his order are not hundis even when written on hundi paper.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Dexan Pharmaceuticals Pvt. Ltd.",
+     "court": "Andhra Pradesh HC",
+     "date": "23.01.1995",
+     "cite": "(1995) 214 ITR 576",
+     "held": "Loans taken by account payee cheque but repaid in cash were not hundi transactions: two parties only, in English, and not negotiable by custom.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Paranjothi Salt Co.",
+     "court": "Madras HC",
+     "date": "20.01.1994",
+     "cite": "(1995) 211 ITR 141 (one database shows 217 ITR 141 — verify)",
+     "held": "A hundi needs an unconditional order to pay. Papers containing a promise to repay with interest are not hundis.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Ranbir Raj Kapoor v. ITO",
+     "court": "ITAT Mumbai (Special Bench)",
+     "date": "08.01.1988",
+     "cite": "[1988] 25 ITD 56",
+     "held": "Bills payable to order and passing only by endorsement are bills of exchange, not hundis; cash repayment of ₹80,000 not taxable under s.69D. A bill of exchange is now a negotiable instrument within s.106.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Second ITO v. Grahalakshmi & Co.",
+     "court": "ITAT Madras",
+     "date": "29.03.1982",
+     "cite": "[1982] 2 ITD 420",
+     "held": "The paper was a promissory note. Also said that s.69D should not reach a genuine, recorded loan from a known party only because of a slip in the mode.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 26, item 24",
+     "use": "Tax audit: amounts borrowed through a negotiable instrument or hundi that are deemed income under s.106."
+    },
+    {
+     "form": "Form 26, item 25",
+     "use": "Tax audit: amounts repaid, including interest, through a negotiable instrument or hundi that are deemed income under s.106."
+    },
+    {
+     "form": "Form 26, item 45(a) and 45(d)",
+     "use": "Loans taken and repaid above the limits in ss.185 and 188, with transaction codes for cash and non-account-payee cheques."
+    },
+    {
+     "form": "Form 3CD, clause 30",
+     "use": "Continues for FY 2025-26 (AY 2026-27) under s.69D."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Cash Transaction Limits for Loans, Deposits and Repayment (Income-tax Act, 2025)",
+     "author": "CA Prateek Agarwal",
+     "source": "Finexo",
+     "date": "10 Nov 2026",
+     "url": "https://finexo.in/blog/income-tax-act-2025/cash-transaction-limits-loans-deposits-repayment-income-tax-act-2025",
+     "gist": "Puts s.106 beside the cash loan limits in ss.185, 186 and 188 and their penalties."
+    },
+    {
+     "title": "Section 69D and the hundi circulars 208 and 221",
+     "author": "Nitesh Parashar",
+     "source": "TaxClue",
+     "date": "8 Sep 2026",
+     "url": "https://taxclue.in/blog/section-69d-hundi-circulars-208-221",
+     "gist": "Explains what the two old circulars do and do not exempt. Written for s.69D, not s.106."
+    },
+    {
+     "title": "Form 3CD Clause 30 AY 2026-27: Hundi & Section 69D",
+     "author": "Shubham Tulsian",
+     "source": "PGT and Associates",
+     "date": "26 Aug 2026",
+     "url": "https://www.pgtandassociates.com/post/form-3cd-clause-30-hundi",
+     "gist": "Covers the last year of reporting under the old form and how clause 30 differs from clause 31."
+    },
+    {
+     "title": "Master Guide to Sections 68 to 69D of Income-tax Act & Key Judicial Principles",
+     "author": "CA (Adv) Sikander Sachdeva",
+     "source": "TaxGuru",
+     "date": "18 Jul 2026",
+     "url": "https://taxguru.in/income-tax/master-guide-sections-68-69d-income-tax-act-key-judicial-principles.html",
+     "gist": "Contrasts s.69D, which turns on the mode of payment, with the sections that turn on explanation."
+    }
+   ],
+   "checklist": [
+    "List every loan backed by a promissory note, bill, hundi or cheque, whatever the amount; there is no minimum.",
+    "Look at each instrument: is it payable to order or bearer? If so, treat it as negotiable.",
+    "Take and repay such loans, with interest, by account payee cheque until the position on bank transfers is clear.",
+    "Trace old loans on notes taken before 1 April 2026 and plan their repayment mode now.",
+    "Never accept a bearer cheque or a third party's endorsed bill as a loan.",
+    "For trade bills, keep the invoice and settlement papers that show there was no borrowing.",
+    "Auditors: inspect the instruments, answer Form 26 items 24 and 25 separately, and record where you relied on management.",
+    "In litigation, argue in this order: no negotiable instrument, no borrowing, account payee cheque used, then genuineness."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 106, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-106-104"
+    },
+    {
+     "t": "Income Tax Department — Section 195",
+     "url": "https://www.incometaxindia.gov.in/w/section-195-78"
+    },
+    {
+     "t": "Income Tax Department — Section 69D, Income-tax Act, 1961",
+     "url": "https://www.incometaxindia.gov.in/w/section-69d-49"
+    },
+    {
+     "t": "Income Tax Department — Circular No. 221 of 1977",
+     "url": "https://www.incometaxindia.gov.in/w/221-circular-no.-221-dated-06-06-1977"
+    },
+    {
+     "t": "Income Tax Department — Section 185",
+     "url": "https://www.incometaxindia.gov.in/w/section-185-79"
+    },
+    {
+     "t": "Income Tax Department — Section 188",
+     "url": "https://www.incometaxindia.gov.in/w/section-188-79"
+    },
+    {
+     "t": "Income Tax Department — Section 453",
+     "url": "https://www.incometaxindia.gov.in/w/section-453-6"
+    },
+    {
+     "t": "Form 26 (copy)",
+     "url": "https://runtimehrms.com/wp-content/uploads/2026/08/form-no-26-1.pdf"
+    },
+    {
+     "t": "Guidance Note on Tax Audit under s.63 (copy on Studycafe)",
+     "url": "https://assets.studycafe.in/uploads/2026/12/95288dtc-aps6829-1796798288566-9z7pbs.pdf"
+    },
+    {
+     "t": "Delhi HC — Capital Flour Mills",
+     "url": "https://delhihighcourt.nic.in/app/case_number_pdf/2007:DHC:812-DB/MBL25072007ITA1122006.pdf"
+    },
+    {
+     "t": "Workshop paper comparing ss.69D and 106 — Gaurav Jain, 3 Jul 2026",
+     "url": "https://aicas.in/9th-Direct-Tax-Workshop/ppt/9DTW-Day-3/Session-XIV-Adv-CA-Gaurav-Jain-FM-Presentation-03-07-2026.pdf"
+    }
+   ]
   }
  ],
  "updates": [
@@ -25350,11 +26400,50 @@
      "url": "https://www.jurishour.in/direct-tax/undisclosed-foreign-assets-black-money-proof-ownership/"
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Supreme Court (reported 17 Dec 2026; taxpayer not named in report — verify): dismisses an SLP against the Rajasthan HC's refusal to interfere with a ₹23.81 crore GST demand; the challenge must go through the statutory appeal.",
+     "url": "https://www.jurishour.in/gst/challenge-to-adjudication-order-statutory-appeal/"
+    },
+    {
+     "t": "GSTAT Mumbai (reported 17 Dec 2026; party not named — verify): s.74 cannot rest on a mismatch with GSTR-9 tables where tax was paid through later GSTR-3B returns; fresh determination ordered under s.75(2) read with s.73.",
+     "url": "https://www.jurishour.in/gst/s-74-invocation-unsustainable-gstr-9-mismatch/"
+    },
+    {
+     "t": "GSTAT (reported 17 Dec 2026; bench to be verified): the 10% penalty under s.73(11) applies only to self-assessed tax paid more than 30 days late, not to the whole liability.",
+     "url": "https://taxguru.in/goods-and-service-tax/outstanding-gst-interest-cannot-automatically-justify-penalty-entire-tax-gstat-agra.html"
+    },
+    {
+     "t": "Gujarat HC (reported 15 Dec 2026, from a news digest; party not named — verify): WhatsApp is not a valid mode of serving personal hearing notices under the CGST Act.",
+     "url": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-15-2026-562755"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Rajasthan HC (reported 16 Dec 2026, from a news digest; party not named — verify): 100% penalty imposed by the Income Tax Settlement Commission for earlier concealment set aside.",
+     "url": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-16-2026-562911"
+    },
+    {
+     "t": "Madras HC (reported 15 Dec 2026, from a news digest; parties not named — verify): four TDS prosecutions against directors of two companies quashed, as the tax had been paid voluntarily with interest.",
+     "url": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-15-2026-562755"
+    },
+    {
+     "t": "ITAT (listed 17 Dec 2026; parties and bench not seen — verify): deemed ownership under s.27(i) of the 1961 Act does not extend to capital gains; s.54F deduction allowed.",
+     "url": "https://www.taxsutra.com/dt/rulings/itat-fiction-deemed-ownership-us-27i-cannot-extend-capital-gains-allows-sec-54f"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "73",
    "74",
    "74A",
    "75",
@@ -25375,7 +26464,6 @@
    "171"
   ],
   "IT": [
-   "106",
    "123",
    "125–127",
    "133",
