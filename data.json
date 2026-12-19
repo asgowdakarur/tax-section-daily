@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "entries": [
   {
    "id": "gst-16",
@@ -25646,6 +25646,1106 @@
      "url": "https://aicas.in/9th-Direct-Tax-Workshop/ppt/9DTW-Day-3/Session-XIV-Adv-CA-Gaurav-Jain-FM-Presentation-03-07-2026.pdf"
     }
    ]
+  },
+  {
+   "id": "gst-74",
+   "date": "2026-12-19",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "74",
+   "title": "Demand of tax in cases of fraud, wilful misstatement or suppression (periods up to FY 2023-24)",
+   "chapter": "Chapter XV — Demands and Recovery",
+   "tags": [
+    "Fraud",
+    "Suppression",
+    "Extended limitation",
+    "Foundational facts",
+    "Tata Steel",
+    "Explanation 2",
+    "100% penalty",
+    "ITC mismatch"
+   ],
+   "summary": "Section 74 gives the department five years instead of three, and a penalty equal to the tax, but only where tax was not paid by reason of fraud, wilful misstatement or suppression of facts to evade tax. In August 2026 the Supreme Court held twice (G.R. Infra and Tata Steel) that the facts showing this must be in the notice itself. High Courts and the GSTAT have applied this steadily since: three High Court rulings in December 2026 alone went against bare or weak notices. The section covers periods up to FY 2023-24 only. The statutory definition of suppression (Explanation 2) was removed from s.74 from 1 November 2024, and the Supreme Court did not let the department rely on it. Detailed notices in fake-invoice cases are still being upheld at the writ stage.",
+   "glance": [
+    {
+     "k": "When it applies",
+     "v": "Tax unpaid, short paid, wrongly refunded, or ITC wrongly availed or utilised, by reason of fraud, wilful misstatement or suppression of facts to evade tax"
+    },
+    {
+     "k": "Periods covered",
+     "v": "Up to FY 2023-24 only (s.74(12)); s.74A applies from FY 2024-25"
+    },
+    {
+     "k": "Order — s.74(10)",
+     "v": "Within 5 years of the annual return due date, or of the erroneous refund"
+    },
+    {
+     "k": "Notice — s.74(2)",
+     "v": "At least 6 months before the last date for the order"
+    },
+    {
+     "k": "Penalty",
+     "v": "100% of tax; 15% if paid before notice, 25% within 30 days of notice, 50% within 30 days of the order"
+    },
+    {
+     "k": "Key test",
+     "v": "The notice itself must state the facts that show fraud or suppression (Tata Steel, SC, 25 Aug 2026)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Where it appears to the proper officer that tax has not been paid, is short paid or erroneously refunded, or input tax credit has been wrongly availed or utilised, by reason of fraud, wilful misstatement or suppression of facts to evade tax, he shall serve a notice asking the person to show cause why he should not pay the amount with interest under s.50 and a penalty equal to the tax."
+    },
+    {
+     "sub": "(2)",
+     "t": "The notice must be issued at least six months before the time limit in sub-section (10) for the order."
+    },
+    {
+     "sub": "(3)–(4)",
+     "t": "For other periods, the officer may serve a statement of the tax due. It is treated as a notice under s.73(1) if its grounds, apart from fraud, wilful misstatement or suppression, are the same as in the earlier notice."
+    },
+    {
+     "sub": "(5)–(7)",
+     "t": "Before a notice is served, a person may pay the tax, interest and a penalty of fifteen per cent of the tax, on his own or the officer's working, and inform the officer in writing. No notice then issues for that tax or penalty. If the amount is short, a notice issues for the shortfall."
+    },
+    {
+     "sub": "(8)",
+     "t": "If the tax, interest and a penalty of twenty-five per cent of the tax are paid within thirty days of issue of the notice, all proceedings in respect of the notice are deemed concluded."
+    },
+    {
+     "sub": "(9)–(10)",
+     "t": "After considering the representation, the officer determines the tax, interest and penalty and issues an order, within five years from the due date of the annual return for the year concerned or from the date of the erroneous refund."
+    },
+    {
+     "sub": "(11)",
+     "t": "If the tax, interest and a penalty of fifty per cent of the tax are paid within thirty days of communication of the order, all proceedings in respect of the notice are deemed concluded."
+    },
+    {
+     "sub": "(12)",
+     "t": "The section applies to tax for periods up to Financial Year 2023-24."
+    },
+    {
+     "sub": "Explanation 1",
+     "t": "‘All proceedings in respect of the said notice’ does not include prosecution under s.132. Where one notice covers the main person and others, and the case against the main person is concluded under s.73 or s.74, the proceedings against the others for penalty under ss.122 and 125 are deemed concluded."
+    },
+    {
+     "sub": "Explanation 2 (omitted)",
+     "t": "Until 31 October 2024 this defined ‘suppression’ as not declaring facts that had to be declared in a return or other document, or not giving information asked for in writing. A matching definition now sits in s.74A."
+    }
+   ],
+   "textNote": "Condensed and paraphrased; not the verbatim text. Sub-section (12) was added and Explanation 2 omitted by the Finance (No. 2) Act, 2024 from 1 November 2024 (Notification 17/2024-Central Tax). Check the official text before quoting.",
+   "interpretation": [
+    {
+     "h": "1. What separates s.74 from s.73",
+     "p": [
+      "The tax, the interest and the facts of non-payment can be the same under both sections. What s.74 adds is a <b>cause</b>: the non-payment must be <b>by reason of</b> fraud, wilful misstatement or suppression, and the purpose must be to evade tax. If that link is missing, the case belongs under s.73, with three years and a 10% penalty.",
+      "The charge also has a cost beyond the penalty. Under s.17(5)(i), tax paid under s.74 for periods up to FY 2023-24 cannot be taken as credit. A business-to-business customer can lose the credit on tax its supplier pays this way, so whether the case is settled under s.73 or s.74 matters to both sides."
+     ]
+    },
+    {
+     "h": "2. What the notice must say",
+     "p": [
+      "In <i>G.R. Infra Projects</i> (19 Aug 2026) the notice spoke only of ‘fraud or concealment of facts’. The Supreme Court said even the word ‘or’ showed an officer unsure of his ground, and refused to let a counter-affidavit fill the gap. In <i>Tata Steel</i> (25 Aug 2026) it added two points. The officer must be <b>satisfied himself</b> that fraud or suppression caused the shortfall, and an audit objection does not replace that. And the <b>foundational facts</b> must be in the notice.",
+      "The history of the file can show there was no satisfaction. In Tata Steel the notice had been put in the call book, the department was contesting the audit objection before the Public Accounts Committee, and a later notice called the demand ‘protective’. The Court said the GST law has no protective assessment. Ask for the file history where a notice follows a CAG or audit objection.",
+      "Circular 258/04/2026-GST (26 Oct 2026) tells officers the same thing: no mechanical use of s.74, and specific facts and evidence in the notice. Officers are told not to cite the circular, but a taxpayer can."
+     ]
+    },
+    {
+     "h": "3. What counts as suppression now",
+     "p": [
+      "In <i>NCS Pearson</i> (1 Dec 2026) a Division Bench of the Karnataka HC asked for two things: a fact that had to be declared and was not, and an intent to evade. A genuine belief that no tax was due is not suppression. The company had already put its business before the advance ruling authorities. The Bench relied on the older excise cases, including <i>Uniworth Textiles</i>. It left open whether the tests were taxable.",
+      "<b>Explanation 2.</b> It was wide enough to reach simple non-declaration. It left s.74 on 1 November 2024. In Tata Steel the Court refused to let the department rely on it for a notice of June 2025, and the Calcutta HC in <i>Pampar Ovenfresh</i> (10 Dec 2026) followed for a notice of December 2025. One caution: the same definition now sits in s.74A and opens with ‘for the purposes of this Act’. The department may argue that it still colours s.74. We found no ruling on that argument."
+     ]
+    },
+    {
+     "h": "4. Patterns that have failed, and one that has not",
+     "p": [
+      "<b>Mismatch alone.</b> GSTR-3B against 2A in <i>I-NXT</i> (GSTAT Bengaluru, penalty of ₹2.74 crore set aside) and GSTR-9 tables in <i>Sharayu Motors</i> (GSTAT Mumbai). In Sharayu every figure came from the taxpayer's own return, which is hard to call suppression.",
+      "<b>Classification dispute.</b> In Pampar the maker treated its snacks as namkeen at 12%, and earlier audits had raised no objection. <b>No loss of revenue.</b> In <i>New India Tyres</i> the dealer did not reverse credit on stock when moving to composition, but later paid tax on the same stock. The s.74 demand and penalty went; interest of ₹3.49 lakh stayed.",
+      "<b>What survives.</b> In <i>Manoj Kumar</i> (reported 28 Oct 2026) the Delhi HC looked at a notice of about 80 pages that traced the alleged fake-credit transactions. It accepted the rule in G.R. Infra but sent the trader to appeal. A detailed notice moves the fight from jurisdiction to evidence."
+     ]
+    },
+    {
+     "h": "5. Counting the five years",
+     "p": [
+      "Time runs from the due date of the annual return. <b>Example.</b> For FY 2021-22 the due date was 31 Dec 2022, so the order must come by 31 Dec 2027 and the notice by 30 Jun 2027. For FY 2020-21 the dates are 28 Feb 2027 and 28 Aug 2026. On the plain words of s.74(2), a <b>new</b> s.74 notice for FY 2020-21 issued today is out of time. Check this first in any notice received this month.",
+      "For older years expect an argument. By the ordinary count, FY 2018-19 closed on 31 Dec 2025 and FY 2019-20 on 31 Mar 2026. But Tata Steel left out the COVID period (15 Mar 2020 to 28 Feb 2022) and allowed a fresh order for FYs 2018-19 to 2020-21 until 28 Feb 2027. That was a direction in that case. The department is likely to rely on it more widely, and the summaries we read do not say how the six-month rule was dealt with."
+     ]
+    },
+    {
+     "h": "6. When the fraud charge falls: s.75(2)",
+     "p": [
+      "If an appellate authority or court holds that fraud or suppression is not made out, s.75(2) sends the tax question back as if the notice were under s.73(1). The GSTAT Principal Bench in <i>Sterling & Wilson</i> (11 Feb 2026) held that the proper officer must do this, not the appellate authority.",
+      "This is not a free second chance. If the notice was issued after the s.73 date for that year, argue that there is nothing left to determine: that is how G.R. Infra and Tata Steel ended. Where the notice was within the s.73 time, as a GSTAT remand will usually assume, the demand can survive with a 10% penalty."
+     ]
+    },
+    {
+     "h": "7. Pay early or fight?",
+     "p": [
+      "On tax of ₹20 lakh the penalty is ₹3 lakh before notice, ₹5 lakh within 30 days of the notice, ₹10 lakh within 30 days of the order, and ₹20 lakh after that. Paying at a reduced rate closes the matter, including penalty under ss.122 and 125 for others named in the same notice. It does <b>not</b> close a prosecution under s.132.",
+      "Paying tax and interest alone, without the 15%, does not bring s.74(6) into play. But it is not an admission of fraud either. In I-NXT the Tribunal said that not paying the 15% cannot supply missing evidence of suppression. In <i>Manglam Metals</i> (GSTAT Rajkot) a penalty could not stand alone where no tax was demanded. So where the dispute is honest, pay under s.73(5), say so in the DRC-03, and record that fraud is denied."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Will this s.74 notice stand?",
+    "steps": [
+     {
+      "label": "Is the period FY 2023-24 or earlier?",
+      "ref": "s.74(12)",
+      "fail": "No → s.74A applies, not s.74"
+     },
+     {
+      "label": "Was the notice issued at least 6 months before the s.74(10) date?",
+      "ref": "s.74(2), (10)",
+      "fail": "No → time-barred; plead it first"
+     },
+     {
+      "label": "Does the notice itself state facts showing fraud, misstatement or suppression?",
+      "ref": "Tata Steel; G.R. Infra",
+      "fail": "No → challenge the s.74 charge; affidavits cannot cure it"
+     },
+     {
+      "label": "Do those facts show intent to evade, not only a mismatch or a dispute on law?",
+      "ref": "NCS Pearson; Pampar; I-NXT",
+      "fail": "No → at most a s.73 case, if s.73 time was still open"
+     },
+     {
+      "label": "Was a hearing given and each reply point dealt with?",
+      "ref": "s.75(4), (6); Circular 258/04/2026-GST",
+      "fail": "No → natural justice ground"
+     }
+    ],
+    "end": "The charge is properly made; contest the evidence, or weigh the 25% and 50% settlement stages"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Penalty on tax of ₹20 lakh, by when you pay",
+     "unit": "₹ lakh",
+     "data": [
+      {
+       "label": "Before notice — s.74(5), 15%",
+       "value": 3
+      },
+      {
+       "label": "Within 30 days of notice — s.74(8), 25%",
+       "value": 5
+      },
+      {
+       "label": "Within 30 days of order — s.74(11), 50%",
+       "value": 10
+      },
+      {
+       "label": "Later — s.74(9), 100%",
+       "value": 20
+      },
+      {
+       "label": "For comparison: s.73(9), 10%",
+       "value": 2
+      }
+     ],
+     "note": "Our arithmetic on the statutory percentages. Tax and interest are payable in addition at every stage."
+    },
+    {
+     "type": "timeline",
+     "title": "Section 74: key dates and rulings",
+     "events": [
+      {
+       "date": "1 Nov 2024",
+       "label": "Explanation 2 omitted; section closed to periods after FY 2023-24",
+       "tone": "key"
+      },
+      {
+       "date": "11 Feb 2026",
+       "label": "Sterling & Wilson (GSTAT PB): failed s.74 case goes back to the proper officer",
+       "tone": "warn"
+      },
+      {
+       "date": "19 Aug 2026",
+       "label": "G.R. Infra (SC): bare words do not extend time",
+       "tone": "good"
+      },
+      {
+       "date": "25 Aug 2026",
+       "label": "Tata Steel (SC): foundational facts must be in the notice",
+       "tone": "good"
+      },
+      {
+       "date": "28 Aug 2026",
+       "label": "Last date for notices for FY 2020-21, on the plain count",
+       "tone": "key"
+      },
+      {
+       "date": "26 Oct 2026",
+       "label": "Circular 258: no mechanical use of s.74",
+       "tone": "good"
+      },
+      {
+       "date": "28 Oct 2026",
+       "label": "Manoj Kumar (Del HC, reported): detailed 80-page notice not quashed",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Dec 2026",
+       "label": "NCS Pearson (Kar HC): genuine belief is not suppression",
+       "tone": "good"
+      },
+      {
+       "date": "10 Dec 2026",
+       "label": "Pampar Ovenfresh (Cal HC): classification dispute is not evasion",
+       "tone": "good"
+      },
+      {
+       "date": "28 Feb 2027",
+       "label": "Order date for FY 2020-21",
+       "tone": "key"
+      },
+      {
+       "date": "30 Jun 2027",
+       "label": "Last date for notices for FY 2021-22",
+       "tone": "key"
+      },
+      {
+       "date": "31 Dec 2027",
+       "label": "Order date for FY 2021-22",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Statutory date"
+      ],
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "bad",
+       "Pro-revenue"
+      ],
+      [
+       "warn",
+       "Mixed"
+      ]
+     ]
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 142(1A)",
+     "title": "Pre-notice intimation",
+     "gist": "The officer may send Part A of DRC-01A with tax, interest and penalty. This is the last chance to settle at 15%, or to put on record that fraud is denied."
+    },
+    {
+     "ref": "Rule 142(1) to (4)",
+     "title": "Notice, payment and reply",
+     "gist": "Summary of notice in DRC-01; payment in DRC-03; conclusion in DRC-05; reply in DRC-06."
+    },
+    {
+     "ref": "Rule 142(5) to (7)",
+     "title": "Order and rectification",
+     "gist": "Summary of the order in DRC-07, treated as the recovery notice; rectification in DRC-08."
+    },
+    {
+     "ref": "Rule 80",
+     "title": "Annual return",
+     "gist": "Fixes the due date from which the five years in s.74(10) are counted."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Circular 258/04/2026-GST",
+     "date": "26.10.2026",
+     "gist": "Fraud provisions are not to be used mechanically; the notice must carry specific facts and evidence. Mixed notices must quantify the fraud and non-fraud parts separately.",
+     "url": "https://www.corplawupdates.in/updates/gst-demand-adjudication-appeal-circular-258-2026"
+    },
+    {
+     "ref": "Circular 254/11/2025-GST",
+     "date": "27.10.2025",
+     "gist": "Names proper officers and monetary limits for ss.74A, 75(2) and 122; relevant when a failed s.74 case goes back.",
+     "url": "https://www.taxmann.com/post/blog/cbic-designates-proper-officers-for-action-under-sections-74a-752-and-122-of-cgst-act/"
+    },
+    {
+     "ref": "Notification 17/2024-Central Tax",
+     "date": "27.09.2024",
+     "gist": "Brought into force from 1 Nov 2024 the limit to FY 2023-24 and the removal of Explanation 2."
+    },
+    {
+     "ref": "Notification 39/2021-Central Tax",
+     "date": "21.12.2021",
+     "gist": "From 1 Jan 2022, took detention and confiscation (ss.129 and 130) out of Explanation 1, so settling a s.74 notice no longer ends those proceedings."
+    },
+    {
+     "ref": "Circular 31/05/2018-GST",
+     "date": "09.02.2018",
+     "gist": "Monetary limits for officers issuing notices and orders under ss.73 and 74; check for later amendments."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Pampar Ovenfresh Foods Private Limited v. Additional Commissioner, Central Tax, Kolkata-II Audit",
+     "court": "Calcutta HC (DB)",
+     "date": "10.12.2026",
+     "cite": "APOT 120 of 2026 in W.P.O. No. 48 of 2026",
+     "held": "Notice for about ₹2.50 crore over namkeen classification quashed. No foundational facts; later circulars cannot be used to penalise a plausible view; omitted Explanation 2 cannot support a notice of December 2025. Revenue may proceed under the right provision if in time.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sirmour Steel Metalloys Private Limited (respondent not seen in report)",
+     "court": "Himachal Pradesh HC",
+     "date": "09.12.2026",
+     "cite": "2026 TAXSCAN (HC) 2076",
+     "held": "A bald assertion of fraud or suppression, without the circumstances showing intent to evade, does not open the extended period. Notice quashed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Additional/Joint Commissioner of Central Tax v. NCS Pearson Inc.",
+     "court": "Karnataka HC (DB)",
+     "date": "01.12.2026",
+     "cite": "W.A. No. 574 of 2026 (T-RES); 2026 LLBiz HC (KAR) 268",
+     "held": "Suppression needs non-declaration of something that had to be declared, with intent to evade. A bona fide belief of non-taxability is not enough. Quashing of the February 2024 notice upheld; taxability left open.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "SAP Holdings & Leasing (Sharayu Motors) v. Principal Commissioner, CGST",
+     "court": "GSTAT Mumbai",
+     "date": "2026 (reported 17.12.2026)",
+     "cite": "2026 taxguru.in 21004",
+     "held": "A comparison of GSTR-9 tables can prompt verification but cannot prove short payment or suppression. Appeal partly allowed, with a limited determination under s.75(2).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "New India Tyres v. Commissioner of CGST & CE, Thiruvananthapuram",
+     "court": "GSTAT Thiruvananthapuram",
+     "date": "reported 05.12.2026",
+     "cite": "APL/48/TVP/2026; 2026 LLBiz GSTAT (TVP) 112",
+     "held": "Failure to reverse ITC on moving to composition caused no revenue loss, as tax was later paid on the same stock. Section 74 demand and penalty set aside; interest of ₹3,49,187 payable.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Manoj Kumar, Prop. M K Steel Traders v. Additional Commissioner, CGST",
+     "court": "Delhi HC (DB)",
+     "date": "reported 28.10.2026",
+     "cite": "W.P.(C) 50/2026 and 2528/2026; 2026 LLBiz HC (DEL) 1178",
+     "held": "A notice of about 80 pages that set out the transactions gave enough facts. G.R. Infra does not let a party skip the appeal in such a case.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "I-NXT v. Commissioner, Bengaluru Zone",
+     "court": "GSTAT Bengaluru",
+     "date": "15.09.2026",
+     "cite": "APL/16/BUR/2026; 2026 TAXSCAN (GSTAT) 168",
+     "held": "GSTR-3B and 2A mismatch does not prove fraud. Payment after verification fits s.73(5) and (6); not paying the 15% is not evidence of suppression. Penalty of ₹2,74,20,293 set aside.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Manglam Metals v. Joint Commissioner (Appeals)",
+     "court": "GSTAT Rajkot",
+     "date": "2026 (order date not seen)",
+     "cite": "2026 taxguru.in 20162",
+     "held": "Credit reversed before the notice; mismatch arose from the supplier's non-filing. A penalty cannot stand alone under s.74 where no tax is demanded.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Tata Steel Limited v. Union of India",
+     "court": "Supreme Court",
+     "date": "25.08.2026",
+     "cite": "2026 INSC 920; 2026 SCC OnLine SC 1702",
+     "held": "The officer's own satisfaction and the foundational facts must appear in the notice. Explanation 2, omitted from 1 Nov 2024, cannot be used. No ‘protective’ demand under GST. Fresh action allowed, with the order before 28 Feb 2027.",
+     "status": "Binding"
+    },
+    {
+     "name": "G.R. Infra Projects Limited v. State of Madhya Pradesh",
+     "court": "Supreme Court",
+     "date": "19.08.2026",
+     "cite": "Civil Appeal No. 11277 of 2026; 2026 LiveLaw (SC) 852",
+     "held": "The words ‘fraud or concealment of facts’ alone do not open the longer period, and a counter-affidavit cannot add what the notice left out.",
+     "status": "Binding"
+    },
+    {
+     "name": "Sterling & Wilson Pvt. Ltd. v. Commissioner",
+     "court": "GSTAT Principal Bench",
+     "date": "11.02.2026",
+     "cite": "APL/1/PB/2026",
+     "held": "Once the s.74 charge fails, the proper officer, not the appellate authority, must work out the s.73 liability under s.75(2).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Uniworth Textiles Ltd. v. Commissioner of Central Excise, Raipur",
+     "court": "Supreme Court",
+     "date": "22.01.2013",
+     "cite": "(2013) 9 SCC 753",
+     "held": "Non-payment of duty alone is not wilful misstatement or suppression; the department must prove a deliberate act. A customs and excise case, now applied to s.74.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST DRC-01A",
+     "use": "Pre-notice intimation. Use Part B to deny fraud and give the facts already disclosed."
+    },
+    {
+     "form": "GST DRC-01",
+     "use": "Summary of the notice. Compare the summary with the full notice for any statement of facts on fraud."
+    },
+    {
+     "form": "GST DRC-03",
+     "use": "Payment. State the section: s.73(5) if fraud is denied, s.74(5) or (8) only if settling the charge."
+    },
+    {
+     "form": "GST DRC-06",
+     "use": "Reply. Take limitation and absence of foundational facts first, then the merits."
+    },
+    {
+     "form": "GST DRC-07",
+     "use": "Summary of the order. Thirty days from communication to settle at 50%."
+    },
+    {
+     "form": "GST APL-01 / APL-05",
+     "use": "Appeals under ss.107 and 112. Ask in terms for a finding on the s.74 charge, as s.75(2) depends on it."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Classification Dispute Alone Does Not Justify Section 74 Invocation: Calcutta High Court",
+     "author": "Abhishek Raja",
+     "source": "CAclubindia",
+     "date": "18 Dec 2026",
+     "url": "https://www.caclubindia.com/articles/classification-dispute-alone-does-not-justify-section-74-invocation-calcutta-high-court-56926.asp",
+     "gist": "Takes the reader through Pampar Ovenfresh, including the point on the omitted Explanation 2."
+    },
+    {
+     "title": "GST Section 74 Notices Must Disclose Facts of Fraud: Tata Steel and G.R. Infra",
+     "author": "Ravindra Kumar Rastogi",
+     "source": "TaxGuru",
+     "date": "13 Dec 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-section-74-notices-disclose-facts-fraud-tata-steel-infra.html",
+     "gist": "Links the two Supreme Court rulings to Sirmour Steel and NCS Pearson, and says at which stage to raise each defect."
+    },
+    {
+     "title": "Section 74 of GST Act: Lapse of Time Under Section 73 Is No Licence to Allege Fraud",
+     "author": "Ravindra Kumar Rastogi",
+     "source": "TaxGuru",
+     "date": "23 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/section-74-gst-act-lapse-time-section-73-no-licence-allege-fraud.html",
+     "gist": "Argues that s.75(2) does not save a demand that was already out of time under s.73."
+    },
+    {
+     "title": "Speaking orders, Section 74 and copy-paste adjudication: Circular 258/04/2026 (title as given in the link)",
+     "author": "Adv. Suneel Kumar Kota",
+     "source": "TaxGuru",
+     "date": "27 Oct 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/speaking-orders-section-74-copy-paste-adjudication-circular-258-04-2026.html",
+     "gist": "Shows how a taxpayer can use the circular against vague notices and orders that do not deal with the reply."
+    },
+    {
+     "title": "Section 74 GST Notice: The Three Tests After Tata Steel",
+     "author": "R. K. Jain",
+     "source": "Tradebridge Advisors",
+     "date": "26 Aug 2026",
+     "url": "https://tradebridgeadvisors.com/insights/section-74-gst-notice-three-tests/",
+     "gist": "A former revenue officer reduces the ruling to limitation, satisfaction and foundational facts."
+    }
+   ],
+   "checklist": [
+    "Check the period: s.74 stops at FY 2023-24.",
+    "Work out the s.73 and s.74 dates for each year. For FY 2020-21, a new s.74 notice after 28 August 2026 is open to challenge.",
+    "Mark every sentence in the notice that states a fact showing intent. If only the statutory words remain, plead Tata Steel and G.R. Infra.",
+    "List what was already disclosed: returns, GSTR-9, audit replies, advance ruling papers, letters.",
+    "If the notice relies on Explanation 2, object: it was omitted from 1 November 2024.",
+    "If the notice follows an audit or CAG objection, ask for the officer's own satisfaction and the file history.",
+    "Before paying, decide the section. Pay under s.73(5) with a written denial of fraud, or settle under s.74(5) or (8); do not leave DRC-03 silent.",
+    "In appeal, ask for a clear finding on fraud, and say what follows under s.75(2) if the s.73 time had ended."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — tax repository page for s.74A (successor provision)",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter15/Section74A_v1.00.html"
+    },
+    {
+     "t": "Supreme Court — Tata Steel judgment, 25 Aug 2026",
+     "url": "https://api.sci.gov.in/supremecourt/2026/28063/28063_2026_6_1502_73760_Judgement_25-Aug-2026.pdf"
+    },
+    {
+     "t": "Supreme Court — G.R. Infra Projects order, 19 Aug 2026",
+     "url": "https://api.sci.gov.in/supremecourt/2025/65889/65889_2025_6_29_73472_Order_19-Aug-2026.pdf"
+    },
+    {
+     "t": "s.74 with amendment footnotes (cggst.com)",
+     "url": "https://www.cggst.com/uploads/document/1752488579-section-74.pdf"
+    },
+    {
+     "t": "s.74A with Explanation 2 (cggst.com)",
+     "url": "https://www.cggst.com/uploads/document/1753696522-section-74a.pdf"
+    },
+    {
+     "t": "LiveLaw Biz — NCS Pearson",
+     "url": "https://www.livelawbiz.com/gst/high-court/karnataka-high-court-upholds-quashing-of-gst-demand-against-pearson-says-bona-fide-belief-of-non-taxability-does-not-amount-to-suppression-561480"
+    },
+    {
+     "t": "LiveLaw Biz — Manoj Kumar (Delhi HC)",
+     "url": "https://www.livelawbiz.com/gst/high-court/delhi-hc-refuses-to-quash-80-page-gst-show-cause-notice-in-writ-over-alleged-fake-itc-network-556384"
+    },
+    {
+     "t": "Taxscan — Sirmour Steel",
+     "url": "https://www.taxscan.in/gst/hp-hc-quashes-scn-issued-us-74-cgst-act-containing-bald-assertion-of-fraud-or-suppression-read-order"
+    },
+    {
+     "t": "TaxGuru — I-NXT (GSTAT Bengaluru)",
+     "url": "https://taxguru.in/goods-and-service-tax/gstat-bengaluru-quashes-rs-2-74-crore-penalty-itc-mismatch-not-proof-suppression.html"
+    },
+    {
+     "t": "TaxGuru — Sharayu Motors (GSTAT Mumbai)",
+     "url": "https://taxguru.in/goods-and-service-tax/gstr-9-mismatch-cannot-establish-suppression-section-74-gstat-mumbai.html"
+    },
+    {
+     "t": "TaxGuru — Manglam Metals (GSTAT Rajkot)",
+     "url": "https://taxguru.in/goods-and-service-tax/gstat-rajkot-deletes-penalty-reversed-itc-audit-detection-not-prove-suppression.html"
+    },
+    {
+     "t": "LiveLaw Biz — New India Tyres",
+     "url": "https://www.livelawbiz.com/gstat/no-suppression-to-evade-tax-where-itc-reversal-lapse-causes-no-revenue-loss-gstat-thiruvananthapuram-561335"
+    }
+   ]
+  },
+  {
+   "id": "it-123",
+   "date": "2026-12-19",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "123",
+   "title": "Deduction for life insurance premia, deferred annuity, contributions to provident fund, etc.",
+   "chapter": "Chapter VIII — Deductions to be made in computing total income",
+   "old1961": "Section 80C of the Income-tax Act, 1961, together with ss.80CCC, 80CCD(1) and 80CCE. The list of payments has moved to Schedule XV. We found no ruling on s.123 yet. The case law below was decided under s.80C, or under s.15 of the 1922 Act, and is carried over on that basis.",
+   "tags": [
+    "Section 80C",
+    "Schedule XV",
+    "₹1.5 lakh",
+    "Old regime",
+    "Home loan principal",
+    "Life insurance",
+    "Form 124",
+    "NPS"
+   ],
+   "summary": "Section 123 is the new home of the s.80C deduction: up to ₹1.5 lakh a tax year for an individual or HUF. The section is one sentence. Everything that decides a claim (who may be insured, the 10% premium limit, which lender counts, when the deduction is taken back) is in Schedule XV. It is open only to those who leave the default regime under s.202, and from tax year 2026-27 that choice is made in the return itself under Rule 136. Recent disputes are mostly about proof, late claims and the regime choice, not the meaning of the list. In Aniruddha Joshi (Sep 2026) the ITAT Mumbai held that if the department treats a taxpayer as being in the old regime, it must also consider the old-regime deductions.",
+   "glance": [
+    {
+     "k": "Who",
+     "v": "Individuals and Hindu undivided families only"
+    },
+    {
+     "k": "Limit",
+     "v": "₹1,50,000 a tax year for all Schedule XV items together"
+    },
+    {
+     "k": "When",
+     "v": "Amount paid or deposited in the tax year"
+    },
+    {
+     "k": "Regime",
+     "v": "Old regime only; s.202(2) denies it in the default regime"
+    },
+    {
+     "k": "Taken back",
+     "v": "Life policy under 2 years, unit-linked plan under 5, house sold within 5, eligible shares within 3 (Sch XV, para 4)"
+    },
+    {
+     "k": "On top of it",
+     "v": "Up to ₹50,000 for own NPS under s.124(3); employer's NPS under s.124(1)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "123",
+     "t": "An individual or a Hindu undivided family is allowed a deduction, in computing total income for a tax year, of the whole of the amount paid or deposited in that year, being the total of the sums listed in Schedule XV, up to ₹1,50,000 and subject to the conditions in that Schedule."
+    },
+    {
+     "sub": "Sch XV, para 1",
+     "t": "[Condensed] Items (a) to (z) include: life insurance premium (a); deferred annuity (b); statutory, public and recognised provident funds and approved superannuation funds (d)–(g); notified Government deposit schemes, including for a girl child (h); savings certificates (i); unit-linked plans (j)–(k); notified mutual fund units (m); tuition fees for any two children (q); purchase or construction of a residential house (r); five-year bank deposits (s); Senior Citizens Savings Scheme (u); five-year post office time deposit (v); pension fund of LIC or another insurer (x); and own contribution to a notified pension scheme, up to 10% of salary or 20% of gross total income (y)."
+    },
+    {
+     "sub": "Sch XV, para 2",
+     "t": "Life insurance premium counts only up to a percentage of the actual capital sum assured: 20% for policies issued up to 31 March 2012; 10% for policies issued from 1 April 2012; 15% for policies issued from 1 April 2013 on a person with a disability or a specified disease."
+    },
+    {
+     "sub": "Sch XV, para 3",
+     "t": "House payments include instalments to a development authority, company or co-operative society, repayment of loans from listed lenders, and stamp duty, registration and transfer expenses. They do not include share or membership costs, additions or repairs after completion or occupation, or amounts deductible under s.22."
+    },
+    {
+     "sub": "Sch XV, para 4",
+     "t": "If a condition is broken within the stated time, no deduction is allowed for that year's payment, and the amounts allowed earlier are treated as income of that year."
+    },
+    {
+     "sub": "Sch XV, para 5",
+     "t": "Early withdrawal from the Senior Citizens Savings Scheme or five-year post office deposit, and receipts from the pension plans in items (x) and (y), are taxed in the year of receipt, with exceptions on death and, for item (y), where an annuity is bought in the same year."
+    }
+   ],
+   "textNote": "Paraphrased from the department's pages for s.123 and Schedule XV; the Schedule is heavily condensed. Check the item you rely on in the official text.",
+   "interpretation": [
+    {
+     "h": "1. Same benefit, new layout",
+     "p": [
+      "The old law needed four sections. Section 80C had the main list, 80CCC the insurers' pension plans, 80CCD(1) own pension contributions, and 80CCE a combined cap. Section 123 keeps one sentence and one cap, and the rest goes to <b>Schedule XV</b>. Commentators agree that the limit and the list are in substance unchanged.",
+      "The practical change is in how you cite a claim. A reply or a working paper should now name the <b>paragraph and item</b>, for example ‘Schedule XV, para 1(r) with para 3’. Payments made up to 31 March 2026 stay under s.80C, even if the return or assessment comes later."
+     ]
+    },
+    {
+     "h": "2. Step one is the regime",
+     "p": [
+      "Section 202(2) denies nearly all of Chapter VIII in the default regime. The exceptions include the employer's pension contribution under s.124, but not s.123. So a claim is worth nothing unless the person opts out. Without business income, the option is used year by year, along with the return under s.263(1). With business income it must be used by the due date, carries forward, and can be withdrawn once. A belated return is not, on our reading, a return under s.263(1), so treat the old regime as lost if the due date is missed.",
+      "Rule 136 of the 2026 Rules says the option is exercised <b>in the return</b>. Earlier years needed Form 10-IEA where there was business income, and that form still causes disputes. In <i>Aniruddha Joshi</i> the taxpayer filed the form opting out but ticked ‘No’ in the return. The Tribunal held that the form prevails. It then accepted his fallback plea: the old-regime deductions, including ₹1.5 lakh under s.80C, must be examined and allowed. Always take that plea in the alternative."
+     ]
+    },
+    {
+     "h": "3. ‘Paid or deposited’: whose money?",
+     "p": [
+      "Older versions of the section spoke of payments out of income chargeable to tax, and this led to disputes. The Punjab and Haryana HC in <i>Ravi Kumar Mehra</i> (1987) held that the account from which the premium came did not matter. The ITAT Delhi in <i>Jagdish Chand</i> (1990) allowed a premium paid from a loan that was repaid within the year, but refused one where the loan was still outstanding.",
+      "Section 123 has no such words, so payment out of savings, gifts or a loan should qualify. Item (x), the insurers' pension fund, is an exception: it still asks for payment out of taxable income. That makes the older rulings useful for item (x) only.",
+      "The amount must be <b>paid in the year</b>. A premium due in March and paid in April belongs to the next year."
+     ]
+    },
+    {
+     "h": "4. Insurance: the family and the 10% limit",
+     "p": [
+      "An individual may insure himself, his spouse and any child; an HUF may insure any member. Parents are not covered. This often surprises clients, because the health insurance deduction does cover parents. In <i>Chandulal Harjivandas</i> (1966) the Supreme Court treated a child's deferred endowment policy as insurance on the child's life, and Schedule XV, para 6 now says so for policies a minor can adopt on majority.",
+      "<b>Example.</b> A policy issued in 2020 has a sum assured of ₹5 lakh and a yearly premium of ₹80,000. Only ₹50,000 (10%) counts. The other ₹30,000 is lost for this section. The same ratio affects whether the maturity amount is exempt, so check both."
+     ]
+    },
+    {
+     "h": "5. House payments: lender, stage and sale",
+     "p": [
+      "Loan repayment counts only if the lender is on the list in para 3: banks, co-operative banks, LIC, the National Housing Bank, certain housing finance companies and societies, and certain employers. A loan from a friend, or an unlisted private lender, does not. In <i>Hurakadli</i> (ITAT Panaji, 2025) the officer rejected a co-operative credit society, but the Tribunal allowed the claim on the society's certificate that it could give housing loans to members.",
+      "Principal goes here and interest goes to s.22. Stamp duty and registration charges count once, in the year paid. Renovation after occupation does not count.",
+      "<b>The five-year trap.</b> Time runs from the <b>end of the tax year</b> of possession. Possession in June 2026 means no transfer until after 31 March 2032. A sale in January 2032 makes all earlier deductions income of that year. Deductions taken under s.80C before April 2026 raise a transitional question on which we found no guidance, so assume the claw-back continues."
+     ]
+    },
+    {
+     "h": "6. NPS: use the right box",
+     "p": [
+      "Own contribution to the NPS can go under s.123, through item (y), or under s.124(3), up to ₹50,000. The same rupee cannot be used twice: s.124(5) and (10) say so. If other items already fill ₹1.5 lakh, put the first ₹50,000 of NPS under s.124(3). The employer's contribution under s.124(1) is separate from both, and is the only one of the three that survives in the default regime.",
+      "<b>Example.</b> Provident fund ₹1.2 lakh, tuition fee ₹40,000, NPS ₹50,000. Use s.123 for the first two (₹1.6 lakh, limited to ₹1.5 lakh) and s.124(3) for the NPS. Total: ₹2 lakh. At 30% plus cess the s.123 part saves ₹46,800."
+     ]
+    },
+    {
+     "h": "7. Proof, late claims and false claims",
+     "p": [
+      "Most lost cases are about papers. The ITAT Hyderabad in <i>Srinivasa Rao Bathini</i> (2025) refused LIC premium and tuition fee claims for want of receipts. Where the claim was simply <b>missed</b>, there is better news. In <i>Ramesh Singh</i> (reported Oct 2026) the ITAT Agra let a Government employee claim PPF and NPS for the first time in appeal, subject to checking. The Bombay HC in <i>Pruthvi Brokers</i> (2012) is the usual authority: the limit on fresh claims without a revised return binds the Assessing Officer, not the appellate authorities.",
+      "False claims are another matter. The department matches claims with third-party data and has asked taxpayers to withdraw wrong ones. A false ₹1.5 lakh claim at 30% costs ₹45,000 in tax, and misreporting under s.439 can add 200%, or ₹90,000. Section 440 now allows relief from penalty in misreporting cases, on paying the tax and interest with an additional amount and not appealing."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can this payment be claimed under s.123?",
+    "steps": [
+     {
+      "label": "Is the taxpayer an individual or HUF?",
+      "ref": "s.123",
+      "fail": "No → no deduction"
+     },
+     {
+      "label": "Has the person opted out of the default regime in a timely return?",
+      "ref": "s.202(4); Rule 136",
+      "fail": "No → s.123 is denied; look at s.124(1) only"
+     },
+     {
+      "label": "Was the amount paid in this tax year, for an item in Schedule XV, para 1?",
+      "ref": "Sch XV, para 1",
+      "fail": "No → not eligible"
+     },
+     {
+      "label": "Does it meet the item's own limits (family member, 10% of sum assured, listed lender)?",
+      "ref": "Sch XV, paras 2 and 3",
+      "fail": "No → cut down or disallow"
+     },
+     {
+      "label": "Is there a receipt or certificate?",
+      "ref": "Form 124; Srinivasa Rao Bathini",
+      "fail": "No → obtain it before claiming"
+     }
+    ],
+    "end": "Deduct up to ₹1.5 lakh in all, and diarise the 2, 3 or 5 year holding period"
+   },
+   "charts": [
+    {
+     "type": "matrix",
+     "title": "What is allowed in which regime",
+     "cols": [
+      "Old regime",
+      "Default regime (s.202)"
+     ],
+     "rows": [
+      {
+       "label": "Schedule XV payments — s.123",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Own NPS up to ₹50,000 — s.124(3)",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Employer's NPS contribution — s.124(1), (2)",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Premium on parents' life policy",
+       "v": [
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Principal repaid to a bank on a home loan",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Principal repaid to a friend",
+       "v": [
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Tuition fee for a third child",
+       "v": [
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Part-time coaching class fee",
+       "v": [
+        "no",
+        "no"
+       ]
+      }
+     ],
+     "note": "Our reading of s.123, s.124, s.202(2) and Schedule XV."
+    },
+    {
+     "type": "bar",
+     "title": "How long you must hold, by item",
+     "unit": "years",
+     "data": [
+      {
+       "label": "Life policy: premiums paid for",
+       "value": 2
+      },
+      {
+       "label": "Eligible shares or debentures",
+       "value": 3
+      },
+      {
+       "label": "Unit-linked plan: contributions for",
+       "value": 5
+      },
+      {
+       "label": "House: from the end of the tax year of possession",
+       "value": 5
+      },
+      {
+       "label": "Senior Citizens Savings Scheme / post office deposit",
+       "value": 5
+      }
+     ],
+     "note": "Schedule XV, paras 4 and 5. For a single-premium policy, the two years run from commencement. Other products may have their own lock-in under their scheme rules."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.80C(1), (2)",
+     "new": "s.123 with Sch XV, para 1",
+     "note": "Same ₹1.5 lakh limit"
+    },
+    {
+     "old": "s.80C(3), (3A)",
+     "new": "Sch XV, para 2",
+     "note": "20%, 10% and 15% premium limits"
+    },
+    {
+     "old": "s.80C(5)",
+     "new": "Sch XV, para 4",
+     "note": "Deduction taken back"
+    },
+    {
+     "old": "s.80C(6A)",
+     "new": "Sch XV, para 5",
+     "note": "Early withdrawal taxed"
+    },
+    {
+     "old": "s.80CCC",
+     "new": "Sch XV, para 1(x)",
+     "note": "Insurers' pension plans"
+    },
+    {
+     "old": "s.80CCD(1)",
+     "new": "Sch XV, para 1(y)",
+     "note": "Own pension contribution"
+    },
+    {
+     "old": "s.80CCE",
+     "new": "s.123",
+     "note": "Separate cap no longer needed"
+    },
+    {
+     "old": "s.80CCD(1B) / (2)",
+     "new": "s.124(3) / s.124(1), (2)",
+     "note": "Outside the ₹1.5 lakh limit"
+    },
+    {
+     "old": "s.115BAC(6)",
+     "new": "s.202(4)",
+     "note": "Opting out of the default regime"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 136, Income-tax Rules, 2026",
+     "title": "Option under s.202(4)",
+     "gist": "The option is exercised or withdrawn in the return furnished under s.263(1) for the tax year."
+    },
+    {
+     "ref": "Rule 205, Income-tax Rules, 2026",
+     "title": "Employee's evidence of claims",
+     "gist": "The employee gives particulars and evidence to the employer in Form 124, so that tax deducted under s.392 takes account of the claims. Replaces Rule 26C."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notifications 163/2026 and 164/2026",
+     "date": "04.12.2026",
+     "gist": "As reported, allow PAN-wise return and income data to be shared with the Department of Economic Affairs for a review of PPF and Sukanya Samriddhi accounts. Holders of more than one account should expect questions.",
+     "url": "https://a2ztaxcorp.net/cbdt-enables-income-tax-data-sharing-for-review-of-ppf-and-sukanya-samriddhi-accounts-and-identification-of-eligible-welfare-scheme-beneficiaries/"
+    },
+    {
+     "ref": "CBDT campaign on bogus deductions",
+     "date": "reported 13.12.2025",
+     "gist": "Messages sent from 12 Dec 2025 asking taxpayers to correct wrong claims. The focus was on donations (ss.80G and 80GGC), but the same data matching can be used for s.123.",
+     "url": "https://www.businesstoday.in/personal-finance/tax/story/cbdt-cracks-down-on-bogus-tax-deductions-key-alert-for-taxpayers-on-correctionscbdt-cracks-down-on-bogus-tax-deductions-key-alert-for-taxpayers-on-corrections-506533-2025-12-13"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Bideshi Hiragir Dafai (Revenue party not seen in report)",
+     "court": "ITAT Raipur",
+     "date": "reported 27.11.2026",
+     "cite": "2026 TAXSCAN (ITAT) 1615; AY 2020-21",
+     "held": "₹1.5 lakh for provident fund and LIC premium, shown in Form 16, had been disallowed. Sent back because the CIT(A) relied on the assessment order without any enquiry of his own.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Shreya Sharma v. ITO, Ward 2(2)(3), Ghaziabad",
+     "court": "ITAT Delhi",
+     "date": "20.11.2026",
+     "cite": "ITA No. 8617/DEL/2026; 2026 taxguru.in 19785",
+     "held": "Section 80C claim of ₹1.5 lakh for AY 2022-23, disallowed by the officer, was allowed. The reasoning was not in the report we saw; verify.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Ramesh Singh v. ITO",
+     "court": "ITAT Agra",
+     "date": "reported 01.10.2026",
+     "cite": "2026 taxguru.in 14398; AY 2020-21",
+     "held": "PPF of ₹1.5 lakh and NPS of ₹50,000 left out of the return may be claimed for the first time in appeal. Documents admitted; officer to verify and allow.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Aniruddha Mohan Joshi v. ITO, Ward 16(2)(1)",
+     "court": "ITAT Mumbai",
+     "date": "17.09.2026",
+     "cite": "ITA 5706/MUM/2026; 2026 taxguru.in 15016",
+     "held": "Form 10-IEA prevails over a contrary tick in the return. But if the old regime is applied, the officer must examine and allow the old-regime deductions. AY 2025-26.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Allavuddin Unmarasab Hurakadli v. National Faceless Assessment Centre",
+     "court": "ITAT Panaji",
+     "date": "reported 08.10.2025",
+     "cite": "ITA No. 229/PAN/2025; 2025 TAXSCAN (ITAT) 1815",
+     "held": "Repayment of a housing loan to a co-operative credit society qualifies under s.80C(2)(xviii). AY 2016-17.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Srinivasa Rao Bathini v. ITO",
+     "court": "ITAT Hyderabad",
+     "date": "2025",
+     "cite": "2025 taxguru.in 2150",
+     "held": "Claim of ₹1 lakh for LIC premium and tuition fees refused, as no supporting documents were produced.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Pruthvi Brokers & Shareholders Pvt. Ltd.",
+     "court": "Bombay HC",
+     "date": "2012",
+     "cite": "(2012) 349 ITR 336 (Bom)",
+     "held": "Appellate authorities may entertain a claim not made in the return; Goetze (India) limits only the Assessing Officer. Not an 80C case, but the authority used for missed deductions.",
+     "status": "Related"
+    },
+    {
+     "name": "ACIT v. Jagdish Chand & Sons",
+     "court": "ITAT Delhi",
+     "date": "25.10.1990",
+     "cite": "(1991) 36 ITD 358 (Delhi)",
+     "held": "Premium paid from a loan repaid in the same year was allowed; premium paid from a loan still outstanding was not. Decided on older wording that s.123 does not repeat.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Ravi Kumar Mehra v. CIT",
+     "court": "Punjab & Haryana HC",
+     "date": "26.10.1987",
+     "cite": "(1988) 172 ITR 108 (P&H)",
+     "held": "The source account for the premium is not relevant; an HUF's claim was allowed in full. Followed in Madan Lal Mehra (HUF), (1991) 192 ITR 486.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Chandulal Harjivandas v. CIT",
+     "court": "Supreme Court",
+     "date": "14.10.1966",
+     "cite": "AIR 1967 SC 816",
+     "held": "A children's deferred endowment policy on a minor's life was in substance life insurance, and relief on the premium was allowed. Decided under s.15 of the 1922 Act.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 124",
+     "use": "Employee's statement of claims with evidence, given to the employer; replaces Form 12BB."
+    },
+    {
+     "form": "Return of income for the tax year",
+     "use": "Exercise the s.202(4) option and claim the deduction, citing the Schedule XV item."
+    },
+    {
+     "form": "Form 10-IEA (AY 2026-27 and earlier)",
+     "use": "Opting out where there is business income, for years under the 1961 Act. Make sure the return says the same."
+    },
+    {
+     "form": "Lender's certificate",
+     "use": "Split of principal and interest, and the lender's status. For a society, add a certificate that it may lend for housing."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Section 123 of Income-tax Act 2025: Deduction Limit",
+     "author": "Editorial (Tax2win; profile shown: CA Abhishek Soni)",
+     "source": "Tax2win",
+     "date": "updated 27 Oct 2026",
+     "url": "https://tax2win.in/guide/section-123-income-tax-act-2025-deduction",
+     "gist": "Guide to the Schedule XV items and to the regime condition."
+    },
+    {
+     "title": "Section 80C vs Section 123: What Changed in 2026",
+     "author": "Diksha Chawla",
+     "source": "FinLecture",
+     "date": "21 Jul 2026",
+     "url": "https://finlecture.in/indian-tax-system/section-80c-vs-section-123/",
+     "gist": "Uses examples to show that the tax saved is the same under both section numbers."
+    },
+    {
+     "title": "Section 123 Income Tax Act 2025: ₹1.5 Lakh Deductions List",
+     "author": "Prabhakar Kumar",
+     "source": "VittSphere",
+     "date": "1 Jun 2026",
+     "url": "https://one.vittsphere.com/blog/tax-planning/section-123-income-tax-act-2025-deductions-deep-dive-old-80c/",
+     "gist": "Groups the eligible items and suggests how five types of taxpayer might fill the limit."
+    },
+    {
+     "title": "Tax Saving Deductions: New IT Act 2025 Guide",
+     "author": "Dhanush Prabha",
+     "source": "IncorpX",
+     "date": "9 May 2026 (updated 24 Oct 2026)",
+     "url": "https://www.incorpx.io/blog/tax-saving-deductions-new-income-tax-act-2025",
+     "gist": "Places s.123 beside s.124 and the other deductions, old and new numbers together."
+    },
+    {
+     "title": "Deductions: Chapter VIII, Income-tax Act 2025",
+     "author": "Gnanagurusamy Balakrishnan",
+     "source": "TaxGuru",
+     "date": "30 Mar 2026",
+     "url": "https://taxguru.in/income-tax/deductions-chapter-viii-income-tax-act-2025.html",
+     "gist": "Overview of the whole chapter. Check its sub-section numbers for s.124 against the official page."
+    }
+   ],
+   "checklist": [
+    "Compare the two regimes before year-end payments are made; s.123 is worth nothing in the default regime.",
+    "Make the option in a return filed by the due date, and check that every entry about the regime agrees.",
+    "Give Form 124 and the proofs to the employer early, and keep copies for the return.",
+    "For each life policy, note the issue date and sum assured, and limit the premium to 10%, 15% or 20%.",
+    "For a home loan, get a certificate showing the principal, the interest and the lender's status.",
+    "Put NPS under s.124(3) first if the ₹1.5 lakh is already full; never claim the same amount twice.",
+    "Before a house is sold or a policy stopped, check the 5-year and 2-year tests and the amount that would become income.",
+    "If a valid claim was missed, revise the return if time allows; if not, raise it in appeal citing Pruthvi Brokers."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — s.123",
+     "url": "https://www.incometaxindia.gov.in/w/section-123-96"
+    },
+    {
+     "t": "Income Tax Department — Schedule XV",
+     "url": "https://www.incometaxindia.gov.in/w/schedule-xv-2"
+    },
+    {
+     "t": "Income Tax Department — s.124",
+     "url": "https://www.incometaxindia.gov.in/w/section-124-98"
+    },
+    {
+     "t": "Income Tax Department — s.202",
+     "url": "https://www.incometaxindia.gov.in/w/section-202-78"
+    },
+    {
+     "t": "Income Tax Department — Rule 136",
+     "url": "https://www.incometaxindia.gov.in/w/rule-136-1"
+    },
+    {
+     "t": "Income Tax Department — guidance note on Form 124",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-124"
+    },
+    {
+     "t": "Income Tax Department — s.440",
+     "url": "https://www.incometaxindia.gov.in/w/section-440-6"
+    },
+    {
+     "t": "TaxGuru — Aniruddha Mohan Joshi",
+     "url": "https://taxguru.in/income-tax/form-10-iea-prevails-contrary-itr-tax-regime-selection-itat-mumbai.html"
+    },
+    {
+     "t": "TaxGuru — Ramesh Singh",
+     "url": "https://taxguru.in/income-tax/omitted-rs-2-lakh-ppf-nps-deductions-claimed-appeal-subject-verification-itat-agra.html"
+    },
+    {
+     "t": "Taxscan — Hurakadli",
+     "url": "https://www.taxscan.in/top-stories/homebuyer-claims-s-80c-deduction-for-housing-loan-repayment-wins-dept-challenge-know-how-itat-ruled-1435541"
+    },
+    {
+     "t": "Taxscan — Bideshi Hiragir Dafai",
+     "url": "https://www.taxscan.in/income-tax/cita-merely-relied-on-assessment-order-itat-remands-150-lakh-s-80c-deduction-dispute-for-fresh-adjudication-read-order"
+    },
+    {
+     "t": "Indian Kanoon — Ravi Kumar Mehra",
+     "url": "https://future.indiankanoon.org/doc/1143047/"
+    },
+    {
+     "t": "Indian Kanoon — Chandulal Harjivandas",
+     "url": "https://future.indiankanoon.org/doc/400790"
+    }
+   ]
   }
  ],
  "updates": [
@@ -26440,11 +27540,42 @@
      "url": "https://www.taxsutra.com/dt/rulings/itat-fiction-deemed-ownership-us-27i-cannot-extend-capital-gains-allows-sec-54f"
     }
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Supreme Court (reported 17 Dec 2026; parties not named in report — verify): dismisses the Centre's SLP against a Madras HC ruling on how an Input Service Distributor distributes eligible and ineligible credit, noting that Circular 260/06/2026-GST (26 Oct 2026) accepts the High Court's view.",
+     "url": "https://www.jurishour.in/gst/centre-slp-isd-distribution-ineligible-itc/"
+    },
+    {
+     "t": "Allahabad HC (reported 18 Dec 2026; party not named in report — verify): assignment of leasehold rights in land is not taxable under the CGST and UPGST Acts; Entry 2(a) of Schedule II does not cover assignment deeds.",
+     "url": "https://www.jurishour.in/gst/assignment-leasehold-rights-tax-gst/"
+    },
+    {
+     "t": "Gujarat HC (Sun Pharma Laboratories, reported 17 Dec 2026): notice issued on a challenge to the CBIC circular (reported as No. 72/46/2018-GST) that restricts credit under s.17(5)(h) when expired medicines are destroyed. Pending.",
+     "url": "https://www.jurishour.in/gst/notice-sun-pharma-gst-itc-restriction-destruction-expired-medicines/"
+    },
+    {
+     "t": "GSTAT Chandigarh (reported 17 Dec 2026; party not named in report — verify): s.74 demand fails without specific allegations of fraud or suppression, but ITC of ₹1,57,770 denied because the supplier did not file GSTR-3B.",
+     "url": "https://www.jurishour.in/gst/itc-denied-suppliers-non-payment-of-gst/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Bombay HC (reported 18 Dec 2026; party not named in report — verify): reassessment order adding ₹130.01 crore set aside, as the officer did not consider the reply uploaded on the portal.",
+     "url": "https://www.jurishour.in/direct-tax/income-tax-addition-non-consideration-taxpayer-reply/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "74",
    "74A",
    "75",
    "76",
@@ -26464,7 +27595,6 @@
    "171"
   ],
   "IT": [
-   "123",
    "125–127",
    "133",
    "134",
