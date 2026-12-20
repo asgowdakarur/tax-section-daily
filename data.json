@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-19",
+ "lastUpdated": "2026-12-20",
  "entries": [
   {
    "id": "gst-16",
@@ -26746,6 +26746,1083 @@
      "url": "https://future.indiankanoon.org/doc/400790"
     }
    ]
+  },
+  {
+   "id": "gst-74A",
+   "date": "2026-12-20",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "74A",
+   "title": "Determination of tax for Financial Year 2024-25 onwards (fraud and non-fraud cases)",
+   "chapter": "Chapter XV — Demands and Recovery",
+   "tags": [
+    "FY 2024-25 onwards",
+    "42 months",
+    "60-day window",
+    "Wrong section",
+    "Section 61 scrutiny",
+    "Neelkanth",
+    "Section 75(2A)",
+    "Penalty"
+   ],
+   "summary": "Section 74A is the only demand section for FY 2024-25 onwards. It gives one time limit for every case: 42 months from the annual return due date for the notice, and 12 months from the notice for the order. Fraud no longer buys the department extra time; it only raises the penalty from 10% to 100%. A taxpayer who pays tax and interest within 60 days of a non-fraud notice pays no penalty. The first rulings deal with notices issued under the wrong section, orders passed without a hearing, and whether s.61 scrutiny must come first. The Supreme Court stayed the Allahabad ruling on that last point in Neelkanth Entrepreneurs (6 Oct 2026).",
+   "glance": [
+    {
+     "k": "Periods covered",
+     "v": "FY 2024-25 onwards (s.74A(12)); ss.73 and 74 stop at FY 2023-24"
+    },
+    {
+     "k": "Notice — s.74A(2)",
+     "v": "Within 42 months of the annual return due date, or of the erroneous refund; none if tax for the year is below ₹1,000"
+    },
+    {
+     "k": "Order — s.74A(7)",
+     "v": "Within 12 months of the notice; up to 6 months more with written reasons from a senior officer"
+    },
+    {
+     "k": "Penalty, no fraud",
+     "v": "10% of tax or ₹10,000, whichever is higher; nil if tax and interest are paid before, or within 60 days of, the notice"
+    },
+    {
+     "k": "Penalty, fraud",
+     "v": "100% of tax; 15% before notice, 25% within 60 days of notice, 50% within 60 days of the order"
+    },
+    {
+     "k": "Trap",
+     "v": "Self-assessed or collected tax paid over 30 days late loses the nil-penalty benefit (s.74A(11))"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Where it appears to the proper officer that tax has not been paid, is short paid or erroneously refunded, or input tax credit has been wrongly availed or utilised, he shall serve a notice asking why the amount should not be paid with interest under s.50 and penalty. No notice is issued if the tax for a financial year is less than ₹1,000."
+    },
+    {
+     "sub": "(2)",
+     "t": "The notice must be issued within forty-two months from the due date of the annual return for the year concerned, or from the date of the erroneous refund."
+    },
+    {
+     "sub": "(3)–(4)",
+     "t": "For other periods the officer may serve a statement of the tax due. It is treated as a notice if the grounds are the same as in the earlier notice."
+    },
+    {
+     "sub": "(5)",
+     "t": "Penalty: (i) for any reason other than fraud, wilful misstatement or suppression to evade tax, ten per cent of the tax or ₹10,000, whichever is higher; (ii) for fraud, wilful misstatement or suppression, an amount equal to the tax."
+    },
+    {
+     "sub": "(6)–(7)",
+     "t": "After considering any representation the officer determines the tax, interest and penalty by an order within twelve months of the notice. The Commissioner, or an authorised officer senior to the proper officer and not below Joint Commissioner, may extend this by up to six months, for reasons recorded in writing before the period ends."
+    },
+    {
+     "sub": "(8)",
+     "t": "No fraud: if tax and interest are paid (i) before the notice, with written intimation, no notice is served and no penalty is payable; (ii) within sixty days of the notice, no penalty is payable and the proceedings are concluded."
+    },
+    {
+     "sub": "(9)",
+     "t": "Fraud cases: tax and interest with a penalty of (i) fifteen per cent before the notice, (ii) twenty-five per cent within sixty days of the notice, or (iii) fifty per cent within sixty days of communication of the order, ends the matter at that stage."
+    },
+    {
+     "sub": "(10)–(11)",
+     "t": "If the amount paid before notice falls short, a notice issues for the shortfall. Despite sub-section (8), the penalty in (5)(i) is payable where self-assessed tax, or tax collected, is not paid within thirty days of its due date."
+    },
+    {
+     "sub": "(12) and Explanations",
+     "t": "The section applies to tax for FY 2024-25 onwards. Concluded proceedings do not include prosecution under s.132. ‘Suppression’ means not declaring facts required in a return, statement or other document, or not giving information asked for in writing."
+    }
+   ],
+   "textNote": "Condensed and paraphrased; not the verbatim text. Inserted by the Finance (No. 2) Act, 2024, in force from 1 November 2024 (Notification 17/2024-Central Tax). Check the official text before quoting.",
+   "interpretation": [
+    {
+     "h": "1. What has really changed",
+     "p": [
+      "Under the old scheme the fraud charge decided how much <b>time</b> the department had: three years for an order under s.73, five under s.74. Section 74A removes that link. The same 42 months applies to an honest mistake and to a fake-invoice case. Fraud now matters only for the <b>penalty</b> and the settlement rates.",
+      "This changes the defence. Under s.74, defeating the fraud charge often ended the demand, because the s.73 time had passed. Under s.74A the tax demand normally survives. Section 75(2A) says that if the fraud charge fails before an appellate authority or court, the penalty drops to the 10% rate in s.74A(5)(i). So on a s.74A notice the <b>merits of the tax</b> need as much work as the fraud point."
+     ]
+    },
+    {
+     "h": "2. Counting the dates",
+     "p": [
+      "<b>FY 2024-25.</b> The annual return was due on 31 Dec 2025, so notices can be issued up to 30 Jun 2029. <b>FY 2025-26.</b> With a due date of 31 Dec 2026, the last date is 30 Jun 2030. Any extension of the annual return due date moves the limit as well.",
+      "The order date runs from the <b>actual notice</b>, not from the outer limit. A notice of 15 Jan 2027 needs an order by about 15 Jan 2028, or mid-July 2028 if validly extended. Ask for the written reasons and their date: an extension recorded after the twelve months have ended is open to challenge. If no order is issued in time, s.75(10) treats the adjudication as concluded.",
+      "Can the notice come early? Yes, says the Madras HC in <i>Dhanalakshmi Srinivasan Trust</i> (reported 11 Feb 2026). The notice covered April to August 2024 and was issued before the annual return fell due. The court held that 42 months is only an outer limit, and monthly return discrepancies are enough to start."
+     ]
+    },
+    {
+     "h": "3. Notice under the wrong section",
+     "p": [
+      "Officers are still using ss.73 and 74 for FY 2024-25. In <i>R. Chandrasekar</i> and <i>Baskar Selvakumar</i> (both reported Feb 2026) the Madras HC set aside such orders, but told the taxpayers to treat them as s.74A notices and reply. On appeal, a Division Bench (7 Jul 2026) softened the language. It said the notice used a wrong provision that must be corrected, rather than being wholly without jurisdiction, and called for a <b>fresh notice</b> under s.74A.",
+      "In <i>Punitha Antony Store</i> (5 Jun 2026) the court added that a wrong section number alone is not fatal, but a wrong section that changes the penalty is. One caution: the report says s.74A would carry only 50%. On the text, s.74A(5)(ii) is 100%, and 50% is the settlement rate after the order. Rely on the result, not on that figure.",
+      "<b>Practical value.</b> The objection usually wins a fresh round, not the case, because time for FY 2024-25 is open until mid-2029. Use it when you need a hearing or the lower penalty limb."
+     ]
+    },
+    {
+     "h": "4. Must s.61 scrutiny come first?",
+     "p": [
+      "In <i>Neelkanth Entrepreneurs</i> the department alleged credit through bogus sub-contractors in FY 2025-26. The Allahabad HC (9 Sep 2026) held that s.61 is not the only route to a s.74A notice. Where the case rests on independent verification, ASMT-10 is not a precondition. The court accepted that the scrutiny steps may be mandatory where scrutiny was actually done.",
+      "The Supreme Court issued notice on 6 Oct 2026 and <b>stayed</b> that judgment. The notice was returnable on 20 Nov 2026, and we found no report of a later order; verify the status. Until it is decided, take the s.61 objection in the first reply where the notice rests only on return mismatches. A stay does not decide the point for the taxpayer either."
+     ]
+    },
+    {
+     "h": "5. The 60 days and the hearing",
+     "p": [
+      "The window to pay without penalty is now 60 days instead of 30. An order passed inside those 60 days defeats the right. In <i>Hind Maha Mineral</i> the notice was reported as dated 11 Nov 2025 and the order 5 Jan 2026. That is 55 days on our count. The Bombay HC (Nagpur) quashed the order, mainly because no hearing was given, with ₹50,000 costs. Reports also describe it as a breach of s.74A(8)(ii).",
+      "Service matters for the same reason, because the 60 days cannot be used if the notice never arrives. In <i>Suvida Traders</i> the Punjab and Haryana HC set aside a s.74A demand for June to August 2025 over defective service. It also set aside the recovery taken from the cash ledger without recorded reasons under s.78."
+     ]
+    },
+    {
+     "h": "6. Fraud under s.74A",
+     "p": [
+      "Explanation 2 now sits in s.74A, so the wide meaning of suppression is available to the department here. In <i>Tata Steel</i> (25 Aug 2026) the Supreme Court refused to let it be used for s.74 after its removal, but that reasoning does not remove it from s.74A.",
+      "The words ‘to evade tax’ still qualify clause (5)(ii). Circular 258/04/2026-GST tells officers that a demand under this clause needs specific evidence of intent. It also asks them to quantify fraud and non-fraud items separately. If a notice simply picks clause (ii) for a 2B mismatch, argue that it belongs under clause (i), and that the penalty is nil if tax and interest are paid within the 60 days. The rule that facts must be stated in the notice comes from s.74 cases. Its extension to clause (ii) is a strong argument, not yet a settled point."
+     ]
+    },
+    {
+     "h": "7. Pay or contest, and the customer’s credit",
+     "p": [
+      "<b>Example.</b> Tax of ₹20 lakh. No fraud alleged: nil penalty within 60 days, ₹2 lakh after that. There is <b>no concession after the order</b> in a non-fraud case. Fraud alleged: ₹3 lakh before notice, ₹5 lakh within 60 days of the notice, ₹10 lakh within 60 days of the order, ₹20 lakh later.",
+      "Sub-section (11) can defeat a nil-penalty plan. If GSTR-3B tax was paid more than 30 days late, the 10% penalty applies even though tax and interest are paid. A GSTAT ruling on the matching s.73(11), reported on 17 Dec 2026, confined the penalty to the tax paid late; cite it by analogy.",
+      "<b>Customer’s credit.</b> Section 17(5)(i) blocks credit only of tax paid under s.74 for periods up to FY 2023-24. Tax paid under s.74A is not blocked by that clause, even in a fraud case. The other conditions, such as a proper document and the s.16(4) time limit, still have to be met."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Old scheme and new scheme",
+    "left": {
+     "h": "Sections 73 and 74 (up to FY 2023-24)",
+     "items": [
+      "Order in 3 years (s.73) or 5 years (s.74) from the annual return due date",
+      "Notice at least 3 or 6 months before that date",
+      "30 days to pay after notice or order",
+      "Fraud charge fails: s.75(2) sends the tax back as a s.73 case, and time may have run out",
+      "Tax paid under s.74 is blocked credit"
+     ]
+    },
+    "right": {
+     "h": "Section 74A (FY 2024-25 onwards)",
+     "items": [
+      "Notice in 42 months from the annual return due date, fraud or not",
+      "Order in 12 months from the notice, plus up to 6",
+      "60 days to pay after notice or order",
+      "Fraud charge fails: s.75(2A) cuts the penalty to the 10% limb, and the tax demand stays",
+      "Not covered by the s.17(5)(i) block"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Penalty on tax of ₹20 lakh under s.74A",
+     "unit": "₹ lakh",
+     "data": [
+      {
+       "label": "No fraud: paid within 60 days of notice",
+       "value": 0
+      },
+      {
+       "label": "No fraud: after that — 10%",
+       "value": 2
+      },
+      {
+       "label": "Fraud: before notice — 15%",
+       "value": 3
+      },
+      {
+       "label": "Fraud: within 60 days of notice — 25%",
+       "value": 5
+      },
+      {
+       "label": "Fraud: within 60 days of order — 50%",
+       "value": 10
+      },
+      {
+       "label": "Fraud: later — 100%",
+       "value": 20
+      }
+     ],
+     "note": "Our arithmetic on the statutory percentages. Tax and interest are payable in addition. Sub-section (11) can bring back the 10% where self-assessed tax was paid late."
+    },
+    {
+     "type": "timeline",
+     "title": "Section 74A: key dates and rulings",
+     "events": [
+      {
+       "date": "1 Nov 2024",
+       "label": "Section 74A comes into force",
+       "tone": "key"
+      },
+      {
+       "date": "31 Dec 2025",
+       "label": "Annual return due date for FY 2024-25; the 42 months start",
+       "tone": "key"
+      },
+      {
+       "date": "11 Feb 2026",
+       "label": "Dhanalakshmi Trust (Mad HC, reported): notice may issue before the annual return is due",
+       "tone": "bad"
+      },
+      {
+       "date": "5 Jun 2026",
+       "label": "Punitha Antony (Mad HC): s.74 order with 100% penalty quashed for FY 2024-25",
+       "tone": "good"
+      },
+      {
+       "date": "7 Jul 2026",
+       "label": "Baskar Selvakumar (Mad HC, DB): wrong section must be corrected by a fresh notice",
+       "tone": "warn"
+      },
+      {
+       "date": "9 Sep 2026",
+       "label": "Neelkanth (All HC): s.61 scrutiny not a precondition",
+       "tone": "bad"
+      },
+      {
+       "date": "6 Oct 2026",
+       "label": "Supreme Court stays the Neelkanth judgment",
+       "tone": "good"
+      },
+      {
+       "date": "26 Oct 2026",
+       "label": "Circular 258: fraud needs evidence; quantify separately",
+       "tone": "good"
+      },
+      {
+       "date": "30 Jun 2029",
+       "label": "Last date for notices for FY 2024-25",
+       "tone": "key"
+      },
+      {
+       "date": "30 Jun 2030",
+       "label": "Last date for notices for FY 2025-26, if the due date stays 31 Dec 2026",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Statutory date"
+      ],
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "bad",
+       "Pro-revenue"
+      ],
+      [
+       "warn",
+       "Mixed"
+      ]
+     ]
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 142(1A)",
+     "title": "Pre-notice intimation",
+     "gist": "Part A of DRC-01A may be sent before a notice. Paying tax and interest at this stage ends a non-fraud case without penalty."
+    },
+    {
+     "ref": "Rule 142(1) to (5)",
+     "title": "Notice to order",
+     "gist": "Summary of notice in DRC-01, statement in DRC-02, payment in DRC-03, reply in DRC-06, summary of order in DRC-07."
+    },
+    {
+     "ref": "Rule 99",
+     "title": "Scrutiny of returns",
+     "gist": "ASMT-10, 11 and 12 under s.61. Whether this must come before a s.74A notice is the Neelkanth question."
+    },
+    {
+     "ref": "Rule 80",
+     "title": "Annual return",
+     "gist": "Fixes the due date from which the 42 months run."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Circular 258/04/2026-GST",
+     "date": "26.10.2026",
+     "gist": "Notes the single 42-month period, warns against last-minute notices, and asks for specific evidence for s.74A(5)(ii) and separate figures for fraud and non-fraud items.",
+     "url": "https://cd.taxcode.in/Legal+Contents/GST/Circulars/2026/Circular-No-258-04-2026.pdf"
+    },
+    {
+     "ref": "Circular 254/11/2025-GST",
+     "date": "27.10.2025",
+     "gist": "Proper officers for s.74A. Central tax: Superintendent up to ₹10 lakh, Deputy or Assistant Commissioner up to ₹1 crore, Additional or Joint Commissioner above that. For integrated tax, or a combined demand, the limits are ₹20 lakh and ₹2 crore.",
+     "url": "https://gst.kar.nic.in/Documents/CIRCULARS/Circularcgst25428102025.pdf"
+    },
+    {
+     "ref": "Notification 17/2024-Central Tax",
+     "date": "27.09.2024",
+     "gist": "Brought s.74A and the matching changes in ss.73, 74 and 75 into force from 1 November 2024."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Neelkanth Entrepreneurs Private Limited v. State of U.P.",
+     "court": "Supreme Court",
+     "date": "06.10.2026",
+     "cite": "SLP (C) No. 34742 of 2026; 2026 taxguru.in 19718",
+     "held": "Notice issued, returnable 20.11.2026. Operation of the Allahabad HC judgment stayed meanwhile. No later order found; verify.",
+     "status": "Pending"
+    },
+    {
+     "name": "Neelkanth Entrepreneurs Private Limited v. State of U.P.",
+     "court": "Allahabad HC (Lucknow, DB)",
+     "date": "09.09.2026",
+     "cite": "Writ Tax No. 1024 of 2026; 2026 TAXSCAN (HC) 1631",
+     "held": "Section 61 scrutiny is not a precondition for a s.74A notice based on independent verification. Allegations of bogus sub-contractors are for the adjudicating authority. Stayed by the Supreme Court.",
+     "status": "Pending"
+    },
+    {
+     "name": "Hind Maha Mineral LLP v. State of Maharashtra",
+     "court": "Bombay HC (Nagpur, DB)",
+     "date": "reported 08.09.2026",
+     "cite": "W.P. No. 2973/2026; 2026 TAXSCAN (HC) 1472",
+     "held": "Order under s.74A(5) quashed for want of a hearing, with ₹50,000 costs. The petitioner also relied on the 60-day right in s.74A(8)(ii).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Assistant Commissioner of CGST and Central Excise v. Baskar Selvakumar",
+     "court": "Madras HC (Madurai, DB)",
+     "date": "07.07.2026",
+     "cite": "W.A.(MD) No. 622 of 2026",
+     "held": "For FY 2024-25 only s.74A applies. A s.74 notice uses a wrong provision that must be corrected; the bench did not adopt the view that it was wholly without jurisdiction. Fresh notice directed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Tvl. Punitha Antony Store v. State Tax Officer",
+     "court": "Madras HC (Madurai)",
+     "date": "05.06.2026",
+     "cite": "W.P.(MD) No. 14984 of 2026; 2026 taxguru.in 8088",
+     "held": "A wrong section number alone is not fatal, but a 100% penalty imposed under s.74 for FY 2024-25 showed more than a slip. Order quashed; fresh s.74A proceedings allowed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Suvida Traders v. State of Punjab",
+     "court": "Punjab & Haryana HC",
+     "date": "reported 15.05.2026",
+     "cite": "2026 taxguru.in 5381",
+     "held": "Section 74A demand for June to August 2025 set aside for defective service of the notice. Immediate recovery without written reasons breached s.78.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Dhanalakshmi Srinivasan Charitable and Educational Trust v. Commercial Tax Officer",
+     "court": "Madras HC (Madurai)",
+     "date": "reported 11.02.2026",
+     "cite": "W.P.(MD) No. 1938 of 2026; 2026 LLBiz HC (MAD) 44",
+     "held": "A s.74A notice can rest on monthly returns and need not wait for the annual return. Section 74A(2) fixes only the outer limit.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "R. Chandrasekar v. Assistant Commissioner (Inspection) (ST) (IU)",
+     "court": "Madras HC",
+     "date": "reported 11.02.2026",
+     "cite": "2026 taxguru.in 2103",
+     "held": "Order of 4 Sep 2025 under s.74 for FY 2024-25 set aside and treated as a show cause notice, with time to reply and a hearing.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Tata Steel Limited v. Union of India",
+     "court": "Supreme Court",
+     "date": "25.08.2026",
+     "cite": "2026 INSC 920",
+     "held": "Under s.74 the facts showing fraud or suppression must be in the notice. Not a s.74A case; likely to be cited on s.74A(5)(ii).",
+     "status": "Related"
+    },
+    {
+     "name": "Jovin George v. Assistant Commissioner",
+     "court": "Kerala HC",
+     "date": "28.09.2026",
+     "cite": "W.P.(C) No. 33147 of 2026; 2026:KER:74875",
+     "held": "One notice for FY 2020-21 to 2023-24 quashed, with liberty to issue year-wise notices. Does not decide the point for s.74A.",
+     "status": "Related"
+    },
+    {
+     "name": "Commissioner of Central Tax v. Chimney Hills Education Society",
+     "court": "Karnataka HC (DB)",
+     "date": "23.04.2026",
+     "cite": "W.A. No. 1751 of 2024 (T-RES); 2026 taxguru.in 4866",
+     "held": "A common notice for several periods is permissible under ss.73 and 74. The report does not mention s.74A.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST DRC-01A",
+     "use": "Pre-notice intimation. Decide here whether to pay tax and interest and avoid a notice."
+    },
+    {
+     "form": "GST DRC-01 / DRC-02",
+     "use": "Summary of the notice, or of the statement for other periods. Check that it names s.74A and the right clause of sub-section (5)."
+    },
+    {
+     "form": "GST DRC-03",
+     "use": "Payment. Select s.74A, and state whether it is under sub-section (8) or (9)."
+    },
+    {
+     "form": "GST DRC-06",
+     "use": "Reply. Ask for a personal hearing in writing."
+    },
+    {
+     "form": "GST DRC-07",
+     "use": "Summary of the order. The 60 days to settle a fraud case at 50% run from communication of the order."
+    },
+    {
+     "form": "GST APL-01",
+     "use": "First appeal. Ask for a finding on fraud so that s.75(2A) can apply."
+    }
+   ],
+   "articles": [
+    {
+     "title": "GST Section 74A Demand Notices: When to Pay, Settle or Contest Tax and Penalty",
+     "author": "Adv. Yash Sharma",
+     "source": "TaxGuru",
+     "date": "28 Nov 2026",
+     "url": "https://taxguru.in/?p=1106677",
+     "gist": "Sets out when early payment makes sense, and warns that sub-section (11) can undo the concession."
+    },
+    {
+     "title": "GST Demand Notices from FY 2024-25: What Changes Under Section 74A",
+     "author": "CA (Adv.) Vikas Aggarwal",
+     "source": "TaxGuru",
+     "date": "16 Nov 2026",
+     "url": "https://taxguru.in/?p=1102041",
+     "gist": "Compares the old and new limits and gives a checklist for a first reading of the notice."
+    },
+    {
+     "title": "GST Section 74A Notices in October 2026: 42-Month Limit, Penalties and Taxpayer Defences",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "14 Oct 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-section-74a-notices-october-2026-42-month-limit-penalties-taxpayer-defences.html",
+     "gist": "Works out illustrative last dates and touches on how to treat a proposed demand in the accounts."
+    },
+    {
+     "title": "Sections 74 & 74A After SC decision in Tata Steel: Will Old GST Demands Be Withdrawn?",
+     "author": "S Prasad",
+     "source": "TaxGuru",
+     "date": "30 Aug 2026",
+     "url": "https://taxguru.in/?p=1074307",
+     "gist": "Argues that a 100% penalty under s.74A still needs pleaded facts, even though the time limit no longer depends on fraud."
+    },
+    {
+     "title": "GST Demand Proceedings after Section 74A",
+     "author": "Sumit Kumar",
+     "source": "The Lord’s Consultancy",
+     "date": "15 May 2026 (reviewed 14 Oct 2026)",
+     "url": "https://www.tlctaxlaw.com/post/gst-demand-proceedings-after-section-74a",
+     "gist": "Includes sample reply clauses and the point that s.74A tax is outside the s.17(5)(i) block."
+    }
+   ],
+   "checklist": [
+    "Match each year to its section: up to FY 2023-24 under s.73 or s.74, FY 2024-25 onwards under s.74A.",
+    "Read which clause of s.74A(5) the notice uses. If clause (ii), list the facts it states on intent.",
+    "Diarise day 60 from the notice, and month 12 for the order.",
+    "If the tax is right and fraud is not alleged, pay tax and interest within 60 days and get the closure recorded.",
+    "Check whether any self-assessed tax was paid over 30 days late; compute the 10% only on that amount.",
+    "Where the notice rests only on return mismatches, object that s.61 and ASMT-10 were skipped, and cite the Supreme Court stay.",
+    "Ask for a hearing in writing, and object to any order passed within the 60 days.",
+    "Work fully on the merits: winning on fraud alone leaves the tax and a 10% penalty."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — tax repository page for s.74A",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter15/Section74A_v1.00.html"
+    },
+    {
+     "t": "s.74A with Explanations (cggst.com)",
+     "url": "https://www.cggst.com/uploads/document/1753696522-section-74a.pdf"
+    },
+    {
+     "t": "s.75 with sub-section (2A) (cggst.com)",
+     "url": "https://www.cggst.com/uploads/document/1752489064-section-75.pdf"
+    },
+    {
+     "t": "Circular 254/11/2025-GST (Karnataka GST site)",
+     "url": "https://gst.kar.nic.in/Documents/CIRCULARS/Circularcgst25428102025.pdf"
+    },
+    {
+     "t": "CAclubindia — Supreme Court stay in Neelkanth",
+     "url": "https://www.caclubindia.com/judiciary/supreme-court-stays-allahabad-high-court-ruling-that-section-61-scrutiny-is-not-a-pre-condition-for-a-section-74a-scn-7282.asp"
+    },
+    {
+     "t": "TaxGuru — Neelkanth (Allahabad HC)",
+     "url": "https://taxguru.in/goods-and-service-tax/section-61-scrutiny-not-mandatory-section-74a-gst-notice-allahabad-hc.html"
+    },
+    {
+     "t": "TaxGuru — Hind Maha Mineral",
+     "url": "https://taxguru.in/goods-and-service-tax/bombay-hc-quashes-gst-order-denial-hearing-section-74a-breach.html"
+    },
+    {
+     "t": "TaxHeal — Baskar Selvakumar (Division Bench)",
+     "url": "https://www.taxheal.com/?p=138268"
+    },
+    {
+     "t": "TaxHeal — Punitha Antony Store",
+     "url": "https://www.taxheal.com/?p=135226"
+    },
+    {
+     "t": "LiveLaw Biz — Dhanalakshmi Srinivasan Trust",
+     "url": "https://www.livelawbiz.com/gst/high-court/gst-show-cause-notices-can-be-issued-on-monthly-returns-without-waiting-for-annual-return-madras-high-court-522805"
+    },
+    {
+     "t": "TaxGuru — Suvida Traders",
+     "url": "https://taxguru.in/?p=1043707"
+    },
+    {
+     "t": "TaxGuru — R. Chandrasekar",
+     "url": "https://taxguru.in/goods-and-service-tax/madras-hc-sets-gst-order-passed-omitted-section-74-treats-show-notice.html"
+    },
+    {
+     "t": "TaxGuru — Jovin George",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-notice-financial-years-kerala-hc-decided-jovin-george.html"
+    }
+   ]
+  },
+  {
+   "id": "it-125-127",
+   "date": "2026-12-20",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "125–127",
+   "title": "Agniveer Corpus Fund, health insurance and medical expenditure, and care of a dependant with disability",
+   "chapter": "Chapter VIII — Deductions to be made in computing total income",
+   "old1961": "Section 125 replaces s.80CCH, s.126 replaces s.80D and s.127 replaces s.80DD of the Income-tax Act, 1961. We found no ruling on the new sections yet. The case law below was decided under the 1961 Act and is carried over on that basis.",
+   "tags": [
+    "Section 80D",
+    "Section 80DD",
+    "Section 80CCH",
+    "Health insurance",
+    "Senior citizen",
+    "Disability",
+    "Form 30",
+    "Old regime"
+   ],
+   "summary": "These three sections cover an Agniveer’s fund, health insurance and medical spending, and the care of a dependant with a disability. The amounts have not changed, but two changes in wording deserve attention. Section 126 states the medical expenditure deduction without an express senior-citizen condition of the kind s.80D had. Section 127 allows a deduction ‘up to’ ₹75,000 or ₹1,25,000, where s.80DD was generally read as a flat amount. Claim conservatively on both until there is guidance. Only the Government’s contribution for Agniveers, s.125(2), survives in the default regime. Recent Tribunal cases are about false claims: in Uday Nevase (Feb 2026) the ITAT Pune upheld a 200% penalty that covered a wrong s.80DD claim.",
+   "glance": [
+    {
+     "k": "s.125 — Agniveer",
+     "v": "Whole of own deposit, and whole of the Government’s contribution, to the Agniveer Corpus Fund"
+    },
+    {
+     "k": "s.126 — insurance",
+     "v": "₹25,000 for self and family and ₹25,000 for parents; each becomes ₹50,000 if the insured is a senior citizen"
+    },
+    {
+     "k": "s.126 — overall",
+     "v": "₹50,000 for each group including medical expenditure; ₹1,00,000 at most. Check-ups up to ₹5,000 fall within this"
+    },
+    {
+     "k": "s.127 — dependant",
+     "v": "Up to ₹75,000; up to ₹1,25,000 for severe disability (80% or more). Residents only"
+    },
+    {
+     "k": "Payment",
+     "v": "s.126: any mode except cash; cash is allowed only for preventive check-ups"
+    },
+    {
+     "k": "Regime",
+     "v": "Old regime only, except s.125(2)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "125(1)–(2)",
+     "t": "An individual enrolled in the Agnipath Scheme who subscribes to the Agniveer Corpus Fund on or after 1 November 2022 may deduct the whole amount he pays into the Fund in the tax year, and the whole amount the Central Government contributes to his account."
+    },
+    {
+     "sub": "126(1)–(2)",
+     "t": "An individual or HUF may deduct the specified sums. For an individual: (a) insurance for self and family, contribution to the Central Government Health Scheme or a notified scheme, and preventive check-ups, up to ₹25,000; (b) insurance or check-ups for parents, up to ₹25,000; (c) medical expenditure on self or family, up to ₹50,000; (d) medical expenditure on parents, up to ₹50,000."
+    },
+    {
+     "sub": "126(3)–(6)",
+     "t": "Check-ups count up to ₹5,000 in total. Clauses (a) and (c) together, and (b) and (d) together, cannot exceed ₹50,000 each. For an HUF: insurance of any member up to ₹25,000 and medical expenditure on any member up to ₹50,000, together not over ₹50,000."
+    },
+    {
+     "sub": "126(7)–(8)",
+     "t": "Where medical expenditure is on the health of a senior citizen, it is allowed if no amount was paid for that person’s health insurance. If the insured is a senior citizen, the ₹25,000 limit becomes ₹50,000. A lump-sum premium covering more than one year is deducted in equal parts over the relevant tax years."
+    },
+    {
+     "sub": "126(9)–(11)",
+     "t": "Check-ups may be paid in cash; everything else must be paid by another mode. ‘Family’ means the spouse and dependant children. The insurance must be under an approved scheme of the General Insurance Corporation or another insurer approved by the insurance regulator."
+    },
+    {
+     "sub": "127(1)–(3)",
+     "t": "A resident individual or HUF may deduct up to ₹75,000 for (a) expenditure on medical treatment, nursing, training and rehabilitation of a dependant with a disability, or (b) payment into an approved scheme for the dependant’s maintenance. For severe disability the limit is ₹1,25,000. The scheme must pay an annuity or lump sum for the dependant on the subscriber’s death, or once the subscriber is 60 or more and has stopped paying."
+    },
+    {
+     "sub": "127(4)–(5)",
+     "t": "If the dependant dies first, the amount paid into the scheme is income of the year in which it is received. This does not apply to amounts the dependant received in his lifetime under the age-60 option."
+    },
+    {
+     "sub": "127(6)–(9)",
+     "t": "A copy of the medical certificate goes with the return. If the certificate has expired, a new one is needed for later years. A person who has himself claimed under s.154 is not a ‘dependant’. For an individual, the term covers spouse, children, parents, brothers and sisters who are wholly or mainly dependent on him; for an HUF, any such member."
+    }
+   ],
+   "textNote": "Paraphrased from the official page for s.126 and from published copies of ss.125 and 127, as the official pages for those two did not load. Check the official text before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Start with the regime",
+     "p": [
+      "Section 202(2) removes Chapter VIII deductions in the default regime, apart from ss.124(1), 124(2), 125(2) and 146. So health insurance and disability deductions are worth nothing unless the person opts out in a return filed on time. For an Agniveer in the default regime, the Government’s contribution is still deductible, but his own deposit is not. Some guides say the whole of s.125 works in both regimes; the text of s.202(2) does not support that.",
+      "<b>Example.</b> A family with a ₹25,000 premium and senior parents with a ₹50,000 premium claims ₹75,000. At 30% plus cess that is worth ₹23,400. On its own it rarely justifies the old regime; add it to s.123, house loan interest and other claims before deciding."
+     ]
+    },
+    {
+     "h": "2. Section 126: two groups, two ceilings",
+     "p": [
+      "Think of two boxes: <b>self, spouse and dependant children</b>, and <b>parents</b>. Each has an insurance limit of ₹25,000, or ₹50,000 if the insured is a senior citizen, and a total limit of ₹50,000. Parents need not be dependent. Parents-in-law, brothers and sisters are outside both boxes.",
+      "If a couple are 45 and insured, and the parents are 72 and have no insurance, the claim is up to ₹25,000 on the couple’s premium and up to ₹50,000 on the parents’ medical bills.",
+      "A proprietor who pays for staff cover looks to business deductions, not to s.126. Premium paid by the employer is not the employee’s payment either; only the part recovered from the employee’s salary can be claimed."
+     ]
+    },
+    {
+     "h": "3. Medical expenditure: has the senior-citizen condition gone?",
+     "p": [
+      "Section 80D said in terms that medical expenditure counted only if it was for a <b>senior citizen</b> and no insurance had been paid for. Section 126(2)(c) and (d) simply speak of medical expenditure on self, family or parents. Sub-section (7) then says that where the expenditure is on a senior citizen, it is allowed if no insurance was paid for that person.",
+      "Read literally, this puts a condition on seniors and none on others, so a 40-year-old’s hospital bill might qualify. Some commentary on the Bill described the clause in that wide way. Most 2026 guides still treat the deduction as limited to uninsured seniors, which matches the old law and the declared aim of simplification without policy change. We found no CBDT clarification. <b>Our view:</b> advise on the narrow reading. If a client wants to take the wider one, explain the risk in writing and disclose the basis."
+     ]
+    },
+    {
+     "h": "4. Multi-year premiums",
+     "p": [
+      "A lump-sum premium is spread over the ‘relevant tax years’: the year of payment and each later year in which the policy is in force. Count <b>tax years, not policy years</b>.",
+      "<b>Example.</b> ₹60,000 is paid in July 2026 for a three-year policy ending in July 2029. The cover touches four tax years, 2026-27 to 2029-30. On the words of the section the claim is ₹15,000 in each, not ₹20,000 in three. Insurers’ certificates may follow a different count, so check them. Individual policies have been exempt from GST since 22 September 2025, so recent premiums are lower than older schedules show."
+     ]
+    },
+    {
+     "h": "5. Section 127: flat amount or actual spending?",
+     "p": [
+      "Under s.80DD the common understanding was that any qualifying spending gave the full ₹75,000 or ₹1,25,000. Section 127(1) speaks of a deduction <b>up to</b> that sum. Commentators disagree: one table says the flat deduction no longer applies, while others still call it fixed whatever the spending.",
+      "The safe course is to keep bills and scheme receipts for the full amount claimed. If spending is ₹30,000, a claim of ₹75,000 now carries a real risk. The claim for a person’s <b>own</b> disability is different: s.154 gives ₹75,000 or ₹1,25,000 as a sum, with no reference to spending."
+     ]
+    },
+    {
+     "h": "6. Who is a dependant, and what certificate?",
+     "p": [
+      "Brothers and sisters count under s.127, unlike s.126, if they are wholly or mainly dependent. If the person with the disability claims s.154 in his own return, the family member loses s.127 for that year. Compare the two tax rates before choosing who claims.",
+      "Under Rule 61, <b>Form 30</b> is for autism, cerebral palsy and multiple disability. Other disabilities use the certificate prescribed under the disability law guidelines. It must come from a neurologist with an MD in Neurology (a paediatric neurologist for a child), or a Civil Surgeon or Chief Medical Officer of a Government hospital. A temporary certificate works from the year of issue to the year it expires. Diarise the renewal."
+     ]
+    },
+    {
+     "h": "7. Maintenance policies and early payment",
+     "p": [
+      "The old s.80DD allowed payment only after the subscriber’s death. In <i>Ravi Agrawal</i> (3 Jan 2019) the Supreme Court upheld this but asked the Government to reconsider it. The Finance Act, 2022 then allowed payment once the subscriber is 60 and has stopped paying, and s.127(2) keeps that. In the second <i>Ravi Agrawal</i> case (20 Aug 2024) the Court refused to extend the change to policies taken before 2014. For an old Jeevan Aadhar policy, read the policy terms first."
+     ]
+    },
+    {
+     "h": "8. Proof and penalty",
+     "p": [
+      "These claims are easy to make and easy to check. In <i>Uday Nevase</i> the taxpayer claimed ₹10.65 lakh under several sections, including ₹75,000 for a dependant’s disability with no evidence. The ITAT Pune upheld a 200% penalty of ₹6.29 lakh; paying the tax after being caught did not help. In <i>Girish Raghuram</i> the ITAT Chennai deleted a penalty because the notice did not say which kind of misreporting was alleged. That is a win on procedure, not on the claim.",
+      "An honest claim that was <b>missed</b> can still be raised in appeal. In <i>Sandip Chattopadhyay</i> the ITAT Kolkata allowed ss.24(b), 80C and 80D claims left out of the return, relying on evidence and good faith."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can this health payment be claimed under s.126?",
+    "steps": [
+     {
+      "label": "Has the person opted out of the default regime in a timely return?",
+      "ref": "s.202",
+      "fail": "No → no deduction under s.126"
+     },
+     {
+      "label": "Is it for self, spouse, dependant children or parents (or an HUF member)?",
+      "ref": "s.126(2), (5), (10)",
+      "fail": "No → not covered; for a dependant with a disability, see s.127"
+     },
+     {
+      "label": "Was it paid other than in cash (check-ups excepted)?",
+      "ref": "s.126(9)",
+      "fail": "No → disallowed"
+     },
+     {
+      "label": "If it is medical expenditure: is the patient a senior citizen with no health insurance paid for that year?",
+      "ref": "s.126(7)",
+      "fail": "No → insured senior: not allowed; younger person: disputed, see block 3"
+     },
+     {
+      "label": "If the premium covers several years, has it been divided over the relevant tax years?",
+      "ref": "s.126(8)(b)",
+      "fail": "No → divide it before claiming"
+     }
+    ],
+    "end": "Claim up to ₹25,000 or ₹50,000 for the group, and not over ₹50,000 with medical expenditure"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Highest s.126 deduction for an individual, by family situation",
+     "unit": "₹",
+     "data": [
+      {
+       "label": "Couple under 60, no claim for parents",
+       "value": 25000
+      },
+      {
+       "label": "Couple and parents all under 60",
+       "value": 50000
+      },
+      {
+       "label": "Couple under 60, parents senior",
+       "value": 75000
+      },
+      {
+       "label": "Taxpayer senior, no claim for parents",
+       "value": 50000
+      },
+      {
+       "label": "Taxpayer and parents all senior",
+       "value": 100000
+      }
+     ],
+     "note": "Our arithmetic on s.126(2), (4) and (8), taking the narrow view that medical expenditure counts only for uninsured seniors. Includes check-ups up to ₹5,000."
+    },
+    {
+     "type": "matrix",
+     "title": "Which payment counts, and in which regime",
+     "cols": [
+      "Old regime",
+      "Default regime (s.202)"
+     ],
+     "rows": [
+      {
+       "label": "Government contribution to Agniveer Corpus Fund — s.125(2)",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Agniveer’s own contribution — s.125(1)",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Parents’ health premium paid by UPI",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Health premium paid in cash",
+       "v": [
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Preventive check-up paid in cash, up to ₹5,000",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Medical bills of an uninsured senior parent",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Medical bills of an insured senior parent",
+       "v": [
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Medical bills of a person under 60",
+       "v": [
+        "mid",
+        "no"
+       ]
+      },
+      {
+       "label": "Care of a dependant brother with a disability — s.127",
+       "v": [
+        "yes",
+        "no"
+       ]
+      }
+     ],
+     "note": "Our reading of ss.125 to 127 and s.202(2). ‘mid’ marks the disputed point in block 3."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.80CCH(1), (2)",
+     "new": "s.125(1), (2)",
+     "note": "Same benefit"
+    },
+    {
+     "old": "s.80D(2)",
+     "new": "s.126(2) to (4)",
+     "note": "Same limits; the senior-citizen condition for medical expenditure is worded differently"
+    },
+    {
+     "old": "s.80D(3)",
+     "new": "s.126(5), (6)",
+     "note": "HUF"
+    },
+    {
+     "old": "s.80D(4), (4A)",
+     "new": "s.126(8)",
+     "note": "Senior-citizen limit and multi-year premium"
+    },
+    {
+     "old": "s.80D(2B)",
+     "new": "s.126(9)",
+     "note": "Mode of payment"
+    },
+    {
+     "old": "s.80DD(1)",
+     "new": "s.127(1), (3)",
+     "note": "‘Up to’ the limit, where the old section was read as a flat sum"
+    },
+    {
+     "old": "s.80DD(2), (3), (3A)",
+     "new": "s.127(2), (4), (5)",
+     "note": "Scheme conditions and death of the dependant"
+    },
+    {
+     "old": "s.80DD(4)",
+     "new": "s.127(6), (7)",
+     "note": "Certificate; Rule 11A is now Rule 61"
+    },
+    {
+     "old": "s.80U",
+     "new": "s.154",
+     "note": "Own disability"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 61, Income-tax Rules, 2026",
+     "title": "Certificate of disability",
+     "gist": "Names the medical authority, says when Form 30 is used, requires a copy with the return, and fixes how long a temporary certificate lasts. Replaces Rule 11A."
+    },
+    {
+     "ref": "Rule 205, Income-tax Rules, 2026",
+     "title": "Employee’s evidence of claims",
+     "gist": "Particulars and evidence go to the employer in Form 124, so that tax deducted from salary reflects the claims."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 16/2025-Central Tax (Rate)",
+     "date": "17.09.2025",
+     "gist": "Exempts health and life insurance from GST where the insured is an individual, or an individual and family. Group policies are outside it. Relevant when checking the premium figure.",
+     "url": "https://www.taxmann.com/post/blog/cbic-clarifies-no-gst-on-life-and-health-insurance-for-individuals"
+    },
+    {
+     "ref": "CBDT Circular No. 775",
+     "date": "26.03.1999",
+     "gist": "Told salary-paying officers not to insist on bills for s.80DD: a Government hospital certificate, a signed declaration of actual spending and any scheme receipt were enough. Issued on the older text; use it as support only.",
+     "url": "https://www.incometaxindia.gov.in/w/775-circular-no.-775-dated-26-3-1999"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Siddharth Laxmikant Vaderkar v. ITO",
+     "court": "ITAT Ahmedabad",
+     "date": "reported 08.10.2026",
+     "cite": "2026 taxguru.in 15082; AY 2019-20",
+     "held": "Penalty of ₹97,362 deleted: a disallowed deduction (s.80GGC) does not by itself prove misreporting. Followed Hiro Mulchand Tanwani, ITA No. 110/Ahd/2026, 15.05.2026.",
+     "status": "Related"
+    },
+    {
+     "name": "Dilip Gangaram Mali v. ITO, Ward 2(1), Nashik",
+     "court": "ITAT Pune",
+     "date": "02.09.2026",
+     "cite": "AYs 2017-18 and 2018-19 (appeal numbers not seen)",
+     "held": "Penalty of ₹2,21,310 for a consultant’s false Chapter VI-A claims deleted. The taxpayer had revised the return and paid before the s.148 notice, and the orders named no clause of s.270A(9).",
+     "status": "Related"
+    },
+    {
+     "name": "Girish Raghuram (Revenue party not seen in report)",
+     "court": "ITAT Chennai",
+     "date": "reported 13.04.2026",
+     "cite": "Appeal number not seen in report; verify",
+     "held": "Claims of about ₹30.51 lakh under ss.80GGC, 80EEB and 80D had no support, but the ₹18.94 lakh penalty was quashed because the notice did not specify the type of misreporting.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Uday Uttamrao Nevase v. Assessing Officer / Assessment Unit, Pune",
+     "court": "ITAT Pune",
+     "date": "10.02.2026",
+     "cite": "ITA No. 2606/PUN/2025; AY 2022-23",
+     "held": "Wrong claims of ₹10.65 lakh, including ₹75,000 under s.80DD without evidence, were conscious misreporting. Penalty upheld, and immunity refused as no application was made within one month.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Ravi Agrawal v. Union of India",
+     "court": "Supreme Court",
+     "date": "20.08.2024",
+     "cite": "2024 INSC 648; [2024] 168 taxmann.com 320 (SC)",
+     "held": "The 2022 change to s.80DD, allowing payment after the subscriber turns 60, was not extended to policies taken before 2014.",
+     "status": "Binding"
+    },
+    {
+     "name": "Sandip Chattopadhyay v. ITO",
+     "court": "ITAT Kolkata",
+     "date": "reported 01.09.2023",
+     "cite": "2023 taxguru.in 5445; AY 2014-15",
+     "held": "Deductions under ss.24(b), 80C and 80D missed in the return may be allowed in appeal if genuine and supported by evidence.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Ravi Agrawal v. Union of India",
+     "court": "Supreme Court",
+     "date": "03.01.2019",
+     "cite": "(2019) 410 ITR 399 (SC); W.P.(C) No. 1107 of 2017",
+     "held": "Payment only after the subscriber’s death was a legislative choice with a valid object. Section 80DD upheld; the Government asked to reconsider.",
+     "status": "Binding"
+    },
+    {
+     "name": "T. Raja Rama Mohana Rao v. ITO",
+     "court": "ITAT Hyderabad",
+     "date": "29.07.1988",
+     "cite": "[1989] 28 ITD 534 (Hyd)",
+     "held": "On s.80U (own disability): a proper medical certificate was enough, and having a job did not defeat the claim. Older wording; useful on the weight of the certificate.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 30",
+     "use": "Certificate for autism, cerebral palsy and multiple disability, for ss.127 and 154. Replaces Form 10-IA. Attach a copy to the return."
+    },
+    {
+     "form": "Certificate under the disability law guidelines",
+     "use": "For every other disability (Rule 61(2))."
+    },
+    {
+     "form": "Form 124",
+     "use": "Employee’s statement of claims with evidence, given to the employer."
+    },
+    {
+     "form": "Insurer’s premium certificate",
+     "use": "Shows the persons covered, period and mode of payment. Needed to divide a multi-year premium."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Old Regime Deductions Under the Income-tax Act, 2025: 80C, 80D, 80CCD(1B), 80E and 80TTA Explained",
+     "author": "CA M.S. Roy",
+     "source": "TaxBizMantra",
+     "date": "23 Nov 2026 (updated 27 Nov 2026)",
+     "url": "https://taxbizmantra.com/old-regime-deductions-income-tax-act-2025/",
+     "gist": "Explains the two-group limits and ties medical expenditure to uninsured seniors through s.126(7)."
+    },
+    {
+     "title": "Rule 61 of Income-tax Rules 2026 — Disability Certificate and Form No. 30",
+     "author": "Nitesh Parashar",
+     "source": "TaxClue",
+     "date": "6 Sep 2026",
+     "url": "https://taxclue.in/blog/rule-61-income-tax-rules-2026-disability-certificate-form-30",
+     "gist": "Walks through who can certify and when Form 30 is not the right form."
+    },
+    {
+     "title": "Health Insurance Deduction Under Section 126: Rules & Limits",
+     "author": "Steffy A",
+     "source": "Ebizfiling",
+     "date": "1 Sep 2026 (updated 7 Sep 2026)",
+     "url": "https://ebizfiling.com/blog/health-insurance-deduction-rules-under-section-126/",
+     "gist": "Short guide to limits, payment mode and spreading a multi-year premium."
+    },
+    {
+     "title": "Chapter VI-A Deductions Reorganised Under Chapter VIII of Income-tax Act, 2025",
+     "author": "Kopal Agarwal",
+     "source": "TaxGuru",
+     "date": "8 Jul 2026",
+     "url": "https://taxguru.in/income-tax/chapter-vi-a-deductions-reorganised-chapter-viii-income-tax-act-2025.html",
+     "gist": "Old and new sections side by side; takes the view that the s.127 deduction is no longer a flat sum."
+    },
+    {
+     "title": "Understanding Health Insurance Deductions: Insights from Clause 126 of the Income Tax Bill, 2025 Vs. Section 80D of the Income Tax Act, 1961",
+     "author": "Editorial (TaxTMI)",
+     "source": "TaxTMI",
+     "date": "15 Apr 2025",
+     "url": "https://www.taxtmi.com/tmi_notes?id=1584",
+     "gist": "Written on the Bill; describes the medical expenditure deduction without limiting it to seniors."
+    }
+   ],
+   "checklist": [
+    "Compare the regimes first; only s.125(2) survives in the default regime.",
+    "Pay every premium by a non-cash mode before 31 March, and keep the insurer’s certificate.",
+    "List each insured person with age and relation; drop in-laws and siblings from the s.126 claim.",
+    "For medical bills, confirm that no health insurance was paid for that senior citizen, and keep bills and bank proof.",
+    "Divide a multi-year premium by the number of tax years touched, and carry the schedule forward.",
+    "For s.127, keep bills or scheme receipts for the full amount claimed; do not assume a flat deduction.",
+    "Check the disability certificate: right authority, right form, percentage and expiry date.",
+    "Make sure the dependant has not claimed s.154 in his own return."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — s.126",
+     "url": "https://www.incometaxindia.gov.in/w/section-126-96"
+    },
+    {
+     "t": "Income Tax Department — s.125",
+     "url": "https://www.incometaxindia.gov.in/w/section-125-93"
+    },
+    {
+     "t": "Income Tax Department — Act as amended by the Finance Act, 2026 (PDF)",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf"
+    },
+    {
+     "t": "Income Tax Department — s.202",
+     "url": "https://www.incometaxindia.gov.in/w/section-202-76"
+    },
+    {
+     "t": "Income Tax Department — Rule 61",
+     "url": "https://www.incometaxindia.gov.in/w/rule-61-4"
+    },
+    {
+     "t": "Income Tax Department — guidance note on Form 30",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-30"
+    },
+    {
+     "t": "Chapter VIII of the 2025 Act, text used for ss.125, 127 and 154 (banaka.in)",
+     "url": "https://banaka.in/law/income-tax-2025/chapter-8"
+    },
+    {
+     "t": "ITAT — Uday Uttamrao Nevase (order)",
+     "url": "https://itat.gov.in/public/files/upload/1770794515-7GB9Tz-1-TO.pdf"
+    },
+    {
+     "t": "Taxmann — Ravi Agrawal (2024)",
+     "url": "https://www.taxmann.com/post/blog/fa-amendment-allowing-discontinuation-of-section-80dd-deposits-couldnt-be-applied-retrospectively-sc"
+    },
+    {
+     "t": "itatonline — Ravi Agarwal (2019)",
+     "url": "https://itatonline.org/digest/ravi-agarwal-v-uoi-2019-410-itr-399-173-dtr-194-306-ctr-177-260-taxman-352-sc/"
+    },
+    {
+     "t": "TaxGuru — Sandip Chattopadhyay",
+     "url": "https://taxguru.in/income-tax/section-24b-80c-80d-deduction-denied-claiming-in-itr.html"
+    },
+    {
+     "t": "Studycafe — Girish Raghuram",
+     "url": "https://studycafe.in/itat-deletes-penalty-in-fake-income-tax-deduction-case-for-defective-penalty-notice-416552.html"
+    },
+    {
+     "t": "Upstox — Dilip Gangaram Mali",
+     "url": "https://upstox.com/news/personal-finance/tax/tax-consultant-faked-deductions-in-his-itr-salaried-employee-got-2-21-lakh-penalty-but-itat-saved-him-here-s-how/article-200827/"
+    },
+    {
+     "t": "TaxGuru — Siddharth Vaderkar",
+     "url": "https://taxguru.in/income-tax/section-270a-penalty-unsustainable-section-80ggc-deduction-disallowed-itat-ahmedabad.html"
+    }
+   ]
   }
  ],
  "updates": [
@@ -27572,11 +28649,54 @@
      "url": "https://www.jurishour.in/direct-tax/income-tax-addition-non-consideration-taxpayer-reply/"
     }
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Karnataka HC (Uber India, reported 18 Dec 2026): interim stay of a GST show cause notice on incentives paid to drivers, April 2022 to March 2024; a similar notice had already been stayed by the Bombay HC.",
+     "url": "https://www.jurishour.in/gst/interim-stay-gst-scn-uber-india-driver-incentives/"
+    },
+    {
+     "t": "Karnataka HC (reported 18 Dec 2026, from a news digest; party not named — verify): GST deduction of ₹8.50 lakh from an agriculturist’s land compensation set aside, with liberty to claim a refund.",
+     "url": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-18-2026-563330"
+    },
+    {
+     "t": "Calcutta HC (reported 18 Dec 2026; taxpayer not named — verify): tax recovered during a late-night inspection cannot be appropriated without the court’s permission; prima facie case found against the department.",
+     "url": "https://www.jurishour.in/gst/recovery-tax-during-late-night-gst-inspection/"
+    },
+    {
+     "t": "GSTAT Cuttack (reported 18 Dec 2026; parties not named — verify): recipient held liable under s.16(2)(c) where the supplier did not pay the tax. Contrast the GSTAT Mumbai ruling noted on 14 Dec.",
+     "url": "https://www.jurishour.in/gst/recipient-liable-supplier-non-payment-tax/"
+    },
+    {
+     "t": "GSTAT Dehradun (LIC, reported 18 Dec 2026, from a news digest): appeal restored; orders of Deputy Commissioners acting as proper officers are appealable.",
+     "url": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-18-2026-563330"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Calcutta HC (National People’s Party, reported 18 Dec 2026, from a news digest): reassessment notice over ₹12.53 crore of alleged escaped income stayed as interim relief.",
+     "url": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-18-2026-563330"
+    },
+    {
+     "t": "Punjab & Haryana HC (reported 18 Dec 2026, from a news digest; trust not named — verify): commercial activities alone cannot justify cancelling a charitable trust’s registration.",
+     "url": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-18-2026-563330"
+    },
+    {
+     "t": "ITAT Delhi (reported 18 Dec 2026, from a news digest; party not named — verify): a later Supreme Court ruling cannot make an earlier assessment erroneous for the purpose of revision.",
+     "url": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-18-2026-563330"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "74A",
    "75",
    "76",
    "79",
@@ -27595,7 +28715,6 @@
    "171"
   ],
   "IT": [
-   "125–127",
    "133",
    "134",
    "135",
