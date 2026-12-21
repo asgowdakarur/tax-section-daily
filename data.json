@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-20",
+ "lastUpdated": "2026-12-21",
  "entries": [
   {
    "id": "gst-16",
@@ -27823,6 +27823,1192 @@
      "url": "https://taxguru.in/income-tax/section-270a-penalty-unsustainable-section-80ggc-deduction-disallowed-itat-ahmedabad.html"
     }
    ]
+  },
+  {
+   "id": "gst-75",
+   "date": "2026-12-21",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "75",
+   "title": "General provisions relating to determination of tax",
+   "chapter": "Chapter XV — Demands and Recovery",
+   "tags": [
+    "Personal hearing",
+    "Section 75(4)",
+    "Section 75(7)",
+    "Speaking order",
+    "Deemed conclusion",
+    "Self-assessed tax",
+    "Rule 88C",
+    "Circular 258"
+   ],
+   "summary": "Section 75 sets the ground rules for every demand under ss.73, 74 and 74A. A hearing is compulsory before an adverse order, even if the taxpayer ticked ‘No’. The order must give reasons, and it cannot go beyond the amount or the grounds in the notice. If the order is not passed in time, the proceedings end. The same section also helps the department: interest is payable even if the order is silent, and unpaid self-assessed tax can be recovered without a notice. In November and December 2026 the Allahabad and Calcutta High Courts and the GSTAT set aside several demands for going beyond the notice.",
+   "glance": [
+    {
+     "k": "Hearing — s.75(4)",
+     "v": "Compulsory if asked for in writing, or if an adverse decision is contemplated"
+    },
+    {
+     "k": "Adjournments — s.75(5)",
+     "v": "Up to three, for sufficient cause; Circular 258 reads this as at most four hearing dates"
+    },
+    {
+     "k": "Ceiling — s.75(7)",
+     "v": "Tax, interest and penalty cannot exceed the notice; no new grounds"
+    },
+    {
+     "k": "Fraud charge fails",
+     "v": "s.74 notice: tax re-determined as under s.73 (s.75(2)). s.74A: lower penalty limb (s.75(2A))"
+    },
+    {
+     "k": "Time",
+     "v": "Order on a remand direction within two years (s.75(3)); no order in time means proceedings are deemed concluded (s.75(10))"
+    },
+    {
+     "k": "Trap",
+     "v": "GSTR-1 tax left out of GSTR-3B is ‘self-assessed’ and recoverable under s.79 without a notice (s.75(12)), after the Rule 88C step"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Where a court or the Appellate Tribunal stays the service of a notice or the issue of an order, the period of stay is left out in counting the time limits in ss.73, 74 and 74A."
+    },
+    {
+     "sub": "(2) and (2A)",
+     "t": "If an appellate authority, tribunal or court holds that a s.74(1) notice fails because fraud, wilful misstatement or suppression is not established, the proper officer determines the tax as if the notice were issued under s.73(1). If the penalty under s.74A(5)(ii) fails for the same reason, the penalty is payable under s.74A(5)(i)."
+    },
+    {
+     "sub": "(3)",
+     "t": "An order required by a direction of an appellate authority, tribunal or court must be issued within two years of the date the direction is communicated."
+    },
+    {
+     "sub": "(4) and (5)",
+     "t": "A hearing must be granted where the person chargeable asks for it in writing, or where any adverse decision is contemplated. On sufficient cause the officer gives time and adjourns, recording reasons in writing, but not more than three times to a person during the proceedings."
+    },
+    {
+     "sub": "(6) and (7)",
+     "t": "The order must set out the relevant facts and the basis of the decision. The tax, interest and penalty demanded must not exceed the amount in the notice, and no demand can be confirmed on grounds other than those in the notice."
+    },
+    {
+     "sub": "(8) and (9)",
+     "t": "If the tax is modified in appeal, interest and penalty change with it. Interest on tax short paid or not paid is payable whether or not the order specifies it."
+    },
+    {
+     "sub": "(10) and (11)",
+     "t": "Adjudication is deemed concluded if the order is not issued within the time in s.73(10), 74(10) or 74A(7). Where the same issue was decided against the revenue in other proceedings and an appeal is pending, the time between the two decisions is left out in counting the period for the order."
+    },
+    {
+     "sub": "(12)",
+     "t": "Despite ss.73, 74 and 74A, self-assessed tax in a s.39 return that is unpaid, or interest on it, is recovered under s.79. Explanation: self-assessed tax includes tax on outward supplies furnished under s.37 but not included in the s.39 return."
+    },
+    {
+     "sub": "(13)",
+     "t": "Where a penalty is imposed under s.73, 74 or 74A, no penalty for the same act or omission is imposed on the same person under any other provision of the Act."
+    }
+   ],
+   "textNote": "Paraphrased and condensed; not the verbatim text. Sub-section (2A), the present sub-section (10) and the references to s.74A came in from 1 November 2024 (Finance (No. 2) Act, 2024; Notification 17/2024-Central Tax). The Explanation to sub-section (12) applies from 1 January 2022. Check the official text before quoting.",
+   "interpretation": [
+    {
+     "h": "1. What the section does",
+     "p": [
+      "Sections 73, 74 and 74A create the power to demand tax. Section 75 controls <b>how</b> that power is used. It does not create a demand by itself. For a practitioner it works as a checklist for the order: was there a hearing, are there reasons, does it stay within the notice, and is it in time?",
+      "These points should be taken in the <b>first reply</b> and repeated in the appeal. They often win only a fresh round, because courts usually send the case back. They bring a final win when time has run out, or when the only ground in the notice fails."
+     ]
+    },
+    {
+     "h": "2. The hearing: s.75(4) and (5)",
+     "p": [
+      "The two triggers are separated by ‘or’. So a hearing is due whenever an adverse order is likely, even if nobody asked. The Gujarat HC in <i>Shree Gurukrupa Tradelink</i> (published May 2026) held that ticking ‘No’ in DRC-06 does not waive it. The Allahabad HC has taken the same line since <i>Bharat Mint</i>. The Bombay HC in <i>Taiyo Nippon Sanso</i> (22 Apr 2026) added that a detailed written reply is no substitute, in a case about a rectification order.",
+      "The right has limits. In <i>Rajnish Kumar</i> the Patna HC held that a hearing already given need not be repeated just before the order. The Delhi HC in <i>Tata Play</i> said three adjournments are the maximum, not a right, and need a request with cause. The same court in <i>Avik Televentures</i> struck down an order where documents were called for at less than one working day’s notice: the hearing has to be real.",
+      "Circular 258/04/2026-GST (para 10.1) tells officers to allow at most <b>four</b> hearing dates, to keep a record, and to hear the case afresh if the officer changes."
+     ]
+    },
+    {
+     "h": "3. The ceiling: s.75(7)",
+     "p": [
+      "There are two separate limits. The first is on <b>amount</b>. In <i>Krishna Prakashan Media</i> the notice proposed tax of ₹20,75,576 and the order confirmed ₹24,16,410. In <i>Ashish Electricals</i> the notice showed nil interest and nil penalty, but the order added ₹7,08,638 and ₹81,452. In <i>Svas Lifesciences</i> the excess was only a ₹40,000 penalty. The Allahabad HC set aside all three as without jurisdiction and sent them back.",
+      "The second limit is on <b>grounds</b>. In <i>Patanjali Yog Peeth Nyas</i> the notice alleged only taxable well-being services. Once that failed, the GSTAT would not let the demand survive on rent and unreconciled receipts. In <i>Duakem Pharma</i> the notice spoke of credit reversal, but the order denied the exemption itself. The GSTAT Ernakulam applied the same rule where the notice cited s.16(2)(aa) and the order used s.16(2)(c).",
+      "<b>How to use it.</b> Put the notice and the order side by side, head by head: IGST, CGST, SGST, interest, penalty, and the clause relied on. A hearing on the old ground does not cure a new one."
+     ]
+    },
+    {
+     "h": "4. Interest: s.75(7) against s.75(9)",
+     "p": [
+      "The department often says interest is automatic because s.75(9) makes it payable even if the order does not mention it. In <i>Sanjay Construction</i> (Writ Tax No. 161 of 2026) the Allahabad HC drew a line. Sub-section (9) covers interest missing from the <b>order</b>, not interest missing from the <b>notice</b>. Notice and order were both quashed, with liberty to start again.",
+      "<i>Ashish Electricals</i> points the same way. Elsewhere the point is open, and an officer may still rely on s.50 for interest on admitted tax. Treat it as a good Allahabad argument, not a settled all-India rule."
+     ]
+    },
+    {
+     "h": "5. What happens to a defective order",
+     "p": [
+      "Practice differs. Some single judges in Calcutta treat the bad order as a show cause notice and give time to reply, as in <i>Kuddus Ali</i>. A Division Bench in <i>S N Chatterjee and Company</i> (published 25 Nov 2026) disagreed: a final order <b>cannot be converted</b> into a notice. It set aside that direction and also the demand of about ₹6.08 crore.",
+      "This matters for limitation. If the order becomes a ‘notice’, the department keeps an old start date. If it is simply quashed, a fresh notice must be in time on its own. In <i>Duakem</i> the court allowed fresh proceedings and excluded the intervening period. Ask the court to deal with limitation expressly."
+     ]
+    },
+    {
+     "h": "6. Time limits and the failed fraud charge",
+     "p": [
+      "Section 75(10) ends the case if the order is late. Section 75(3) gives two years for an order passed on a remand direction. The contested question is whether that two-year period can rescue a s.74 case that falls back to s.73 after the s.73 time has gone.",
+      "Circular 185/17/2022-GST uses the two years, if the notice was issued within the s.73 time for notices. Critics say s.75(2) does not revive an expired s.73(10) limit. We found no Supreme Court ruling on this exact point; verify before relying on either view.",
+      "In <i>H C Products</i> (reported 19 Dec 2026) the GSTAT Bhopal found no fraud and upheld the direction to work out about ₹37.98 lakh again under s.73. In <i>WFB Baird</i> the Madras HC did the same, and also reopened the refused s.128A waiver. For FY 2024-25 onwards only the penalty drops, under s.75(2A), and the tax demand stays."
+     ]
+    },
+    {
+     "h": "7. Recovery without a notice: s.75(12)",
+     "p": [
+      "This is the one sub-section that lets the department skip ss.73, 74 and 74A. It covers unpaid tax in a filed return and, since 1 January 2022, tax shown in GSTR-1 but left out of GSTR-3B.",
+      "Courts read it narrowly. In <i>ITI Ltd.</i> (20 Mar 2026) the Gauhati HC held that the department must first send the Rule 88C intimation in DRC-01B and let the taxpayer explain. In <i>Kuddus Ali</i> the Calcutta HC refused direct recovery where the tax was already in GSTR-3B. In <i>Incompressible Fluid Control System</i> the Madras HC left open whether the Explanation reaches periods before 2022.",
+      "<b>Practical risk.</b> An unanswered DRC-01B can lead straight to bank attachment. Reply within the time stated in it, and keep a GSTR-1 to GSTR-3B reconciliation ready."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Testing an adjudication order under section 75",
+    "steps": [
+     {
+      "label": "Is the order within time?",
+      "ref": "s.75(10), (3), (1), (11)",
+      "fail": "Proceedings deemed concluded"
+     },
+     {
+      "label": "Was a real hearing given?",
+      "ref": "s.75(4), (5)",
+      "fail": "Set aside, usually with a fresh hearing"
+     },
+     {
+      "label": "Is every amount within the notice?",
+      "ref": "s.75(7), first limb",
+      "fail": "Order without jurisdiction (Allahabad HC)"
+     },
+     {
+      "label": "Is every ground in the notice?",
+      "ref": "s.75(7), second limb",
+      "fail": "Demand on the new ground falls"
+     },
+     {
+      "label": "Are facts, reply and reasons dealt with?",
+      "ref": "s.75(6)",
+      "fail": "Non-speaking order; remand"
+     },
+     {
+      "label": "If s.74 was used, is fraud established?",
+      "ref": "s.75(2), (2A)",
+      "fail": "Tax re-determined under s.73, or lower s.74A penalty"
+     }
+    ],
+    "end": "Procedure is sound: contest the tax on merits in appeal under s.107"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Notice and order compared in two Allahabad HC cases",
+     "unit": "₹ lakh",
+     "data": [
+      {
+       "label": "Krishna Prakashan: notice (tax + penalty)",
+       "value": 22.83
+      },
+      {
+       "label": "Krishna Prakashan: order (tax + penalty)",
+       "value": 26.58
+      },
+      {
+       "label": "Ashish Electricals: notice (tax only)",
+       "value": 8.15
+      },
+      {
+       "label": "Ashish Electricals: order (tax + interest + penalty)",
+       "value": 16.05
+      }
+     ],
+     "note": "Our totals of the figures reported by TaxGuru, rounded. Both orders were set aside under s.75(7) and sent back."
+    },
+    {
+     "type": "timeline",
+     "title": "Section 75: recent rulings and changes",
+     "events": [
+      {
+       "date": "1 Jan 2022",
+       "label": "Explanation to s.75(12) in force: GSTR-1 tax treated as self-assessed",
+       "tone": "key"
+      },
+      {
+       "date": "1 Nov 2024",
+       "label": "s.75(2A) and the new s.75(10) in force, with s.74A",
+       "tone": "key"
+      },
+      {
+       "date": "29 Jul 2025",
+       "label": "Tata Play (Del HC): three adjournments are a ceiling, not a right",
+       "tone": "bad"
+      },
+      {
+       "date": "20 Mar 2026",
+       "label": "ITI Ltd. (Gau HC): Rule 88C step needed before s.75(12) recovery",
+       "tone": "good"
+      },
+      {
+       "date": "22 Apr 2026",
+       "label": "Taiyo Nippon (Bom HC): written reply does not replace a hearing",
+       "tone": "good"
+      },
+      {
+       "date": "17 Aug 2026",
+       "label": "Svas Lifesciences (All HC): s.75(7) is mandatory",
+       "tone": "good"
+      },
+      {
+       "date": "26 Oct 2026",
+       "label": "Circular 258: speaking orders, four hearing dates at most",
+       "tone": "key"
+      },
+      {
+       "date": "25 Nov 2026",
+       "label": "S N Chatterjee (Cal HC, DB; published): order cannot become a notice",
+       "tone": "good"
+      },
+      {
+       "date": "17 Dec 2026",
+       "label": "Patanjali Yog Peeth Nyas (GSTAT; published): no new grounds",
+       "tone": "good"
+      },
+      {
+       "date": "18 Dec 2026",
+       "label": "Ashish Electricals (All HC; published): interest and penalty not in notice",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Law or circular"
+      ],
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "bad",
+       "Pro-revenue"
+      ]
+     ]
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 142",
+     "title": "Notice and order for demands",
+     "gist": "DRC-01 with the notice, DRC-06 for the reply, DRC-07 for the summary of the order. DRC-07 is treated as the recovery notice."
+    },
+    {
+     "ref": "Rule 88C",
+     "title": "GSTR-1 and GSTR-3B difference",
+     "gist": "Intimation in DRC-01B; the taxpayer pays the difference or explains it. Recovery under s.79 follows only if this is not done."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Circular 258/04/2026-GST",
+     "date": "26.10.2026",
+     "gist": "Para 10.1: hearings under s.75(4) and (5), at most four, virtual hearings, fresh hearing after a change of officer. Para 11: speaking order, issue-wise figures, and the s.75(7) limit.",
+     "url": "https://a2ztaxcorp.net/cbic-lays-down-common-standards-for-show-cause-notices-adjudication-orders-and-appeal-proceedings-under-gst/"
+    },
+    {
+     "ref": "Circular 254/11/2025-GST",
+     "date": "27.10.2025",
+     "gist": "Names the proper officers for s.75(2): the case goes back to the officer who decided the original notice.",
+     "url": "https://gst.kar.nic.in/Documents/CIRCULARS/Circularcgst25428102025.pdf"
+    },
+    {
+     "ref": "Notification 17/2024-Central Tax",
+     "date": "27.09.2024",
+     "gist": "Brought the 2024 changes to s.75 into force from 1 November 2024."
+    },
+    {
+     "ref": "Circular 185/17/2022-GST",
+     "date": "27.12.2022",
+     "gist": "Explains re-determination under s.75(2) and applies the two years in s.75(3). Its reasoning on limitation is criticised."
+    },
+    {
+     "ref": "Notification 39/2021-Central Tax",
+     "date": "21.12.2021",
+     "gist": "Brought the Explanation to s.75(12) into force from 1 January 2022."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Ashish Electricals v. State of U.P.",
+     "court": "Allahabad HC",
+     "date": "published 18.12.2026 (order date not seen)",
+     "cite": "2026 taxguru.in 21244",
+     "held": "Notice proposed tax only, with nil interest and nil penalty. The order adding ₹7,08,638 interest and ₹81,452 penalty broke s.75(7). Set aside and sent back.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Patanjali Yog Peeth Nyas v. Commissioner, CGST Dehradun",
+     "court": "GSTAT Dehradun",
+     "date": "published 17.12.2026 (order date not seen)",
+     "cite": "2026 taxguru.in 21148",
+     "held": "The notice covered only well-being services. Demand on rent, toleration and unreconciled receipts could not stand on new grounds, and the appellate authority could not add them.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Commissioner of CGST, Ujjain v. H C Products",
+     "court": "GSTAT Bhopal",
+     "date": "reported 19.12.2026",
+     "cite": "APL/65/BHP/2026 and APL/381/BHP/2026",
+     "held": "No fraud shown, so the s.74 penalty failed. Direction to re-determine about ₹37.98 lakh under s.73 upheld, though the 18% rate went against the taxpayer.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Krishna Prakashan Media Private Limited v. State of U.P.",
+     "court": "Allahabad HC",
+     "date": "published 11.12.2026 (order date not seen)",
+     "cite": "2026 taxguru.in 20810",
+     "held": "Tax of ₹24,16,410 confirmed against ₹20,75,576 proposed. The excess is without jurisdiction; fresh order after a hearing.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "S N Chatterjee and Company v. State of West Bengal",
+     "court": "Calcutta HC (DB)",
+     "date": "published 25.11.2026 (order date not seen)",
+     "cite": "2026 taxguru.in 19669",
+     "held": "An adjudication order cannot be converted into a show cause notice. Demand of about ₹6.08 crore set aside.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Shankar Prasad Gupta v. State of West Bengal",
+     "court": "Calcutta HC",
+     "date": "published 21.11.2026 (order date not seen)",
+     "cite": "2026 taxguru.in 19253",
+     "held": "Notice and ex parte order sat in the ‘Additional Notices and Orders’ tab. Order and recovery quashed for want of the s.75(4) hearing.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Svas Lifesciences (P.) Ltd. v. State of U.P.",
+     "court": "Allahabad HC (DB)",
+     "date": "17.08.2026",
+     "cite": "Writ Tax No. 3478 of 2026; 2026:AHC:172620-DB",
+     "held": "Section 75(7) is mandatory. Even a ₹40,000 penalty not proposed in the notice takes the order outside jurisdiction.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Taiyo Nippon Sanso India Pvt. Ltd. v. Union of India",
+     "court": "Bombay HC",
+     "date": "22.04.2026",
+     "cite": "W.P. No. 1966 of 2025",
+     "held": "A detailed written reply does not replace the hearing. Rectification order quashed; reasoned order to follow within three months.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "ITI Ltd. v. Union of India",
+     "court": "Gauhati HC (Kohima Bench)",
+     "date": "20.03.2026",
+     "cite": "2026 Taxo.online 715",
+     "held": "GSTR-1 figures cannot be treated as final self-assessed tax under s.75(12) without the Rule 88C intimation and a chance to explain.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sanjay Construction v. State of U.P.",
+     "court": "Allahabad HC",
+     "date": "published 15.04.2026 (order date not seen)",
+     "cite": "Writ Tax No. 161 of 2026",
+     "held": "Interest not worked out in the notice cannot be added in the order. Section 75(9) covers interest missing from the order, not from the notice.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Tata Play Ltd. v. Sales Tax Officer",
+     "court": "Delhi HC (DB)",
+     "date": "29.07.2025",
+     "cite": "W.P.(C) 4781/2025; 2025:DHC:6172-DB",
+     "held": "Three adjournments under s.75(5) are a maximum, not an entitlement. A request and sufficient cause are needed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Commissioner of Customs v. Toyo Engineering India Ltd.",
+     "court": "Supreme Court",
+     "date": "2006",
+     "cite": "(2006) 7 SCC 592",
+     "held": "The department cannot travel beyond the show cause notice. A customs case; s.75(7) now writes the rule into GST law.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST DRC-01",
+     "use": "Summary of the notice. Its figures and grounds fix the ceiling under s.75(7)."
+    },
+    {
+     "form": "GST DRC-01B",
+     "use": "Rule 88C intimation. Answer it, or s.75(12) recovery can follow."
+    },
+    {
+     "form": "GST DRC-06",
+     "use": "Reply. Tick ‘Yes’ for personal hearing and ask for it in the text as well."
+    },
+    {
+     "form": "GST DRC-07",
+     "use": "Summary of the order. Compare each head with DRC-01."
+    },
+    {
+     "form": "GST APL-01",
+     "use": "First appeal. Plead each s.75 breach as a separate ground."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Let the Order Speak: Fair Hearings & Adjudication – CBIC Circular No. 258/04/2026-GST",
+     "author": "Aijaz Hussain Malik",
+     "source": "TaxGuru",
+     "date": "12 Dec 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/order-speak-fair-hearings-adjudication-cbic-circular-no-258-04-2026-gst.html",
+     "gist": "A State tax officer explains that an order must answer the DRC-06 reply, and that the officer stays responsible for anything drafted with AI."
+    },
+    {
+     "title": "Section 75 CGST Act: hearing, adjournments, limits of the order",
+     "author": "editorial",
+     "source": "Vertari Legal",
+     "date": "current to 28 Nov 2026",
+     "url": "https://www.vertarilegal.com/commentary/central-goods-and-services-tax-act/section-75/",
+     "gist": "A clause-by-clause commentary with recent High Court rulings on each sub-section."
+    },
+    {
+     "title": "Take full advantage of section 75 of the CGST Act, 2017.",
+     "author": "K Balasubramanian",
+     "source": "TaxTMI",
+     "date": "31 Mar 2026",
+     "url": "https://www.taxtmi.com/article/detailed?id=16113",
+     "gist": "Lists the protections in the section and urges a review of old orders for breaches."
+    },
+    {
+     "title": "Section 75 CGST Act – How GST Adjudication Must Legally Proceed",
+     "author": "S Prasad",
+     "source": "TaxGuru",
+     "date": "22 Feb 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/section-75-cgst-act-gst-adjudication-legally-happen-with-practical-examples-taxpayers.html",
+     "gist": "Uses worked examples to show how to raise s.75 in every reply."
+    },
+    {
+     "title": "Interplay of Sections 73, 74 & 75 of CGST Act – Limitation, Appellate Powers & Illusion of Revival",
+     "author": "CA Omprakash Agarwalla",
+     "source": "TaxGuru",
+     "date": "15 Jan 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/interplay-sections-73-74-75-cgst-act-limitation-appellate-powers-illusion-revival.html",
+     "gist": "Argues that s.75(2) and (3) cannot revive a s.73 time limit that has already expired."
+    }
+   ],
+   "checklist": [
+    "Note the date of the notice and the last date for the order; check for stays and any s.75(11) exclusion.",
+    "Tick ‘Yes’ for hearing in DRC-06 and repeat the request in the reply.",
+    "Ask for adjournments in writing with reasons; do not assume you will get three.",
+    "After each hearing, file a short written note of what was argued.",
+    "Compare notice and order for tax, interest, penalty and the clause relied on.",
+    "List each point in your reply that the order did not answer.",
+    "Answer DRC-01B in time and keep the GSTR-1 to GSTR-3B reconciliation.",
+    "In writ or appeal, ask for a clear direction on limitation if the case is sent back."
+   ],
+   "sources": [
+    {
+     "t": "s.75 with amendment notes (cggst.com)",
+     "url": "https://www.cggst.com/uploads/document/1752489064-section-75.pdf"
+    },
+    {
+     "t": "Circular 254/11/2025-GST (Karnataka GST site)",
+     "url": "https://gst.kar.nic.in/Documents/CIRCULARS/Circularcgst25428102025.pdf"
+    },
+    {
+     "t": "A2Z Taxcorp — text of Circular 258/04/2026-GST",
+     "url": "https://a2ztaxcorp.net/cbic-lays-down-common-standards-for-show-cause-notices-adjudication-orders-and-appeal-proceedings-under-gst/"
+    },
+    {
+     "t": "Vertari Legal — commentary on s.75 (also for Rajnish Kumar, Avik Televentures, WFB Baird, Incompressible Fluid and Bharat Mint)",
+     "url": "https://www.vertarilegal.com/commentary/central-goods-and-services-tax-act/section-75/"
+    },
+    {
+     "t": "TaxGuru — Ashish Electricals",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-demand-show-notice-without-jurisdiction-allahabad-hc.html"
+    },
+    {
+     "t": "TaxGuru — Krishna Prakashan Media",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-demand-exceeding-show-notice-without-jurisdiction-allahabad-hc.html"
+    },
+    {
+     "t": "TaxGuru — Patanjali Yog Peeth Nyas",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-demand-show-notice-invalid-gstat-dehradun.html"
+    },
+    {
+     "t": "TaxGuru — S N Chatterjee and Company",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-adjudication-order-cannot-converted-show-notice-calcutta-high-court.html"
+    },
+    {
+     "t": "TaxGuru — Shankar Prasad Gupta",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-order-quashed-denial-mandatory-personal-hearing-calcutta-hc.html"
+    },
+    {
+     "t": "TaxHeal — Svas Lifesciences",
+     "url": "https://www.taxheal.com/?p=139154"
+    },
+    {
+     "t": "TaxGuru — Sanjay Construction",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-interest-demand-invalid-mentioned-show-notice-hc-quashes-order.html"
+    },
+    {
+     "t": "TaxGuru — Shree Gurukrupa Tradelink",
+     "url": "https://taxguru.in/goods-and-service-tax/mandatory-personal-hearing-gst-sec-754-waived-assessee-didnt-opt-it-gujarat-hc.html"
+    },
+    {
+     "t": "TaxGuru — Taiyo Nippon Sanso",
+     "url": "https://taxguru.in/goods-and-service-tax/mere-written-reply-consideration-cannot-substitute-personal-hearing-bombay-hc.html"
+    },
+    {
+     "t": "TaxGuru — GSTAT Ernakulam on s.75(7)",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-demand-cannot-exceed-grounds-scn-section-75-7-gstat-ernakulam.html"
+    },
+    {
+     "t": "TaxTMI — Duakem Pharma",
+     "url": "https://www.taxtmi.com/article/detailed?id=16047"
+    },
+    {
+     "t": "TaxGuru — Kuddus Ali",
+     "url": "https://taxguru.in/goods-and-service-tax/gstr-1-vs-gstr-3b-mismatch-direct-recovery-not-warranted-calcutta-hc.html"
+    },
+    {
+     "t": "LiveLaw Biz — H C Products",
+     "url": "https://www.livelawbiz.com/gst-vat-cst/multi-ingredient-mouth-fresheners-attract-18-gst-as-specialised-food-preparations-gstat-bhopal-563366"
+    },
+    {
+     "t": "Taxo — ITI Ltd.",
+     "url": "https://taxo.online/latest-news/26-03-2026-details-in-gstr-1-cannot-be-blindly-treated-as-self-assessed-tax-without-reconciliation-with-gstr-3b-and-without-giving-an-opportunity-to-the-taxpayer-gauhati-high-court/"
+    }
+   ]
+  },
+  {
+   "id": "it-133",
+   "date": "2026-12-21",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "133",
+   "title": "Deduction for donations to certain funds, charitable institutions, etc.",
+   "chapter": "Chapter VIII — Deductions to be made in computing total income",
+   "old1961": "Section 80G of the Income-tax Act, 1961. The approval and reporting conditions for the donee, earlier in s.80G(5), are now in s.354. We found no ruling on s.133 yet. The case law below was decided under s.80G and is carried over on that basis.",
+   "tags": [
+    "Section 80G",
+    "Donations",
+    "10% limit",
+    "CSR",
+    "Form 113",
+    "Form 114",
+    "Section 354",
+    "Old regime"
+   ],
+   "summary": "Section 133 carries forward the old s.80G. Gifts to listed national funds get a 100% deduction. Gifts to approved charities get 50%, and only on gifts up to 10% of adjusted gross total income. The gift must be money, and cash above ₹2,000 does not count. For approved charities the claim depends on what the donee reports in Form 113. The deduction is not available in the default regime (s.202) or to companies on the 22% rate (s.200). The live dispute is whether CSR donations qualify. Most ITAT benches say yes, but there are contrary orders and we found no High Court ruling.",
+   "glance": [
+    {
+     "k": "100% deduction",
+     "v": "Funds listed in s.133(1)(a), such as PM CARES, the National Defence Fund and Chief Ministers’ relief funds"
+    },
+    {
+     "k": "50% deduction",
+     "v": "s.133(1)(b): approved charities, Government or local authority for charity, notified places of worship, etc."
+    },
+    {
+     "k": "10% limit",
+     "v": "Applies to approved charities and most other 50% items, and to family planning and sports gifts at 100%"
+    },
+    {
+     "k": "Mode",
+     "v": "Money only; nothing for cash above ₹2,000 (s.133(4), (5))"
+    },
+    {
+     "k": "Proof",
+     "v": "Form 114 certificate, backed by the donee’s Form 113 (due 31 May after the year)"
+    },
+    {
+     "k": "Not available",
+     "v": "Default regime (s.202(2)) and companies under s.200"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)(a)",
+     "t": "The whole of the sum donated to the funds and bodies listed in clauses (i) to (xxiv). These include the National Defence Fund, the Prime Minister’s National Relief Fund and PM CARES, approved universities of national eminence, Chief Ministers’ and Lieutenant Governors’ relief funds, the Swachh Bharat Kosh and the Clean Ganga Fund (both other than CSR spending), family planning, and, for companies, notified sports bodies."
+    },
+    {
+     "sub": "(1)(b)",
+     "t": "Fifty per cent of sums donated to: (i) the Prime Minister’s Drought Relief Fund; (ii) a fund or institution established in India for a charitable purpose, being a registered non-profit organisation or a Schedule VII body, approved under s.354; (iii) Government or a local authority for charity other than family planning; (iv) housing and town planning authorities; (v) notified minority community corporations; (vi) repair or renovation of notified places of worship or heritage."
+    },
+    {
+     "sub": "(2)",
+     "t": "Donations under (1)(a)(xxiii) and (xxiv) and (1)(b)(ii) to (vi) that together exceed ten per cent of adjusted gross total income are ignored to the extent of the excess."
+    },
+    {
+     "sub": "(3)",
+     "t": "A sum deducted under this section cannot be deducted again under any other provision, for the same or any other tax year."
+    },
+    {
+     "sub": "(4) and (5)",
+     "t": "Only a donation of a sum of money qualifies. A donation above ₹2,000 qualifies only if it is paid by a mode other than cash."
+    },
+    {
+     "sub": "(6)",
+     "t": "For donations under (1)(b)(ii), the claim is allowed on the basis of information the institution furnishes to the prescribed authority, subject to verification under the Board’s risk management strategy."
+    },
+    {
+     "sub": "(7)",
+     "t": "Adjusted gross total income is gross total income less any part not chargeable to tax and less deductions under the other provisions of the Chapter. ‘Charitable purpose’ does not include a purpose that is wholly, or substantially wholly, religious."
+    }
+   ],
+   "textNote": "Paraphrased from the department’s page for s.133; the list of 24 funds is heavily condensed. Check the exact clause for the fund you are dealing with.",
+   "interpretation": [
+    {
+     "h": "1. Purpose and first question: which regime?",
+     "p": [
+      "The section rewards private giving to public causes. But the first question is the regime. Section 202(2) shuts out all of Chapter VIII in the default regime, except ss.124(1), 124(2), 125(2) and 146. So an individual must <b>opt out</b> to claim. A company taxed under s.200 at 22% also loses it, as only ss.146 and 148 survive.",
+      "Do the sum before opting out. A gift of ₹1 lakh to an approved charity gives a deduction of ₹50,000 at most, which rarely justifies the switch by itself."
+     ]
+    },
+    {
+     "h": "2. Working out the deduction",
+     "p": [
+      "There are three steps. First, find the category: 100% or 50%, and with or without the 10% limit. Second, work out adjusted gross total income, <b>after</b> the other Chapter VIII deductions. Third, cap the gifts and only then apply the percentage.",
+      "<b>Example.</b> Adjusted gross total income is ₹12 lakh, so the limit is ₹1,20,000. Gifts are ₹50,000 to PM CARES and ₹1,50,000 to an approved trust. PM CARES gives ₹50,000 in full. The trust gift is cut to ₹1,20,000, and half of that is ₹60,000. Total: ₹1,10,000.",
+      "The unused ₹30,000 is lost, as the section has no carry-forward. If a company has both 100% and 50% gifts under the limit, the section does not say which is cut first; check how the return utility treats it. For capital gains taxed at special rates, read the rate section as well, since the 1961 Act kept some of those gains out of the base."
+     ]
+    },
+    {
+     "h": "3. ‘Sum of money’",
+     "p": [
+      "Gifts in kind get nothing. In <i>H.H. Sri Rama Verma</i> (1990) the Supreme Court refused the deduction for donated shares, although they could be sold for cash. The Allahabad HC followed this in <i>Sohan Lal Singhania</i>. Section 133(4) now says so directly.",
+      "Food, medicines, equipment and free services therefore stay outside. If the donor wants the deduction, the money must go to the charity, which then makes the purchase. On cash, the bar is on the whole gift once it exceeds ₹2,000, not only on the excess."
+     ]
+    },
+    {
+     "h": "4. The donee: approval, purpose and the 5% rule",
+     "p": [
+      "For the usual charity claim, look for two things: the body is a registered non-profit organisation (or a Schedule VII body), <b>and</b> it holds approval under s.354. Some commentary suggests registration alone is now enough. The section and s.354 read as requiring approval, so ask for the approval order and its dates.",
+      "Religious objects remain a risk. In <i>Upper Ganges Sugar Mills</i> (1997) one object, setting up places of worship, was enough for the donor to lose the claim. Section 354(1)(b) now allows religious spending up to 5% of the donee’s total income. In <i>Bharugauasharam Dharbudi Tirthdham Vikash Trust</i> (20 Nov 2026) the ITAT Rajkot held that free meals at a pilgrimage site are not automatically religious, and sent the approval back to be decided again.",
+      "<b>Check now.</b> Many approvals ended on 31 March 2026. CBDT Circular 6/2026 (2 July 2026) condoned late renewal applications in Form 10AB, and news reports say officers must decide them by <b>31 December 2026</b>. Ask such donees for the renewal order before you claim."
+     ]
+    },
+    {
+     "h": "5. No Form 113, no easy claim",
+     "p": [
+      "Under s.133(6) the donor’s claim rests on data filed by the donee. The donee files Form 113 and issues Form 114, both by 31 May after the year. They replace Forms 10BD and 10BE. For tax year 2026-27 the date is 31 May 2027. A plain receipt will not match the department’s records.",
+      "If the donee reports a wrong PAN or amount, the cure is a <b>correction statement</b> by the donee, not a letter from the donor. Late filing costs the donee ₹200 a day under s.429, up to the amount of the donations, and a penalty of ₹10,000 to ₹1,00,000 under s.464.",
+      "Whether a donor can still win with other proof when the donee defaults is open. The words of s.133(6) favour the department. We found no ruling on it."
+     ]
+    },
+    {
+     "h": "6. CSR donations: the live dispute",
+     "p": [
+      "CSR spending is not a business expense. Companies add it back and then claim 50% or 100% as a donation. The department says a compulsory spend is not a gift. The <b>majority view</b> of the ITAT favours the company: the CSR bar sits in the business-expense provision, and Parliament excluded CSR only for the Swachh Bharat Kosh and the Clean Ganga Fund. See <i>Cheil India</i>, <i>Colorcon Asia</i> and <i>McKinsey Global Capabilities</i>. Those two exclusions continue in s.133(1)(a)(xx) and (xxi), so the argument carries over.",
+      "The <b>contrary view</b> has not disappeared. Delhi benches refused the claim in <i>Agilent Technologies</i> (22 Dec 2023) and in <i>Triveni Turbine</i> (order pronounced 16 Feb 2026 on the ITAT site). In Triveni, TaxGuru reports a later order of 26 Nov 2026 in the same appeal that allows the claim. We could not see how the two fit together; verify before citing it.",
+      "Revision under s.263 of the 1961 Act is often used on this point. <i>Mitsubishi Electric Automotive</i> (8 Dec 2026) and <i>Savex Technologies</i> reject it, because the officer took a plausible view. The Savex report says Revenue has appealed some of these rulings to the High Court. Claim, disclose clearly, and warn the client that the point is not final."
+     ]
+    },
+    {
+     "h": "7. Links and risk",
+     "p": [
+      "<b>Transition.</b> Gifts made up to 31 March 2026 are claimed under s.80G in the AY 2026-27 return, with Form 10BE. Section 133 starts with tax year 2026-27.",
+      "<b>Political donations</b> are a separate deduction (old s.80GGC) and are not claimed here. <b>Double claims:</b> once deducted here, the same sum cannot be used under any other provision.",
+      "<b>Scrutiny.</b> The department matches donation claims by data analytics and has sent messages asking taxpayers to withdraw false ones. A payment that comes back in cash is a false claim, with penalty risk for the donor and the adviser. Keep the bank trail, Form 114 and the approval order together."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can this donation be deducted?",
+    "steps": [
+     {
+      "label": "Is the donor outside s.202 and s.200?",
+      "ref": "s.202(2), s.200(1)",
+      "fail": "No deduction"
+     },
+     {
+      "label": "Is it money, and not cash above ₹2,000?",
+      "ref": "s.133(4), (5)",
+      "fail": "No deduction"
+     },
+     {
+      "label": "Is the donee listed, or approved under s.354 on the date of the gift?",
+      "ref": "s.133(1)",
+      "fail": "No deduction"
+     },
+     {
+      "label": "Approved charity: is the gift in Form 113, with Form 114 issued?",
+      "ref": "s.133(6), Rule 190",
+      "fail": "Get the donee to file or correct Form 113"
+     },
+     {
+      "label": "Is the category within the 10% limit?",
+      "ref": "s.133(2)",
+      "fail": "Not limited: go straight to the percentage"
+     }
+    ],
+    "end": "Cap the gift where needed, then deduct 100% or 50%"
+   },
+   "charts": [
+    {
+     "type": "matrix",
+     "title": "What applies to each type of donee",
+     "cols": [
+      "100% rate",
+      "10% limit applies",
+      "CSR money expressly barred"
+     ],
+     "rows": [
+      {
+       "label": "PM CARES / PM’s National Relief Fund",
+       "v": [
+        "yes",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Chief Minister’s relief fund (conditions met)",
+       "v": [
+        "yes",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Swachh Bharat Kosh",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Clean Ganga Fund (resident donor)",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Family planning (approved body)",
+       "v": [
+        "yes",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Notified sports body (company donor)",
+       "v": [
+        "yes",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "PM’s Drought Relief Fund",
+       "v": [
+        "no",
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Approved charity — s.133(1)(b)(ii)",
+       "v": [
+        "no",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Notified place of worship",
+       "v": [
+        "no",
+        "yes",
+        "no"
+       ]
+      }
+     ],
+     "note": "Our reading of s.133(1) and (2). ‘No’ under the first column means 50%. ‘No’ under the last column means the clause has no express bar; the CSR dispute in block 6 still applies."
+    },
+    {
+     "type": "timeline",
+     "title": "CSR donations and s.80G: how the ITAT has ruled",
+     "events": [
+      {
+       "date": "22 Dec 2023",
+       "label": "Agilent Technologies, AY 2017-18 (Delhi): denied",
+       "tone": "bad"
+      },
+      {
+       "date": "28 Oct 2024",
+       "label": "Cheil India, AY 2020-21 (Delhi): ₹2.58 crore allowed",
+       "tone": "good"
+      },
+      {
+       "date": "16 Feb 2026",
+       "label": "Triveni Turbine, AY 2018-19 (Delhi): denied in the order on the ITAT site",
+       "tone": "bad"
+      },
+      {
+       "date": "8 Aug 2026",
+       "label": "Colorcon Asia (Panaji; published): ₹2.09 crore allowed",
+       "tone": "good"
+      },
+      {
+       "date": "26 Sep 2026",
+       "label": "Savex Technologies (Mumbai; published): revision quashed",
+       "tone": "good"
+      },
+      {
+       "date": "26 Nov 2026",
+       "label": "Triveni Turbine: later order reported as allowing the claim — verify",
+       "tone": "warn"
+      },
+      {
+       "date": "8 Dec 2026",
+       "label": "Mitsubishi Electric Automotive (Delhi): revision set aside",
+       "tone": "good"
+      },
+      {
+       "date": "16 Dec 2026",
+       "label": "McKinsey Global Capabilities (Delhi; published): allowed",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For the donor"
+      ],
+      [
+       "bad",
+       "Against the donor"
+      ],
+      [
+       "warn",
+       "Verify"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.80G(1), (2)",
+     "new": "s.133(1)(a) and (b)",
+     "note": "100% and 50% lists set out separately"
+    },
+    {
+     "old": "s.80G(4)",
+     "new": "s.133(2), (7)(a)",
+     "note": "10% limit; ‘adjusted gross total income’ now defined"
+    },
+    {
+     "old": "s.80G(5), approval and donee conditions",
+     "new": "s.133(1)(b)(ii) with s.354",
+     "note": "Approval moved to the non-profit chapter"
+    },
+    {
+     "old": "s.80G(5B)",
+     "new": "s.354(1)(b)",
+     "note": "Religious spending up to 5%"
+    },
+    {
+     "old": "s.80G(5D)",
+     "new": "s.133(5)",
+     "note": "₹2,000 cash limit unchanged"
+    },
+    {
+     "old": "Explanation 3 / Explanation 5",
+     "new": "s.133(7)(b) / s.133(4)",
+     "note": "Religious purpose; money only"
+    },
+    {
+     "old": "Form 10BD / Form 10BE",
+     "new": "Form 113 / Form 114",
+     "note": "From tax year 2026-27"
+    },
+    {
+     "old": "s.234G / s.271K",
+     "new": "s.429 / s.464",
+     "note": "Late fee and penalty on the donee"
+    },
+    {
+     "old": "s.115BAC / s.115BAA",
+     "new": "s.202 / s.200",
+     "note": "Regimes where the deduction is lost"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 190, Income-tax Rules, 2026",
+     "title": "Statement of donations and certificate",
+     "gist": "The donee files Form 113 electronically and gives Form 114 to each donor, both on or before 31 May after the financial year. Gifts of the same nature from one person are added together; a gift in several names is split as the donors say, or equally."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "CBDT Circular No. 6/2026",
+     "date": "02.07.2026",
+     "gist": "Condones delay in filing Form 10AB for renewal of s.80G approval. News reports say orders are to be passed by 31 December 2026; read the circular for who is covered.",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/circular-no-06-2026-pdf"
+    },
+    {
+     "ref": "CBDT campaign on false deduction claims",
+     "date": "reported 14.12.2025",
+     "gist": "Messages to taxpayers whose donation claims look doubtful, asking them to correct their returns. These messages are not statutory notices.",
+     "url": "https://www.tribuneindia.com/news/business/cbdt-nudges-taxpayers-to-curb-fake-deduction-claims-through-data-driven-checks"
+    }
+   ],
+   "cases": [
+    {
+     "name": "McKinsey Global Capabilities & Services Pvt. Ltd. v. CIT",
+     "court": "ITAT Delhi",
+     "date": "published 16.12.2026 (order date not seen)",
+     "cite": "2026 taxguru.in 21032; AY 2018-19",
+     "held": "Adding back CSR spending as a business expense does not bar s.80G if its own conditions are met. ₹20 lakh in dispute. Followed Interglobe Technology Quotient, (2024) 207 ITD 360.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Mitsubishi Electric Automotive India Private Limited v. DCIT",
+     "court": "ITAT Delhi",
+     "date": "08.12.2026",
+     "cite": "ITA No. 5514/Del/2026; 2026 taxguru.in 20943; AY 2020-21",
+     "held": "The officer had examined the ₹1.10 crore claim on CSR donations and took a plausible view. Revision under s.263 set aside.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Triveni Turbine Limited v. ACIT",
+     "court": "ITAT Delhi",
+     "date": "16.02.2026; later order reported 26.11.2026",
+     "cite": "ITA No. 1061/Del/2023; 2026 taxguru.in 20059; AY 2018-19",
+     "held": "The order on the ITAT site denies s.80G on CSR spending. TaxGuru reports a November order in the same appeal deleting a ₹95,79,405 disallowance. How the two relate was not seen; verify.",
+     "status": "Pending"
+    },
+    {
+     "name": "Bharugauasharam Dharbudi Tirthdham Vikash Trust v. ITO (Exemption)",
+     "court": "ITAT Rajkot",
+     "date": "20.11.2026",
+     "cite": "ITA No. 840/RJT/2025; 2026 taxguru.in 19748",
+     "held": "Running free meals at a pilgrimage site is not automatically religious spending. Section 80G approval to be decided again, with the 5% limit in view.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Savex Technologies Pvt. Ltd. v. PCIT",
+     "court": "ITAT Mumbai",
+     "date": "published 26.09.2026 (order date not seen)",
+     "cite": "2026 taxguru.in 13903; AY 2020-21",
+     "held": "Revision on a claim of about ₹1.39 crore on CSR donations quashed. Tribunal rulings bind until reversed, even if Revenue has appealed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Colorcon Asia Pvt. Ltd. v. DCIT",
+     "court": "ITAT Panaji",
+     "date": "published 08.08.2026 (order date not seen)",
+     "cite": "2026 taxguru.in 10444; AY 2020-21",
+     "held": "The company chooses the recipient, so a CSR payment can still be a donation. The only CSR exclusions are the Swachh Bharat Kosh and the Clean Ganga Fund. ₹2.09 crore allowed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Cheil India Private Limited v. DCIT",
+     "court": "ITAT Delhi",
+     "date": "28.10.2024",
+     "cite": "ITA No. 29/Del/2024; AY 2020-21",
+     "held": "Deduction of ₹2,57,66,663 on CSR contributions allowed. The compulsory nature of the spending does not defeat the claim.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Agilent Technologies (International) Pvt. Ltd. v. ACIT",
+     "court": "ITAT Delhi",
+     "date": "22.12.2023",
+     "cite": "2026 taxguru.in 11921; AY 2017-18",
+     "held": "Reported as denying s.80G on CSR spending. A later order for AY 2018-19 (2025 taxguru.in 13868) went the other way.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Upper Ganges Sugar Mills Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "04.08.1997",
+     "cite": "(1997) 227 ITR 578 (SC)",
+     "held": "One object of setting up places of worship and prayer halls was wholly religious, so the donor to that trust lost the s.80G deduction.",
+     "status": "Binding"
+    },
+    {
+     "name": "H.H. Sri Rama Verma v. CIT",
+     "court": "Supreme Court",
+     "date": "12.09.1990",
+     "cite": "[1991] 187 ITR 308 (SC)",
+     "held": "The deduction is for a sum of money. A gift of shares does not qualify, even if they can be sold for cash.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Sohan Lal Singhania",
+     "court": "Allahabad HC",
+     "date": "19.11.1997",
+     "cite": "[1999] 235 ITR 616 (All)",
+     "held": "Followed Sri Rama Verma: donated shares are not a sum of money.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 113",
+     "use": "Donee’s statement of donations, due 31 May after the year. Replaces Form 10BD."
+    },
+    {
+     "form": "Form 114",
+     "use": "Certificate to the donor, due by the same date. Replaces Form 10BE. Keep it with the return papers."
+    },
+    {
+     "form": "Form 10BE",
+     "use": "Still the right certificate for gifts made up to 31 March 2026."
+    },
+    {
+     "form": "Form 10AB",
+     "use": "Old form for renewing s.80G approval. Relevant to pending cases under Circular 6/2026."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Form 113 Income Tax Replaces 10BD From 31 May 2027",
+     "author": "Dhanush Prabha",
+     "source": "IncorpX",
+     "date": "30 Oct 2026",
+     "url": "https://www.incorpx.io/blog/form-113-114-replace-form-10bd-10be",
+     "gist": "Goes through Rule 190 and the changes in the form, including narrower donor ID options and a CSR donation type."
+    },
+    {
+     "title": "Tax deduction for donations (80G): Section 133 explained",
+     "author": "SocioStory Knowledge desk",
+     "source": "SocioStory",
+     "date": "3 Oct 2026",
+     "url": "https://sociostory.org/knowledge/tax-deductions-for-donors",
+     "gist": "Donor guide with worked examples of the 10% limit and a caution on CSR claims."
+    },
+    {
+     "title": "Income Tax Notices for 80G & 80GGC Donations: Why Taxpayers Are Under Scrutiny in 2026",
+     "author": "CA Varun Gupta",
+     "source": "CAclubindia",
+     "date": "25 Aug 2026",
+     "url": "https://www.caclubindia.com/articles/income-tax-notices-for-80g-80ggc-donations-why-taxpayers-are-under-scrutiny-in-2026-56127.asp",
+     "gist": "Separates advisory messages from statutory notices and stresses that the department must link the donor to any false entry."
+    },
+    {
+     "title": "Form 10BD Filing & Correction Guide: Revised Forms, Omitted Donors & 80G Issues",
+     "author": "CA Varun Gupta",
+     "source": "TaxGuru",
+     "date": "15 Jun 2026",
+     "url": "https://taxguru.in/?p=1051038",
+     "gist": "Explains correction statements, and notes that small gifts must also be reported."
+    },
+    {
+     "title": "Donor Approval of Charitable Entities From Section 80G To RNPO Framework Under Income-Tax Act, 2025",
+     "author": "CA Amresh Vashisht",
+     "source": "TaxGuru",
+     "date": "6 Apr 2026",
+     "url": "https://taxguru.in/?p=1035987",
+     "gist": "Sees donor approval as folded into non-profit registration. Compare this with the text of s.354."
+    }
+   ],
+   "checklist": [
+    "Compare tax in both regimes before relying on the deduction.",
+    "Get the donee’s registration and s.354 approval (or old s.80G approval) and check it covers the date of the gift.",
+    "Pay by bank or UPI; never above ₹2,000 in cash.",
+    "Give the donee the correct PAN when you pay.",
+    "Ask for Form 114 (Form 10BE for gifts up to 31 March 2026) and match the amount.",
+    "Work out adjusted gross total income after other Chapter VIII deductions, then apply the 10% limit.",
+    "For CSR donations, add back the expense, disclose the claim and keep the case law on file.",
+    "If the donee’s approval lapsed on 31 March 2026, ask for the renewal order."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — s.133",
+     "url": "https://www.incometaxindia.gov.in/w/section-133-94"
+    },
+    {
+     "t": "Income Tax Department — s.354",
+     "url": "https://www.incometaxindia.gov.in/w/section-354-7"
+    },
+    {
+     "t": "Income Tax Department — Rule 190",
+     "url": "https://www.incometaxindia.gov.in/w/rule-190-1"
+    },
+    {
+     "t": "Income Tax Department — FAQs on Forms 113 and 114",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-113-114-faqs"
+    },
+    {
+     "t": "Income Tax Department — s.202",
+     "url": "https://www.incometaxindia.gov.in/w/section-202-78"
+    },
+    {
+     "t": "Income Tax Department — s.200",
+     "url": "https://www.incometaxindia.gov.in/w/section-200-77"
+    },
+    {
+     "t": "Income Tax Department — Circular 6/2026",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/circular-no-06-2026-pdf"
+    },
+    {
+     "t": "ITAT — Triveni Turbine (order of 16 Feb 2026)",
+     "url": "https://itat.gov.in/public/files/upload/1771481432-Nfkh94-1-TO.pdf"
+    },
+    {
+     "t": "TaxGuru — Triveni Turbine (order reported 26 Nov 2026)",
+     "url": "https://taxguru.in/income-tax/eligible-csr-donations-qualify-section-80g-deduction-itat-delhi.html"
+    },
+    {
+     "t": "TaxGuru — McKinsey Global Capabilities",
+     "url": "https://taxguru.in/income-tax/csr-donations-eligible-section-80g-deduction-section-37-disallowance-itat-delhi.html"
+    },
+    {
+     "t": "TaxGuru — Mitsubishi Electric Automotive",
+     "url": "https://taxguru.in/income-tax/section-263-revision-unjustified-plausible-csr-deduction-section-80g-itat-delhi.html"
+    },
+    {
+     "t": "TaxGuru — Savex Technologies",
+     "url": "https://taxguru.in/income-tax/csr-donations-eligible-section-80g-deduction-section-263-revision-quashed-itat-mumbai.html"
+    },
+    {
+     "t": "TaxGuru — Colorcon Asia",
+     "url": "https://taxguru.in/income-tax/panaji-itat-section-80g-deduction-csr-donations-csr-spend-remains-donation.html"
+    },
+    {
+     "t": "TaxGuru — Agilent Technologies (AY 2017-18)",
+     "url": "https://taxguru.in/income-tax/itat-delhi-denies-section-80g-deduction-csr-remands-rental-addition-verification.html"
+    },
+    {
+     "t": "TaxGuru — ITAT Rajkot on free meals",
+     "url": "https://taxguru.in/?p=1105725"
+    },
+    {
+     "t": "Indian Kanoon — Cheil India",
+     "url": "https://future.indiankanoon.org/doc/154939533/"
+    },
+    {
+     "t": "Indian Kanoon — Upper Ganges Sugar Mills",
+     "url": "https://future.indiankanoon.org/doc/1093618"
+    },
+    {
+     "t": "Indian Kanoon — H.H. Sri Rama Verma",
+     "url": "https://future.indiankanoon.org/doc/372288/"
+    },
+    {
+     "t": "Indian Kanoon — Sohan Lal Singhania",
+     "url": "https://future.indiankanoon.org/doc/1760554/"
+    },
+    {
+     "t": "Business Today — relief for late Form 10AB",
+     "url": "https://www.businesstoday.in/personal-finance/tax/story/income-tax-department-allows-delayed-form-10ab-filing-for-trusts-what-it-means-for-section-80g-tax-deductions-540930-2026-07-03"
+    },
+    {
+     "t": "SocioStory — Forms 113 and 114, fee and penalty",
+     "url": "https://sociostory.org/knowledge/donation-statements-and-certificates"
+    }
+   ]
   }
  ],
  "updates": [
@@ -28693,11 +29879,50 @@
      "url": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-18-2026-563330"
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Three GST amendment Bills are listed for introduction in the Lok Sabha today, 21 Dec 2026 (reported 20 Dec). As reported, they would withdraw the power of arrest in s.69, raise the prosecution threshold from ₹1 crore to ₹5 crore and narrow the offences in s.132. Not yet law; verify against the Bill text.",
+     "url": "https://www.nationpress.com/business/gst-bills-to-end-officers-arrest-powers"
+    },
+    {
+     "t": "GSTAT Bhopal (Commissioner of CGST, Ujjain v. H C Products, reported 19 Dec 2026): multi-ingredient mouth fresheners taxed at 18% as food preparations; no fraud shown, so the demand is to be re-determined under s.73.",
+     "url": "https://www.livelawbiz.com/gst-vat-cst/multi-ingredient-mouth-fresheners-attract-18-gst-as-specialised-food-preparations-gstat-bhopal-563366"
+    },
+    {
+     "t": "GSTAT Kolkata (Marigold Heights Pvt. Ltd., APL/106/KLK/2026, reported 17 Dec 2026): no ITC on buildings constructed for leasing, even if the rent is taxable, after the retrospective change to s.17(5)(d); interest to be recalculated under Rule 88B(3).",
+     "url": "https://www.livelawbiz.com/gst-vat-cst/no-itc-on-buildings-constructed-for-leasing-even-if-rent-is-taxable-gstat-kolkata-563055"
+    },
+    {
+     "t": "GSTAT (from a news bulletin of 18 Dec 2026; party and bench not named — verify): department’s appeal dismissed; a ₹3.68 crore demand built on Form 26AS assumptions is unsustainable.",
+     "url": "https://www.jurishour.in/case-compilation/tax-law-daily-bulletin-18-december-2026/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Delhi HC (PCIT v. Delhi Power Company Limited, ITA 196/2025, 1 Dec 2026): s.14A disallowance cannot exceed the exempt income of the year, and the 2022 Explanation is not retrospective; ₹10.57 crore cut to ₹54 lakh for AY 2011-12.",
+     "url": "https://taxguru.in/income-tax/section-14a-disallowance-capped-exempt-income-2022-amendment-prospective-delhi-hc.html"
+    },
+    {
+     "t": "Delhi HC (Ansal Housing Limited v. ACIT, reported as decided on 1 Dec 2026): notional rent on unsold flats held as stock-in-trade is taxable as house property income; additions of ₹86,38,320 for AYs 2015-16 and 2016-17 upheld.",
+     "url": "https://taxguru.in/income-tax/notional-rent-unsold-flats-taxable-house-property-income-delhi-hc.html"
+    },
+    {
+     "t": "Delhi HC (reported 19 Dec 2026; party not seen — verify): no s.153A addition in a completed assessment without incriminating search material; deletion of ₹8.76 crore upheld.",
+     "url": "https://www.jurishour.in/direct-tax/no-addition-us-153a-without-incriminating-search-material/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "75",
    "76",
    "79",
    "83",
@@ -28715,7 +29940,6 @@
    "171"
   ],
   "IT": [
-   "133",
    "134",
    "135",
    "136",
