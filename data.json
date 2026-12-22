@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-21",
+ "lastUpdated": "2026-12-22",
  "entries": [
   {
    "id": "gst-16",
@@ -29009,6 +29009,907 @@
      "url": "https://sociostory.org/knowledge/donation-statements-and-certificates"
     }
    ]
+  },
+  {
+   "id": "gst-76",
+   "date": "2026-12-22",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "76",
+   "title": "Tax collected but not paid to Government",
+   "chapter": "Chapter XV — Demands and Recovery",
+   "tags": [
+    "Section 76",
+    "Tax collected not deposited",
+    "Equal penalty",
+    "No limitation for notice",
+    "GSTAT Bengaluru",
+    "Section 16(2)(c)",
+    "Supplier default",
+    "Consumer Welfare Fund"
+   ],
+   "summary": "Anyone who collects an amount as GST must pay it to the Government at once, whether or not the supply was taxable. Section 76 lets the officer demand that amount with interest from the date of collection and a penalty equal to it. In 2026 GSTAT Bengaluru held that it reaches registered suppliers who bill GST and do not pay it, and the Punjab & Haryana HC said it is the proper route against defaulting suppliers instead of routinely reversing the buyer's ITC. Where the tax has already reached the exchequer, even through another registration, s.76 cannot apply (Madras HC, GAIL).",
+   "glance": [
+    {
+     "k": "Who",
+     "v": "‘Every person’ who collected any amount as representing tax: registered or not, taxable supply or not"
+    },
+    {
+     "k": "Trigger",
+     "v": "Collection from another person plus failure to pay it to the Government"
+    },
+    {
+     "k": "Demand",
+     "v": "The amount, interest under s.50 from the date of collection, and a penalty equal to the amount"
+    },
+    {
+     "k": "Time limit",
+     "v": "None for the notice; the order is due within one year of the notice (stay periods excluded)"
+    },
+    {
+     "k": "Surplus",
+     "v": "After adjustment against tax actually payable, credited to the Consumer Welfare Fund or refunded to whoever bore it"
+    },
+    {
+     "k": "Waiver",
+     "v": "Outside s.128A, which covers s.73 demands only"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Notwithstanding any order or direction of an Appellate Authority, Tribunal or court, or anything else in the Act, the rules or any other law, every person who has collected from any other person any amount as representing tax under this Act, and has not paid it to the Government, shall forthwith pay it to the Government, whether or not the supplies concerned are taxable."
+    },
+    {
+     "sub": "(2)",
+     "t": "Where such amount is not paid, the proper officer may serve a notice asking why the amount specified should not be paid to the Government and why a penalty equal to that amount should not be imposed."
+    },
+    {
+     "sub": "(3)",
+     "t": "After considering any representation, the proper officer shall determine the amount due, and the person shall pay it."
+    },
+    {
+     "sub": "(4)",
+     "t": "Interest at the rate under section 50 is payable in addition, from the date of collection to the date of payment."
+    },
+    {
+     "sub": "(5)",
+     "t": "A hearing shall be granted on a written request from the noticee."
+    },
+    {
+     "sub": "(6)",
+     "t": "The proper officer shall issue the order within one year from the date of the notice."
+    },
+    {
+     "sub": "(7)",
+     "t": "Any period for which the order is stayed by a court or the Appellate Tribunal is excluded from that one year."
+    },
+    {
+     "sub": "(8)",
+     "t": "The order shall set out the relevant facts and the basis of the decision."
+    },
+    {
+     "sub": "(9)",
+     "t": "The amount paid under (1) or (3) is adjusted against the tax, if any, payable on the supplies concerned."
+    },
+    {
+     "sub": "(10)",
+     "t": "Any surplus after adjustment is either credited to the Fund (s.57) or refunded to the person who bore its incidence."
+    },
+    {
+     "sub": "(11)",
+     "t": "The person who bore the incidence may apply for refund under section 54."
+    }
+   ],
+   "textNote": "Paraphrased from the CGST Act, 2017; not the verbatim text. Check the CBIC tax information portal before quoting. The CGST (Amendment) Bill, 2026, introduced on 21 Dec 2026, does not touch s.76 as reported, but would change the related prosecution and penalty provisions (verify against the Bill text).",
+   "interpretation": [
+    {
+     "h": "1. Purpose: money held in trust for the exchequer",
+     "p": [
+      "Section 76 treats tax collected from a customer as the Government's money. It does not ask whether the supply was taxable, whether the rate was right or whether the collector was registered. The only questions are: was an amount collected <b>as representing tax</b>, and was it paid to the Government?",
+      "The non obstante clause in sub-section (1) is wide. It overrides even appellate or court orders, so a ruling that a supply was exempt does not let the supplier keep GST it actually billed. The remedy for the customer is a refund under sub-section (11) read with s.54, subject to unjust enrichment."
+     ]
+    },
+    {
+     "h": "2. Who is covered: the 2026 GSTAT position",
+     "p": [
+      "Earlier, many appellate authorities read s.76 narrowly: unregistered persons, composition dealers, exempt supplies or excess-rate billing. A registered supplier who simply did not pay self-assessed tax was to be pursued under s.73 or s.74.",
+      "In late October 2026 the GSTAT Bengaluru State Bench rejected that reading twice. In <i>K M B Facility Management Services</i> (APL/17/BUR/2026), a railway contractor who billed GST but filed nil returns was held liable to the s.76 penalty. In another order reported the same week, a ₹1.19 crore demand and equal penalty were restored against a registered supplier who reported sales in GSTR-1 but never filed GSTR-3B. Both rest on the words ‘every person’ and ‘any amount’. These are Tribunal rulings, binding on authorities below in the State until a High Court decides otherwise."
+     ]
+    },
+    {
+     "h": "3. When s.76 cannot apply: the GAIL principle",
+     "p": [
+      "Collection alone is not enough; there must be <b>non-payment</b>. In <i>GAIL (India) Ltd.</i> (Madras HC, Madurai Bench, 15 Apr 2026) the transmission registration had paid the GST, and the trading registration merely recovered it from customers. The notice itself accepted the payment. The Court quashed a ₹14.63 crore s.76 notice: distinct-person status under s.25(4) could not be used to collect the same tax twice.",
+      "The ruling also confirms that a writ lies at the notice stage where the facts are admitted and only a question of law remains. Use it when the tax has been deposited under another GSTIN, by the recipient under reverse charge, or by an ISD or head office."
+     ]
+    },
+    {
+     "h": "4. Limitation: no fixed period for the notice",
+     "p": [
+      "Unlike s.73, s.74 and s.74A, s.76 prescribes no time limit for the notice. Sub-section (6) only limits the time between notice and order to one year. Taxpayers argue that a power with no limit must still be exercised within a <i>reasonable period</i>.",
+      "In <i>Armour Security India Ltd.</i> (Delhi HC, reported 5 Aug 2026) a notice of 30 Sep 2025 covered FY 2017-18 onwards. The Division Bench declined writ jurisdiction and held that the Appellate Authority under s.107 can decide what is reasonable on the facts. Delay is therefore a ground of appeal, not a ground for a writ, at least in Delhi. Raise it at the reply stage and record the facts that show prejudice."
+     ]
+    },
+    {
+     "h": "5. Supplier default and the buyer's ITC",
+     "p": [
+      "The P&H High Court in <i>Shaurya Alloys</i> (decided 1 Oct 2026, 424 petitions) upheld s.16(2)(c) but held it cannot be used mechanically against buyers who paid tax to the supplier. It pointed to s.76 as the specific tool for recovering tax a supplier collected but kept, and directed officers to check proceedings against the supplier and avoid double recovery.",
+      "The Jharkhand HC in <i>R.K. Transport & Constructions</i> (13 Jun 2025) went further on enforcement: the State officer must act under s.76 against the defaulting supplier even if it is registered with the Centre, and costs of ₹1 lakh were imposed on the supplier. A buyer facing ITC reversal should ask in writing for s.76 action against the supplier and cite both rulings."
+     ]
+    },
+    {
+     "h": "6. Interaction with other provisions",
+     "p": [
+      "<b>s.73/74/74A</b>: those sections deal with tax not paid or short paid on supplies; s.76 deals with amounts collected. Where both could apply, officers sometimes invoke both (as in <i>Armour Security</i>). Check which section the notice actually relies on for each year.",
+      "<b>s.128A</b>: the 2024 waiver of interest and penalty applies to s.73 demands for FY 2017-18 to 2019-20, so a s.76 demand gets no waiver. <b>s.132(1)(d)</b>: collecting tax and not paying it beyond three months is an offence; the 2026 Bill proposes to raise the prosecution threshold to ₹5 crore. <b>s.122(1)</b> also lists this default; s.76(2) itself fixes the penalty at 100%. <b>s.79</b> applies to recover the amount determined."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "High-risk profiles: GSTR-1 filed but GSTR-3B not filed; nil 3B returns while invoices carry GST; GST charged on exempt or non-GST supplies; GST shown on invoices issued after cancellation of registration; excess rate billed and not refunded to customers.",
+      "Defence points: tax already paid under another GSTIN or by the recipient under RCM (GAIL); no actual collection (amount billed but not received, credit notes issued); delay in issuing the notice (Armour Security route); and correct calculation of interest from the date of <i>collection</i>, not from the invoice date."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Does section 76 apply to this amount?",
+    "steps": [
+     {
+      "label": "Was an amount shown or recovered as GST from another person?",
+      "ref": "s.76(1)",
+      "fail": "No s.76; look at s.73/74/74A"
+     },
+     {
+      "label": "Was it actually collected (received), not just billed?",
+      "ref": "s.76(1)",
+      "fail": "Contest collection; ask for proof such as bank credits"
+     },
+     {
+      "label": "Has the same tax already reached the Government (any GSTIN, RCM)?",
+      "ref": "GAIL, Madras HC 2026",
+      "fail": "Not attracted: the notice fails"
+     },
+     {
+      "label": "Was the notice issued within a reasonable time?",
+      "ref": "Armour Security, Delhi HC 2026",
+      "fail": "Plead delay before the Appellate Authority"
+     },
+     {
+      "label": "Order passed within one year of the notice (excluding stays)?",
+      "ref": "s.76(6), (7)",
+      "fail": "Order is time-barred"
+     }
+    ],
+    "end": "Pay the amount, interest from collection and equal penalty; claim adjustment under s.76(9)"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Section 76: key rulings and events, 2025–26",
+     "events": [
+      {
+       "date": "13 Jun 2025",
+       "label": "Jharkhand HC, R.K. Transport: State must act under s.76 even against a Centre-registered supplier",
+       "tone": "key"
+      },
+      {
+       "date": "15 Apr 2026",
+       "label": "Madras HC, GAIL: no s.76 where tax was paid via another GSTIN",
+       "tone": "good"
+      },
+      {
+       "date": "Aug 2026",
+       "label": "Delhi HC, Armour Security: ‘reasonable period’ left to the Appellate Authority",
+       "tone": "warn"
+      },
+      {
+       "date": "1 Oct 2026",
+       "label": "P&H HC, Shaurya Alloys: s.76 is the route against defaulting suppliers",
+       "tone": "good"
+      },
+      {
+       "date": "29 Oct 2026",
+       "label": "GSTAT Bengaluru, K M B Facility: equal penalty on a registered supplier",
+       "tone": "bad"
+      },
+      {
+       "date": "21 Dec 2026",
+       "label": "CGST (Amendment) Bill, 2026 introduced; s.132 threshold to ₹5 crore",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For the taxpayer"
+      ],
+      [
+       "bad",
+       "For the Revenue"
+      ],
+      [
+       "warn",
+       "Left open"
+      ],
+      [
+       "key",
+       "Key development"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "How s.76 differs from the other demand sections",
+     "cols": [
+      "Fixed time limit for notice",
+      "Penalty equal to tax",
+      "s.128A waiver possible",
+      "Interest"
+     ],
+     "rows": [
+      {
+       "label": "s.73 (no fraud, up to FY 2023-24)",
+       "v": [
+        "yes",
+        "no",
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "s.74 (fraud, up to FY 2023-24)",
+       "v": [
+        "yes",
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "s.74A (from FY 2024-25)",
+       "v": [
+        "yes",
+        "mid",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "s.76 (tax collected not paid)",
+       "v": [
+        "no",
+        "yes",
+        "no",
+        "yes"
+       ]
+      }
+     ],
+     "note": "Our reading of the Act. ‘Mid’ for s.74A: 10% (minimum ₹10,000) without fraud, 100% with fraud. s.128A covers s.73 demands for FY 2017-18 to 2019-20 only."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 142(1)(a)",
+     "title": "Summary of show cause notice",
+     "gist": "The notice under s.76(2) is accompanied by a summary in Form GST DRC-01."
+    },
+    {
+     "ref": "Rule 142(2)",
+     "title": "Voluntary payment",
+     "gist": "Payment before or after the notice is intimated in DRC-03; the officer acknowledges it in DRC-04."
+    },
+    {
+     "ref": "Rule 142(4)",
+     "title": "Reply",
+     "gist": "Reply to the notice is filed in DRC-06."
+    },
+    {
+     "ref": "Rule 142(5)",
+     "title": "Summary of order",
+     "gist": "The order's summary is uploaded in DRC-07 and becomes the demand for recovery."
+    },
+    {
+     "ref": "s.57 / Consumer Welfare Fund Rules",
+     "title": "Where the surplus goes",
+     "gist": "A surplus not refunded under s.76(10)-(11) is credited to the Fund."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "CGST (Amendment) Bill, 2026",
+     "date": "21 Dec 2026",
+     "gist": "Introduced in the Lok Sabha. As reported, it omits s.69 (arrest), raises the s.132 prosecution threshold from ₹1 crore to ₹5 crore, bars notices under s.73, 74 and 74A for amounts under ₹10,000 and cuts the general penalty cap. Not yet law.",
+     "url": "https://www.business-standard.com/finance/news/govt-tables-3-gst-bills-to-scrap-arrest-powers-ease-taxpayer-compliance-126122100527_1.html"
+    },
+    {
+     "ref": "Circular No. 258/04/2026-GST",
+     "date": "2026",
+     "gist": "Common standards for notices and adjudication orders; applies to s.76 orders too, which must deal with the reply (see the s.75 entry)."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Shrikrishna Subray Hegde v. K M B Facility Management Services",
+     "court": "GSTAT, State Bench Bengaluru",
+     "date": "29.10.2026",
+     "cite": "APL/17/BUR/2026",
+     "held": "Railway contractor billed GST and filed nil returns. s.76 applies to registered suppliers too, not only to unauthorised collections. Penalty restored, to be paid within eight weeks after adjusting pre-deposit.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "GSTAT Bengaluru — ₹1.19 crore demand restored (party not named in report)",
+     "court": "GSTAT, State Bench Bengaluru",
+     "date": "reported 30.10.2026",
+     "cite": "JurisHour report — verify",
+     "held": "Supplier reported ₹1.19 crore of sales in GSTR-1 but never filed GSTR-3B. Appellate order (20.06.2023) treating this as s.73/74 territory set aside; demand, interest and equal penalty under s.76 restored. Decided ex parte.",
+     "status": "Pending"
+    },
+    {
+     "name": "Shaurya Alloys (P) Ltd. v. State of Punjab",
+     "court": "Punjab & Haryana HC (DB)",
+     "date": "01.10.2026",
+     "cite": "2026 SCC OnLine P&H 33315",
+     "held": "s.16(2)(c) valid but not to be applied mechanically against buyers. s.76 is the specific mechanism to recover tax a supplier collected and kept; officers must check action against the supplier and avoid double recovery.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Armour Security India Ltd. v. Union of India",
+     "court": "Delhi HC (DB)",
+     "date": "reported 05.08.2026",
+     "cite": "W.P.(C) 10738/2026; 2026 LLBiz HC (DEL) 783",
+     "held": "s.76 has no time limit for the notice. Whether a notice of 30.09.2025 for FY 2017-18 onwards was issued within a reasonable period is for the Appellate Authority under s.107; writ declined.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "GAIL (India) Ltd. v. Additional Commissioner of GST & Central Excise, Tiruchirappalli",
+     "court": "Madras HC (Madurai Bench)",
+     "date": "15.04.2026",
+     "cite": "W.P.(MD) No. 13152 of 2020; 2026 LLBiz HC (MAD) 110",
+     "held": "Tax paid by the transmission GSTIN and recovered by the trading GSTIN. s.76 needs collection and non-payment; with tax admittedly paid, the ₹14.63 crore notice was double taxation and quashed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "R.K. Transport & Constructions Ltd. v. State of Jharkhand",
+     "court": "Jharkhand HC (DB)",
+     "date": "13.06.2025",
+     "cite": "W.P.(T) No. 1624 of 2024",
+     "held": "Transporter collected about ₹11.19 lakh GST and did not file returns. s.76 action lies against ‘every person’, even one registered with the Centre; State directed to proceed and ₹1 lakh costs imposed on the transporter.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST DRC-01",
+     "use": "Summary of the s.76 show cause notice"
+    },
+    {
+     "form": "GST DRC-03",
+     "use": "Voluntary payment of the collected amount, interest and penalty"
+    },
+    {
+     "form": "GST DRC-06",
+     "use": "Reply to the notice"
+    },
+    {
+     "form": "GST DRC-07",
+     "use": "Summary of the order and demand"
+    },
+    {
+     "form": "GST RFD-01",
+     "use": "Refund claim by the person who bore the incidence (s.76(11) with s.54)"
+    },
+    {
+     "form": "GST APL-01",
+     "use": "Appeal against the s.76 order, including the delay ground"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Collecting GST But Filing Nil Returns Attracts S. 76 Penalty Even For Registered Suppliers: GSTAT",
+     "author": "Nikhil Bhandari",
+     "source": "JurisHour",
+     "date": "30 Oct 2026",
+     "url": "https://www.jurishour.in/gst/gst-nil-returns-penalty-registered-suppliers/",
+     "gist": "Reports the Bengaluru bench's reading of ‘every person’ and ‘any amount’ and the restoration of the equal penalty against a railway contractor."
+    },
+    {
+     "title": "Section 16(2)(c), CGST Act constitutionally valid, but cannot be invoked mechanically against purchasing dealers",
+     "author": "Shriya Singh",
+     "source": "SCC Times",
+     "date": "11 Nov 2026",
+     "url": "https://www.scconline.com/blog/post/2026/11/11/ph-hc-upholds-section-162c-cgst-act-issues-14-guidelines-on-itc/",
+     "gist": "Sets out the 14 ITC guidelines, including the Court's pointer to s.76 as the tool against suppliers who keep collected tax."
+    },
+    {
+     "title": "Madras High Court Quashes GST Demand On GAIL, Says No Recovery If Tax Already Paid",
+     "author": "Mehak Dhiman",
+     "source": "LiveLaw Business",
+     "date": "25 Apr 2026",
+     "url": "https://www.livelawbiz.com/gst/high-court/once-the-tax-collected-has-reached-the-government-exchequer-no-further-liability-can-be-imposed-531749",
+     "gist": "Explains why separate registrations could not justify demanding tax already deposited by another vertical."
+    },
+    {
+     "title": "S. 76 CGST Act | Appellate Authority Can Decide Reasonable Period For Issuing Show Cause Notice",
+     "author": "Kapil Dhyani",
+     "source": "LiveLaw Business",
+     "date": "5 Aug 2026",
+     "url": "https://www.livelawbiz.com/gst/high-court/s-76-cgst-appellate-authority-can-decide-reasonable-period-for-issuing-show-cause-notice-delhi-high-court-544362",
+     "gist": "Covers the Delhi HC's refusal to decide limitation in writ and its view that the s.107 appeal is a full remedy."
+    },
+    {
+     "title": "GST Section 76 Can Protect Genuine ITC Claimants from Supplier Default",
+     "author": "S Prasad",
+     "source": "TaxGuru",
+     "date": "23 Feb 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-section-76-protect-genuine-itc-claimants-supplier-default.html",
+     "gist": "Argues that officers should pursue defaulting suppliers under s.76 instead of reversing credit of buyers who paid."
+    }
+   ],
+   "checklist": [
+    "Reconcile GSTR-1 tax with GSTR-3B payment for every period; gaps are the main s.76 trigger",
+    "Check invoices for GST charged on exempt, non-GST or post-cancellation supplies",
+    "Where tax was paid under another GSTIN or by the recipient under RCM, collect challans and cite GAIL",
+    "Distinguish amounts billed from amounts actually received; ask for the evidence of collection",
+    "Note the gap between the period and the notice date; plead unreasonable delay in reply and appeal",
+    "Compute interest from the date of collection, not from the invoice or return date",
+    "Check that the order came within one year of the notice, excluding stay periods",
+    "As a buyer facing s.16(2)(c), ask in writing for s.76 action against the supplier (Shaurya Alloys, R.K. Transport)"
+   ],
+   "sources": [
+    {
+     "t": "CBIC — GST Acts, rules, notifications",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST portal page",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "Business Standard — three GST Bills tabled, 21 Dec 2026",
+     "url": "https://www.business-standard.com/finance/news/govt-tables-3-gst-bills-to-scrap-arrest-powers-ease-taxpayer-compliance-126122100527_1.html"
+    },
+    {
+     "t": "TaxGuru — K M B Facility (GSTAT Bengaluru)",
+     "url": "https://taxguru.in/goods-and-service-tax/section-76-penalty-applies-registered-gst-suppliers-gstat-bengaluru.html"
+    },
+    {
+     "t": "JurisHour — ₹1.19 crore demand restored",
+     "url": "https://www.jurishour.in/gst/gst-collected-but-not-deposited/"
+    },
+    {
+     "t": "JurisHour — R.K. Transport (Jharkhand HC)",
+     "url": "https://www.jurishour.in/gst/state-gst-act-cgst-registered-entity-non-deposit-gst"
+    },
+    {
+     "t": "TaxO — GAIL (Madras HC)",
+     "url": "https://taxo.online/latest-news/18-04-2026-section-76-of-the-cgst-cannot-be-invoked-where-the-tax-has-already-been-duly-deposited-even-if-through-another-gst-registration-of-the-same-entity-madras-high-court/"
+    }
+   ]
+  },
+  {
+   "id": "it-134",
+   "date": "2026-12-22",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "134",
+   "title": "Deductions in respect of rents paid",
+   "chapter": "Chapter VIII — Deductions to be made in computing total income",
+   "old1961": "Section 80GG of the Income-tax Act, 1961, with Rule 11B and Form 10BA (now Rule 65 and Form 31 of the Income-tax Rules, 2026). We found no ruling on s.134 yet. The case law below was decided under s.80GG and the HRA exemption and is carried over on that basis.",
+   "tags": [
+    "Section 80GG",
+    "Rent paid",
+    "No HRA",
+    "Form 31",
+    "Rule 65",
+    "₹60,000 cap",
+    "HUF",
+    "Old regime"
+   ],
+   "summary": "Section 134 gives a deduction for rent paid for one's own residence by a person who has no HRA. It allows rent in excess of 10% of total income, capped at ₹5,000 a month or 25% of total income, whichever is less: ₹60,000 a year at most. It is lost if the assessee, spouse, minor child or HUF owns a house where the assessee lives or works, if the assessee claims a self-occupied house elsewhere, or if any HRA income is received. A declaration in Form 31 (Rule 65) is required, and the deduction is not available under the default regime in s.202.",
+   "glance": [
+    {
+     "k": "Formula",
+     "v": "Least of: rent paid minus 10% of total income; ₹5,000 × months; 25% of total income (all on income before this deduction)"
+    },
+    {
+     "k": "Annual maximum",
+     "v": "₹60,000 (₹5,000 a month)"
+    },
+    {
+     "k": "Barred by",
+     "v": "House owned at the place of residence, work or business (by self, spouse, minor child or HUF)"
+    },
+    {
+     "k": "Also barred by",
+     "v": "A house elsewhere treated as self-occupied under s.21(6) or (7)(a); any income under Schedule III Sl. No. 11 (HRA)"
+    },
+    {
+     "k": "Paperwork",
+     "v": "Declaration in Form 31 under Rule 65 (was Form 10BA under Rule 11B)"
+    },
+    {
+     "k": "Regime",
+     "v": "Old regime only; not allowed under s.202"
+    }
+   ],
+   "text": [
+    {
+     "sub": "(1)",
+     "t": "Subject to this section, in computing total income an assessee is allowed a deduction for expenditure incurred towards rent for any furnished or unfurnished accommodation occupied for his own residence."
+    },
+    {
+     "sub": "(2)",
+     "t": "The deduction is the rent in excess of 10% of total income, subject to a maximum of ₹5,000 per month or 25% of total income for the tax year, whichever is less."
+    },
+    {
+     "sub": "(3)",
+     "t": "The deduction is also subject to such other conditions or limits as may be prescribed, having regard to the area or place of the accommodation and other relevant factors."
+    },
+    {
+     "sub": "(4)(a)",
+     "t": "No deduction where residential accommodation is owned (i) by the assessee, spouse, minor child or, for an HUF member, the family, at the place where the assessee ordinarily resides, performs duties of office or employment or carries on business or profession; or (ii) by the assessee at any other place, in his occupation, whose value is determined under s.21(6) or (7)(a)."
+    },
+    {
+     "sub": "(4)(b)",
+     "t": "No deduction where the assessee has any income falling in Schedule III (Table: Sl. No. 11), i.e. house rent allowance."
+    },
+    {
+     "sub": "(5)",
+     "t": "‘10% of total income’ and ‘25% of total income’ mean those percentages of total income before allowing the deduction under this section."
+    }
+   ],
+   "textNote": "Paraphrased from the incometaxindia.gov.in section page; not the verbatim text. Rule 65 of the Income-tax Rules, 2026 requires the declaration in Form 31. Check the official text before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose and who it serves",
+     "p": [
+      "Section 134 is the counterpart of the HRA exemption for people whose pay has no HRA: the self-employed, professionals, retired persons and employees on a consolidated salary. It keeps the same arithmetic as s.80GG, unchanged since the monthly cap went from ₹2,000 to ₹5,000 from AY 2017-18.",
+      "Because the cap is ₹60,000 a year and the deduction exists only in the old regime, its practical value is now small for most people. It matters mainly where the old regime still wins because of other deductions, such as home loan interest on a let-out property, s.133 donations or large insurance and PPF savings."
+     ]
+    },
+    {
+     "h": "2. The computation",
+     "p": [
+      "All three limits are applied to total income <b>before</b> this deduction (s.134(5)), and the deduction is the least of them. In practice the 10% threshold bites on higher incomes and the ₹5,000 monthly cap on everyone, so the maximum is reached only where rent exceeds 10% of income by ₹60,000 or more.",
+      "The monthly cap is counted for the months for which rent was actually paid. Sub-section (3) allows place-based conditions to be prescribed; Rule 65, as published, prescribes only the Form 31 declaration."
+     ]
+    },
+    {
+     "h": "3. The ownership bars",
+     "p": [
+      "<b>Clause (4)(a)(i)</b> looks at family ownership at the place where the assessee lives, works or does business. Ownership by a spouse or minor child counts; ownership by an adult child or parent does not. A house owned elsewhere is not a bar under this clause.",
+      "<b>Clause (4)(a)(ii)</b> looks only at the assessee's own house in another place that he treats as self-occupied under s.21(6) or (7)(a). If that house is let out, or deemed let out and offered to tax, the bar does not apply. The planning point is that claiming the nil self-occupied value elsewhere and s.134 together is not allowed."
+     ]
+    },
+    {
+     "h": "4. The HRA bar and the HUF question",
+     "p": [
+      "Clause (4)(b) excludes anyone with income under Schedule III Sl. No. 11, the HRA exemption. Under s.80GG this exclusion sat in the opening words (an assessee ‘having any income falling within’ s.10(13A)). The safer reading is that any HRA in the year, even for a few months, bars the deduction for the whole year; we found no ruling on part-year HRA under either Act.",
+      "The section speaks of an ‘assessee’ and refers to ownership by the HUF of which the assessee is a member. In <i>K.R. Madhusudhan (HUF) v. ACIT</i> (ITAT Bangalore, 9 Jan 2024) the Tribunal found nothing in s.80GG confining it to individuals, rejected the denial to an HUF, and sent the claim back for verification with Form 10BA. Commentary often says only individuals qualify; treat the HUF claim as arguable and expect resistance."
+     ]
+    },
+    {
+     "h": "5. Form 31 and proof",
+     "p": [
+      "Rule 65 makes the declaration in Form 31 a condition. The ITAT in <i>K.R. Madhusudhan</i> treated the old Form 10BA as mandatory but allowed it to be furnished during remand. Form 31 captures the premises, the period, the rent, the mode of payment and the landlord's name, PAN and address.",
+      "Rent to a relative is not barred by the section. HRA cases such as <i>Abhay Kumar Mittal v. DCIT</i> (ITAT Delhi, 2022) and <i>Bajrang Prasad Ram Dharani v. ACIT</i> (ITAT Ahmedabad, 2013) allowed rent paid to a wife where the arrangement was genuine, payment was by bank and the landlord offered the rent to tax. The same tests should apply under s.134."
+     ]
+    },
+    {
+     "h": "6. Interaction with other sections",
+     "p": [
+      "<b>s.202</b>: the default regime denies Chapter VIII deductions, so s.134 needs an opt-out. <b>Schedule III Sl. No. 11 with Rule 279</b>: the HRA route for salaried persons. <b>s.21</b>: the self-occupied value test in (4)(a)(ii). <b>TDS on rent</b>: an individual paying high monthly rent may have to deduct tax, and the landlord's PAN in Form 31 will be matched with the landlord's return.",
+      "Arrears of rent paid in a later year raise a timing issue. An ITAT order reported as 2002 (7) TMI 411 (AY 1992-93; parties not named in the source — verify) upheld denial where no rent was shown to have been paid in the year."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Common errors: claiming s.134 while some HRA was received; owning a flat in the same city through the spouse; claiming the self-occupied nil value for a house elsewhere; and missing Form 31. The CPC can deny the claim at processing if Form 31 is missing or the HRA field is filled in.",
+      "Keep the rent agreement, bank proof of payment, the landlord's PAN and, for employees, a salary statement showing no HRA. Where rent is paid to a family member, make sure the landlord reports it."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can this person claim s.134?",
+    "steps": [
+     {
+      "label": "Has the person opted out of the default regime in s.202?",
+      "ref": "s.202",
+      "fail": "No deduction"
+     },
+     {
+      "label": "Any HRA (Schedule III Sl. No. 11) in the tax year?",
+      "ref": "s.134(4)(b)",
+      "fail": "No s.134; use the HRA exemption instead"
+     },
+     {
+      "label": "Does the assessee, spouse, minor child or HUF own a house where the assessee lives or works?",
+      "ref": "s.134(4)(a)(i)",
+      "fail": "No deduction"
+     },
+     {
+      "label": "Does the assessee claim a self-occupied house elsewhere under s.21(6)/(7)(a)?",
+      "ref": "s.134(4)(a)(ii)",
+      "fail": "No deduction (let it out or offer deemed rent instead)"
+     },
+     {
+      "label": "Is Form 31 furnished?",
+      "ref": "Rule 65",
+      "fail": "File Form 31; deduction denied until then"
+     }
+    ],
+    "end": "Deduct the least of: rent minus 10% of total income, ₹5,000 a month, 25% of total income"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Maximum annual deduction for rent paid",
+     "unit": "₹",
+     "data": [
+      {
+       "label": "Up to AY 2016-17 (₹2,000/month)",
+       "value": 24000
+      },
+      {
+       "label": "AY 2017-18 onwards and s.134 (₹5,000/month)",
+       "value": 60000
+      }
+     ],
+     "note": "From the monthly caps in s.80GG before and after the Finance Act, 2016, carried into s.134(2)."
+    },
+    {
+     "type": "matrix",
+     "title": "s.134 or HRA: who gets what",
+     "cols": [
+      "s.134 deduction",
+      "HRA exemption (Sch. III Sl. 11)"
+     ],
+     "rows": [
+      {
+       "label": "Employee receiving HRA",
+       "v": [
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Employee with no HRA",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Self-employed or professional",
+       "v": [
+        "yes",
+        "—"
+       ]
+      },
+      {
+       "label": "HUF paying rent",
+       "v": [
+        "mid",
+        "—"
+       ]
+      },
+      {
+       "label": "Spouse owns a house in the city of work",
+       "v": [
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "Own house elsewhere, self-occupied",
+       "v": [
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Own house elsewhere, let out",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Default regime (s.202)",
+       "v": [
+        "no",
+        "no"
+       ]
+      }
+     ],
+     "note": "Our reading. ‘Mid’ for HUF: allowed by ITAT Bangalore (K.R. Madhusudhan) but disputed. ‘Mid’ for HRA where a spouse owns the house: the HRA condition looks at ownership by the assessee, but genuineness will be tested."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.80GG main provision",
+     "new": "s.134(1), (2)",
+     "note": "Same 10% / ₹5,000 / 25% formula"
+    },
+    {
+     "old": "s.80GG, power to prescribe area-based conditions",
+     "new": "s.134(3)",
+     "note": "Unchanged"
+    },
+    {
+     "old": "s.80GG proviso (a)",
+     "new": "s.134(4)(a)(i)",
+     "note": "Family ownership at place of residence or work"
+    },
+    {
+     "old": "s.80GG proviso (b), self-occupied value under s.23",
+     "new": "s.134(4)(a)(ii)",
+     "note": "Now refers to s.21(6) or (7)(a)"
+    },
+    {
+     "old": "Opening words: income under s.10(13A)",
+     "new": "s.134(4)(b)",
+     "note": "Now Schedule III Sl. No. 11"
+    },
+    {
+     "old": "Explanation to s.80GG",
+     "new": "s.134(5)",
+     "note": "Percentages on income before this deduction"
+    },
+    {
+     "old": "Rule 11B / Form 10BA",
+     "new": "Rule 65 / Form 31",
+     "note": "From tax year 2026-27"
+    },
+    {
+     "old": "s.115BAC",
+     "new": "s.202",
+     "note": "Default regime denies the deduction"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 65",
+     "title": "Conditions for claim under section 134",
+     "gist": "The assessee must furnish a declaration in Form No. 31."
+    },
+    {
+     "ref": "Rule 279",
+     "title": "HRA exemption computation",
+     "gist": "Governs the alternative HRA route under Schedule III Sl. No. 11 for salaried persons."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Income-tax Rules, 2026 — Rule 65 and Form 31",
+     "date": "in force from 1 Apr 2026",
+     "gist": "Replace Rule 11B and Form 10BA for claims under s.134.",
+     "url": "https://www.incometaxindia.gov.in/w/rule-65-3"
+    }
+   ],
+   "cases": [
+    {
+     "name": "K.R. Madhusudhan (HUF) v. ACIT",
+     "court": "ITAT Bangalore",
+     "date": "09.01.2024",
+     "cite": "ITA 997/Bang/2023; 2024 taxguru.in 1291; 2024 TAXSCAN (ITAT) 337",
+     "held": "AY 2019-20. s.80GG is not confined to individuals, so denial to an HUF failed. Form 10BA is mandatory; claim remitted to the AO to verify with the form.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Abhay Kumar Mittal v. DCIT",
+     "court": "ITAT Delhi",
+     "date": "2022",
+     "cite": "as reported on TaxGuru (citation not seen)",
+     "held": "HRA case. Rent paid to the wife, who owned the house and declared the rent, allowed; no legal bar on a husband paying rent to his wife. Relevant to rent paid to relatives under s.134.",
+     "status": "Related"
+    },
+    {
+     "name": "Bajrang Prasad Ram Dharani v. ACIT",
+     "court": "ITAT Ahmedabad",
+     "date": "2013",
+     "cite": "as reported on TaxGuru (citation not seen)",
+     "held": "HRA case. Occupation of the wife's house with rent receipts and bank payments satisfied the conditions; exemption allowed.",
+     "status": "Related"
+    },
+    {
+     "name": "ITAT order on arrears of rent (parties not named in source)",
+     "court": "ITAT",
+     "date": "AY 1992-93",
+     "cite": "2002 (7) TMI 411 — verify",
+     "held": "Claim for arrears of rent paid to the employer denied as no rent was shown to have been paid in the year and no evidence was produced.",
+     "status": "Pending"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form No. 31",
+     "use": "Declaration for the s.134 rent deduction (was Form 10BA)"
+    },
+    {
+     "form": "ITR-1 / ITR-2 / ITR-3",
+     "use": "Claim the deduction in the Chapter VIII schedule, old regime only"
+    },
+    {
+     "form": "Rent agreement and receipts",
+     "use": "Proof of occupation and payment; landlord PAN"
+    }
+   ],
+   "articles": [
+    {
+     "title": "HRA Exemption Calculation under Income-tax Act 2025",
+     "author": "editorial (Taxmann Research & Editorial Team)",
+     "source": "Taxmann",
+     "date": "18 Nov 2026",
+     "url": "https://www.taxmann.com/post/blog/hra-exemption-calculation-income-tax-act-2025",
+     "gist": "Maps HRA to s.11 with Schedule III Sl. No. 11 and Rule 279, and notes that people with no HRA may turn to s.134 under the old regime."
+    },
+    {
+     "title": "Income Tax Form No. 31: Declaration for Claiming Rent Deduction (Section 134)",
+     "author": "editorial",
+     "source": "TaxGuru",
+     "date": "24 Mar 2026",
+     "url": "https://taxguru.in/income-tax/income-tax-form-no-31-declaration-claiming-rent-deduction-section-134.html",
+     "gist": "Walks through the fields of Form 31 and its link to Rule 65 and the old Form 10BA."
+    },
+    {
+     "title": "Form 10BA filing Mandatory to claim Section 80GG Deduction: ITAT Bangalore",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "15 Mar 2024",
+     "url": "https://taxguru.in/income-tax/form-10ba-filing-mandatory-claim-section-80gg-deduction-itat-bangalore.html",
+     "gist": "Reports the HUF ruling and the remand for verification with Form 10BA."
+    },
+    {
+     "title": "Comprehensive Guide on Deduction under Section 80GG of Income Tax Act 1961",
+     "author": "CA Sharad Kumar Sharma",
+     "source": "TaxGuru",
+     "date": "21 May 2023",
+     "url": "https://taxguru.in/income-tax/comprehensive-guide-deduction-section-80gg-income-tax-act.html",
+     "gist": "Explains the three-way limit and the documents to keep; note that it says only individuals qualify, which the Bangalore ruling doubts."
+    }
+   ],
+   "checklist": [
+    "Confirm the client has opted out of the default regime under s.202",
+    "Check salary records: no HRA at any time in the tax year",
+    "Check ownership by the client, spouse, minor child or HUF at the place of residence and work",
+    "If the client owns a house elsewhere, see whether it is claimed as self-occupied; if so, no s.134",
+    "Compute the three limits on total income before the deduction and take the least",
+    "Furnish Form 31 with landlord name, PAN and address before or with the return",
+    "Keep the rent agreement and bank proof; for rent to relatives, check the landlord offers it to tax",
+    "For an HUF claim, cite K.R. Madhusudhan and expect a challenge"
+   ],
+   "sources": [
+    {
+     "t": "incometaxindia.gov.in — Section 134, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-134-94"
+    },
+    {
+     "t": "incometaxindia.gov.in — Rule 65, Income-tax Rules, 2026",
+     "url": "https://www.incometaxindia.gov.in/w/rule-65-3"
+    },
+    {
+     "t": "incometaxindia.gov.in — Schedule III (Sl. No. 11, HRA)",
+     "url": "https://www.incometaxindia.gov.in/w/schedule-iii-7"
+    },
+    {
+     "t": "caclubindia — text of s.134",
+     "url": "https://www.caclubindia.com/acts/33537-deductions-in-respect-of-rents-paid-income-tax-act-2025.asp"
+    },
+    {
+     "t": "TaxGuru — K.R. Madhusudhan (ITAT Bangalore)",
+     "url": "https://taxguru.in/income-tax/form-10ba-filing-mandatory-claim-section-80gg-deduction-itat-bangalore.html"
+    },
+    {
+     "t": "TaxGuru — HRA judgments",
+     "url": "https://taxguru.in/income-tax/hra-exemption-calculation-recent-judgments.html"
+    }
+   ]
   }
  ],
  "updates": [
@@ -29919,11 +30820,30 @@
      "url": "https://www.jurishour.in/direct-tax/no-addition-us-153a-without-incriminating-search-material/"
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "act": "GST",
+   "items": [
+    {
+     "t": "CGST, IGST and UTGST (Amendment) Bills, 2026 introduced in the Lok Sabha on 21 Dec 2026. As reported: s.69 arrest power omitted; s.132 prosecution threshold raised from ₹1 crore to ₹5 crore and minimum sentences removed; no notices under s.73, 74 or 74A for amounts under ₹10,000; general penalty cap cut from ₹25,000 to ₹10,000; late-fee waiver for small taxpayers. Not yet law.",
+     "url": "https://www.business-standard.com/finance/news/govt-tables-3-gst-bills-to-scrap-arrest-powers-ease-taxpayer-compliance-126122100527_1.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "act": "IT",
+   "items": [
+    {
+     "t": "CBDT order F. No. 225/114/2026/ITA-II (17 Dec 2026) under s.258(1) of the Income-tax Act, 2025: DGIT (Systems) to share name, PAN and address of those claiming the s.10(25)(ii) provident fund exemption in returns for AYs 2024-25 and 2025-26 with EPFO, for verification.",
+     "url": "https://a2ztaxcorp.net/cbdt-authorises-sharing-of-income-tax-data-with-epfo-to-strengthen-verification-of-provident-fund-tax-exemptions"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "76",
    "79",
    "83",
    "107",
@@ -29940,7 +30860,6 @@
    "171"
   ],
   "IT": [
-   "134",
    "135",
    "136",
    "138",
