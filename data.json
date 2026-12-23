@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-23",
  "entries": [
   {
    "id": "gst-16",
@@ -29910,6 +29910,994 @@
      "url": "https://taxguru.in/income-tax/hra-exemption-calculation-recent-judgments.html"
     }
    ]
+  },
+  {
+   "id": "gst-79",
+   "date": "2026-12-23",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "79",
+   "title": "Recovery of tax",
+   "chapter": "Chapter XV — Demands and Recovery",
+   "tags": [
+    "Recovery",
+    "Garnishee",
+    "DRC-13",
+    "Bank attachment",
+    "Electronic credit ledger",
+    "Distinct persons",
+    "Rule 145"
+   ],
+   "summary": "The enforcement toolkit for any amount payable under the Act that remains unpaid: set-off against money held by officers, sale of detained goods, garnishee notices to banks and debtors, distraint and sale of property, recovery as arrears of land revenue, and recovery through a Magistrate. In 2025–26 the High Courts have drawn firm lines around it: no recovery without a quantified, adjudicated demand (except admitted self-assessed tax), no garnishee action against people who owe nothing to the defaulter, and notice to the alleged garnishee before its bank account is touched. The Chhattisgarh HC has also allowed recovery from the electronic credit ledger.",
+   "glance": [
+    {
+     "k": "Trigger",
+     "v": "Any amount payable under the Act or Rules 'is not paid' — normally after the 3-month window in s.78 runs out"
+    },
+    {
+     "k": "Modes",
+     "v": "s.79(1)(a)–(f): set-off, sale of goods, third-party (garnishee) notice, distraint and sale, land-revenue certificate, Magistrate"
+    },
+    {
+     "k": "Who can be reached",
+     "v": "The defaulter, its 'distinct persons' (other GSTINs on the same PAN, Explanation), and third parties who owe or hold money for it"
+    },
+    {
+     "k": "Key forms",
+     "v": "DRC-09 (specified officer), DRC-10/11 (auction), DRC-13/14 (garnishee), DRC-16/17 (distraint), DRC-25 (continuation)"
+    },
+    {
+     "k": "2026 position",
+     "v": "Adjudicated demand needed (AP HC, Sona Enterprises); garnishee must owe or hold money (Cal HC, Jai Balaji; Kar HC, Ramms India); credit ledger can be used (Chh HC, Shivam Metallurgicals)"
+    },
+    {
+     "k": "Read with",
+     "v": "ss.49, 50, 75(12), 78, 80, 81, 83, 84, 107(6)–(7), 112(8)–(9); Rules 142–161"
+    }
+   ],
+   "text": [
+    {
+     "sub": "79(1)",
+     "t": "Where any amount payable by a person to the Government under any of the provisions of this Act or the rules made thereunder is not paid, the proper officer shall proceed to recover the amount by one or more of the following modes, namely:—"
+    },
+    {
+     "sub": "79(1)(a)",
+     "t": "the proper officer may deduct or may require any other specified officer to deduct the amount so payable from any money owing to such person which may be under the control of the proper officer or such other specified officer;"
+    },
+    {
+     "sub": "79(1)(b)",
+     "t": "the proper officer may recover or may require any other specified officer to recover the amount so payable by detaining and selling any goods belonging to such person which are under the control of the proper officer or such other specified officer;"
+    },
+    {
+     "sub": "79(1)(c)",
+     "t": "[Condensed] (i) the proper officer may, by notice in writing, require any other person from whom money is due or may become due to such person, or who holds or may subsequently hold money for or on account of such person, to pay to the Government so much of the money as is sufficient to pay the amount due; the remaining sub-clauses of clause (c) provide that the notice binds joint accounts, money becoming due later and post-office/bank deposits; the noticee must comply, and payment under the notice is a good discharge; a noticee who pays away money after the notice is personally liable to that extent; a noticee who fails to pay is deemed a defaulter for that amount; the officer may amend or revoke the notice or extend time; and a noticee who claims that no money is due, or that it holds none, may say so in a statement on oath."
+    },
+    {
+     "sub": "79(1)(d)",
+     "t": "[Condensed] The proper officer may, in accordance with the prescribed rules, distrain any movable or immovable property belonging to or under the control of such person, detain it until the amount is paid, and, if the amount or the cost of distress or keeping the property remains unpaid for thirty days after distraint, sell the property and apply the proceeds towards the amount payable and the costs."
+    },
+    {
+     "sub": "79(1)(e)",
+     "t": "the proper officer may prepare a certificate signed by him specifying the amount due from such person and send it to the Collector of the district in which such person owns any property or resides or carries on his business or to any officer authorised by the Government and the said Collector or the said officer, on receipt of such certificate, shall proceed to recover from such person the amount specified thereunder as if it were an arrear of land revenue;"
+    },
+    {
+     "sub": "79(1)(f)",
+     "t": "notwithstanding anything contained in the Code of Criminal Procedure, 1973, the proper officer may file an application to the appropriate Magistrate and such Magistrate shall proceed to recover from such person the amount specified thereunder as if it were a fine imposed by him."
+    },
+    {
+     "sub": "79(2)",
+     "t": "[Condensed] Where the terms of any bond or other instrument executed under this Act or the rules provide that an amount due may be recovered in the manner laid down in sub-section (1), it may be so recovered without prejudice to any other mode of recovery."
+    },
+    {
+     "sub": "79(3)",
+     "t": "[Condensed] Where any amount of tax, interest or penalty is payable under this Act and remains unpaid, the proper officer of State tax or Union territory tax, while recovering arrears under the State or UT Act, may recover it as if it were an arrear of State or UT tax and credit it to the Central Government's account."
+    },
+    {
+     "sub": "79(4)",
+     "t": "[Condensed] Where the amount recovered under the State or UT Act is less than the total due under this Act and that Act, the amount credited to the Central and State Governments is in proportion to the amounts due to each."
+    },
+    {
+     "sub": "Explanation",
+     "t": "For the purposes of this section, the word person shall include “distinct persons” as referred to in sub-section (4) or, as the case may be, sub-section (5) of section 25. [Inserted by the CGST (Amendment) Act, 2018, w.e.f. 1 February 2019]"
+    }
+   ],
+   "textNote": "Clauses (a), (b), (e), (f) and the opening words are reproduced for study; the remaining sub-clauses of clause (c), clause (d) and sub-sections (2)–(4) are condensed. The pending CGST (Amendment) Bill, 2026 is not reported to change s.79. Confirm the wording on the CBIC Taxinformation portal before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose and the precondition: an amount 'payable' that is 'not paid'",
+     "p": [
+      "Section 79 is purely machinery. It creates no liability; it enforces an amount that is already payable under some other provision — a demand confirmed under ss.73, 74, 74A, 76, 122, 129 or 130, interest under s.50, or self-assessed tax shown in a return but not paid (s.75(12)). The two jurisdictional facts are (i) a crystallised amount and (ii) non-payment within the time allowed.",
+      "Section 78 gives the taxpayer three months from service of the order to pay. Earlier recovery is possible only where the proper officer, 'in the interest of revenue', records reasons in writing. In a reply or writ, first test whether the 3-month window had expired, whether an early-recovery order with reasons exists, and whether an appeal with pre-deposit has triggered the deemed stay in s.107(7) or s.112(9)."
+     ]
+    },
+    {
+     "h": "2. No adjudication, no recovery — except admitted self-assessed tax",
+     "p": [
+      "The Andhra Pradesh HC in <i>Sona Enterprises</i> (19 Jan 2026) set aside garnishee recovery of interest on allegedly wrong use of ITC for RCM liability, because no order under s.73 or s.74 had quantified it. It held that s.75(12) — which lets the department recover directly — covers only tax that the taxpayer has itself admitted in a return and not paid, not disputed allegations. The Bombay HC in <i>BVG India</i> (5 Aug 2026) stayed DRC-13 notices for s.50 interest until the department decided the taxpayer's pending objections by a reasoned order, noting conflicting views on whether interest must be adjudicated.",
+      "<b>Practical reading:</b> where recovery is started on interest, mismatch figures or a DRC-01A/DRC-01C intimation without a final order, the strongest ground is the absence of an adjudicated, quantified demand. Interest on admitted, self-assessed tax paid late is the area where courts are most willing to allow direct recovery — <i>verify</i> the jurisdiction's line before conceding it."
+     ]
+    },
+    {
+     "h": "3. Garnishee notices under s.79(1)(c): who is a proper noticee",
+     "p": [
+      "Clause (c) reaches only a person from whom money <i>is due or may become due</i> to the defaulter, or who <i>holds money for or on account of</i> it. The Calcutta HC in <i>Jai Balaji Industries</i> (20 Jan 2026) ordered release of money credited by mistake to the defaulter's account: with no contract or debt between the payer and the defaulter, the money was not due to the defaulter and could not be held back for its tax. The Karnataka HC in <i>Ramms India</i> (19 Dec 2025) quashed a DRC-13 that took ₹24.73 lakh from a sister company's bank account merely because the two companies shared a director: separate corporate personality cannot be ignored without fraud, sham or a statutory basis.",
+      "The Karnataka HC, following its earlier decisions in <i>SJR Prime Corporation</i> and <i>Galaxy International</i>, also requires that an alleged garnishee be given notice and a chance to show that nothing is due before its account is attached. Clause (c) itself lets a noticee state on oath that nothing is due, while a payment made under the notice is a good discharge for the bank or customer, so the dispute should be raised promptly in writing with the proper officer."
+     ]
+    },
+    {
+     "h": "4. The electronic credit ledger and 'distinct persons'",
+     "p": [
+      "In <i>Shivam Metallurgicals</i> (reported 17 Dec 2026) a Division Bench of the Chhattisgarh HC upheld deduction of about ₹2.88 lakh from the taxpayer's electronic credit ledger to recover an unpaid assessed demand. It accepted that ITC is not 'money' under s.2(75), but held that ss.41 and 49 allow ledger credit to be used to pay output tax, so recovery under s.79 read with s.49 was valid. Note the limits: ITC cannot discharge interest, penalty, fees or RCM tax (s.49(4), (8)), and a ledger blocked under Rule 86A raises separate questions.",
+      "The Explanation extends 'person' to distinct persons under s.25(4)–(5). Dues of one GSTIN can therefore be recovered from money or goods of another registration of the same entity in another State. It does not extend to related companies, partners' personal accounts or directors — for those, look to ss.85–94 (transfer of business, directors of private companies, partners, legal representatives), which have their own conditions."
+     ]
+    },
+    {
+     "h": "5. Other modes and their safeguards",
+     "p": [
+      "<b>Set-off (a)</b> — against refunds or other money held by the proper officer or a specified officer (Rule 143); refunds may also be withheld under s.54(10). <b>Sale of goods (b)</b> — goods under the officer's control, sold by e-auction after DRC-10 (Rule 144); Rule 144A covers goods and conveyances detained under s.129. <b>Distraint (d)</b> — DRC-16 attachment, 30-day wait, then sale (Rules 147–154). <b>Land revenue (e)</b> — certificate in DRC-18 to the Collector (Rule 155). <b>Magistrate (f)</b> — recovery as a fine (Rule 156).",
+      "Section 80 allows payment in up to 24 monthly instalments (DRC-20, Rule 158) unless the amount is self-assessed tax shown in a return; one missed instalment makes the whole balance recoverable at once. Section 81 voids transfers made to defraud revenue after an amount becomes due, and s.82 makes tax a first charge on property, subject to the Insolvency and Bankruptcy Code."
+     ]
+    },
+    {
+     "h": "6. Interaction with appeals and s.83",
+     "p": [
+      "Filing an appeal with the pre-deposit (10% before the Appellate Authority; a further 10% before GSTAT) stays recovery of the balance under ss.107(7) and 112(9). Circular 224/18/2024-GST set out how recovery was to be handled after a first appeal while GSTAT was not yet functioning. Provisional attachment under s.83 is a different power: it protects revenue <i>during</i> proceedings and is governed by the strict reading in <i>Radha Krishan Industries</i> (SC, 2021). Officers sometimes use DRC-13 as a substitute for s.83 before a demand exists; that is a ground to challenge the action under s.79."
+     ]
+    },
+    {
+     "h": "7. Practical risk map",
+     "p": [
+      "Most writs in 2025–26 arise from (i) bank attachments for interest or mismatch amounts with no final order; (ii) attachments of accounts belonging to group companies, customers or wrongly credited payers; (iii) recovery started before the s.78 window ended, or after an appeal with pre-deposit; and (iv) orders served only by portal upload. Keep evidence of service dates, appeal and pre-deposit acknowledgments, and the account holder's identity ready, and write to the proper officer and the bank immediately when a DRC-13 is received."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Is this recovery action valid?",
+    "steps": [
+     {
+      "label": "Is there an amount payable under a final order or an admitted return?",
+      "ref": "ss.73/74/74A/76 · s.75(12)",
+      "fail": "No adjudicated or self-assessed amount → recovery premature (Sona Enterprises, AP HC 2026)"
+     },
+     {
+      "label": "Has the 3-month window under s.78 ended, or are written reasons recorded for early recovery?",
+      "ref": "s.78 and proviso",
+      "fail": "Recovery before time without reasons → challenge"
+     },
+     {
+      "label": "Is recovery stayed by an appeal with pre-deposit or an instalment order?",
+      "ref": "ss.107(7), 112(9) · s.80",
+      "fail": "Deemed stay → recovery of the balance barred"
+     },
+     {
+      "label": "Is the target the defaulter or its distinct person?",
+      "ref": "s.79 Explanation · s.25(4)–(5)",
+      "fail": "Sister company or director → not covered by s.79 alone (Ramms India, Kar HC)"
+     },
+     {
+      "label": "For a garnishee notice: does the noticee owe or hold money for the defaulter?",
+      "ref": "s.79(1)(c)(i) · Rule 145 · DRC-13",
+      "fail": "No debt or holding → notice invalid (Jai Balaji, Cal HC 2026)"
+     },
+     {
+      "label": "Was the noticee heard if it disputes the debt?",
+      "ref": "s.79(1)(c) · statement on oath",
+      "fail": "Attachment without hearing → set aside (Karnataka HC line)"
+     }
+    ],
+    "end": "Recovery may proceed by the chosen mode under s.79(1)(a)–(f) and Rules 143–156"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Section 79 in the High Courts, Dec 2025 – Dec 2026",
+     "events": [
+      {
+       "date": "19 Dec 2025",
+       "label": "Karnataka HC, Ramms India: no DRC-13 against a sister company for a common director",
+       "tone": "good"
+      },
+      {
+       "date": "19 Jan 2026",
+       "label": "AP HC, Sona Enterprises: no recovery of interest without adjudication; s.75(12) only for admitted tax",
+       "tone": "good"
+      },
+      {
+       "date": "20 Jan 2026",
+       "label": "Calcutta HC, Jai Balaji: mistaken credit is not money 'due' to the defaulter; release ordered",
+       "tone": "good"
+      },
+      {
+       "date": "5 Aug 2026",
+       "label": "Bombay HC, BVG India: garnishee action on s.50 interest stayed till objections decided",
+       "tone": "warn"
+      },
+      {
+       "date": "Nov 2026",
+       "label": "Karnataka HC, Santosh C J: demand and recovery orders set aside for a fresh hearing",
+       "tone": "good"
+      },
+      {
+       "date": "17 Dec 2026",
+       "label": "Chhattisgarh HC (DB), Shivam Metallurgicals: recovery from electronic credit ledger upheld",
+       "tone": "bad"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For the taxpayer"
+      ],
+      [
+       "bad",
+       "For the Revenue"
+      ],
+      [
+       "warn",
+       "Left open / interim"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Recovery modes under s.79(1): what each needs",
+     "cols": [
+      "Final, quantified amount needed?",
+      "Hits third parties?",
+      "Specific form"
+     ],
+     "rows": [
+      {
+       "label": "(a) Set-off from money held by officers",
+       "v": [
+        "yes",
+        "no",
+        "—"
+       ]
+      },
+      {
+       "label": "(b) Sale of goods under officer's control",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "(c) Garnishee notice to bank/debtor",
+       "v": [
+        "yes",
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "(d) Distraint and sale of property",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "(e) Certificate to Collector (land revenue)",
+       "v": [
+        "yes",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "(f) Application to Magistrate",
+       "v": [
+        "yes",
+        "no",
+        "—"
+       ]
+      }
+     ],
+     "note": "yes = ✔, no = ✘, — = no dedicated form. 'Final amount' reflects the High Court rulings listed; admitted self-assessed tax under s.75(12) can be recovered without a further order. Forms: DRC-10/11 (b), DRC-13/14 (c), DRC-16/17 (d), DRC-18 (e)."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 142(6)–(7)",
+     "title": "Order in DRC-07 and its effect",
+     "gist": "The order is uploaded in DRC-07 and the demand is posted in the electronic liability register; it is the starting point for recovery."
+    },
+    {
+     "ref": "Rule 143",
+     "title": "Recovery by deduction from money owed",
+     "gist": "The proper officer may require a specified officer to deduct the amount from money owed to the defaulter (Form DRC-09 for transfer of the request where needed)."
+    },
+    {
+     "ref": "Rule 144 / 144A",
+     "title": "Sale of goods; goods detained under s.129",
+     "gist": "Inventory, valuation and e-auction after notice in DRC-10; DRC-11 to the successful bidder. Rule 144A deals with goods and conveyances detained under s.129."
+    },
+    {
+     "ref": "Rule 145",
+     "title": "Recovery from a third person",
+     "gist": "Garnishee notice in DRC-13; the third person pays and gets a certificate in DRC-14. Courts read this with the noticee's right under s.79(1)(c) to state on oath that nothing is due."
+    },
+    {
+     "ref": "Rules 147–156",
+     "title": "Distraint, sale, land revenue and court routes",
+     "gist": "Distraint and attachment in DRC-16, auction in DRC-17, certificate to the Collector in DRC-18, application to the Magistrate in DRC-19."
+    },
+    {
+     "ref": "Rule 158",
+     "title": "Payment in instalments (s.80)",
+     "gist": "Application in DRC-20, order in DRC-21; up to 24 instalments; not for self-assessed tax; default in one instalment makes the balance payable at once."
+    },
+    {
+     "ref": "Rule 161",
+     "title": "Continuation of recovery after appeal",
+     "gist": "Where an order is modified in appeal, revision or other proceedings, the officer issues DRC-25 and continues recovery for the revised amount."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "CGST (Amendment) Act, 2018",
+     "date": "w.e.f. 01.02.2019",
+     "gist": "Inserted the Explanation to s.79 extending 'person' to distinct persons under s.25(4)–(5)."
+    },
+    {
+     "ref": "Circular 224/18/2024-GST",
+     "date": "11.07.2024",
+     "gist": "Guidelines on recovery of outstanding dues where the first appeal has been decided and the Appellate Tribunal was not yet functioning; relevant to the s.112 pre-deposit stay.",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-09/circular-no-224-2024.pdf"
+    },
+    {
+     "ref": "CGST (Amendment) Bill, 2026",
+     "date": "introduced 21.12.2026",
+     "gist": "Pending. As reported, it omits arrest powers in s.69 and narrows prosecution; no change to s.79 has been reported. Not yet law."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Shivam Metallurgicals Pvt. Ltd. v. Assistant Commissioner",
+     "court": "Chhattisgarh HC (Division Bench)",
+     "date": "reported 17.12.2026",
+     "cite": "2026 taxguru.in 21199",
+     "held": "Recovery of an unpaid assessed demand from the electronic credit ledger is permissible under s.79 read with ss.41 and 49, even though ITC is not 'money' under s.2(75). Verify the judgment date and any SLP.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Santosh C J v. Assistant Commissioner of Commercial Tax",
+     "court": "Karnataka HC",
+     "date": "reported 21.11.2026",
+     "cite": "",
+     "held": "Section 73 demand and recovery orders (based on MGNREGA data) set aside; taxpayer allowed to file documents and a reconciliation for a fresh decision.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "BVG India Ltd. v. Union of India",
+     "court": "Bombay HC",
+     "date": "05.08.2026",
+     "cite": "",
+     "held": "DRC-13 garnishee notices for s.50 interest for FY 2017-18 to 2021-22 stayed until the department decides the taxpayer's objections by a reasoned order; merits kept open given conflicting views.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Jai Balaji Industries Ltd. v. Assistant Commissioner of Sales Tax",
+     "court": "Calcutta HC",
+     "date": "20.01.2026",
+     "cite": "",
+     "held": "Money credited by mistake to a defaulter's bank account is not money due to or held for the defaulter; retention under s.79(1)(c)(i) was arbitrary; bank directed to release it.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sona Enterprises v. Assistant Commissioner of Central Tax, Visakhapatnam",
+     "court": "Andhra Pradesh HC",
+     "date": "19.01.2026",
+     "cite": "",
+     "held": "Recovery of tax or interest requires a quantified demand from an adjudication order after notice and hearing; s.75(12) covers only admitted, unpaid self-assessed tax; interest recovered from the bank ordered to be refunded.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Ramms India Pvt. Ltd. v. Deputy Commissioner of Commercial Taxes",
+     "court": "Karnataka HC",
+     "date": "19.12.2025",
+     "cite": "",
+     "held": "DRC-13 against a separate company sharing one director with the defaulter quashed and refund directed; corporate veil not lifted without fraud or statutory basis; garnishee must be heard before attachment.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Radha Krishan Industries v. State of Himachal Pradesh",
+     "court": "Supreme Court",
+     "date": "20.04.2021",
+     "cite": "(2021) 6 SCC 771",
+     "held": "Provisional attachment under s.83 is a drastic power to be used strictly, on tangible material and with the statutory safeguards; relevant where s.79 recovery is used before a demand exists.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "DRC-07",
+     "use": "Summary of the order creating the demand; the basis for recovery."
+    },
+    {
+     "form": "DRC-13 / DRC-14",
+     "use": "Garnishee notice to a bank, debtor or other third person, and the certificate issued on payment."
+    },
+    {
+     "form": "DRC-10 / DRC-11 / DRC-12",
+     "use": "Auction notice, notice to the successful bidder and sale certificate for goods or property."
+    },
+    {
+     "form": "DRC-16 / DRC-17",
+     "use": "Attachment and distraint of movable or immovable property; auction notice."
+    },
+    {
+     "form": "DRC-18",
+     "use": "Certificate to the Collector for recovery as arrears of land revenue."
+    },
+    {
+     "form": "DRC-20 / DRC-21",
+     "use": "Application and order for payment in instalments under s.80."
+    },
+    {
+     "form": "DRC-25",
+     "use": "Continuation of recovery for an amount revised in appeal or revision."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Chhattisgarh HC upholds GST recovery from electronic credit ledger balance",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "17 Dec 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/chhattisgarh-hc-upholds-gst-recovery-electronic-credit-ledger-balance.html",
+     "gist": "Case note on Shivam Metallurgicals: the taxpayer argued ledger credit is not money; the Bench relied on ss.41 and 49 to allow the deduction."
+    },
+    {
+     "title": "Karnataka HC quashes GST demand orders and recovery notices, grants fresh hearing",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "21 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/karnataka-hc-quashes-gst-demand-orders-recovery-notices-grants-fresh-hearing.html",
+     "gist": "Report on Santosh C J, where notices handled by an accountant never reached the taxpayer and recovery had already been made."
+    },
+    {
+     "title": "Recovery from third parties permissible only where money is owed or held: Calcutta HC",
+     "author": "editorial",
+     "source": "Taxo.online",
+     "date": "31 Jan 2026",
+     "url": "https://taxo.online/latest-news/31-01-2026-recovery-from-third-parties-is-permissible-only-where-the-third-party-owes-money-to-or-holds-money-on-behalf-of-the-defaulting-taxable-person-section-791ci-cannot-be-mechanically/",
+     "gist": "Summary of Jai Balaji: a wrongly credited remittance could not be frozen to recover the account holder's tax."
+    },
+    {
+     "title": "Interest not automatically recoverable where ITC use is disputed; adjudication mandatory: AP HC",
+     "author": "editorial",
+     "source": "Taxo.online",
+     "date": "27 Jan 2026",
+     "url": "https://taxo.online/latest-news/27-01-2026-interest-is-not-automatically-recoverable-in-cases-involving-alleged-wrong-utilisation-of-itc-adjudication-is-mandatory-andhra-pradesh-high-court/",
+     "gist": "Summary of Sona Enterprises on the limits of s.75(12) and garnishee recovery of interest."
+    },
+    {
+     "title": "CBIC issues guidelines for recovery of outstanding dues where first appeal has been disposed of",
+     "author": "Taxmann editorial",
+     "source": "Taxmann",
+     "date": "2024",
+     "url": "https://taxmann.com/post/blog/cbic-issued-guidelines-for-recovery-of-outstanding-dues-in-cases-wherein-first-appeal-has-been-disposed-of",
+     "gist": "Explains Circular 224/18/2024-GST and how pre-deposit for the Tribunal stage stayed recovery."
+    }
+   ],
+   "checklist": [
+    "On receiving a DRC-13 or bank freeze, identify the underlying order (DRC-07) and its date of service; if there is none, object in writing at once.",
+    "Check the s.78 three-month window and ask for the written reasons if recovery started earlier.",
+    "If an appeal is filed with pre-deposit, send the acknowledgment to the proper officer and the bank; recovery of the balance is stayed.",
+    "Where the account holder is not the defaulter (group company, customer, wrongly credited payer), file a statement on oath under s.79(1)(c) and seek release.",
+    "For interest-only recovery, test whether the interest was adjudicated or relates to admitted, self-assessed tax.",
+    "Consider an instalment application under s.80 (DRC-20) for adjudicated demands before the bank acts.",
+    "Watch the electronic credit ledger: after Shivam Metallurgicals, an unpaid demand may be adjusted against it in Chhattisgarh and possibly elsewhere."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information portal — CGST Act, 2017",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "Circular 224/18/2024-GST (GST Council PDF)",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-09/circular-no-224-2024.pdf"
+    },
+    {
+     "t": "Taxo.online — Karnataka HC, Ramms India (common director)",
+     "url": "https://taxo.online/latest-news/06-01-2025-gst-recovery-proceedings-under-section-79-cannot-be-used-as-a-shortcut-to-recover-dues-from-third-party-companies-merely-because-of-common-directors-karnataka-high-court/"
+    },
+    {
+     "t": "Taxo.online — Bombay HC, BVG India (interest and garnishee)",
+     "url": "https://taxo.online/latest-news/07-08-2026/"
+    }
+   ]
+  },
+  {
+   "id": "it-135",
+   "date": "2026-12-23",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "135",
+   "title": "Deduction in respect of certain donations for scientific research or rural development",
+   "chapter": "Chapter VIII — Deductions to be made in computing total income",
+   "old1961": "Section 80GGA of the Income-tax Act, 1961 (clauses for scientific, social-science and statistical research), with the Explanation to s.35(1)(ii) on withdrawal of approval. The rural-development heads of s.80GGA are not carried over, though the heading still mentions them. We found no ruling on s.135 yet. The case law below was decided under ss.80GGA and 35(1)(ii) and is carried over on that basis.",
+   "tags": [
+    "s.80GGA",
+    "Research donations",
+    "Approved institutions",
+    "Cash limit ₹2,000",
+    "Form 113/114",
+    "Bogus donations",
+    "Old regime only"
+   ],
+   "summary": "A 100% deduction for individuals and others with no business or professional income who donate to approved research associations, universities, colleges or institutions for scientific research, or for social-science or statistical research. Cash donations above ₹2,000 are not deductible, the claim depends on the donee's statement to the Department, and later withdrawal of the donee's approval does not by itself defeat the donor. It is available only under the old regime. Most litigation is about donations to institutions later found to be returning money in cash.",
+   "glance": [
+    {
+     "k": "Who can claim",
+     "v": "Any assessee whose gross total income has no business or professional income"
+    },
+    {
+     "k": "Eligible donees",
+     "v": "Research associations, universities, colleges or institutions approved under s.45(3)(a)(i) (scientific) or (ii) (social science / statistical)"
+    },
+    {
+     "k": "Amount",
+     "v": "100% of the sum paid in the tax year; no qualifying limit"
+    },
+    {
+     "k": "Cash",
+     "v": "No deduction for cash donations above ₹2,000 (s.135(2)(b))"
+    },
+    {
+     "k": "Proof",
+     "v": "Allowed on the basis of the donee's statement (Form 113, Rule 190); donor certificate in Form 114"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.80GGA(2)(a) and (aa); rural-development clauses dropped; new regime (s.202) gives no deduction"
+    }
+   ],
+   "text": [
+    {
+     "sub": "135(1)",
+     "t": "[Paraphrased] In computing the total income of an assessee, a deduction is allowed of any sum paid in the tax year to— (a) a research association which has as its object the undertaking of scientific research, or a university, college or other institution approved under section 45(3)(a)(i), to be used for scientific research; or (b) a research association which has as its object the undertaking of research in social science or statistical research, or a university, college or other institution approved under section 45(3)(a)(ii), to be used for research in social science or statistical research."
+    },
+    {
+     "sub": "135(2)",
+     "t": "[Paraphrased] No deduction is allowed under sub-section (1)— (a) where the gross total income of the assessee includes income chargeable under the head “Profits and gains of business or profession”; or (b) in respect of any sum exceeding two thousand rupees, unless it is paid by any mode other than cash."
+    },
+    {
+     "sub": "135(3)",
+     "t": "[Paraphrased] The deduction under sub-section (1)(a) or (b) is not to be denied merely because, after the payment, the approval granted to the association, university, college or other institution has been withdrawn."
+    },
+    {
+     "sub": "135(4)",
+     "t": "[Paraphrased] The deduction is allowed on the basis of the information about the sum paid that the payee furnishes to the prescribed income-tax authority (or authorised person), subject to verification in accordance with the risk management strategy formulated by the Board."
+    },
+    {
+     "sub": "135(5)",
+     "t": "[Paraphrased] Where a deduction for any sum is claimed and allowed under this section for any tax year, no deduction for that sum is allowed under any other provision of this Act for the same or any other tax year."
+    }
+   ],
+   "textNote": "The section is paraphrased from the official text on the Income Tax Department's site; the official page could not be reproduced verbatim. Check the exact wording at incometaxindia.gov.in before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a research-donation deduction for non-business taxpayers",
+     "p": [
+      "Businesses that donate to approved research bodies get their deduction in computing business income (s.45 of the 2025 Act, successor to s.35(1)(ii) and (iii)). Section 135 gives the same relief to everyone else — salaried individuals, investors, landlords, HUFs and companies with no business income — by deducting the donation from total income. That is why s.135(2)(a) excludes any assessee whose gross total income includes business or professional income: such a taxpayer must use s.45, not s.135.",
+      "<b>Old to new:</b> s.80GGA allowed donations for scientific research, social-science or statistical research, rural development programmes (s.35CCA), eligible projects (s.35AC), and certain funds. Section 135 keeps only the two research heads. Donations to rural-development bodies and funds no longer have a deduction under this section; check whether s.133 (the s.80G successor) covers the donee instead."
+     ]
+    },
+    {
+     "h": "2. Eligible donees: approval under s.45(3)",
+     "p": [
+      "The deduction depends on the donee's approval under s.45(3)(a)(i) or (ii). The Department publishes lists of approved institutions on incometaxindia.gov.in; check the donee's approval number, period of validity and the kind of research before paying, and get the Form 114 certificate afterwards.",
+      "<b>Withdrawn approvals.</b> Section 135(3) carries over the Explanation to s.35(1)(ii): withdrawal of approval after the payment does not by itself defeat the donor. Mumbai ITAT benches applied this in a long line of cases involving Herbicure Healthcare Bio-Herbal Research Foundation, whose approval was withdrawn after a survey — for example <i>Crescent Organics</i> (14 Dec 2020), <i>Ashitkumar Gunvantrai Shah</i> (21 Nov 2024) and <i>Gunvantrai Dipchand Shah</i> (24 Mar 2026). The Mumbai ITAT applied the same reasoning under s.80GGA in <i>Rabi Narayan Bastia</i> (2024) for a trust approved under s.35AC."
+     ]
+    },
+    {
+     "h": "3. The genuineness exception: accommodation donations",
+     "p": [
+      "Section 135(3) protects a <i>genuine</i> donor; it does not protect a sham. Where search or survey material and the donee's own statements show that cheque donations were returned in cash after a commission, tribunals have upheld disallowance. In a ruling reported on 13 Feb 2026, the Mumbai ITAT sustained the disallowance of a ₹1 lakh s.80GGA claim for a donation to Navjeevan Charitable Trust, holding that a trustee's admission of cash returns shifted the burden to the donor and that payment by cheque alone did not prove genuineness. The Madras HC in <i>Krupa Trading Co.</i> (reported May 2020) upheld a remand to the Assessing Officer where the donee's founder had stated that the donation was returned.",
+      "The underlying tests come from the Supreme Court's rulings on genuineness — <i>CIT v. Durga Prasad More</i> (1971) and <i>Sumati Dayal v. CIT</i> (1995): the tax authorities may look at surrounding circumstances and human probabilities. In defence, donors have succeeded where the statements were general, not specific to them, were later retracted, or were used without giving the donor a chance to cross-examine."
+     ]
+    },
+    {
+     "h": "4. Cash limit and proof through the donee's statement",
+     "p": [
+      "Cash donations above ₹2,000 are not deductible at all — not even up to ₹2,000 of a larger cash payment. Pay by bank transfer, cheque or another traceable mode.",
+      "Section 135(4) continues the approach of s.80GGA(2A), inserted in 2020: the claim is allowed on the basis of the information the donee files. Under the Income-tax Rules, 2026, the donee files a statement of donations in Form 113 under Rule 190(2) by 31 May after the tax year, and issues the donor a certificate in Form 114 under Rule 190(7). These replace Forms 10BD and 10BE. If the donation is missing from the donor's AIS, the claim is likely to be cut at processing, so follow up with the donee before filing."
+     ]
+    },
+    {
+     "h": "5. Regime choice and no double deduction",
+     "p": [
+      "Section 135 is a Chapter VIII deduction, so it is lost under the default new regime in s.202, as s.80GGA was under s.115BAC. Before advising a client to donate for tax reasons, compare total tax under both regimes. Section 135(5) bars claiming the same payment again under any other provision, such as s.133, in any tax year."
+     ]
+    },
+    {
+     "h": "6. Transition and practical risk",
+     "p": [
+      "For donations made up to 31 March 2026 (tax year 2025-26 and earlier), s.80GGA and its rural-development heads still apply under the savings in s.536. From tax year 2026-27, only s.135 applies. Many reassessment notices for old years still concern donations to institutions later found to be bogus; the strongest defences are evidence of a genuine payment, the protection now in s.135(3), and procedural fairness in the use of third-party statements."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can the donor claim s.135?",
+    "steps": [
+     {
+      "label": "Has the assessee opted out of the new regime?",
+      "ref": "s.202",
+      "fail": "New regime → no Chapter VIII deduction"
+     },
+     {
+      "label": "Is there no business or professional income in gross total income?",
+      "ref": "s.135(2)(a)",
+      "fail": "Business income → claim under s.45 instead"
+     },
+     {
+      "label": "Is the donee approved under s.45(3)(a)(i) or (ii) at the time of payment?",
+      "ref": "s.135(1)",
+      "fail": "Not approved → no deduction (later withdrawal is protected by s.135(3))"
+     },
+     {
+      "label": "Was the payment made in a non-cash mode if above ₹2,000?",
+      "ref": "s.135(2)(b)",
+      "fail": "Cash above ₹2,000 → no deduction"
+     },
+     {
+      "label": "Has the donee filed Form 113 and issued Form 114?",
+      "ref": "s.135(4) · Rule 190",
+      "fail": "Not in AIS → claim likely cut at processing"
+     },
+     {
+      "label": "Is the donation genuine (no cash return)?",
+      "ref": "Durga Prasad More · Sumati Dayal",
+      "fail": "Accommodation entry → disallowance and possible penalty"
+     }
+    ],
+    "end": "Deduct 100% of the sum paid from total income for the tax year"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Research-donation claims in the courts and tribunals",
+     "events": [
+      {
+       "date": "May 2020",
+       "label": "Madras HC, Krupa Trading: remand upheld where the donee's founder said the donation was returned",
+       "tone": "warn"
+      },
+      {
+       "date": "14 Dec 2020",
+       "label": "ITAT Mumbai, Crescent Organics: deduction allowed despite later withdrawal of Herbicure's approval",
+       "tone": "good"
+      },
+      {
+       "date": "21 Nov 2024",
+       "label": "ITAT Mumbai, Ashitkumar Gunvantrai Shah: Herbicure donation allowed",
+       "tone": "good"
+      },
+      {
+       "date": "Feb 2026",
+       "label": "ITAT Mumbai (reported 13 Feb): s.80GGA claim for a donation returned in cash disallowed",
+       "tone": "bad"
+      },
+      {
+       "date": "24 Mar 2026",
+       "label": "ITAT Mumbai, Gunvantrai Dipchand Shah: 175% deduction for a Herbicure donation upheld",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Section 135 of the 2025 Act in force; rural-development heads dropped",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For the donor"
+      ],
+      [
+       "bad",
+       "For the Revenue"
+      ],
+      [
+       "warn",
+       "Remanded"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "What s.80GGA covered and what s.135 keeps",
+     "cols": [
+      "s.80GGA (1961)",
+      "s.135 (2025)"
+     ],
+     "rows": [
+      {
+       "label": "Scientific research (approved association / university)",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Social-science or statistical research",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Rural development programmes (s.35CCA)",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Eligible projects or schemes (s.35AC)",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Rural development / urban poverty funds",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Cash above ₹2,000 allowed",
+       "v": [
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Available under the new regime",
+       "v": [
+        "no",
+        "no"
+       ]
+      }
+     ],
+     "note": "yes = ✔, no = ✘. Based on the text of both provisions as published; s.35AC deductions had in any case stopped from AY 2018-19 under the 1961 Act."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.80GGA(1) and (2)(a)",
+     "new": "s.135(1)(a)",
+     "note": "Scientific research; approval now under s.45(3)(a)(i)"
+    },
+    {
+     "old": "s.80GGA(2)(aa)",
+     "new": "s.135(1)(b)",
+     "note": "Social-science or statistical research; s.45(3)(a)(ii)"
+    },
+    {
+     "old": "s.80GGA(2)(b), (bb), (c), (cc), (cca)",
+     "new": "No equivalent",
+     "note": "Rural development, eligible projects and funds dropped"
+    },
+    {
+     "old": "s.80GGA(1), no deduction with business income",
+     "new": "s.135(2)(a)",
+     "note": "Same exclusion"
+    },
+    {
+     "old": "s.80GGA, cash limit ₹2,000",
+     "new": "s.135(2)(b)",
+     "note": "Unchanged"
+    },
+    {
+     "old": "Explanation to s.35(1)(ii)",
+     "new": "s.135(3)",
+     "note": "Withdrawal of approval does not defeat the donor"
+    },
+    {
+     "old": "s.80GGA(2A)",
+     "new": "s.135(4)",
+     "note": "Allowed on the donee's statement"
+    },
+    {
+     "old": "s.80GGA(3)",
+     "new": "s.135(5)",
+     "note": "No double deduction"
+    },
+    {
+     "old": "Rule 18AB, Forms 10BD / 10BE",
+     "new": "Rule 190, Forms 113 / 114",
+     "note": "Donee statement and donor certificate"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 190(2), Income-tax Rules, 2026",
+     "title": "Statement of donations (Form 113)",
+     "gist": "The donee files a statement of donations received, by 31 May after the tax year; this is the information on which s.135(4) allows the claim."
+    },
+    {
+     "ref": "Rule 190(7), Income-tax Rules, 2026",
+     "title": "Certificate to the donor (Form 114)",
+     "gist": "The donee issues each donor a certificate of the amount reported; keep it with the claim."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 22/2026",
+     "date": "20.03.2026",
+     "gist": "Income-tax Rules, 2026, including Rule 190 and Forms 113 and 114."
+    },
+    {
+     "ref": "Income Tax Department — FAQs on Forms 113 and 114",
+     "date": "2026",
+     "gist": "Explains that Forms 113 and 114 replace the donation statement and certificate formerly filed under s.80G(5) and s.35(1A) of the 1961 Act, with the 31 May due date.",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-113-114-faqs"
+    }
+   ],
+   "cases": [
+    {
+     "name": "ACIT v. Gunvantrai Dipchand Shah",
+     "court": "ITAT Mumbai",
+     "date": "24.03.2026",
+     "cite": "ITA No. 5565/Mum/2025; CO No. 291/Mum/2025",
+     "held": "Following coordinate benches, a ₹5 lakh donation to Herbicure Healthcare Bio-Herbal Research Foundation qualified for the 175% deduction under s.35(1)(ii) for AY 2011-12 despite later withdrawal of approval; Revenue's appeal dismissed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "ITAT Mumbai — Navjeevan Charitable Trust donation (s.80GGA)",
+     "court": "ITAT Mumbai",
+     "date": "reported 13.02.2026",
+     "cite": "AY 2010-11 (parties not named in the report — verify)",
+     "held": "Disallowance of a ₹1 lakh s.80GGA claim upheld: search material and a trustee's admission that cheque donations were returned in cash shifted the burden to the donor; payment by cheque alone was not enough.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "ACIT v. Ashitkumar Gunvantrai Shah",
+     "court": "ITAT Mumbai",
+     "date": "21.11.2024",
+     "cite": "ITA No. 1914/Mum/2024; CO No. 112/Mum/2024",
+     "held": "Herbicure donation allowed for AY 2014-15; later withdrawal of the donee's approval did not defeat the donor.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Rabi Narayan Bastia v. DCIT",
+     "court": "ITAT Mumbai",
+     "date": "2024",
+     "cite": "[2024] 205 ITD 114",
+     "held": "s.80GGA deduction for a donation to a trust approved under s.35AC at the time of payment allowed for AY 2010-11; later withdrawal of approval did not invalidate the claim.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Crescent Organics Pvt. Ltd. v. DCIT",
+     "court": "ITAT Mumbai",
+     "date": "14.12.2020",
+     "cite": "ITA Nos. 1252 and 1253/Mum/2019",
+     "held": "Herbicure donations for AYs 2011-12 and 2012-13 allowed; relied on in later Mumbai rulings.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Krupa Trading Co. v. ITO",
+     "court": "Madras HC",
+     "date": "reported 01.05.2020",
+     "cite": "2020 taxguru.in 583",
+     "held": "Upheld the Tribunal's remand to the Assessing Officer of a s.35(1)(ii) donation to Herbicure, where the donee's founder had stated on oath that the donation was returned.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sumati Dayal v. CIT",
+     "court": "Supreme Court",
+     "date": "1995",
+     "cite": "214 ITR 801",
+     "held": "Apparent transactions may be tested against surrounding circumstances and human probabilities; the basis for disallowing accommodation donations.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Durga Prasad More",
+     "court": "Supreme Court",
+     "date": "1971",
+     "cite": "82 ITR 540",
+     "held": "Tax authorities are entitled to look into the reality behind self-serving recitals and documents.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 113",
+     "use": "Donee's statement of donations received in the tax year (Rule 190(2)), due by 31 May."
+    },
+    {
+     "form": "Form 114",
+     "use": "Certificate issued by the donee to the donor (Rule 190(7)); supports the s.135 claim."
+    },
+    {
+     "form": "ITR for tax year 2026-27 (old regime)",
+     "use": "Claim under s.135 with the donee's PAN, approval and amount; AIS should show the donation."
+    }
+   ],
+   "articles": [
+    {
+     "title": "₹5 Lakh Herbicure Donation: ITAT Mumbai upholds 175% deduction for AY 2011–12",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "6 Dec 2026",
+     "url": "https://taxguru.in/income-tax/rs-5-lakh-herbicure-donation-itat-mumbai-upholds-175-percent-deduction-ay-2011-12.html",
+     "gist": "Case note on Gunvantrai Dipchand Shah, showing how Mumbai benches continue to follow earlier Herbicure rulings when the Revenue cites no contrary authority."
+    },
+    {
+     "title": "ITAT upholds disallowance of donations that were part of cash-return accommodation",
+     "author": "Meetu Kumari",
+     "source": "StudyCafe",
+     "date": "13 Feb 2026",
+     "url": "https://studycafe.in/itat-upholds-disallowance-of-donations-that-were-part-of-cash-return-accommodation-409919.html",
+     "gist": "Report on a s.80GGA disallowance where a trustee admitted returning cheque donations in cash, and why the donor's cheque payment was not enough."
+    },
+    {
+     "title": "Rule 190 of Income-tax Rules 2026 — donation statement in Form 113 and certificate in Form 114",
+     "author": "Yogesh Sharma",
+     "source": "TaxClue",
+     "date": "5 Sep 2026",
+     "url": "https://taxclue.in/blog/rule-190-income-tax-rules-2026-donation-statement-form-113-114",
+     "gist": "Explains the new donee statement and donor certificate and their 31 May due date."
+    },
+    {
+     "title": "Section 35(1)(ii) donation: HC remands matter back to AO to check capacity of donor",
+     "author": "Prapti Raut",
+     "source": "TaxGuru",
+     "date": "1 May 2020",
+     "url": "https://taxguru.in/income-tax/section-351ii-donation-hc-remands-matter-back-to-ao-to-check-capacity-of-donor.html",
+     "gist": "Report on Krupa Trading, where the Madras HC let a remand stand because of the donee founder's statement about returned money."
+    }
+   ],
+   "checklist": [
+    "Confirm the client has opted for the old regime and has no business or professional income; otherwise s.135 is not available.",
+    "Verify the donee's approval under s.45(3)(a)(i) or (ii), its validity period and the type of research before payment.",
+    "Never pay more than ₹2,000 in cash; use a traceable mode.",
+    "Obtain Form 114 and check that the donation appears in the AIS before filing the return.",
+    "Keep the payment trail, approval copy and any correspondence with the donee for at least the reassessment period.",
+    "In reassessments over donations to blacklisted bodies, demand the specific evidence relied on and cross-examination, and plead the protection now in s.135(3).",
+    "For donations to rural-development bodies from tax year 2026-27, check s.133 instead — s.135 no longer covers them.",
+    "For tax year 2025-26 and earlier, apply s.80GGA under the s.536 savings."
+   ],
+   "sources": [
+    {
+     "t": "Income-tax Act, 2025 — Section 135 (official)",
+     "url": "https://www.incometaxindia.gov.in/w/section-135-93"
+    },
+    {
+     "t": "Income-tax Act, 1961 — Section 80GGA (official)",
+     "url": "https://www.incometaxindia.gov.in/w/section-80gga-46"
+    },
+    {
+     "t": "FAQs on Forms 113 and 114 (Income Tax Department)",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-113-114-faqs"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://incometaxindia.gov.in/income-tax-act-2025"
+    },
+    {
+     "t": "Income-tax Rules, 2026",
+     "url": "https://incometaxindia.gov.in/income-tax-rule-2026"
+    }
+   ]
   }
  ],
  "updates": [
@@ -30840,11 +31828,34 @@
      "url": "https://a2ztaxcorp.net/cbdt-authorises-sharing-of-income-tax-data-with-epfo-to-strengthen-verification-of-provident-fund-tax-exemptions"
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Chhattisgarh HC, Division Bench (Shivam Metallurgicals Pvt. Ltd. v. Assistant Commissioner, reported 17 Dec 2026): recovery of an unpaid assessed demand by deduction from the electronic credit ledger upheld under s.79 read with ss.41 and 49, though ITC is not 'money' under s.2(75).",
+     "url": "https://taxguru.in/goods-and-service-tax/chhattisgarh-hc-upholds-gst-recovery-electronic-credit-ledger-balance.html"
+    },
+    {
+     "t": "GSTAT Dehradun State Bench (reported 22 Dec 2026; parties not named — verify): perpetual, non-terminable leases of Mega Food Park industrial plots for a lump sum, with no periodic rent, treated as sale of land under Schedule III entry 5; ₹4.22 crore demand quashed.",
+     "url": "https://www.jurishour.in/gst/no-gst-non-terminable-industrial-land-lease/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Income Tax Department e-mail campaign (reported 22 Dec 2026): taxpayers whose returns do not match AIS data are being asked to review and file revised returns by 31 Dec 2026.",
+     "url": "https://www.jurishour.in/direct-tax/income-tax-itr-ais-mismatches-taxpayer-revised-returns/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "79",
    "83",
    "107",
    "112",
@@ -30860,7 +31871,6 @@
    "171"
   ],
   "IT": [
-   "135",
    "136",
    "138",
    "139",
