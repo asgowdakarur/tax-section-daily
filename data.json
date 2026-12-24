@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-23",
+ "lastUpdated": "2026-12-24",
  "entries": [
   {
    "id": "gst-16",
@@ -30898,6 +30898,962 @@
      "url": "https://incometaxindia.gov.in/income-tax-rule-2026"
     }
    ]
+  },
+  {
+   "id": "gst-83",
+   "date": "2026-12-24",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "83",
+   "title": "Provisional attachment to protect revenue in certain cases",
+   "chapter": "Chapter XV — Demands and Recovery",
+   "tags": [
+    "Provisional attachment",
+    "Bank freeze",
+    "DRC-22",
+    "Rule 159",
+    "One-year lapse",
+    "Radha Krishan",
+    "s.122(1A)",
+    "GSTAT appeal (Bill 2026)"
+   ],
+   "summary": "Once proceedings under Chapter XII, XIV or XV have started, the Commissioner may provisionally attach any property, including bank accounts, of the taxable person or of a beneficiary covered by s.122(1A), if he forms an opinion that this is needed to protect revenue. The attachment lapses automatically one year after the order and cannot be renewed. Courts treat the power as draconian: the opinion must rest on tangible material, the order must show the reasons, and objections under Rule 159(5) must be heard. In 2026 High Courts quashed many mechanical or overstayed bank freezes. The CGST (Amendment) Bill, 2026 proposes a direct appeal to the GSTAT against s.83(1) orders.",
+   "glance": [
+    {
+     "k": "Trigger",
+     "v": "Initiation of any proceeding under Chapter XII (assessment), XIV (inspection, search, summons, audit) or XV (demands and recovery); w.e.f. 01.01.2022"
+    },
+    {
+     "k": "Who decides",
+     "v": "The Commissioner with jurisdiction over the taxable person (Sidhivinayak Chemtech, Del HC DB 2023); delegable only as the Act allows"
+    },
+    {
+     "k": "Whose property",
+     "v": "The taxable person, or a person in s.122(1A) who retains the benefit of, or causes, the specified offences"
+    },
+    {
+     "k": "Test",
+     "v": "Opinion, formed on tangible material, that attachment is necessary to protect revenue (Radha Krishan Industries, SC 2021)"
+    },
+    {
+     "k": "Duration",
+     "v": "Ceases one year after the s.83(1) order (s.83(2)); no renewal or fresh attachment on the same material (Kesari Nandan Mobile, SC 2025 — verify)"
+    },
+    {
+     "k": "Remedy",
+     "v": "Objection in DRC-22A within 7 days with hearing (Rule 159(5)); writ; proposed appeal to GSTAT under amended s.112(1) (Bill No. 163 of 2026, not yet law)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "83(1)",
+     "t": "Where, after the initiation of any proceeding under Chapter XII, Chapter XIV or Chapter XV, the Commissioner is of the opinion that for the purpose of protecting the interest of the Government revenue it is necessary so to do, he may, by order in writing, attach provisionally, any property, including bank account, belonging to the taxable person or any person specified in sub-section (1A) of section 122, in such manner as may be prescribed."
+    },
+    {
+     "sub": "83(2)",
+     "t": "Every such provisional attachment shall cease to have effect after the expiry of a period of one year from the date of the order made under sub-section (1)."
+    }
+   ],
+   "textNote": "Text as substituted by the Finance Act, 2021 with effect from 01.01.2022; before that the power arose only during proceedings under ss.62, 63, 64, 67, 73 or 74. Confirm the wording on the CBIC Tax Information portal before quoting. The CGST (Amendment) Bill, 2026 (Bill No. 163, introduced in the Lok Sabha in December 2026) does not change s.83 itself; clause 26 would add orders under s.83(1) to the orders appealable to the Appellate Tribunal under s.112(1). The procedure is in Rule 159, which is summarised below rather than reproduced.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a pre-adjudication safeguard, not a recovery tool",
+     "p": [
+      "Section 83 lets the Department secure assets <i>before</i> any demand is quantified, so that a taxpayer under investigation cannot dissipate them. Recovery proper (s.79) needs an amount that is payable and unpaid; s.83 needs only a pending proceeding and a reasoned apprehension. Because it bites before liability is fixed, the Supreme Court in <b>Radha Krishan Industries v. State of H.P.</b> (2021) called it draconian and insisted on strict compliance.",
+      "<b>Practical reading:</b> s.83 cannot be used to collect a confirmed demand. Once a demand is confirmed, the Department must move to s.79 after the s.78 window; a bank freeze kept alive under s.83 after adjudication is open to challenge."
+     ]
+    },
+    {
+     "h": "2. The trigger: 'after the initiation of any proceeding'",
+     "p": [
+      "Since 01.01.2022 the trigger is any proceeding under Chapter XII (ss.59–64), Chapter XIV (ss.67–72) or Chapter XV (ss.73–84). A search or inspection under s.67 or a summons under s.70 is enough; a show cause notice is not needed. Courts still ask for some formal step — an authorisation, a summons or a notice — dated before the attachment order. If the record shows nothing pending against the person whose account is frozen, the order fails at the threshold.",
+      "In <b>Mohammed Kamran v. ADG, DGGI</b> (Kar HC, reported May 2026) the plea that State proceedings barred Central action under s.6(2)(b) failed because no State show cause notice was produced. Keep the overlap argument for cases where you can prove the earlier State proceeding."
+     ]
+    },
+    {
+     "h": "3. The opinion: necessity, tangible material, live link",
+     "p": [
+      "<b>Radha Krishan</b> requires (i) the Commissioner's own opinion, not borrowed satisfaction; (ii) tangible material showing that, without attachment, revenue cannot be protected; and (iii) a live link between that material and the opinion. Pendency of an investigation, the size of the alleged evasion, or a fake-ITC alert are not enough by themselves. The order must show why the person is likely to defeat recovery.",
+      "2026 rulings apply this firmly. The Bombay HC in <b>Nivara Infradevelopers</b> quashed attachments where the pre-intimation and bank orders issued the same day with no recorded opinion, and (as reported) imposed personal costs of ₹25,000 on the officer. The Gauhati HC in <b>Shri Petro Chemical Mercantile</b> de-froze a DGGI attachment as mechanical. In <b>1Pay Mobileware</b> the Bombay HC (as reported) held that merchant escrow funds held by a payment aggregator were not its property and that vague allegations could not support the freeze. Against that, the Gujarat HC in <b>Buckbox Infotech</b> upheld a freeze on a payment intermediary that had not verified its online-gaming client."
+     ]
+    },
+    {
+     "h": "4. Whose property: the taxable person and s.122(1A) beneficiaries",
+     "p": [
+      "Attachment is limited to property 'belonging to' the taxable person or a s.122(1A) person — one who retains the benefit of, and at whose instance, transactions under s.122(1)(i), (ii), (vii) or (ix) are conducted. Directors, relatives, sister concerns or customers are outside s.83 unless the order records material bringing them within s.122(1A). In <b>Sidhivinayak Chemtech</b> (Del HC DB 2023) s.122(1A) did not help because nothing showed the petitioner retained the benefit.",
+      "Money held in trust or escrow for others, and the second account frozen only because it shares a PAN (see <b>Shagun Goel</b>, Del HC 2026), are typical cases where the property does not 'belong to' the noticee or no separate order covers it. Check each account against a separate DRC-22."
+     ]
+    },
+    {
+     "h": "5. The one-year limit: automatic lapse, no renewal",
+     "p": [
+      "Section 83(2) is self-operating. The attachment ends one year after the order, whether or not proceedings are over and whether or not the Department communicates the lapse. The Supreme Court in <b>Kesari Nandan Mobile</b> (2025, as reported) held that a fresh order after expiry cannot be used to renew the attachment. In 2026 the Delhi HC (<b>Shagun Goel</b>), the Madras HC (<b>PSTS Logistics</b>, appeals dismissed as infructuous) and the Bombay HC (<b>Balaji Enterprises</b>, directing that banks and registrars be told) followed that line.",
+      "<b>Practice:</b> diarise the date of every DRC-22. On expiry, write to the bank and the Commissioner citing s.83(2) and Rule 159(2); if the bank does not act, a short writ usually succeeds. A fresh attachment needs new material and new proceedings, not the old file."
+     ]
+    },
+    {
+     "h": "6. Procedure and remedies: Rule 159 and the proposed GSTAT appeal",
+     "p": [
+      "Rule 159 requires the order in DRC-22, a copy to the bank or registering authority, and release by DRC-23. Under Rule 159(5) the person may object within seven days that the property was not liable to attachment, and must be heard. Courts read Rule 159(5) as the substitute for a prior hearing (<b>Mohammed Kamran</b>), so it should be used promptly and the hearing insisted upon. Offering alternate security, such as a bank guarantee or another asset, often leads to release.",
+      "Today the only further remedy is a writ. Clause 26 of the <b>CGST (Amendment) Bill, 2026</b> would allow an appeal to the Appellate Tribunal against an order under s.83(1). If enacted, High Courts may start sending such challenges to the GSTAT, so writs should stress jurisdictional defects (no proceeding, no opinion, lapse, wrong Commissioner)."
+     ]
+    },
+    {
+     "h": "7. Interaction with other sections and practical risk",
+     "p": [
+      "Section 83 sits beside s.67(2) seizure and s.79 recovery. It does not authorise debiting the electronic credit ledger; that is Rule 86A, which has its own conditions. Freezing operating accounts can stop a business, and courts weigh proportionality: where a solvent taxpayer offers security, continued attachment is hard to justify.",
+      "<b>Risk for the Department:</b> orders copied from investigation notes, issued by a Commissioner without territorial jurisdiction, or kept after one year are routinely quashed, and courts have begun imposing personal costs. <b>Risk for taxpayers:</b> missing the seven-day Rule 159(5) window or ignoring a summons weakens the writ, and intermediaries handling third-party funds must show they verified their clients (<b>Buckbox Infotech</b>)."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Will this provisional attachment survive?",
+    "steps": [
+     {
+      "label": "Was a proceeding under Chapter XII, XIV or XV initiated against this person before the order?",
+      "ref": "s.83(1)",
+      "fail": "No pending proceeding → order without jurisdiction"
+     },
+     {
+      "label": "Was the order passed by the Commissioner with jurisdiction over the taxable person?",
+      "ref": "s.83(1) · s.2(24)",
+      "fail": "Wrong Commissioner → quash (Sidhivinayak Chemtech, Del HC DB 2023)"
+     },
+     {
+      "label": "Does the order record his own opinion, on tangible material, that attachment is necessary?",
+      "ref": "Radha Krishan (SC 2021)",
+      "fail": "Mechanical or same-day order → quash (Nivara, Bom HC 2026; Shri Petro, Gau HC 2026)"
+     },
+     {
+      "label": "Does the property belong to the taxable person or a s.122(1A) beneficiary?",
+      "ref": "s.83(1) · s.122(1A)",
+      "fail": "Escrow or third-party funds → release (1Pay Mobileware, Bom HC 2026)"
+     },
+     {
+      "label": "Was the DRC-22A objection heard and decided?",
+      "ref": "Rule 159(5)",
+      "fail": "Objection ignored → remand or quash"
+     },
+     {
+      "label": "Is the order less than one year old and not a renewal of an expired one?",
+      "ref": "s.83(2)",
+      "fail": "Lapsed or renewed → ceases (Kesari Nandan, SC 2025; Shagun Goel, Del HC 2026)"
+     }
+    ],
+    "end": "Attachment stands until release by DRC-23, adjudication, or expiry of one year"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Section 83 in the courts and Parliament, 2025–2026",
+     "events": [
+      {
+       "date": "Aug 2025",
+       "label": "SC, Kesari Nandan Mobile (reported): no renewal of an attachment after one year",
+       "tone": "good"
+      },
+      {
+       "date": "21 Jan 2026",
+       "label": "Delhi HC, Shagun Goel: attachment ceased after one year despite pending proceedings",
+       "tone": "good"
+      },
+      {
+       "date": "Mar 2026",
+       "label": "Gujarat HC, Buckbox Infotech (reported): freeze on gaming-payout intermediary upheld",
+       "tone": "bad"
+      },
+      {
+       "date": "2 Apr 2026",
+       "label": "Bombay HC, Nivara Infradevelopers: same-day pre-intimation and attachment quashed",
+       "tone": "good"
+      },
+      {
+       "date": "May 2026",
+       "label": "Karnataka HC, Mohammed Kamran (reported): no pre-decisional hearing; use Rule 159(5)",
+       "tone": "bad"
+      },
+      {
+       "date": "Jun 2026",
+       "label": "Gauhati HC, Shri Petro Chemical (reported): mechanical DGGI attachment set aside",
+       "tone": "good"
+      },
+      {
+       "date": "Oct 2026",
+       "label": "Bombay HC, 1Pay Mobileware (reported): escrow funds of aggregator released",
+       "tone": "good"
+      },
+      {
+       "date": "Nov 2026",
+       "label": "Bombay HC, Balaji Enterprises (reported): lapse after one year; authorities told to inform banks",
+       "tone": "good"
+      },
+      {
+       "date": "Dec 2026",
+       "label": "CGST (Amendment) Bill, 2026: appeal to GSTAT against s.83(1) orders proposed",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For the taxpayer"
+      ],
+      [
+       "bad",
+       "For the Revenue"
+      ],
+      [
+       "key",
+       "Legislative change (pending)"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "What can be attached under s.83?",
+     "cols": [
+      "Attachable?"
+     ],
+     "rows": [
+      {
+       "label": "Taxable person's own bank account (with recorded opinion)",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Property of a person within s.122(1A)",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Director's or sister concern's account, no s.122(1A) finding",
+       "v": [
+        "no"
+       ]
+      },
+      {
+       "label": "Merchant escrow funds held by a payment aggregator",
+       "v": [
+        "no"
+       ]
+      },
+      {
+       "label": "Second account frozen only because it shares the PAN",
+       "v": [
+        "no"
+       ]
+      },
+      {
+       "label": "Any property after one year from the DRC-22 order",
+       "v": [
+        "no"
+       ]
+      },
+      {
+       "label": "Intermediary's account where client not verified",
+       "v": [
+        "mid"
+       ]
+      }
+     ],
+     "note": "Based on s.83 and the rulings cited in this entry; 'mid' means it depends on the facts (Buckbox Infotech, Guj HC 2026)."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 159(1)–(2)",
+     "title": "Order in DRC-22 and encumbrance",
+     "gist": "The Commissioner passes the attachment order in DRC-22 and sends it to the bank, registrar or other authority, which keeps the encumbrance until written instructions from the Commissioner."
+    },
+    {
+     "ref": "Rule 159(3)–(4)",
+     "title": "Perishable or hazardous goods",
+     "gist": "Such goods may be released on payment of their market price or the amount payable, whichever is lower, or disposed of if the person does not pay."
+    },
+    {
+     "ref": "Rule 159(5)",
+     "title": "Objection in DRC-22A",
+     "gist": "Within seven days of attachment the person may object that the property is not liable to attachment; after a hearing the Commissioner may release it by order in DRC-23."
+    },
+    {
+     "ref": "Rule 159(6)–(7)",
+     "title": "Release",
+     "gist": "Release when the Commissioner is satisfied the property was not liable to attachment, or on proof that the amount payable has been paid; DRC-23 is issued."
+    },
+    {
+     "ref": "s.122(1A)",
+     "title": "Beneficiary of specified offences",
+     "gist": "Extends penalty — and through s.83 attachment — to a person who retains the benefit of, and at whose instance, specified fraudulent transactions are conducted."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Finance Act, 2021",
+     "date": "w.e.f. 01.01.2022 (Notification 39/2021-CT)",
+     "gist": "Substituted s.83: attachment now possible after initiation of any proceeding under Chapters XII, XIV or XV and extended to s.122(1A) persons."
+    },
+    {
+     "ref": "CBIC Instruction No. 01/2022-23 [GST-Investigation]",
+     "date": "23.02.2022",
+     "gist": "Guidelines on provisional attachment: recorded reasons based on tangible material, attachment only to the extent necessary, and prompt release on objection or expiry. Verify the exact text on the CBIC site."
+    },
+    {
+     "ref": "CGST (Amendment) Bill, 2026 (Bill No. 163), clause 26",
+     "date": "Introduced Dec 2026",
+     "gist": "Proposes an appeal to the Appellate Tribunal under s.112(1) against an order under s.83(1); also caps the penalty-only pre-deposit at ₹20 crore. Not yet law.",
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/CGST_(A)_Bill_2026.pdf"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Balaji Enterprises & Anr. v. State of Maharashtra & Ors.",
+     "court": "Bombay HC (Kolhapur Bench, Deshmukh and Brahme JJ.)",
+     "date": "reported 26.11.2026",
+     "cite": "TaxGuru report, 26 Nov 2026",
+     "held": "Attachments of land and bank accounts by DRC-22 of 24.06.2025 ceased after one year under s.83(2); the authorities were directed to inform the concerned banks and registrars. Verify the order date.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "1Pay Mobileware Pvt. Ltd. v. Union of India",
+     "court": "Bombay HC",
+     "date": "reported 22.10.2026",
+     "cite": "TaxGuru report, 22 Oct 2026",
+     "held": "As reported, attachment of a payment aggregator's current and RBI-mandated escrow accounts set aside: no cogent material linked it to evasion and escrow funds did not belong to it. Verify the full reasoning.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Commissioner of CGST and Central Excise v. PSTS Logistics Pvt. Ltd.",
+     "court": "Madras HC (Division Bench)",
+     "date": "reported 08.10.2026",
+     "cite": "TaxGuru report, 8 Oct 2026",
+     "held": "Attachments of February 2022 had lapsed after one year; following Kesari Nandan Mobile, the Revenue's writ appeals were dismissed as infructuous.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Shri Petro Chemical Mercantile Pvt. Ltd. v. Union of India (caption as reported)",
+     "court": "Gauhati HC",
+     "date": "reported 25.06.2026",
+     "cite": "Taxscan report, 25 Jun 2026",
+     "held": "DGGI attachment of 27.02.2026 set aside as mechanical; bank directed to de-freeze the account.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Mohammed Kamran v. Additional Director General, DGGI",
+     "court": "Karnataka HC",
+     "date": "reported 11.05.2026",
+     "cite": "TaxcodeIN report, 11 May 2026",
+     "held": "No pre-decisional hearing is needed under s.83; the remedy is an objection under Rule 159(5). The s.6(2)(b) bar was premature without proof of State proceedings.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Nivara Infradevelopers LLP v. Union of India",
+     "court": "Bombay HC (G.S. Kulkarni and Aarti Sathe JJ.)",
+     "date": "02.04.2026",
+     "cite": "TaxO report; TaxGuru report, 29 Oct 2026",
+     "held": "Pre-intimation and attachment orders issued the same day with no recorded opinion or tangible material quashed as an abuse of power; personal costs of ₹25,000 reported against the officer.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Buckbox Infotech Pvt. Ltd. v. DGGI",
+     "court": "Gujarat HC",
+     "date": "reported 11.03.2026",
+     "cite": "(2026) taxcode.in 658 HC",
+     "held": "Attachment of an intermediary's accounts upheld during an investigation into online-gaming payouts; intermediaries must verify clients and cannot rely on undertakings.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Shagun Goel v. Directorate General of GST Intelligence",
+     "court": "Delhi HC",
+     "date": "21.01.2026",
+     "cite": "TaxO report, 9 Feb 2026",
+     "held": "Attachment ceased automatically one year after the order despite pending proceedings; a second account frozen only because it shared the PAN had no separate order and was released.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Kesari Nandan Mobile v. Office of Assistant Commissioner of State Tax",
+     "court": "Supreme Court",
+     "date": "reported 15.08.2025",
+     "cite": "2025 taxguru.in 6982",
+     "held": "A provisional attachment cannot be renewed or re-issued after its one-year life. Verify the order date and bench.",
+     "status": "Binding"
+    },
+    {
+     "name": "Sidhivinayak Chemtech Pvt. Ltd. v. Principal Commissioner, CGST, Meerut",
+     "court": "Delhi HC (Division Bench)",
+     "date": "16.05.2023",
+     "cite": "2023:DHC:3469-DB",
+     "held": "'Commissioner' in s.83 means the one with jurisdiction over the taxable person; attachment based on suspicion, without s.122(1A) facts, set aside.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Radha Krishan Industries v. State of Himachal Pradesh",
+     "court": "Supreme Court",
+     "date": "20.04.2021",
+     "cite": "(2021) 6 SCC 771",
+     "held": "Provisional attachment is draconian; the Commissioner must form his own opinion on tangible material that attachment is necessary, and Rule 159(5) objections must be heard.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "DRC-22",
+     "use": "Order of provisional attachment of property, including bank accounts."
+    },
+    {
+     "form": "DRC-22A",
+     "use": "Objection by the person whose property is attached, within seven days (Rule 159(5))."
+    },
+    {
+     "form": "DRC-23",
+     "use": "Order releasing the attached property."
+    },
+    {
+     "form": "APL-05 (proposed for s.83)",
+     "use": "Appeal to the GSTAT would become available against s.83(1) orders if clause 26 of the 2026 Bill is enacted."
+    }
+   ],
+   "articles": [
+    {
+     "title": "GST Provisional Attachment Automatically Expires After One Year Under Section 83(2): Bombay HC",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "26 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-provisional-attachment-automatically-expires-year-section-83-2-bombay-hc.html",
+     "gist": "Note on Balaji Enterprises: attachments of land and accounts made in June 2025 lapsed in June 2026 though no one told the banks."
+    },
+    {
+     "title": "Bombay HC Quashes GST Bank Attachment & Imposes ₹25,000 Personal Costs on Officer",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "29 Oct 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/bombay-hc-quashes-gst-bank-attachment-imposes-rs-25-000-personal-costs-officer.html",
+     "gist": "Note on Nivara Infradevelopers: same-day pre-intimation and attachment, with no recorded reasons, drew personal costs."
+    },
+    {
+     "title": "Vague GST Evasion Allegations Cannot Sustain Section 83 Bank Attachment: Bombay HC",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "22 Oct 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/vague-gst-evasion-allegations-cannot-sustain-section-83-bank-attachment-bombay-hc.html",
+     "gist": "Note on 1Pay Mobileware: a payment aggregator's escrow accounts were released for want of material linking it to the alleged gaming syndicate."
+    },
+    {
+     "title": "Mechanical Attachment u/s 83 of GST without Formation of Opinion Unsustainable: Gauhati HC De-Freezes Bank A/c",
+     "author": "Navasree A.M.",
+     "source": "Taxscan",
+     "date": "25 Jun 2026",
+     "url": "https://www.taxscan.in/top-stories/mechanical-attachment-us-83-of-gst-without-formation-of-opinion-unsustainable-gauhati-hc-de-freezes-bank-ac-1448221",
+     "gist": "Report on Shri Petro Chemical Mercantile: the DGGI order did not show the statutory opinion, so the bank was told to lift the freeze."
+    }
+   ],
+   "checklist": [
+    "On a bank freeze, ask the bank for the DRC-22 and note its date; diarise the one-year expiry for each account separately.",
+    "Check what proceeding under Chapters XII, XIV or XV was pending against you on the date of the order; if none, object at once.",
+    "Confirm the order is by the Commissioner with jurisdiction over your registration, not an officer elsewhere.",
+    "File DRC-22A within seven days with documents and an offer of alternate security; ask in writing for a personal hearing.",
+    "Ask for the reasons and the material relied on; a same-day or template order is the strongest writ ground.",
+    "For escrow, trust or third-party funds, prove ownership with the RBI or contractual mandate and seek release.",
+    "On expiry, write to the bank and the Commissioner citing s.83(2) and Kesari Nandan; file a writ if the freeze continues.",
+    "Track the CGST (Amendment) Bill, 2026: if clause 26 is enacted, plan for a GSTAT appeal against s.83(1) orders."
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information portal — CGST Act, 2017 and CGST Rules",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "CGST (Amendment) Bill, 2026 — PRS India",
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/CGST_(A)_Bill_2026.pdf"
+    },
+    {
+     "t": "TaxO — Shagun Goel (Delhi HC)",
+     "url": "https://taxo.online/latest-news/09-02-2026-pendency-of-gst-proceedings-does-not-extend-or-revive-provisional-attachment-beyond-the-statutory-period-delhi-high-court/"
+    },
+    {
+     "t": "TaxO — Nivara Infradevelopers (Bombay HC)",
+     "url": "https://taxo.online/latest-news/21-04-2026-provisional-attachment-requires-prior-formation-of-opinion-based-on-tangible-material-showing-necessity-to-protect-revenue-bombay-high-court/"
+    },
+    {
+     "t": "TaxGuru — Kesari Nandan Mobile (SC)",
+     "url": "https://taxguru.in/goods-and-service-tax/cgst-provisional-attachment-renewable-1-year-sc.html"
+    },
+    {
+     "t": "TaxGuru — PSTS Logistics (Madras HC)",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-bank-account-attachment-cannot-continue-statutory-year-period-madras-hc.html"
+    },
+    {
+     "t": "TaxcodeIN — Mohammed Kamran (Karnataka HC)",
+     "url": "https://taxcode.in/karnataka-high-court-clarifies-no-pre-decisional-hearing-required-under-section-83-cgst-act-for-provisional-attachment-orders/"
+    },
+    {
+     "t": "TaxcodeIN — Buckbox Infotech (Gujarat HC)",
+     "url": "https://taxcode.in/gujarat-high-court-holds-bank-account-attachment-valid-under-section-83-cgst-act-amid-ongoing-investigation-into-online-gaming-transactions/"
+    },
+    {
+     "t": "CAclubindia — Sidhivinayak Chemtech (Delhi HC)",
+     "url": "https://www.caclubindia.com/judiciary/gst-commissioner-lacks-territorial-jurisdiction-to-attach-non-resident-taxpayer-s-bank-account-under-s-83-delhi-hc-12731.asp"
+    }
+   ]
+  },
+  {
+   "id": "it-136",
+   "date": "2026-12-24",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "136",
+   "title": "Deduction in respect of contributions given by companies to political parties",
+   "chapter": "Chapter VIII — Deductions to be made in computing total income",
+   "old1961": "Section 80GGB of the Income-tax Act, 1961 (including the cash bar and the Explanation adopting the Companies Act meaning of 'contribute'). Contributions by other persons, formerly s.80GGC, are now in s.137. We found no ruling on s.136 yet, and reported rulings under s.80GGB are rare; the case law below was decided mainly under s.80GGC (same conditions for genuineness) and on s.182 of the Companies Act, 2013, and is carried over on that basis.",
+   "tags": [
+    "s.80GGB",
+    "Political contributions",
+    "Electoral trust",
+    "Companies Act s.182",
+    "No cash",
+    "Bogus donations",
+    "Old regime only"
+   ],
+   "summary": "An Indian company may deduct the full amount it contributes, other than in cash, in a tax year to a political party registered under s.29A of the Representation of the People Act, 1951 or to an electoral trust. 'Contribute' takes its meaning from s.182 of the Companies Act, 2013, so the company-law limits and board approval sit behind the tax deduction. Companies in the concessional tax regimes cannot claim it. Most disputes are about donations to small registered parties used for cash round-tripping; tribunals deny the deduction where the money came back, even if paid by bank.",
+   "glance": [
+    {
+     "k": "Who can claim",
+     "v": "An Indian company only; others claim under s.137 (former s.80GGC)"
+    },
+    {
+     "k": "Eligible donees",
+     "v": "Political party registered under s.29A, RP Act 1951, or an approved electoral trust"
+    },
+    {
+     "k": "Amount",
+     "v": "100% of the contribution in the tax year; no separate tax cap, but limited to gross total income"
+    },
+    {
+     "k": "Cash",
+     "v": "No deduction for any contribution in cash"
+    },
+    {
+     "k": "Company-law link",
+     "v": "'Contribute' as in s.182, Companies Act 2013: board resolution, 7.5% of average net profit cap (restored by ADR v. UoI, SC 2024), disclosure in P&L"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.80GGB; not available to companies in the concessional regimes (formerly ss.115BAA/115BAB)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "136(1)",
+     "t": "[Paraphrased] In computing the total income of an assessee, being an Indian company, a deduction is allowed of any sum contributed by it, other than by way of cash, in the tax year to any political party registered under section 29A of the Representation of the People Act, 1951 or to an electoral trust."
+    },
+    {
+     "sub": "136(2)",
+     "t": "[Paraphrased] For the purposes of this section, the word 'contribute' has the meaning assigned to it in section 182 of the Companies Act, 2013."
+    }
+   ],
+   "textNote": "The section is paraphrased from secondary reproductions of the official text (eztax.in, TaxHeal); the official Income Tax Department page could not be read directly. Check the exact wording at incometaxindia.gov.in before quoting.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: transparent, banked corporate political funding",
+     "p": [
+      "Section 80GGB was inserted in 2003 together with s.80GGC to encourage political funding through traceable channels: the donor gets a full deduction, the party's income is exempt subject to conditions, and both report to the Election Commission. Section 136 keeps this for Indian companies; s.137 does the same for other persons. The policy depends on the money really reaching the party and staying there.",
+      "<b>Old to new:</b> the substance of s.80GGB is carried over unchanged — Indian company, registered party or electoral trust, non-cash payment, and the Companies Act meaning of 'contribute'. The main change is location: the deduction now sits in Chapter VIII of the 2025 Act, and the cross-reference is to s.182 of the 2013 Companies Act."
+     ]
+    },
+    {
+     "h": "2. Each limb: Indian company, registered party, non-cash",
+     "p": [
+      "<b>Indian company:</b> a company formed and registered under Indian company law (and the other bodies the definition includes). A foreign company, LLP or firm cannot use s.136; firms and LLPs fall under s.137. <b>Registered party:</b> registration under s.29A of the RP Act is enough — recognition is not required — which is why small registered unrecognised parties appear in most bogus-donation cases. <b>Electoral trust:</b> a trust approved under the Electoral Trusts Scheme, 2013, which must pass on almost all contributions to registered parties.",
+      "<b>Non-cash:</b> since the Finance Act, 2013 (from AY 2014-15) no deduction is allowed for cash. Payment by cheque, draft or electronic transfer is necessary but, as the tribunals stress, not sufficient: it proves the payment, not that the donation was genuine."
+     ]
+    },
+    {
+     "h": "3. 'Contribute' and section 182 of the Companies Act",
+     "p": [
+      "Because 'contribute' takes its meaning from s.182, the deduction follows the company-law rules. Section 182 allows contributions only by a company (other than a Government company) in existence for at least three financial years, with a board resolution, and requires disclosure in the profit and loss account. 'Contribute' there includes donations, subscriptions and payments to any person for a party's benefit, and advertisement spending in party publications.",
+      "In <b>Association for Democratic Reforms v. Union of India</b> (SC, Constitution Bench, 15 Feb 2024) the Court struck down the Electoral Bond Scheme and the Finance Act, 2017 amendments to s.182, which had removed the 7.5% cap and the duty to name the party. The original s.182, including the cap of 7.5% of average net profits of the preceding three years and party-wise disclosure, therefore applies. A contribution in breach of s.182 is open to challenge as not a valid 'contribution' for s.136 — a point that has not yet been tested in a reported tax ruling."
+     ]
+    },
+    {
+     "h": "4. The main controversy: bogus donations to small parties",
+     "p": [
+      "Since 2022 the Department has run searches on registered unrecognised parties alleged to return donations in cash for a commission. Tribunals have generally upheld disallowance where investigation reports, bank trails and statements show layering or cash returns, applying the human-probabilities test of <b>Sumati Dayal</b> and <b>Durga Prasad More</b>. Examples are <b>Sarojben Gaurang Doshi v. ITO</b> and <b>Dhrumin Dhirenbhai Desai v. ITO</b> (ITAT Ahmedabad, reported Oct 2026).",
+      "Donors win where the Department relies only on a general report about the party. In <b>Vijayant Bhatia v. AO</b> (ITAT Delhi, reported Dec 2026) the deduction was restored because nothing tied the donor to any return of money. Earlier, <b>ACIT v. Armee Infotech</b> (ITAT Ahmedabad) held that a donor need not track how the party uses the money. The rulings are under s.80GGC, but the same evidence test applies to a company under s.136."
+     ]
+    },
+    {
+     "h": "5. Penalty and reassessment exposure",
+     "p": [
+      "A disallowed political donation often leads to a misreporting penalty under s.270A of the 1961 Act (and its counterpart in the 2025 Act). The ITAT Rajkot in <b>ITO v. Sanjay Chandarana</b> (reported Sep 2026) held that disallowance alone does not prove misreporting; the Department must show false particulars or suppression. Reassessment notices for AYs 2019-20 to 2021-22 based on party searches remain common; check the limitation and sanction rules before engaging on merits."
+     ]
+    },
+    {
+     "h": "6. Interaction with other provisions",
+     "p": [
+      "<b>Concessional regimes:</b> a domestic company that has opted for the lower-rate regimes (successors to ss.115BAA and 115BAB) cannot claim Chapter VIII deductions such as s.136. Weigh the value of a planned political contribution before choosing the regime. <b>Business deduction:</b> advertisement expenditure in a party souvenir or publication was barred as a business expense by s.37(2B) of the 1961 Act; confirm the 2025 Act counterpart before claiming. <b>Double deduction:</b> a sum claimed under s.136 cannot also be claimed as CSR or business expenditure.",
+      "<b>Donee side:</b> a party's income is exempt only if it keeps accounts and files its contribution report with the Election Commission; electoral trusts must distribute contributions as the Scheme requires. A company should keep the party's receipt and check its registration and PAN before paying."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "For listed and large companies the risk is mainly company-law compliance and disclosure. For closely held companies, a large contribution to a little-known party is a known risk marker and will be compared with investigation data. Board minutes, the s.182 calculation, bank proof, the party's receipt and evidence that the party is active should all be in the tax file before the return is filed."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can the company claim s.136?",
+    "steps": [
+     {
+      "label": "Is the assessee an Indian company?",
+      "ref": "s.136(1)",
+      "fail": "Other persons → use s.137 (former s.80GGC)"
+     },
+     {
+      "label": "Is it outside the concessional company tax regimes?",
+      "ref": "Successors to ss.115BAA/115BAB",
+      "fail": "Concessional regime → no Chapter VIII deduction"
+     },
+     {
+      "label": "Is the donee a party registered under s.29A RP Act or an approved electoral trust?",
+      "ref": "s.136(1) · Electoral Trusts Scheme, 2013",
+      "fail": "Unregistered body → no deduction"
+     },
+     {
+      "label": "Was the payment made other than in cash?",
+      "ref": "s.136(1)",
+      "fail": "Cash → no deduction at all"
+     },
+     {
+      "label": "Was it a 'contribution' within s.182, Companies Act (board resolution, 7.5% cap, disclosure)?",
+      "ref": "s.136(2) · s.182 CA 2013 · ADR v. UoI (SC 2024)",
+      "fail": "Breach of s.182 → company-law exposure; deduction open to challenge"
+     },
+     {
+      "label": "Is the donation genuine, with no cash return or layering?",
+      "ref": "Sumati Dayal (SC 1995)",
+      "fail": "Round-tripping shown → disallowance and possible misreporting penalty"
+     }
+    ],
+    "end": "Deduction of the full contribution from gross total income"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "How the corporate political-contribution deduction developed",
+     "events": [
+      {
+       "date": "2003",
+       "label": "s.80GGB and s.80GGC inserted by the Election and Other Related Laws (Amendment) Act, 2003",
+       "tone": "key"
+      },
+      {
+       "date": "2009",
+       "label": "Electoral trusts added as eligible donees (Finance (No. 2) Act, 2009)",
+       "tone": "key"
+      },
+      {
+       "date": "Jan 2013",
+       "label": "Electoral Trusts Scheme, 2013 notified",
+       "tone": "key"
+      },
+      {
+       "date": "AY 2014-15",
+       "label": "Cash contributions excluded (Finance Act, 2013)",
+       "tone": "warn"
+      },
+      {
+       "date": "15 Feb 2024",
+       "label": "SC, ADR v. Union of India: electoral bonds and 2017 s.182 amendments struck down; 7.5% cap restored",
+       "tone": "key"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force: s.80GGB becomes s.136",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Legislative or constitutional change"
+      ],
+      [
+       "warn",
+       "Restriction"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "s.136 (companies) and s.137 (others) compared",
+     "cols": [
+      "s.136",
+      "s.137"
+     ],
+     "rows": [
+      {
+       "label": "Indian company can claim",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Individuals, HUFs, firms, LLPs can claim",
+       "v": [
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Local authority or Government-funded artificial juridical person",
+       "v": [
+        "—",
+        "no"
+       ]
+      },
+      {
+       "label": "Contribution to electoral trust qualifies",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Cash contribution qualifies",
+       "v": [
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Company-law limit (s.182) applies",
+       "v": [
+        "yes",
+        "no"
+       ]
+      }
+     ],
+     "note": "From the text of ss.136 and 137 of the 2025 Act and s.182 of the Companies Act, 2013."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.80GGB (main provision)",
+     "new": "s.136(1)",
+     "note": "Indian company; registered party or electoral trust; non-cash only"
+    },
+    {
+     "old": "s.80GGB Explanation",
+     "new": "s.136(2)",
+     "note": "'Contribute' as defined in s.182, Companies Act 2013"
+    },
+    {
+     "old": "s.80GGC",
+     "new": "s.137",
+     "note": "Contributions by any other person"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "s.182, Companies Act 2013",
+     "title": "Prohibitions and restrictions on political contributions",
+     "gist": "Only non-Government companies at least three years old; board resolution; cap of 7.5% of average net profit of the preceding three years; party-wise disclosure in the P&L."
+    },
+    {
+     "ref": "Electoral Trusts Scheme, 2013",
+     "title": "Approval of electoral trusts",
+     "gist": "Companies registered as electoral trusts must take contributions by banking channels, record the donor's PAN, and distribute almost all receipts to registered parties each year."
+    },
+    {
+     "ref": "s.29A and s.29C, RP Act 1951",
+     "title": "Registration and contribution reports",
+     "gist": "Parties register with the Election Commission and report contributions above ₹20,000 in Form 24A; this report is the Department's cross-check."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Income-tax Act, 2025",
+     "date": "In force 01.04.2026",
+     "gist": "s.136 replaces s.80GGB with the same conditions.",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "ref": "Finance Act, 2013",
+     "date": "w.e.f. AY 2014-15",
+     "gist": "Barred any deduction for political contributions made in cash."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Vijayant Bhatia v. Assessing Officer",
+     "court": "ITAT Delhi",
+     "date": "reported 09.12.2026",
+     "cite": "TaxGuru report, 9 Dec 2026 (AY 2019-20)",
+     "held": "s.80GGC deduction of ₹4 lakh allowed on bank and receipt evidence; donor not penalised for the party's irregularities or third-party search findings without proof against him.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Dhrumin Dhirenbhai Desai v. ITO",
+     "court": "ITAT Ahmedabad",
+     "date": "reported 14.10.2026",
+     "cite": "TaxGuru report, 14 Oct 2026 (AY 2019-20)",
+     "held": "Disallowance of a donation to Rashtriya Samajwadi Party (Secular) upheld; banking proof alone does not prove a genuine donation. Verify the amount.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sarojben Gaurang Doshi v. ITO",
+     "court": "ITAT Ahmedabad",
+     "date": "reported 07.10.2026",
+     "cite": "2026 taxguru.in 14990 (AY 2019-20)",
+     "held": "₹6 lakh s.80GGC claim denied: evidence of layering and accommodation entries outweighed bank payment; human-probabilities test applied.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "ITO v. Sanjay Chandarana",
+     "court": "ITAT Rajkot",
+     "date": "reported 16.09.2026",
+     "cite": "TaxGuru report, 16 Sep 2026 (AY 2019-20)",
+     "held": "Disallowance of a political-donation deduction does not by itself establish misreporting; deletion of the 200% s.270A penalty upheld.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Association for Democratic Reforms v. Union of India",
+     "court": "Supreme Court (Constitution Bench)",
+     "date": "15.02.2024",
+     "cite": "(2024) 5 SCC 1",
+     "held": "Electoral Bond Scheme and the 2017 amendments to s.182 Companies Act (removing the 7.5% cap and party disclosure), s.29C RP Act and s.13A of the 1961 Act struck down.",
+     "status": "Binding"
+    },
+    {
+     "name": "ACIT v. Armee Infotech",
+     "court": "ITAT Ahmedabad",
+     "date": "2022",
+     "cite": "(2022) 136 taxmann.com 128",
+     "held": "A donor need not monitor how the donee party uses the contribution; s.80GGC disallowance on that ground deleted.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sumati Dayal v. CIT",
+     "court": "Supreme Court",
+     "date": "1995",
+     "cite": "(1995) 214 ITR 801",
+     "held": "Apparent transactions may be tested against surrounding circumstances and human probabilities; relied on to deny bogus political-donation claims.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Durga Prasad More",
+     "court": "Supreme Court",
+     "date": "1971",
+     "cite": "(1971) 82 ITR 540",
+     "held": "Authorities may look behind self-serving documents to the reality of a transaction.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "ITR-6, Schedule VI-A / Chapter VIII deductions",
+     "use": "Company claims the s.136 deduction with the party's name, PAN and amount."
+    },
+    {
+     "form": "Party receipt",
+     "use": "Receipt from the party or electoral trust with its name, address, PAN, amount and mode of payment."
+    },
+    {
+     "form": "Form 24A (Election Commission)",
+     "use": "Party's contribution report for donations above ₹20,000; the company's donation should appear in it."
+    },
+    {
+     "form": "Board resolution and P&L disclosure",
+     "use": "Required by s.182 of the Companies Act; keep with the tax file."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Section 80GGC Deduction Allowed on Documented Political Donations: ITAT Delhi",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "9 Dec 2026",
+     "url": "https://taxguru.in/income-tax/section-80ggc-deduction-allowed-documented-political-donations-itat-delhi.html",
+     "gist": "Note on Vijayant Bhatia: bank and receipt evidence carried the claim because nothing linked the donor to any cash return."
+    },
+    {
+     "title": "Banking Channel Cannot Validate Bogus Political Donation or Section 80GGC Relief: ITAT Ahmedabad",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "7 Oct 2026",
+     "url": "https://taxguru.in/income-tax/banking-channel-cannot-validate-bogus-political-donation-section-80ggc-relief-itat-ahmedabad.html",
+     "gist": "Note on Sarojben Gaurang Doshi: investigation evidence of layered funds defeated a donation paid through the bank."
+    },
+    {
+     "title": "Section 80GGC explained: When can the Income Tax Department reject your political donation deduction?",
+     "author": "editorial (Business Today Desk)",
+     "source": "Business Today",
+     "date": "16 Jul 2026",
+     "url": "https://www.businesstoday.in/personal-finance/tax/story/section-80ggc-explained-when-can-the-income-tax-department-reject-your-political-donation-deduction-543328-2026-07-16",
+     "gist": "Explains a Bhavnagar case where a ₹12 lakh claim failed, and lists the records donors should keep."
+    },
+    {
+     "title": "Donation to Political Parties: Legal Framework & Tax Implications",
+     "author": "Dipak Dama",
+     "source": "TaxGuru",
+     "date": "16 Aug 2024",
+     "url": "https://taxguru.in/income-tax/donation-political-parties-legal-framework-tax-implications.html",
+     "gist": "Overview of ss.80GGB and 80GGC, documentation, and the Supreme Court cases used to test genuineness."
+    }
+   ],
+   "checklist": [
+    "Confirm the company is an Indian company and has not opted for a concessional tax regime.",
+    "Verify the donee's registration under s.29A of the RP Act (or the electoral trust's approval) and its PAN before paying.",
+    "Pay only by bank transfer or cheque from the company's own account; never in cash.",
+    "Pass a board resolution and compute the s.182 limit (7.5% of average net profit of the preceding three years).",
+    "Disclose the amount and party in the P&L as s.182 requires.",
+    "Keep the party's receipt and check later that the donation appears in its Form 24A report.",
+    "Avoid parties named in search reports or with no electoral activity; document why the contribution was made.",
+    "If a reassessment notice arrives, check limitation and sanction first, then demand the material relied on against the company."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "t": "Income Tax Department — Section 80GGB (1961 Act)",
+     "url": "https://www.incometaxindia.gov.in/w/section-80ggb-25"
+    },
+    {
+     "t": "Income Tax Department — Section 137 (2025 Act)",
+     "url": "https://www.incometaxindia.gov.in/w/section-137-88"
+    },
+    {
+     "t": "eztax.in — Section 136, Income-tax Act 2025",
+     "url": "https://eztax.in/income-tax-act-2025/section-136"
+    },
+    {
+     "t": "TaxHeal — Section 136, Income-tax Act 2025",
+     "url": "https://www.taxheal.com/section-136-income-tax-act-2025.html"
+    },
+    {
+     "t": "ITAT Online — ACIT v. Armee Infotech",
+     "url": "https://itatonline.org/digest/verdicts/acit-vs-armee-infotech-itat-ahmedabad/"
+    },
+    {
+     "t": "TaxGuru — ITO v. Sanjay Chandarana (ITAT Rajkot)",
+     "url": "https://taxguru.in/income-tax/political-donation-deduction-disallowance-not-automatically-misreporting-270a-itat-rajkot.html"
+    },
+    {
+     "t": "TaxGuru — Dhrumin Dhirenbhai Desai (ITAT Ahmedabad)",
+     "url": "https://taxguru.in/income-tax/itat-ahmedabad-rejects-section-80ggc-deduction-bogus-political-donation.html"
+    }
+   ]
   }
  ],
  "updates": [
@@ -31852,11 +32808,42 @@
      "url": "https://www.jurishour.in/direct-tax/income-tax-itr-ais-mismatches-taxpayer-revised-returns/"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "act": "GST",
+   "items": [
+    {
+     "t": "CGST (Amendment) Bill, 2026 (Bill No. 163), clause 26: would allow an appeal to the GSTAT under s.112(1) against orders under s.54(11) and s.83(1) (provisional attachment), and cap the pre-deposit in penalty-only appeals at ₹20 crore. Not yet law.",
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/CGST_(A)_Bill_2026.pdf"
+    },
+    {
+     "t": "Madras HC, Madurai Bench (reported 23 Dec 2026; parties not named in report — verify): the 10% pre-deposit for a GST appeal is computed on the disputed tax that remains after earlier payments are adjusted.",
+     "url": "https://www.jurishour.in/gst/gst-appeal-pre-deposit-calculate-disputed-tax-payments/"
+    },
+    {
+     "t": "Delhi HC (reported 23 Dec 2026; parties not named in report — verify): IGST export refund cannot be denied for an invoice-number mismatch; exporter allowed to rectify GSTR-1.",
+     "url": "https://www.jurishour.in/gst/igst-refund-denied-invoice-number-mismatch/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Bombay HC (reported 23 Dec 2026; parties not named in report — verify): reassessment for AY 2016-17 quashed because the s.148 notice was issued beyond the six-year limit.",
+     "url": "https://www.jurishour.in/direct-tax/income-tax-reassessment-proceedings/"
+    },
+    {
+     "t": "Delhi HC (reported 23 Dec 2026; parties not named in report — verify): penalty order passed while the quantum appeal was pending quashed.",
+     "url": "https://www.jurishour.in/direct-tax/income-tax-penalty-during-pendency-of-appeal/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "83",
    "107",
    "112",
    "122",
@@ -31871,7 +32858,6 @@
    "171"
   ],
   "IT": [
-   "136",
    "138",
    "139",
    "140",
