@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-24",
+ "lastUpdated": "2026-12-25",
  "entries": [
   {
    "id": "gst-16",
@@ -31854,6 +31854,1021 @@
      "url": "https://taxguru.in/income-tax/itat-ahmedabad-rejects-section-80ggc-deduction-bogus-political-donation.html"
     }
    ]
+  },
+  {
+   "id": "gst-107",
+   "date": "2026-12-25",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "107",
+   "title": "Appeals to Appellate Authority",
+   "chapter": "Chapter XVIII — Appeals and Revision",
+   "tags": [
+    "First appeal",
+    "Limitation",
+    "Section 107(4)",
+    "Pre-deposit",
+    "Penalty-only appeals",
+    "No remand",
+    "APL-01",
+    "CGST (Amendment) Bill 2026"
+   ],
+   "summary": "Section 107 gives anyone aggrieved by a decision or order of an adjudicating authority a first appeal to the Appellate Authority within three months of communication, with one more month if sufficient cause is shown. The Department may appeal within six months on the Commissioner's direction. The appeal is admitted only after the admitted dues and 10% of the disputed tax (capped at ₹20 crore under CGST) are paid; since 1 October 2025 a penalty-only order also needs a 10% pre-deposit. The Appellate Authority can confirm, modify or annul the order but cannot remand. In 2026 courts treated the four-month limit as a hard stop, while the retrospective reach of the penalty pre-deposit is still being argued.",
+   "glance": [
+    {
+     "k": "Who can appeal",
+     "v": "Any person aggrieved by a decision or order of an adjudicating authority under the CGST, SGST or UTGST Act; the Department through an officer authorised under s.107(2)"
+    },
+    {
+     "k": "Time limit",
+     "v": "3 months from communication (taxpayer); 6 months (Department); plus one further month on sufficient cause — no power beyond that (s.107(4))"
+    },
+    {
+     "k": "Pre-deposit (tax orders)",
+     "v": "Full admitted amount plus 10% of the disputed tax, capped at ₹20 crore CGST (an equal amount under SGST); balance recovery deemed stayed (s.107(7))"
+    },
+    {
+     "k": "Penalty-only orders",
+     "v": "10% of the penalty from 01.10.2025 (Finance Act, 2025); CGST (Amendment) Bill, 2026 clause 23 would cap it at ₹20 crore — not yet law"
+    },
+    {
+     "k": "Powers",
+     "v": "Confirm, modify or annul; no remand (s.107(11)); show cause needed before enhancing penalty or reducing refund/ITC"
+    },
+    {
+     "k": "Forms and rules",
+     "v": "APL-01 (appeal), APL-02 (acknowledgement), APL-03 (Department), APL-04 (order); Rules 108–113, 109A"
+    }
+   ],
+   "text": [
+    {
+     "sub": "107(1)",
+     "t": "[Paraphrased] Any person aggrieved by a decision or order passed under this Act or the State or Union Territory GST Act by an adjudicating authority may appeal to the prescribed Appellate Authority within three months from the date on which the decision or order is communicated to him."
+    },
+    {
+     "sub": "107(2)–(3)",
+     "t": "[Paraphrased] The Commissioner may, on his own motion or on a request from the SGST/UTGST Commissioner, call for and examine the record of any proceeding in which an adjudicating authority has passed an order, to satisfy himself of its legality or propriety, and may direct a subordinate officer to appeal within six months of communication of the order. The authorised officer then files the appeal."
+    },
+    {
+     "sub": "107(4)",
+     "t": "[Paraphrased] If satisfied that the appellant was prevented by sufficient cause from presenting the appeal within three months or six months, the Appellate Authority may allow it to be presented within a further period of one month."
+    },
+    {
+     "sub": "107(5)",
+     "t": "[Paraphrased] Every appeal is in the prescribed form and verified in the prescribed manner."
+    },
+    {
+     "sub": "107(6)",
+     "t": "[Paraphrased] No appeal is filed unless the appellant has paid (a) in full, the tax, interest, fine, fee and penalty arising from the impugned order that he admits, and (b) a sum equal to 10% of the remaining tax in dispute, subject to a maximum of twenty crore rupees. Proviso (from 01.10.2025): no appeal against an order demanding penalty without any tax is filed unless 10% of the penalty is paid."
+    },
+    {
+     "sub": "107(7)",
+     "t": "[Paraphrased] Once the amount under sub-section (6) is paid, recovery proceedings for the balance are deemed stayed."
+    },
+    {
+     "sub": "107(8)–(10)",
+     "t": "[Paraphrased] The appellant must be heard; the Authority may adjourn the hearing for sufficient cause, but not more than three times; it may allow additional grounds not in the appeal if satisfied the omission was not wilful or unreasonable."
+    },
+    {
+     "sub": "107(11)",
+     "t": "[Paraphrased] After any further inquiry it thinks fit, the Authority passes an order confirming, modifying or annulling the decision or order, but may not refer the case back to the adjudicating authority. An order enhancing a fee, penalty or fine, increasing the value of confiscated goods or reducing a refund or input tax credit needs a show cause opportunity; and an order requiring tax to be paid for tax not paid, short paid, erroneously refunded or ITC wrongly availed needs a notice within the time in s.73, s.74 or s.74A."
+    },
+    {
+     "sub": "107(12)–(16)",
+     "t": "[Paraphrased] The order is in writing, stating the points for determination, the decision and reasons. Where possible the appeal is decided within one year of filing (time stayed by a court is excluded). The order is communicated to the appellant, respondent and adjudicating authority, with a copy to the jurisdictional Commissioners, and is final and binding subject to ss.108, 113, 117 and 118."
+    }
+   ],
+   "textNote": "Condensed paraphrase of s.107 as amended by the Finance (No. 2) Act, 2024 (₹20 crore cap) and the Finance Act, 2025 (penalty-only proviso, w.e.f. 01.10.2025), and the reference to s.74A. Sub-sections (8)–(10) and (12)–(16) are grouped. Check the exact text on the CBIC Tax Information portal before quoting. Pending: CGST (Amendment) Bill, 2026, passed by the Lok Sabha on 24.12.2026, would cap the penalty pre-deposit at ₹20 crore.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a fast, self-contained first appeal",
+     "p": [
+      "Section 107 is the first tier of GST appellate review, below the GSTAT (s.112), the High Court (s.117) and the Supreme Court (s.118). It is a full appeal on facts and law, heard by an officer of the Department designated under Rule 109A — an Additional or Joint Commissioner (Appeals) for orders of Superintendents and Assistant or Deputy Commissioners, and the Commissioner (Appeals) for orders of Additional or Joint Commissioners.",
+      "The design trades depth for speed: short limitation, a modest pre-deposit that stays recovery, no remand, and a one-year target for disposal. That design explains most of the case law — courts read the time limits and the no-remand rule strictly because the Act spells them out."
+     ]
+    },
+    {
+     "h": "2. Limitation: three months plus one, and nothing more",
+     "p": [
+      "Time runs from the date the order is <i>communicated</i>, so the mode and date of service under s.169 matter. An order merely uploaded under a portal tab the taxpayer could not reasonably be expected to check has been treated by several High Courts as not communicated; keep evidence of when the order was actually seen.",
+      "The weight of authority is that s.107(4) is a complete code that impliedly excludes s.5 of the Limitation Act, following <b>Singh Enterprises</b> (SC 2008) and <b>Hongo India</b> (SC 2009). In 2026 the Uttarakhand HC in <b>Radhika Furniture</b> (17.07.2026) held so expressly, and the Supreme Court dismissed the SLP in <b>Multi Trading Agencies Drangbal</b> (reported 22.09.2026), declining to interfere where the delay exceeded the extra month. A dismissal of an SLP is not a declaration of law, but it signals the Court's approach.",
+      "Against this, the Calcutta HC in <b>S.K. Chakraborty & Sons</b> applied s.5 of the Limitation Act, and the Department's SLP is pending (verify status). Taxpayers have also relied on <b>S.V. Global Mill</b> (SC, 09.02.2026), which said exclusion of the Limitation Act should not be readily inferred; commentators read it as a land-acquisition ruling that does not widen the Appellate Authority's power. Where the delay is beyond four months, the realistic route is a writ under Article 226, which courts grant only in exceptional cases, mindful of <b>Glaxo Smith Kline</b> (SC 2020)."
+     ]
+    },
+    {
+     "h": "3. Pre-deposit: tax disputes and the penalty-only proviso",
+     "p": [
+      "<b>Tax orders:</b> the appellant pays all admitted amounts and 10% of the disputed tax only — not of interest or penalty — capped at ₹20 crore under CGST (₹25 crore before the Finance (No. 2) Act, 2024) and an equal amount under the State Act. Payment deems recovery of the balance stayed under s.107(7); show the APL-01 acknowledgement to any officer who starts recovery.",
+      "<b>Penalty-only orders:</b> before 01.10.2025 no pre-deposit was needed (except 25% in s.129 detention appeals). The Finance Act, 2025 now requires 10% of the penalty, without any cap, transitional rule or hardship waiver. The Delhi HC in <b>Gaurav Jain</b> (2026:DHC:6124-DB) held that the right of appeal vests when proceedings begin, so the new deposit does not apply where the show cause notice predates 01.10.2025; the GSTAT Hyderabad took a similar provisional view on s.112(8) in <b>Reddy Veeranna Constructions</b> (28.07.2026). The question is reported to be before the Supreme Court in <b>M.M. Traders</b> (Pending — verify).",
+      "<b>Pending Bill:</b> clause 23 of the CGST (Amendment) Bill, 2026, passed by the Lok Sabha on 24.12.2026, would cap the penalty-only pre-deposit at ₹20 crore. It is not law until passed by the Rajya Sabha, assented to and brought into force."
+     ]
+    },
+    {
+     "h": "4. Powers of the Appellate Authority and the bar on remand",
+     "p": [
+      "The Authority may confirm, modify or annul, and may make further inquiry itself, but s.107(11) bars sending the case back. High Courts have repeatedly set aside remand orders and directed the Authority to decide on merits; equally, the Authority cannot cure a defective show cause notice by recasting the Department's case. The provisos protect the appellant: enhancement needs a fresh show cause, and a new tax demand must satisfy the notice and time limits of ss.73, 74 or 74A.",
+      "Additional grounds may be allowed under s.107(10); additional evidence is governed by Rule 112, which admits it only in limited situations (for example, where the adjudicating authority refused to admit it or the appellant was prevented by sufficient cause). Raise all grounds and documents at the adjudication stage."
+     ]
+    },
+    {
+     "h": "5. Procedure: APL-01, acknowledgement and hearing",
+     "p": [
+      "The appeal is filed electronically in APL-01 with the pre-deposit details; a provisional acknowledgement issues at once. Under Rule 108(3) as amended from 26.12.2022, a certified copy is needed only where the order was not uploaded on the portal; the appeal is then treated as filed on the date of the provisional acknowledgement. The final acknowledgement is APL-02 and the order APL-04.",
+      "A hearing is mandatory (s.107(8)), and adjournments are capped at three. Courts have set aside appeal orders passed without a real hearing, and orders that rejected an appeal as time-barred without letting the appellant explain the delay. The Allahabad HC has also faulted an Authority that decided delay and merits together in a way that denied a proper hearing on merits (TaxGuru report)."
+     ]
+    },
+    {
+     "h": "6. Interaction with other provisions",
+     "p": [
+      "<b>s.108 (revision):</b> the Revisional Authority cannot revise an order already under appeal under s.107. <b>s.112 (GSTAT):</b> a further 10% of the disputed tax (max ₹20 crore CGST) is required for the second appeal, and penalty-only appeals carry a further 10% since 01.10.2025, so the cumulative deposit can reach 20%. <b>s.128A:</b> taxpayers who want the interest and penalty waiver for FY 2017-18 to 2019-20 demands must withdraw pending appeals. <b>s.161:</b> time spent in rectification may affect the computation of limitation; the Gauhati HC excluded it in a July 2026 ruling (report — verify)."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "The biggest risk is losing the remedy altogether through delay: diarise 90 days from communication, not from the order date, and file even a protective appeal rather than wait for a rectification outcome. Second, compute the pre-deposit correctly, from the electronic cash or credit ledger as permitted, and disclose it in APL-01. Third, for penalty-only orders, check the date of the show cause notice and decide whether to pay 10% under protest or rely on <b>Gaurav Jain</b>, recognising the issue is before the Supreme Court."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Filing a valid first appeal under s.107",
+    "steps": [
+     {
+      "label": "Is there a decision or order of an adjudicating authority that aggrieves you?",
+      "ref": "s.107(1)",
+      "fail": "Not appealable under s.107 (e.g. a show cause notice alone) → writ or reply"
+     },
+     {
+      "label": "Is it within 3 months of communication (6 months for the Department)?",
+      "ref": "s.107(1)–(2) · s.169",
+      "fail": "Go to the next check: condonation"
+     },
+     {
+      "label": "If late, is it within one further month, with sufficient cause shown?",
+      "ref": "s.107(4)",
+      "fail": "Beyond 4 months → Appellate Authority cannot condone; only exceptional writ relief"
+     },
+     {
+      "label": "Have you paid admitted dues and 10% of disputed tax (max ₹20 crore CGST), or 10% of a penalty-only demand?",
+      "ref": "s.107(6) · Finance Act 2025 proviso",
+      "fail": "Appeal not maintainable; check Gaurav Jain for pre-01.10.2025 SCNs"
+     },
+     {
+      "label": "Is APL-01 filed online, verified, with grounds and documents (certified copy if the order was not uploaded)?",
+      "ref": "Rule 108",
+      "fail": "Defective appeal → cure within the time allowed"
+     },
+     {
+      "label": "Were you heard, with no more than three adjournments?",
+      "ref": "s.107(8)–(9)",
+      "fail": "Order without hearing → open to challenge in writ or before GSTAT"
+     }
+    ],
+    "end": "Order in APL-04 confirming, modifying or annulling (no remand); further appeal to GSTAT under s.112"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Section 107 — amendments and key rulings",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "CGST Act in force: 3 months + 1 month; 10% pre-deposit, max ₹25 crore",
+       "tone": "key"
+      },
+      {
+       "date": "30 Aug 2024",
+       "label": "SC hears Department's SLP in S.K. Chakraborty & Sons (Calcutta HC applied Limitation Act) — reported",
+       "tone": "warn"
+      },
+      {
+       "date": "1 Nov 2024",
+       "label": "Finance (No. 2) Act, 2024: cap on pre-deposit cut to ₹20 crore CGST",
+       "tone": "good"
+      },
+      {
+       "date": "1 Oct 2025",
+       "label": "Finance Act, 2025: 10% pre-deposit for penalty-only appeals",
+       "tone": "bad"
+      },
+      {
+       "date": "9 Feb 2026",
+       "label": "SC, S.V. Global Mill: exclusion of Limitation Act not to be lightly inferred",
+       "tone": "good"
+      },
+      {
+       "date": "17 Jul 2026",
+       "label": "Uttarakhand HC, Radhika Furniture: no condonation beyond 4 months",
+       "tone": "bad"
+      },
+      {
+       "date": "28 Jul 2026",
+       "label": "GSTAT Hyderabad, Reddy Veeranna: penalty pre-deposit not retrospective (s.112)",
+       "tone": "good"
+      },
+      {
+       "date": "Aug 2026",
+       "label": "Delhi HC, Gaurav Jain: no 10% penalty deposit for pre-01.10.2025 SCNs",
+       "tone": "good"
+      },
+      {
+       "date": "Sep 2026",
+       "label": "SC dismisses SLP in Multi Trading Agencies (delay beyond s.107(4)) — reported",
+       "tone": "bad"
+      },
+      {
+       "date": "24 Dec 2026",
+       "label": "Lok Sabha passes CGST (Amendment) Bill, 2026: ₹20 crore cap on penalty deposit",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For the taxpayer"
+      ],
+      [
+       "bad",
+       "For the Revenue"
+      ],
+      [
+       "warn",
+       "Pending"
+      ],
+      [
+       "key",
+       "Legislative change"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Statutory pre-deposit rates in GST appeals",
+     "unit": "% of amount in dispute",
+     "data": [
+      {
+       "label": "s.107 — tax in dispute",
+       "value": 10
+      },
+      {
+       "label": "s.112 — further deposit before GSTAT",
+       "value": 10
+      },
+      {
+       "label": "s.107 — penalty-only order (from 01.10.2025)",
+       "value": 10
+      },
+      {
+       "label": "s.129(3) detention appeals (before 01.10.2025)",
+       "value": 25
+      },
+      {
+       "label": "s.129(3) detention appeals (from 01.10.2025)",
+       "value": 10
+      }
+     ],
+     "note": "Rates from the text of ss.107(6), 112(8) and 129 as amended; caps (₹20 crore CGST per stage for tax) apply separately. Cumulative first and second appeal deposit can reach 20%."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 108",
+     "title": "Appeal to the Appellate Authority",
+     "gist": "Appeal in APL-01 filed electronically; provisional acknowledgement issued; certified copy needed only where the order is not uploaded on the portal (from 26.12.2022)."
+    },
+    {
+     "ref": "Rule 109",
+     "title": "Application to the Appellate Authority",
+     "gist": "Department's application in APL-03; final acknowledgement in APL-02 once the appeal is complete."
+    },
+    {
+     "ref": "Rule 109A",
+     "title": "Appointment of Appellate Authority",
+     "gist": "Additional/Joint Commissioner (Appeals) hears appeals against orders of Superintendents and Deputy/Assistant Commissioners; Commissioner (Appeals) against Additional/Joint Commissioners."
+    },
+    {
+     "ref": "Rule 112",
+     "title": "Production of additional evidence",
+     "gist": "Fresh evidence admitted only in specified situations, with reasons recorded and the adjudicating authority given a chance to respond."
+    },
+    {
+     "ref": "Rule 113",
+     "title": "Order of Appellate Authority",
+     "gist": "Order issued in APL-04, with a summary in DRC-07 where the demand is confirmed or modified."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Finance (No. 2) Act, 2024",
+     "date": "w.e.f. 01.11.2024",
+     "gist": "Maximum pre-deposit under s.107(6)(b) reduced from ₹25 crore to ₹20 crore CGST; GSTAT deposit reduced to 10%."
+    },
+    {
+     "ref": "Finance Act, 2025",
+     "date": "w.e.f. 01.10.2025",
+     "gist": "Proviso to s.107(6): 10% of penalty to be deposited in appeals against penalty-only orders; s.129 deposit cut from 25% to 10%."
+    },
+    {
+     "ref": "CGST (Amendment) Bill, 2026 (Bill No. 163), clause 23",
+     "date": "Passed by Lok Sabha 24.12.2026",
+     "gist": "Would cap the penalty-only pre-deposit at ₹20 crore. Not yet law.",
+     "url": "https://prsindia.org/billtrack/the-central-goods-and-services-tax-amendment-bill-2026"
+    },
+    {
+     "ref": "Notification No. 26/2022–Central Tax",
+     "date": "26.12.2022",
+     "gist": "Amended Rule 108 and 109: certified copy only where the order is not uploaded; appeal date fixed by the provisional acknowledgement."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Multi Trading Agencies Drangbal v. Union Territory of Jammu and Kashmir",
+     "court": "Supreme Court",
+     "date": "reported 22.09.2026",
+     "cite": "TaxGuru report, 22 Sep 2026",
+     "held": "SLP dismissed; Appellate Authority cannot condone delay beyond the one month allowed by s.107(4) of the J&K GST Act. SLP dismissal — not a declaration of law.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Gaurav Jain & Anr. v. Joint Commissioner (Appeals-II), CGST Delhi Zone",
+     "court": "Delhi High Court (Division Bench)",
+     "date": "reported 01.08.2026",
+     "cite": "2026:DHC:6124-DB",
+     "held": "10% penalty pre-deposit under the proviso to s.107(6) (w.e.f. 01.10.2025) does not apply where the show cause notice was issued before that date; right of appeal vests when proceedings begin.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Reddy Veeranna Constructions (P) Ltd. v. Commissioner (GST)",
+     "court": "GSTAT Hyderabad",
+     "date": "28.07.2026",
+     "cite": "2026 SCC OnLine GSTAT 158",
+     "held": "Penalty pre-deposit proviso to s.112(8) not retrospective; penalty-only appeal admitted without the extra 10%, subject to final hearing. Parallel to s.107(6).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M/s Radhika Furniture @ Radha Devi v. Commissioner, State GST",
+     "court": "Uttarakhand High Court",
+     "date": "17.07.2026",
+     "cite": "2026 (7) TMI 1342",
+     "held": "No appeal can be entertained beyond three months plus one month; s.5 of the Limitation Act excluded by necessary implication. Writ relief to be examined case by case.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M.M. Traders (penalty pre-deposit)",
+     "court": "Supreme Court",
+     "date": "listed 14.08.2026 (reported)",
+     "cite": "Reported in Grant Thornton Bharat article, 11 Aug 2026",
+     "held": "Validity and reach of the 10% penalty-only pre-deposit; interim permission to appeal without deposit reported. Verify status.",
+     "status": "Pending"
+    },
+    {
+     "name": "Deputy Commissioner & SLAO v. M/s S.V. Global Mill Ltd.",
+     "court": "Supreme Court",
+     "date": "09.02.2026",
+     "cite": "2026 INSC 138",
+     "held": "Limitation Act applies to special statutes under s.29(2) unless excluded expressly or by necessary implication; exclusion not lightly inferred. Land acquisition case relied on by GST appellants.",
+     "status": "Related"
+    },
+    {
+     "name": "Joint Commissioner v. S.K. Chakraborty & Sons",
+     "court": "Supreme Court",
+     "date": "30.08.2024 (reported)",
+     "cite": "SLP (C) Diary No. 20272/2024",
+     "held": "Department's challenge to the Calcutta HC view that s.5 of the Limitation Act applies to s.107 appeals. Verify current status.",
+     "status": "Pending"
+    },
+    {
+     "name": "Assistant Commissioner (CT) LTU v. Glaxo Smith Kline Consumer Health Care Ltd.",
+     "court": "Supreme Court",
+     "date": "2020",
+     "cite": "(2020) 19 SCC 681",
+     "held": "Where a statute fixes an outer limit for appeal, the High Court should not ordinarily use Article 226 to entertain a challenge after that limit has expired.",
+     "status": "Binding"
+    },
+    {
+     "name": "Commissioner of Customs & Central Excise v. Hongo India (P) Ltd.",
+     "court": "Supreme Court",
+     "date": "2009",
+     "cite": "(2009) 5 SCC 791",
+     "held": "Exclusion of the Limitation Act can be inferred from the scheme of a special statute.",
+     "status": "Binding"
+    },
+    {
+     "name": "Singh Enterprises v. Commissioner of Central Excise, Jamshedpur",
+     "court": "Supreme Court",
+     "date": "2008",
+     "cite": "(2008) 3 SCC 70",
+     "held": "An appellate authority with a limited power to condone delay cannot go beyond the period the statute allows.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST APL-01",
+     "use": "Appeal by the taxpayer, with grounds, statement of facts and pre-deposit details."
+    },
+    {
+     "form": "GST APL-02",
+     "use": "Final acknowledgement with appeal number."
+    },
+    {
+     "form": "GST APL-03",
+     "use": "Application by the Department under s.107(2)."
+    },
+    {
+     "form": "GST APL-04",
+     "use": "Order of the Appellate Authority."
+    },
+    {
+     "form": "GST APL-01W",
+     "use": "Withdrawal of an appeal (for example, to opt for the s.128A waiver)."
+    },
+    {
+     "form": "GST DRC-03",
+     "use": "Voluntary payment, used to make the pre-deposit where not paid directly while filing APL-01."
+    }
+   ],
+   "articles": [
+    {
+     "title": "GST appeal limitation has a hard stop under Section 107",
+     "author": "Raj Jaggi",
+     "source": "TaxTMI",
+     "date": "23 Jul 2026",
+     "url": "https://www.taxtmi.com/article/detailed?id=17010",
+     "gist": "Explains the Uttarakhand HC ruling in Radhika Furniture and why earlier HC condonations were treated as fact-specific."
+    },
+    {
+     "title": "SC Decisions Revive Debate on GST Appeal Limitation Under Section 107 of CGST Act",
+     "author": "Santosh Gupta",
+     "source": "TaxGuru",
+     "date": "29 Jul 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/sc-decisions-revive-debate-gst-appeal-limitation-section-107-cgst-act.html",
+     "gist": "Argues S.V. Global Mill and Jittu Yadav refine the exclusion test but do not widen the Appellate Authority's power; suggests legislative reform."
+    },
+    {
+     "title": "The Cost of Appellate Access: Pre-deposit in Penalty-only GST Appeals",
+     "author": "Manoj Mishra (Grant Thornton Bharat)",
+     "source": "Grant Thornton Bharat / Taxmann",
+     "date": "11 Aug 2026",
+     "url": "https://www.grantthornton.in/insights/articles/the-cost-of-appellate-access/",
+     "gist": "Maps the gaps in the 2025 penalty pre-deposit — no cap, no saving clause, no waiver — and the competing vesting-date arguments."
+    },
+    {
+     "title": "Three-Month GST Appeal Delay Cannot Be Condoned Beyond Section 107(4): SC",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "22 Sep 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/month-gst-appeal-delay-cannot-condoned-section-107-4-sc.html",
+     "gist": "Reports the Supreme Court's refusal to interfere in Multi Trading Agencies, where the delay exceeded the extra month."
+    },
+    {
+     "title": "Mandatory 10% pre-deposit for appeal does not apply to SCNs issued before 1 October 2025",
+     "author": "Agatha Shukla",
+     "source": "Verdictum",
+     "date": "1 Aug 2026",
+     "url": "https://www.verdictum.in/amp/delhi-high-court/gaurav-jain-anr-v-joint-commissioner-appeals-ii-cgst-delhi-zone-2026dhc6124-db-mandatory-10-pre-deposit-appeal-scn-stage-1618981",
+     "gist": "Reports the Delhi HC's Gaurav Jain ruling and its rejection of the Department's estoppel plea."
+    }
+   ],
+   "checklist": [
+    "Record the date the order was actually communicated (s.169 mode) and diarise 3 months and the outer 4-month limit.",
+    "Do not wait for a rectification or a representation to be decided; file the appeal within time, protectively if needed.",
+    "Compute the pre-deposit: all admitted amounts plus 10% of disputed tax (cap ₹20 crore CGST and SGST each); for penalty-only orders check the SCN date against 01.10.2025.",
+    "File APL-01 online with grounds, statement of facts and all evidence already placed before the adjudicating authority; attach a certified copy only if the order was not uploaded.",
+    "If late but within 4 months, file a reasoned condonation application with supporting evidence.",
+    "Show the APL-01 acknowledgement to stop recovery of the balance under s.107(7).",
+    "Attend the hearing; avoid more than three adjournments; seek leave for additional grounds under s.107(10) where needed.",
+    "If the Authority remands or decides without a hearing, plan the GSTAT appeal under s.112 or a writ."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — GST Acts, Rules and Notifications",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST portal",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "PRS — The Central Goods and Services Tax (Amendment) Bill, 2026",
+     "url": "https://prsindia.org/billtrack/the-central-goods-and-services-tax-amendment-bill-2026"
+    },
+    {
+     "t": "TaxTMI — Raj Jaggi on Radhika Furniture",
+     "url": "https://www.taxtmi.com/article/detailed?id=17010"
+    },
+    {
+     "t": "Verdictum — Gaurav Jain (Delhi HC)",
+     "url": "https://www.verdictum.in/amp/delhi-high-court/gaurav-jain-anr-v-joint-commissioner-appeals-ii-cgst-delhi-zone-2026dhc6124-db-mandatory-10-pre-deposit-appeal-scn-stage-1618981"
+    },
+    {
+     "t": "SCC Times — Reddy Veeranna Constructions (GSTAT Hyderabad)",
+     "url": "https://www.scconline.com/blog/post/2026/08/12/gstat-hyderabad-section-112-penalty-predeposit-prospective-finance-act-2025/"
+    },
+    {
+     "t": "TaxGuru — Multi Trading Agencies (SC)",
+     "url": "https://taxguru.in/goods-and-service-tax/month-gst-appeal-delay-cannot-condoned-section-107-4-sc.html"
+    },
+    {
+     "t": "Grant Thornton Bharat — The Cost of Appellate Access",
+     "url": "https://www.grantthornton.in/insights/articles/the-cost-of-appellate-access/"
+    }
+   ]
+  },
+  {
+   "id": "it-138",
+   "date": "2026-12-25",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "138",
+   "title": "Deductions in respect of profits and gains from industrial undertakings or enterprises engaged in infrastructure development, etc.",
+   "chapter": "Chapter VIII — Deductions to be made in computing total income",
+   "old1961": "Section 80-IA of the Income-tax Act, 1961. Section 138 does not restate s.80-IA; it saves it: a deduction is allowed for an eligible business only where, and to the extent and for the years, s.80-IA would have allowed it had the 1961 Act not been repealed. All s.80-IA case law therefore carries over directly; we have carried over the leading 1961-Act rulings below on that basis. We found no ruling under s.138 itself yet.",
+   "tags": [
+    "s.80-IA",
+    "Grandfathering",
+    "Infrastructure developer",
+    "Works contract",
+    "Captive power",
+    "Market value s.80-IA(8)",
+    "Form 10CCB",
+    "Old regime only"
+   ],
+   "summary": "Section 138 keeps alive the s.80-IA tax holiday for undertakings that already qualified under the 1961 Act — infrastructure facilities, power generation and distribution, telecom, industrial parks and similar businesses — so that they can use the rest of their ten-year window. The amount and the years are worked out exactly as under s.80-IA. No new undertaking can now qualify, because s.80-IA required most businesses to begin before 1 April 2017. Disputes in 2026 continued on developer versus works contractor status, the market value of captive power, and which receipts are 'derived from' the eligible business.",
+   "glance": [
+    {
+     "k": "What it does",
+     "v": "Allows the s.80-IA deduction to continue under the 2025 Act, computed and timed as if the 1961 Act had not been repealed"
+    },
+    {
+     "k": "Amount",
+     "v": "100% of the profits of the eligible business, computed under s.80-IA (stand-alone basis, s.80-IA(5))"
+    },
+    {
+     "k": "Period",
+     "v": "10 consecutive years chosen by the assessee within 15 years of start (20 years for most infrastructure facilities) — only the unexpired years remain"
+    },
+    {
+     "k": "New units",
+     "v": "None: infrastructure and power undertakings had to begin before 01.04.2017; other categories closed earlier"
+    },
+    {
+     "k": "Key conditions",
+     "v": "Audit report (Form 10CCB under the 1961 Rules) before the specified date; return by the due date (s.80AC); market value for inter-unit transfers"
+    },
+    {
+     "k": "Not available",
+     "v": "To companies and others in the concessional regimes (successors to ss.115BAA/115BAB/115BAC); works contracts excluded"
+    }
+   ],
+   "text": [
+    {
+     "sub": "138(1)",
+     "t": "[Paraphrased] Where the gross total income of an assessee includes profits and gains derived from a business referred to in section 80-IA of the Income-tax Act, 1961, and the assessee would have been entitled to a deduction for those profits under that section for the tax year had the 1961 Act not been repealed, a deduction is allowed in computing the total income."
+    },
+    {
+     "sub": "138(2)",
+     "t": "[Paraphrased] The deduction (a) is of the amount computed in accordance with section 80-IA of the 1961 Act, and (b) is allowed only for the tax years for which it would have been allowed under that section had the 1961 Act not been repealed."
+    }
+   ],
+   "textNote": "Paraphrased from secondary reproductions of the official text (CAclubindia, eztax.in); the official Income Tax Department page could not be read in full. Sub-section labels are as reproduced and should be checked at incometaxindia.gov.in. The operative conditions are those of s.80-IA of the 1961 Act, summarised in the interpretation below.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a sunset clause, not a new incentive",
+     "p": [
+      "Section 80-IA was the main profit-linked holiday for infrastructure and power. The Finance Act, 2016 phased it out for undertakings beginning on or after 1 April 2017, but those that had started earlier kept their ten-year window, which can run into the 2030s. Section 138 honours those claims under the 2025 Act without rewriting the whole of s.80-IA.",
+      "<b>Old to new:</b> instead of restating the sub-sections, s.138 borrows s.80-IA as it would have stood. The eligibility tests, computation rules, audit requirement and anti-abuse provisions all come from the 1961 text, so practitioners must keep the 1961 Act and its case law at hand."
+     ]
+    },
+    {
+     "h": "2. Eligible businesses and time windows",
+     "p": [
+      "s.80-IA(4) covered: (i) developing, operating or maintaining an <b>infrastructure facility</b> (roads, bridges, rail, highways, water supply and treatment, irrigation, sanitation, ports, airports, inland waterways) by an Indian company or consortium under an agreement with the Central or State Government, a local authority or a statutory body, begun on or after 1.4.1995 and before 1.4.2017; (ii) <b>telecommunication services</b> begun before 1.4.2005; (iii) <b>industrial parks</b> notified under the scheme, begun between 1.4.1997 and 31.3.2011; (iv) <b>power</b> generation, transmission or distribution begun before 1.4.2017, including substantial renovation of a transmission or distribution network; and (v) revival of certain power undertakings.",
+      "The assessee picks any 10 consecutive years within 15 years of start (20 years for infrastructure facilities other than ports, airports, inland waterways and similar). Following <b>Velayudhaswamy Spinning Mills</b> (Mad HC) and CBDT Circular 1/2016, the 'initial assessment year' for s.80-IA(5) is the first year the assessee chooses, so losses of earlier years already set off are not notionally brought forward. Under s.138 only the years left in that window can be claimed."
+     ]
+    },
+    {
+     "h": "3. Developer or works contractor",
+     "p": [
+      "The Explanation below s.80-IA(13), inserted with retrospective effect from 1.4.2000, denies the deduction for a business in the nature of a <b>works contract</b>. The line is drawn by substance: an assessee that designs, finances, builds, commissions and maintains the facility and bears investment and execution risk is a developer, whatever the contract calls it.",
+      "In 2026 the Bombay HC in <b>CIT v. Patel Engg. Ltd.</b> (11 March 2026) upheld the claim for the Koyna and Srisailam projects on this basis, following <b>ABG Heavy Industries</b> (Bom HC) and the Gujarat HC in <b>Montecarlo Construction</b>. The ITAT Chennai in <b>Eco Protection Engineers</b> and the ITAT Ahmedabad in <b>Vijay M. Mistry Construction</b> (both reported Sep–Oct 2026) reached the same view on water, sewage and road projects. Expect the Revenue to keep litigating this where contracts are item-rate and payment is unrelated to the asset's operation."
+     ]
+    },
+    {
+     "h": "4. Captive power and market value — s.80-IA(8)",
+     "p": [
+      "Where goods or services pass between the eligible business and another business of the same assessee, s.80-IA(8) requires them to be valued at market value. For captive power, the Supreme Court in <b>CIT v. Jindal Steel & Power Ltd.</b> (6 Dec 2023) held that the market value is the rate at which the State Electricity Board supplies power to industrial consumers, not the lower rate at which it buys power from producers.",
+      "The Calcutta HC in <b>Graphite India</b> (reported Apr 2026, AY 2002-03) applied this to allow the full SEB tariff, including the electricity-duty element, as the transfer price. Since the Finance Act, 2012 the market value of a specified domestic transaction means its arm's length price, so transfer-pricing documentation and Form 3CEB may also be needed where the threshold is crossed."
+     ]
+    },
+    {
+     "h": "5. 'Derived from': which receipts qualify",
+     "p": [
+      "The deduction is for profits <i>derived from</i> the eligible business. <b>Liberty India</b> (SC 2009) requires a first-degree nexus, so incentives such as DEPB and duty drawback have been excluded, while <b>Meghalaya Steels</b> (SC 2016) held that subsidies reimbursing costs of the business itself are part of its profits. The ITAT Bangalore in <b>Sokke Kaliveerappa Shivaraj</b> (reported Apr 2026) treated a generation-based incentive for wind power as derived from the business. Interest on deposits, sale of scrap from a different activity and similar receipts remain contested."
+     ]
+    },
+    {
+     "h": "6. Interaction with other provisions",
+     "p": [
+      "<b>Concessional regimes:</b> an assessee in the lower-rate regimes for companies (successors to ss.115BAA/115BAB) or the default individual regime cannot claim this deduction. <b>MAT/AMT:</b> the deduction does not reduce book profits for MAT, and for non-corporate assessees the s.80-IA deduction is added back for alternate minimum tax; check the corresponding 2025 Act provisions. <b>No double benefit:</b> s.80-IA(9) bars a deduction under any other Chapter VI-A provision for the same profits. <b>Return and audit:</b> s.80AC requires the return by the due date, and the s.80-IA(7) audit report must be filed before the specified date; check the form prescribed by the Income-tax Rules, 2026 in place of Form 10CCB."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "For the remaining claimants the main risks are procedural (late audit report or return), the developer-contractor question on each project, the valuation of captive power, and the AO's power under s.80-IA(10) to cut 'excess' profits arising from close connections. Keep project agreements, risk-allocation evidence, the tariff basis for transfers and year-wise working of the ten-year window ready for scrutiny."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can the deduction still be claimed under s.138?",
+    "steps": [
+     {
+      "label": "Is the business one listed in s.80-IA(4) of the 1961 Act?",
+      "ref": "s.138(1) · s.80-IA(4)",
+      "fail": "Not an eligible business → no deduction"
+     },
+     {
+      "label": "Did it begin within the s.80-IA window (e.g. before 01.04.2017 for infrastructure and power)?",
+      "ref": "s.80-IA(4)(i), (iv)",
+      "fail": "Started too late → no deduction"
+     },
+     {
+      "label": "Is it a developer, not a works contractor?",
+      "ref": "Explanation to s.80-IA(13) · Patel Engg. (Bom HC 2026)",
+      "fail": "Works contract → deduction denied"
+     },
+     {
+      "label": "Is the tax year within the 10 consecutive years chosen (within 15/20 years of start)?",
+      "ref": "s.138(2)(b) · s.80-IA(2)",
+      "fail": "Window exhausted → no deduction"
+     },
+     {
+      "label": "Is the assessee outside the concessional tax regimes?",
+      "ref": "Successors to ss.115BAA/115BAB/115BAC",
+      "fail": "Concessional regime → no Chapter VIII deduction"
+     },
+     {
+      "label": "Audit report filed before the specified date and return by the due date?",
+      "ref": "s.80-IA(7) · s.80AC",
+      "fail": "Procedural default → claim at risk"
+     }
+    ],
+    "end": "100% of profits of the eligible business, computed on a stand-alone basis with market-value transfers (s.80-IA(5), (8))"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Start-date windows under s.80-IA (now saved by s.138)",
+     "events": [
+      {
+       "date": "1 Apr 1995",
+       "label": "Infrastructure facilities may begin from this date",
+       "tone": "key"
+      },
+      {
+       "date": "1 Apr 1997",
+       "label": "Industrial parks window opens",
+       "tone": "key"
+      },
+      {
+       "date": "31 Mar 2005",
+       "label": "Last date for telecom undertakings to start",
+       "tone": "warn"
+      },
+      {
+       "date": "31 Mar 2011",
+       "label": "Industrial parks window closes",
+       "tone": "warn"
+      },
+      {
+       "date": "15 Feb 2016",
+       "label": "CBDT Circular 1/2016: assessee chooses the initial year",
+       "tone": "good"
+      },
+      {
+       "date": "31 Mar 2017",
+       "label": "Last date for infrastructure and power undertakings to begin (Finance Act, 2016 phase-out)",
+       "tone": "warn"
+      },
+      {
+       "date": "6 Dec 2023",
+       "label": "SC, Jindal Steel & Power: captive power at SEB supply rate",
+       "tone": "good"
+      },
+      {
+       "date": "11 Mar 2026",
+       "label": "Bombay HC, Patel Engg.: risk-bearing developer eligible",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force: s.80-IA saved by s.138",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Window or law in force"
+      ],
+      [
+       "warn",
+       "Cut-off"
+      ],
+      [
+       "good",
+       "For the taxpayer"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "s.80-IA (1961) and s.138 (2025) compared",
+     "cols": [
+      "s.80-IA",
+      "s.138"
+     ],
+     "rows": [
+      {
+       "label": "100% deduction for 10 consecutive years",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "New undertakings can begin and qualify now",
+       "v": [
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Conditions written out in the section itself",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Works contracts eligible",
+       "v": [
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Available in concessional tax regimes",
+       "v": [
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Audit report required",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      }
+     ],
+     "note": "s.138 applies s.80-IA by reference; the audit requirement comes from s.80-IA(7)."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.80-IA(1)–(2) (deduction and ten-year window)",
+     "new": "s.138(1), (2)(b)",
+     "note": "Allowed only for the years s.80-IA would have allowed"
+    },
+    {
+     "old": "s.80-IA(3)–(13) (eligibility, computation, audit, anti-abuse)",
+     "new": "s.138(2)(a)",
+     "note": "Applied by reference: amount computed under s.80-IA"
+    },
+    {
+     "old": "s.80-IA as a whole",
+     "new": "s.138",
+     "note": "Saving provision; no new undertakings"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 18BBB (1962 Rules) / Income-tax Rules, 2026",
+     "title": "Audit report for s.80-IA",
+     "gist": "Accountant's report in Form 10CCB under the 1962 Rules, filed before the specified date; check the form and rule number in the Income-tax Rules, 2026."
+    },
+    {
+     "ref": "Industrial Park Scheme, 2008",
+     "title": "Notification of industrial parks",
+     "gist": "Parks had to be approved under the scheme and begin by 31.3.2011 to qualify under s.80-IA(4)(iii)."
+    },
+    {
+     "ref": "s.92BA (1961) / transfer pricing",
+     "title": "Specified domestic transactions",
+     "gist": "Inter-unit transfers under s.80-IA(8) are valued at arm's length price where the threshold applies; Form 3CEB."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Income-tax Act, 2025",
+     "date": "In force 01.04.2026",
+     "gist": "s.138 saves s.80-IA deductions for undertakings that already qualified.",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "ref": "CBDT Circular No. 1/2016",
+     "date": "15.02.2016",
+     "gist": "Initial assessment year for s.80-IA(5) is the first year the assessee opts to claim the deduction."
+    },
+    {
+     "ref": "Finance Act, 2016",
+     "date": "w.e.f. AY 2018-19",
+     "gist": "No s.80-IA deduction for undertakings beginning on or after 1 April 2017."
+    },
+    {
+     "ref": "Income-tax Rules, 2026",
+     "date": "Notified 20.03.2026",
+     "gist": "Prescribe the forms for the 2025 Act; check the successor to Form 10CCB."
+    }
+   ],
+   "cases": [
+    {
+     "name": "DCIT v. Vijay M. Mistry Construction Pvt. Ltd.",
+     "court": "ITAT Ahmedabad",
+     "date": "reported 08.10.2026",
+     "cite": "TaxGuru report, 8 Oct 2026 (AY 2017-18)",
+     "held": "s.80-IA(4) deduction of ₹20.84 crore on ten projects upheld; earlier finding of developer status could not be departed from without new facts.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "DCIT v. Eco Protection Engineers Pvt. Ltd.",
+     "court": "ITAT Chennai",
+     "date": "reported 23.09.2026",
+     "cite": "2026 taxguru.in 13672 (AY 2017-18)",
+     "held": "Calling the assessee a 'contractor' in the agreement does not defeat the claim where it designed, built, commissioned and maintained the facilities and bore the risks.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sokke Kaliveerappa Shivaraj v. ACIT",
+     "court": "ITAT Bangalore",
+     "date": "reported 24.04.2026",
+     "cite": "2026 taxguru.in 4532 (AY 2017-18)",
+     "held": "Generation-based incentive tied to units of power generated is derived from the eligible business and qualifies for s.80-IA.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Graphite India Ltd. (Revenue appeal)",
+     "court": "Calcutta High Court",
+     "date": "reported 23.04.2026",
+     "cite": "Taxscan report, 23 Apr 2026 (AY 2002-03)",
+     "held": "Captive power transfer price for s.80-IA is the full SEB tariff including electricity duty; sales-tax remission subsidy held capital. Verify parties.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Patel Engg. Ltd.",
+     "court": "Bombay High Court",
+     "date": "11.03.2026",
+     "cite": "2026 LLBiz HC(BOM) 205 (AYs 2000-01, 2001-02)",
+     "held": "Assessee bearing investment and execution risk on hydro projects is a developer, not a works contractor; s.80-IA(4) deduction upheld.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. Jindal Steel & Power Ltd.",
+     "court": "Supreme Court",
+     "date": "06.12.2023",
+     "cite": "Civil Appeal No. 12634 of 2009",
+     "held": "Market value of captively consumed power under s.80-IA(8) is the rate at which the State Electricity Board supplies power to industrial consumers.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Meghalaya Steels Ltd.",
+     "court": "Supreme Court",
+     "date": "2016",
+     "cite": "(2016) 383 ITR 217",
+     "held": "Subsidies reimbursing costs of running the business are derived from the business for profit-linked deductions.",
+     "status": "Binding"
+    },
+    {
+     "name": "Velayudhaswamy Spinning Mills (P) Ltd. v. ACIT",
+     "court": "Madras High Court",
+     "date": "2010",
+     "cite": "(2010) 340 ITR 477",
+     "held": "Losses of years before the initial assessment year chosen, already set off, are not notionally carried forward under s.80-IA(5); accepted by CBDT Circular 1/2016.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "CIT v. ABG Heavy Industries Ltd.",
+     "court": "Bombay High Court",
+     "date": "2010",
+     "cite": "(2010) 322 ITR 323",
+     "held": "An assessee that develops and operates an infrastructure facility under an agreement with a port authority is eligible; ownership-and-operation test applied.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Liberty India v. CIT",
+     "court": "Supreme Court",
+     "date": "2009",
+     "cite": "(2009) 317 ITR 218",
+     "held": "'Derived from' needs a first-degree nexus with the eligible business; DEPB and duty drawback excluded.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 10CCB (1962 Rules) / successor under the 2026 Rules",
+     "use": "Accountant's audit report certifying the s.80-IA computation."
+    },
+    {
+     "form": "ITR-6 / ITR-5 / ITR-3, Chapter VIII deductions schedule",
+     "use": "Claim of the deduction with undertaking-wise details and the year of the ten-year window."
+    },
+    {
+     "form": "Form 3CEB",
+     "use": "Transfer-pricing report where inter-unit transfers are specified domestic transactions."
+    },
+    {
+     "form": "Project agreement and completion certificates",
+     "use": "Evidence of the agreement with a Government or statutory body and of developer status."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Developer Undertaking Risk And Execution Qualifies For Section 80-IA Deduction: Bombay High Court",
+     "author": "Rajnandini Dutta",
+     "source": "LiveLaw Biz",
+     "date": "17 Apr 2026",
+     "url": "https://www.livelawbiz.com/income-tax/high-court/bombay-high-court-upholds-section-80-ia-deduction-for-patel-engineering-says-infrastructure-developer-not-mere-contractor-530677",
+     "gist": "Reports Patel Engg.: risk-bearing execution of hydro projects makes the assessee a developer, not a mere contractor."
+    },
+    {
+     "title": "Calcutta HC allows Deduction u/s 80IA on Full Power Tariff, holds Sales Tax Remission as Capital",
+     "author": "Yogitha S. Yogesh",
+     "source": "Taxscan",
+     "date": "23 Apr 2026",
+     "url": "https://www.taxscan.in/top-stories/calcutta-hc-allows-deduction-us-80ia-on-full-power-tariff-holds-sales-tax-remission-as-capital-read-order-1445259",
+     "gist": "Reports the Graphite India ruling allowing the whole SEB tariff as the captive power transfer price."
+    },
+    {
+     "title": "ITAT Bangalore: Power Generation Incentive Eligible for 80-IA Deduction",
+     "author": "CA Vijayakumar Shetty",
+     "source": "TaxGuru",
+     "date": "24 Apr 2026",
+     "url": "https://taxguru.in/income-tax/itat-bangalore-power-generation-incentive-eligible-80-ia-deduction-direct-nexus-business-established.html",
+     "gist": "Explains why a generation-based incentive has a direct nexus with the power business."
+    },
+    {
+     "title": "Contractor Label Cannot Defeat Section 80-IA Developer Deduction: ITAT Chennai",
+     "author": "CA Vijayakumar Shetty",
+     "source": "TaxGuru",
+     "date": "23 Sep 2026",
+     "url": "https://taxguru.in/income-tax/contractor-label-cannot-defeat-section-80-ia-developer-deduction-itat-chennai.html",
+     "gist": "Note on Eco Protection Engineers: substance of risks and functions decides developer status."
+    }
+   ],
+   "checklist": [
+    "Confirm the undertaking is an s.80-IA(4) business that began within its window (before 01.04.2017 for infrastructure and power).",
+    "Work out the ten-year window: year of start, year first opted, and the years still unexpired under s.138.",
+    "Confirm the assessee is not in a concessional tax regime that bars Chapter VIII deductions.",
+    "For contractors, document design, finance, risk, commissioning and maintenance obligations project by project.",
+    "Value inter-unit transfers (especially captive power) at market value — the SEB industrial supply tariff — and keep transfer-pricing records.",
+    "Compute profits on a stand-alone basis, setting off losses and depreciation of the eligible business from the initial year chosen.",
+    "File the accountant's audit report before the specified date and the return by the due date.",
+    "Make sure no other Chapter VIII deduction is claimed on the same profits."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, section 138",
+     "url": "https://www.incometaxindia.gov.in/w/section-138-92"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "t": "Supreme Court — CIT v. Jindal Steel & Power Ltd. (06.12.2023)",
+     "url": "https://api.sci.gov.in/supremecourt/2009/12634/12634_2009_13_1501_48814_Judgement_06-Dec-2023.pdf"
+    },
+    {
+     "t": "CAclubindia — text of s.138, Income-tax Act, 2025",
+     "url": "https://www.caclubindia.com/acts/33541-deductions-in-respect-of-profits-and-gains-from-industrial-undertakings-or-enterprises-engaged-in-infrastructure-development-etc-income-tax-act-2025.asp"
+    },
+    {
+     "t": "LiveLaw Biz — Patel Engg. (Bom HC)",
+     "url": "https://www.livelawbiz.com/income-tax/high-court/bombay-high-court-upholds-section-80-ia-deduction-for-patel-engineering-says-infrastructure-developer-not-mere-contractor-530677"
+    },
+    {
+     "t": "Taxscan — Graphite India (Cal HC)",
+     "url": "https://www.taxscan.in/top-stories/calcutta-hc-allows-deduction-us-80ia-on-full-power-tariff-holds-sales-tax-remission-as-capital-read-order-1445259"
+    },
+    {
+     "t": "TaxGuru — Eco Protection Engineers (ITAT Chennai)",
+     "url": "https://taxguru.in/income-tax/contractor-label-cannot-defeat-section-80-ia-developer-deduction-itat-chennai.html"
+    }
+   ]
   }
  ],
  "updates": [
@@ -32840,11 +33855,20 @@
      "url": "https://www.jurishour.in/direct-tax/income-tax-penalty-during-pendency-of-appeal/"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Lok Sabha passed the CGST, UTGST and IGST (Amendment) Bills, 2026 by voice vote on 24 Dec 2026: arrest powers of GST officers removed, prosecution threshold raised from ₹1 crore to ₹5 crore, ₹10,000 minimum for new show cause notices; CGST/UTGST changes proposed from 1 Apr 2027. Clause 23 of the CGST Bill caps the penalty-only pre-deposit under s.107(6) at ₹20 crore. Rajya Sabha passage and assent awaited.",
+     "url": "https://psuwatch.com/newsupdates/lok-sabha-passes-three-gst-amendment-bills-tax-officers-arrest-powers-to-go-prosecution-threshold-raised-to-rs-5-crore"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "107",
    "112",
    "122",
    "125–127",
@@ -32858,7 +33882,6 @@
    "171"
   ],
   "IT": [
-   "138",
    "139",
    "140",
    "147",
