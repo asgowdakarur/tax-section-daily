@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-25",
+ "lastUpdated": "2026-12-26",
  "entries": [
   {
    "id": "gst-16",
@@ -32869,6 +32869,976 @@
      "url": "https://taxguru.in/income-tax/contractor-label-cannot-defeat-section-80-ia-developer-deduction-itat-chennai.html"
     }
    ]
+  },
+  {
+   "id": "gst-112",
+   "date": "2026-12-26",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "112",
+   "title": "Appeals to Appellate Tribunal",
+   "chapter": "Chapter XVIII — Appeals and Revision",
+   "tags": [
+    "GSTAT",
+    "Second appeal",
+    "Pre-deposit s.112(8)",
+    "Penalty-only appeals",
+    "Backlog deadline",
+    "Cross-objections",
+    "APL-05",
+    "Limitation"
+   ],
+   "summary": "Section 112 gives the taxpayer and the Department a second appeal, to the GST Appellate Tribunal (GSTAT), against orders of the first Appellate Authority (s.107) or the Revisional Authority (s.108). With the GSTAT now functioning, 2026 was the year of the backlog: the Government set special last dates for old orders, High Courts sent pending writs to the Tribunal, and GSTAT benches settled how the second-stage pre-deposit is counted. The main practical rule from 2026 is that an earlier deposit is adjusted against the further 10%: no fresh payment is needed if it already covers 20% of the tax still in dispute.",
+   "glance": [
+    {
+     "k": "Appeal lies against",
+     "v": "An order under s.107 (Appellate Authority) or s.108 (Revisional Authority) under the CGST or SGST Act"
+    },
+    {
+     "k": "Time limit",
+     "v": "3 months from communication (taxpayer); 6 months for a departmental application under s.112(3); or the date the Government notifies, if later"
+    },
+    {
+     "k": "Condonation",
+     "v": "Up to 3 further months for appeals and departmental applications, 45 days for cross-objections, on sufficient cause (s.112(6))"
+    },
+    {
+     "k": "Pre-deposit",
+     "v": "Admitted amount in full plus a further 10% of the remaining tax in dispute, capped at ₹20 crore CGST, on top of the s.107(6) deposit (s.112(8))"
+    },
+    {
+     "k": "Penalty-only orders",
+     "v": "10% of the penalty from 01.10.2025; GSTAT Hyderabad treats this as prospective for proceedings begun earlier"
+    },
+    {
+     "k": "Small cases",
+     "v": "Tribunal may refuse to admit if the tax, ITC, fine, fee or penalty involved is ₹50,000 or less (s.112(2))"
+    }
+   ],
+   "text": [
+    {
+     "sub": "112(1)",
+     "t": "[Paraphrased] Any person aggrieved by an order passed against him under section 107 or section 108 of this Act or of the State or Union Territory GST Act may appeal to the Appellate Tribunal within three months from the date the order is communicated, or the date notified by the Government on the Council's recommendation for filing such appeals, whichever is later."
+    },
+    {
+     "sub": "112(2)",
+     "t": "[Paraphrased] The Tribunal may, at its discretion, refuse to admit an appeal where the tax, input tax credit, difference in tax or ITC, fine, fee or penalty involved does not exceed ₹50,000."
+    },
+    {
+     "sub": "112(3)–(4)",
+     "t": "[Paraphrased] The Commissioner may, on his own or on request of the State/UT Commissioner, examine an order of the Appellate or Revisional Authority and direct an officer to apply to the Tribunal within six months (or the notified date, if later) on points he specifies; the application is heard as an appeal."
+    },
+    {
+     "sub": "112(5)",
+     "t": "[Paraphrased] On receipt of notice of an appeal, the other party may, within forty-five days, file a memorandum of cross-objections, which is disposed of as if it were an appeal within the time in sub-section (1)."
+    },
+    {
+     "sub": "112(6)",
+     "t": "[Paraphrased] The Tribunal may admit an appeal within three months after the period in (1) or (3), or cross-objections within forty-five days after the period in (5), if satisfied that there was sufficient cause."
+    },
+    {
+     "sub": "112(7)",
+     "t": "[Paraphrased] The appeal is in the prescribed form, verified in the prescribed manner, and accompanied by the prescribed fee."
+    },
+    {
+     "sub": "112(8)",
+     "t": "[Paraphrased] No appeal shall be filed unless the appellant has paid (a) in full, the tax, interest, fine, fee and penalty admitted by him, and (b) a sum equal to ten per cent of the remaining tax in dispute, in addition to the amount paid under s.107(6), subject to a maximum of ₹20 crore. [Proviso from 01.10.2025] No appeal against an order demanding penalty only, without tax, unless 10% of the penalty is paid, in addition to the amount paid under s.107(6)."
+    },
+    {
+     "sub": "112(9)",
+     "t": "[Paraphrased] Where the appellant has paid the amount under (8), recovery of the balance is deemed stayed till disposal of the appeal."
+    },
+    {
+     "sub": "112(10)",
+     "t": "[Paraphrased] Every application to the Tribunal for rectification, restoration or any other purpose is accompanied by the prescribed fee."
+    }
+   ],
+   "textNote": "Paraphrased from the CBIC text as reproduced by secondary sources; read the exact wording at taxinformation.cbic.gov.in. Sub-section (8) as amended by the Finance (No. 2) Act, 2024 (10% and ₹20 crore from 01.11.2024, earlier 20% and ₹50 crore) and the Finance Act, 2025 (penalty-only proviso from 01.10.2025). The SGST Acts contain mirror provisions, so caps apply separately under each.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a fact-finding second appeal",
+     "p": [
+      "The GSTAT is the last fact-finding forum in GST. After it, only questions of law go to the High Court (s.117) or, from the Principal Bench, to the Supreme Court (s.118). Under s.109, as recast by the Finance Act, 2023, the Principal Bench in New Delhi hears cases where place of supply is one of the issues, and State Benches hear the rest.",
+      "For most of 2017–2025 the Tribunal did not exist, so High Courts heard writs against first appellate orders, and recovery of the balance demand was routinely stayed by interim orders. With benches now sitting, the Tribunal is the forum: courts are sending litigants there rather than deciding merits in writ."
+     ]
+    },
+    {
+     "h": "2. Limitation and the 'notified date'",
+     "p": [
+      "The words <i>or the date notified by the Government</i>, inserted from 01.08.2024 by the Finance (No. 2) Act, 2024, let the Government open a common window for old orders. S.O. 4220(E) dated 17.09.2025 fixed 30.06.2026 for backlog appeals; an order of 30.06.2026 (F. No. A-50/7/2025-GSTAT-DoR) extended it to 31.07.2026 for appeals against orders communicated before 01.05.2026, and for departmental applications against orders passed before 01.02.2026.",
+      "For orders after those dates the normal three months (six for the Department) applies, plus the three-month condonation window in s.112(6). Where a writ was pending because the Tribunal did not exist, courts have directed the Tribunal to hear the appeal on merits without a limitation objection: the Allahabad HC in <b>Saarthak Vinijya</b> (16.01.2026), the Kerala HC in <b>K. Prasad Kini</b> (60 days from the order), and the Jharkhand HC in a December 2026 order where the writ had been filed during COVID-19. These are case-specific directions, not a general extension."
+     ]
+    },
+    {
+     "h": "3. The pre-deposit: how the further 10% is counted",
+     "p": [
+      "s.112(8)(b) asks for 10% of the <i>remaining tax in dispute</i> in addition to the s.107(6) deposit, so the cumulative deposit can reach 20% of the tax still contested. Where the first appeal reduced the demand, the 10% paid at the first stage was calculated on a larger figure.",
+      "The Jharkhand HC in <b>Ashirwad Food Industries</b> (W.P.(T) 469 of 2026) held that no fresh deposit is needed when the first-stage deposit already exceeds 20% of the revised demand, and allowed physical filing if the portal insisted on payment. GSTAT benches have applied this: <b>Manoranjan Dash</b> (Odisha/Cuttack, 21.09.2026) refused the Department's plea to modify the admission order, and <b>LTM Limited</b> (Chennai, 06.10.2026) appropriated the required amount from the existing deposit. The Odisha bench distinguished <b>Abhijit Nayak</b> (Orissa HC, 27.11.2025) on facts; check that ruling before relying on the adjustment where facts differ."
+     ]
+    },
+    {
+     "h": "4. Penalty-only orders: the 2025 proviso",
+     "p": [
+      "Before 01.10.2025 an appeal against a penalty-only order needed no deposit. The Finance Act, 2025 added a 10% deposit at both s.107 and s.112 stages. GSTAT Hyderabad in <b>Reddy Veeranna Constructions</b> (APL/623/HYD/2026, 28.07.2026) admitted an appeal without it, because the notice and both orders were earlier, while reserving liberty to revisit at the final hearing. The Delhi HC took a similar line at the first stage in <b>Gaurav Jain</b>.",
+      "The CGST (Amendment) Bill, 2026, passed by the Lok Sabha on 24.12.2026, would cap the penalty-only deposit at ₹20 crore and, by clause 26 as reported, widen appeals to the GSTAT to cover certain orders under s.54(11) and s.83(1). Rajya Sabha passage and assent are awaited, so this is <i>not yet law</i>."
+     ]
+    },
+    {
+     "h": "5. Departmental appeals and cross-objections",
+     "p": [
+      "The Department appeals only through an authorisation by the Commissioner under s.112(3), specifying the points to be decided; the application cannot go beyond those points. The six-month window and the notified-date option apply equally to it.",
+      "Cross-objections under s.112(5) let a respondent attack parts of the order that went against it, without a separate appeal. They must be filed within 45 days of notice, condonable by another 45 days. A taxpayer who partly won before the first Appellate Authority should consider them whenever the Department appeals."
+     ]
+    },
+    {
+     "h": "6. Interaction with other sections",
+     "p": [
+      "<b>s.107(11):</b> the first Appellate Authority cannot remand, so the GSTAT is often the first forum that can send a matter back. <b>s.113:</b> the Tribunal may confirm, modify, annul or remand, and must ordinarily decide within a year. <b>s.117:</b> a further appeal to the High Court lies on a substantial question of law. <b>s.121:</b> no appeal lies against certain administrative decisions. <b>Rule 112:</b> additional evidence is restricted, though GSTAT Pune has admitted departmental investigation records in an appropriate case."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "The deadline windows for backlog cases have closed: a missed backlog appeal now depends on s.112(6) condonation, a High Court direction, or a writ on exceptional grounds. Recovery is stayed only once the s.112(8) deposit is made, so file early and keep the challan trail of the first-stage deposit to claim adjustment. Pay the fee under Rule 110 and file APL-05 with a certified copy of the order where required."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Filing a maintainable appeal to the GSTAT under s.112",
+    "steps": [
+     {
+      "label": "Is the order one passed under s.107 or s.108 (CGST/SGST)?",
+      "ref": "s.112(1)",
+      "fail": "Adjudication order → first appeal under s.107; other orders → check s.121 and writ"
+     },
+     {
+      "label": "Is the appeal within 3 months of communication (6 months for the Department), or within the notified backlog date?",
+      "ref": "s.112(1), (3) · S.O. 4220(E) · 30.06.2026 order",
+      "fail": "Go to condonation"
+     },
+     {
+      "label": "If late, is it within 3 further months with sufficient cause, or covered by a High Court direction?",
+      "ref": "s.112(6) · Saarthak Vinijya, K. Prasad Kini",
+      "fail": "Beyond condonation → writ only on exceptional grounds"
+     },
+     {
+      "label": "Have you paid the admitted amount and a further 10% of remaining tax in dispute (max ₹20 crore), or claimed adjustment of the first-stage deposit?",
+      "ref": "s.112(8)(b) · Ashirwad Food Industries, LTM Ltd.",
+      "fail": "Appeal not maintainable; recovery not stayed"
+     },
+     {
+      "label": "Penalty-only order: is 10% of the penalty paid (if proceedings began on or after 01.10.2025)?",
+      "ref": "s.112(8) proviso · Reddy Veeranna",
+      "fail": "Pay, or argue prospectivity for earlier proceedings"
+     },
+     {
+      "label": "Is APL-05 filed online with the Rule 110 fee and documents?",
+      "ref": "s.112(7) · Rule 110",
+      "fail": "Defective filing → cure within the time allowed"
+     }
+    ],
+    "end": "Appeal admitted; balance recovery deemed stayed (s.112(9)); order under s.113"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Section 112 — amendments, deadlines and 2026 rulings",
+     "events": [
+      {
+       "date": "1 Aug 2024",
+       "label": "Finance (No. 2) Act, 2024: 'or the date notified' added to s.112(1) and (3)",
+       "tone": "key"
+      },
+      {
+       "date": "1 Nov 2024",
+       "label": "Second-stage deposit cut from 20% to 10%, cap from ₹50 crore to ₹20 crore",
+       "tone": "good"
+      },
+      {
+       "date": "17 Sep 2025",
+       "label": "S.O. 4220(E): backlog appeals by 30 Jun 2026",
+       "tone": "key"
+      },
+      {
+       "date": "1 Oct 2025",
+       "label": "Finance Act, 2025: 10% deposit for penalty-only appeals",
+       "tone": "bad"
+      },
+      {
+       "date": "16 Jan 2026",
+       "label": "Allahabad HC, Saarthak Vinijya: appeal to be heard without limitation objection",
+       "tone": "good"
+      },
+      {
+       "date": "Feb 2026",
+       "label": "Jharkhand HC, Ashirwad Food: no fresh deposit if first deposit covers 20%",
+       "tone": "good"
+      },
+      {
+       "date": "30 Jun 2026",
+       "label": "Backlog deadline extended to 31 Jul 2026",
+       "tone": "key"
+      },
+      {
+       "date": "28 Jul 2026",
+       "label": "GSTAT Hyderabad, Reddy Veeranna: penalty deposit prospective",
+       "tone": "good"
+      },
+      {
+       "date": "21 Sep 2026",
+       "label": "GSTAT Odisha, Manoranjan Dash: Department's plea for fresh deposit rejected",
+       "tone": "good"
+      },
+      {
+       "date": "6 Oct 2026",
+       "label": "GSTAT Chennai, LTM Ltd.: existing deposit appropriated",
+       "tone": "good"
+      },
+      {
+       "date": "24 Dec 2026",
+       "label": "Lok Sabha passes CGST (Amendment) Bill, 2026 — Rajya Sabha awaited",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For the taxpayer"
+      ],
+      [
+       "bad",
+       "For the Revenue"
+      ],
+      [
+       "warn",
+       "Pending"
+      ],
+      [
+       "key",
+       "Legislative or procedural change"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Maximum s.112(8) pre-deposit (CGST share)",
+     "unit": "₹ crore",
+     "data": [
+      {
+       "label": "Up to 31.10.2024 (20% of remaining tax)",
+       "value": 50
+      },
+      {
+       "label": "From 01.11.2024 (10% of remaining tax)",
+       "value": 20
+      }
+     ],
+     "note": "From the text of s.112(8) before and after the Finance (No. 2) Act, 2024. An equal cap applies separately under the SGST Act. Penalty-only appeals: 10% of penalty from 01.10.2025, no cap until the 2026 Bill becomes law."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 110, CGST Rules",
+     "title": "Appeal to the Appellate Tribunal",
+     "gist": "Appeal in APL-05, cross-objections in APL-06, departmental application in APL-07; fee of ₹1,000 per ₹1 lakh of tax, ITC, fine, fee or penalty, minimum ₹5,000 and maximum ₹25,000."
+    },
+    {
+     "ref": "Rule 111",
+     "title": "Departmental application",
+     "gist": "Application by the authorised officer under s.112(3) in the prescribed form."
+    },
+    {
+     "ref": "Rule 112",
+     "title": "Additional evidence",
+     "gist": "New evidence only in limited situations, with reasons recorded and an opportunity to the other side."
+    },
+    {
+     "ref": "Rule 113",
+     "title": "Order of the Tribunal",
+     "gist": "Communication of the order and the summary of demand after appeal."
+    },
+    {
+     "ref": "GSTAT (Procedure) Rules, 2025",
+     "title": "Procedure before the Tribunal",
+     "gist": "Filing, listing, adjournments and hearings before the benches; read with the e-filing portal instructions."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "S.O. 4220(E)",
+     "date": "17.09.2025",
+     "gist": "Last date of 30.06.2026 for filing backlog appeals before the GSTAT.",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2026/07/govt-notifies-31-july-2026-as-the-date-upto-which-appeal-in-specified-cases"
+    },
+    {
+     "ref": "F. No. A-50/7/2025-GSTAT-DoR",
+     "date": "30.06.2026",
+     "gist": "Extended to 31.07.2026: appeals against orders communicated before 01.05.2026; departmental applications against orders passed before 01.02.2026.",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2026/07/govt-notifies-31-july-2026-as-the-date-upto-which-appeal-in-specified-cases"
+    },
+    {
+     "ref": "Finance Act, 2025",
+     "date": "w.e.f. 01.10.2025",
+     "gist": "Proviso to s.112(8): 10% of penalty for penalty-only appeals."
+    },
+    {
+     "ref": "Finance (No. 2) Act, 2024",
+     "date": "01.08.2024 / 01.11.2024",
+     "gist": "Notified-date option in s.112(1) and (3); deposit reduced to 10%, cap ₹20 crore."
+    },
+    {
+     "ref": "CGST (Amendment) Bill, 2026",
+     "date": "Passed by Lok Sabha 24.12.2026",
+     "gist": "Would cap penalty-only deposit at ₹20 crore and widen appealable orders; not yet law.",
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/CGST_(A)_Bill_2026.pdf"
+    }
+   ],
+   "cases": [
+    {
+     "name": "M/s Manoranjan Dash v. Commissionerate of CT & GST",
+     "court": "GSTAT, Odisha (Cuttack) Bench",
+     "date": "21.09.2026",
+     "cite": "2026 taxguru.in 19280",
+     "held": "Department's application to modify the 08.07.2026 admission order rejected; no fresh s.112(8)(b) deposit where the s.107(6) deposit exceeds the reduced tax in dispute.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "LTM Limited v. Commissioner of GST & Central Excise, Chennai South",
+     "court": "GSTAT, Chennai Bench",
+     "date": "06.10.2026",
+     "cite": "Filing No. 2626059101000236",
+     "held": "No fresh deposit where the earlier deposit covers the cumulative 20% on the surviving tax; required sum appropriated from the existing deposit.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Writ petitioner (name not reported) — Appeal Case No. DM GST-01/19-20",
+     "court": "Jharkhand HC (DB)",
+     "date": "reported 09.12.2026",
+     "cite": "Juris Hour report, 9 Dec 2026",
+     "held": "GSTAT cannot reject the s.112 appeal on limitation where the petitioner approached the court during COVID-19; appeal to be filed within four weeks with pre-deposit. Verify parties.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "K. Prasad Kini v. State Tax Officer",
+     "court": "Kerala HC",
+     "date": "reported 14.08.2026",
+     "cite": "TaxGuru report, 14 Aug 2026",
+     "held": "Writ against a first appellate order disposed of; petitioner to file a s.112 appeal within 60 days, with pre-deposit, as the Tribunal is now constituted.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M/s Reddy Veeranna Constructions Pvt. Ltd. v. Appeal I Commissioner & Ors.",
+     "court": "GSTAT, Hyderabad Bench",
+     "date": "28.07.2026",
+     "cite": "APL/623/HYD/2026; 2026 SCC OnLine GSTAT 158",
+     "held": "10% penalty deposit proviso is prospective; appeal admitted without it where SCN and both orders predate 01.10.2025, with liberty to revisit.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Ashirwad Food Industries v. Union of India & Ors.",
+     "court": "Jharkhand HC (DB)",
+     "date": "Feb 2026",
+     "cite": "W.P.(T) No. 469 of 2026; 2026 LLBiz HC(JHA) 3",
+     "held": "No further deposit where ₹23.85 lakh paid at the first stage already exceeds 20% of the revised demand; physical filing allowed if the portal demands payment; no limitation objection.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Saarthak Vinijya India Pvt. Ltd. v. State of U.P.",
+     "court": "Allahabad HC",
+     "date": "16.01.2026",
+     "cite": "Writ Tax No. 101 of 2024",
+     "held": "Writ disposed of without examining merits; s.112 appeal permitted till 30.06.2026 without limitation objection, to be decided on merits.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Abhijit Nayak v. Commissioner of CT & GST, Odisha",
+     "court": "Orissa HC",
+     "date": "27.11.2025",
+     "cite": "As cited in GSTAT Odisha order, Sep 2026",
+     "held": "Relied on by the Department for a fresh second-stage deposit; distinguished on facts by GSTAT Odisha. Verify the holding before citing.",
+     "status": "Pending"
+    },
+    {
+     "name": "Gaurav Jain & Anr. v. Joint Commissioner (Appeals-II), CGST Delhi Zone",
+     "court": "Delhi HC (DB)",
+     "date": "Aug 2026",
+     "cite": "2026:DHC:6124-DB",
+     "held": "No 10% penalty deposit at the s.107 stage for show cause notices issued before 01.10.2025; reasoning applies to s.112.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST APL-05",
+     "use": "Appeal to the Appellate Tribunal by the taxpayer."
+    },
+    {
+     "form": "GST APL-06",
+     "use": "Memorandum of cross-objections under s.112(5)."
+    },
+    {
+     "form": "GST APL-07",
+     "use": "Departmental application under s.112(3)."
+    },
+    {
+     "form": "DRC-03 / challan trail",
+     "use": "Proof of the s.107(6) and s.112(8) deposits, for adjustment claims."
+    },
+    {
+     "form": "GSTAT e-filing portal",
+     "use": "Online filing, defect cure and cause lists."
+    }
+   ],
+   "articles": [
+    {
+     "title": "No Fresh Pre-Deposit Required if Earlier GST Deposit Covers 20% Requirement: GSTAT Chennai",
+     "author": "Mukesh Sikarwar",
+     "source": "TaxGuru",
+     "date": "19 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/no-fresh-pre-deposit-required-earlier-gst-deposit-covers-20-percent-requirement-gstat-chennai.html",
+     "gist": "Explains LTM Ltd.: the Tribunal appropriated the second-stage sum from the existing deposit."
+    },
+    {
+     "title": "No Additional GSTAT Pre-Deposit Where Earlier Deposit Exceeds Reduced Tax Dispute",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "22 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/no-additional-gstat-pre-deposit-earlier-deposit-exceeds-reduced-tax-dispute.html",
+     "gist": "Reports the Cuttack bench refusing the Department's modification plea, following Ashirwad Food Industries."
+    },
+    {
+     "title": "No Pre-Deposit for Pre-October 2025 Penalty-Only GST Appeals: GSTAT Hyderabad",
+     "author": "Bimal Jain",
+     "source": "TaxGuru",
+     "date": "5 Sep 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/no-pre-deposit-pre-october-2025-penalty-gst-appeals-gstat-hyderabad.html",
+     "gist": "Analyses Reddy Veeranna and the prospective reading of the penalty-only proviso."
+    },
+    {
+     "title": "First Appeal Pre-Deposit Sufficient: Jharkhand High Court Permits GSTAT Appeal Without Additional Deposit",
+     "author": "Manu Sharma",
+     "source": "LiveLaw Biz",
+     "date": "14 Feb 2026",
+     "url": "https://www.livelawbiz.com/gst/high-court/pre-deposit-jharkhand-high-court-gstat-appeal-additional-deposit-523168",
+     "gist": "Covers the Division Bench ruling in Ashirwad Food Industries and its directions on physical filing."
+    },
+    {
+     "title": "Govt notifies 31 July 2026 as the date up to which appeal in specified cases may be filed",
+     "author": "editorial",
+     "source": "EY India Tax Alert",
+     "date": "1 Jul 2026",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2026/07/govt-notifies-31-july-2026-as-the-date-upto-which-appeal-in-specified-cases",
+     "gist": "Sets out the extended backlog deadline and which orders it covers."
+    }
+   ],
+   "checklist": [
+    "Confirm the order is one under s.107 or s.108 and note the date of communication.",
+    "Compute the deadline: 3 months (6 for the Department), any notified date, and the 3-month s.112(6) condonation window.",
+    "If a writ was pending for want of the Tribunal, check whether the High Court directed a limitation-free appeal and its time limit.",
+    "Work out the remaining tax in dispute after the first appeal and whether the s.107(6) deposit already covers 20% of it; claim adjustment in writing.",
+    "For penalty-only orders, check whether the SCN and orders predate 01.10.2025 before paying the 10%.",
+    "Pay the Rule 110 fee and file APL-05 with grounds, the order and deposit proof.",
+    "Where the Department appeals, consider cross-objections in APL-06 within 45 days.",
+    "Track the CGST (Amendment) Bill, 2026 for the ₹20 crore penalty-deposit cap and new appealable orders."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — CGST Act, 2017 (tax information portal)",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "PRS — CGST (Amendment) Bill, 2026",
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/CGST_(A)_Bill_2026.pdf"
+    },
+    {
+     "t": "EY — GSTAT backlog deadline extended to 31 July 2026",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2026/07/govt-notifies-31-july-2026-as-the-date-upto-which-appeal-in-specified-cases"
+    },
+    {
+     "t": "Bharattax — s.112 text and amendment history",
+     "url": "https://bharattax.co/gst/cgst-act/section/112"
+    },
+    {
+     "t": "Juris Hour — GSTAT Odisha on reduced tax in dispute",
+     "url": "https://www.jurishour.in/gst/no-fresh-pre-deposit-required-reduced-tax/"
+    },
+    {
+     "t": "Juris Hour — Jharkhand HC on COVID-era limitation",
+     "url": "https://www.jurishour.in/gst/gstat-appeal-limitation-covid-19-delay/"
+    },
+    {
+     "t": "TaxGuru — Allahabad HC, Saarthak Vinijya",
+     "url": "https://taxguru.in/goods-and-service-tax/gstat-appeal-permitted-30-june-2026-without-limitation-objection-allahabad-high-court.html"
+    },
+    {
+     "t": "TaxGuru — Kerala HC, K. Prasad Kini",
+     "url": "https://taxguru.in/goods-and-service-tax/kerala-hc-directs-section-112-gst-appeal-60-days-gstat-constitution.html"
+    }
+   ]
+  },
+  {
+   "id": "it-139",
+   "date": "2026-12-26",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "139",
+   "title": "Deductions in respect of profits and gains by an undertaking or enterprise engaged in development of Special Economic Zone",
+   "chapter": "Chapter VIII — Deductions to be made in computing total income",
+   "old1961": "Section 80-IAB of the Income-tax Act, 1961. Like s.138, section 139 is a saving provision: it allows the deduction only where the developer would have been entitled to it under s.80-IAB had the 1961 Act not been repealed, computed and timed under that section. The s.80-IAB case law therefore carries over directly; we have carried over the leading 1961-Act rulings below on that basis. We found no ruling under s.139 itself yet.",
+   "tags": [
+    "s.80-IAB",
+    "SEZ developer",
+    "Grandfathering",
+    "Lease rentals",
+    "Derived from",
+    "Transferee developer",
+    "Form 10CCB",
+    "Old regime only"
+   ],
+   "summary": "Section 139 keeps alive the 100% deduction for developers of Special Economic Zones notified on or after 1 April 2005, for the unexpired part of their ten-year window. The amount and the years come from s.80-IAB of the 1961 Act. No new SEZ development can qualify, because s.80-IAB excluded developments beginning on or after 1 April 2017. Disputes centre on who is a 'developer', and on which receipts — lease rentals, car parking, interest, food sales — are derived from developing the SEZ.",
+   "glance": [
+    {
+     "k": "What it does",
+     "v": "Continues the s.80-IAB deduction under the 2025 Act, computed and timed as if the 1961 Act had not been repealed"
+    },
+    {
+     "k": "Who",
+     "v": "A 'Developer' as defined in s.2(g) of the SEZ Act, 2005, of an SEZ notified on or after 01.04.2005"
+    },
+    {
+     "k": "Amount",
+     "v": "100% of profits derived from the business of developing the SEZ, computed as under s.80-IAB"
+    },
+    {
+     "k": "Period",
+     "v": "10 consecutive years, chosen by the developer, within 15 years from the year the SEZ was notified — only unexpired years remain"
+    },
+    {
+     "k": "New SEZs",
+     "v": "None: no deduction where development of the SEZ began on or after 01.04.2017 (proviso to s.80-IAB(1))"
+    },
+    {
+     "k": "Conditions",
+     "v": "Audit report and other conditions of s.80-IA(5), (7)–(12) as applied by s.80-IAB(3); return by the due date; not in a concessional regime"
+    }
+   ],
+   "text": [
+    {
+     "sub": "139 (opening and (a)–(b))",
+     "t": "[Paraphrased] Where (a) the gross total income of an assessee, being a Developer, includes profits and gains derived from a business of development of a Special Economic Zone notified on or after 1 April 2005 under the SEZ Act, 2005, and (b) the assessee would have been entitled to a deduction for those profits under the Income-tax Act, 1961 had it not been repealed, a deduction is allowed from such profits."
+    },
+    {
+     "sub": "139 (i)–(ii)",
+     "t": "[Paraphrased] The deduction (i) is of the amount computed in accordance with section 80-IAB of the 1961 Act, and (ii) is allowed only for the tax years for which it would have been allowed under that section had the 1961 Act not been repealed."
+    }
+   ],
+   "textNote": "Paraphrased from the Income Tax Department's section page; clause labels are as shown there and should be checked against the official text at incometaxindia.gov.in. The operative conditions are those of s.80-IAB of the 1961 Act, summarised below.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a sunset clause for SEZ developers",
+     "p": [
+      "s.80-IAB was enacted alongside the SEZ Act, 2005 to give developers a profit-linked holiday. The Finance Act, 2016 closed it for developments beginning on or after 1 April 2017, but developers who started earlier keep their ten-year window. Section 139 honours those claims by borrowing s.80-IAB as it stood, rather than restating it.",
+      "<b>Old to new:</b> keep the 1961 text of s.80-IAB and the applied parts of s.80-IA at hand; the eligibility tests, audit and anti-abuse rules all come from there. The SEZ unit exemption (s.10AA) has its own successor and is a different relief."
+     ]
+    },
+    {
+     "h": "2. Who is a 'Developer' and the ten-year window",
+     "p": [
+      "The Explanation to s.80-IAB borrows the SEZ Act definitions of 'Developer' and 'Special Economic Zone'. Approval as a developer under the SEZ Act is the starting point, but tax authorities also look for actual development activity. The ITAT Hyderabad in <b>Hyderabad Infratech</b> (order of 23.05.2025, reported Dec 2026) denied the deduction to an assessee that leased already-built buildings and only operated and maintained them, and held that CBDT Circular 16/2017 concerns s.80-IA, not s.80-IAB.",
+      "The developer chooses any ten consecutive years out of fifteen beginning with the year the SEZ was notified. Under the second proviso to s.80-IAB(2), where operation and maintenance is transferred to a <i>transferee Developer</i>, the transferee gets the deduction for the remaining years as if no transfer had occurred. Under s.139 only the unexpired part of the window can be claimed."
+     ]
+    },
+    {
+     "h": "3. 'Derived from': which receipts qualify",
+     "p": [
+      "The deduction is for profits <i>derived from</i> the business of developing the SEZ. The Supreme Court tests from <b>Liberty India</b> (first-degree nexus) and <b>Meghalaya Steels</b> (receipts inseparably linked to the business qualify) apply.",
+      "Tribunals have allowed lease rentals from developed SEZ space (<b>Coimbatore Hitech Infrastructure</b>, ITAT Chennai 2012), car-parking charges and interest on deposits kept as collateral for the project (<b>Candor Gurgaon Two Developers</b>, ITAT Delhi, 14.06.2023, following <b>Unitech Developers</b>). The ITAT Delhi in <b>Seaview Developers</b> (reported Aug 2023) refused the deduction on sale of food and beverages, which is not development activity. Expect the Revenue to keep separating core development income from ancillary receipts."
+     ]
+    },
+    {
+     "h": "4. Lease, not sale; business income, not house property",
+     "p": [
+      "SEZ rules bar developers from selling land, so long leases are not sales and their premiums and rentals are treated as business income: the ITAT Chennai in <b>Coimbatore Hitech</b> held that a 99-year lease could not be treated as a sale. Where letting is the business, rentals are business income following <b>Chennai Properties & Investments</b> (SC 2015), as the ITAT Hyderabad again held in <b>Hyderabad Infratech</b>. That classification matters, because s.80-IAB applies only to business profits."
+     ]
+    },
+    {
+     "h": "5. Interaction with other provisions",
+     "p": [
+      "<b>Concessional regimes:</b> companies opting for the lower-rate regimes (successors to ss.115BAA/115BAB) cannot claim this deduction. <b>MAT:</b> SEZ developers lost their MAT exemption from AY 2012-13, so book-profit tax may still apply; check the 2025 Act's corresponding provision. <b>Applied s.80-IA provisions:</b> stand-alone computation (s.80-IA(5)), audit report (s.80-IA(7)), market value for inter-unit transfers (s.80-IA(8)), no double deduction (s.80-IA(9)) and the anti-abuse rule for arrangements that inflate profits (s.80-IA(10)). <b>s.80AC successor:</b> the return must be filed by the due date."
+     ]
+    },
+    {
+     "h": "6. Practical risk",
+     "p": [
+      "Assessments test three things: proof of development activity (not mere leasing or maintenance), the year-wise window, and a receipt-by-receipt nexus. Keep the SEZ approval, notification and Board of Approval letters, segregated accounts for SEZ and non-SEZ business, and the audit report filed before the specified date. Ancillary income such as food courts, advertisement or general treasury interest should be shown separately, as it is the first item disallowed."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can an SEZ developer still claim the deduction under s.139?",
+    "steps": [
+     {
+      "label": "Is the assessee a Developer (SEZ Act s.2(g)) of an SEZ notified on or after 01.04.2005?",
+      "ref": "s.139(a) · s.80-IAB(1)",
+      "fail": "Not eligible"
+     },
+     {
+      "label": "Did development of the SEZ begin before 01.04.2017?",
+      "ref": "Proviso to s.80-IAB(1)",
+      "fail": "Development began too late → no deduction"
+     },
+     {
+      "label": "Is the tax year within the 10 consecutive years chosen, inside 15 years from notification (or the transferee's remaining period)?",
+      "ref": "s.139(ii) · s.80-IAB(2)",
+      "fail": "Window expired → no deduction"
+     },
+     {
+      "label": "Is the assessee actually developing, not only leasing or maintaining built space?",
+      "ref": "Hyderabad Infratech (ITAT Hyd)",
+      "fail": "Mere O&M lessee → deduction denied"
+     },
+     {
+      "label": "Is each receipt derived from the SEZ development business?",
+      "ref": "Liberty India · Meghalaya Steels · Candor Gurgaon",
+      "fail": "Ancillary receipt excluded (e.g. food sales)"
+     },
+     {
+      "label": "Audit report filed, return by due date, and no concessional regime opted?",
+      "ref": "s.80-IA(7) via s.80-IAB(3)",
+      "fail": "Procedural denial"
+     }
+    ],
+    "end": "Deduction of 100% of eligible profits, computed under s.80-IAB"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Section 80-IAB — now saved by s.139",
+     "events": [
+      {
+       "date": "1 Apr 2005",
+       "label": "SEZs notified from this date qualify",
+       "tone": "key"
+      },
+      {
+       "date": "AY 2012-13",
+       "label": "MAT exemption for SEZ developers withdrawn (Finance Act, 2011)",
+       "tone": "bad"
+      },
+      {
+       "date": "12 Jun 2012",
+       "label": "ITAT Chennai, Coimbatore Hitech: lease rentals eligible",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2017",
+       "label": "No deduction for development beginning on or after this date (Finance Act, 2016)",
+       "tone": "warn"
+      },
+      {
+       "date": "14 Jun 2023",
+       "label": "ITAT Delhi, Candor Gurgaon: car parking and collateral FD interest eligible",
+       "tone": "good"
+      },
+      {
+       "date": "Aug 2023",
+       "label": "ITAT Delhi, Seaview Developers: food and beverage sales not eligible",
+       "tone": "bad"
+      },
+      {
+       "date": "23 May 2025",
+       "label": "ITAT Hyderabad, Hyderabad Infratech: O&M lessee not a developer",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force: s.139 saves s.80-IAB",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For the taxpayer"
+      ],
+      [
+       "bad",
+       "For the Revenue"
+      ],
+      [
+       "warn",
+       "Sunset"
+      ],
+      [
+       "key",
+       "Legislative change"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Receipts of SEZ developers — tribunal views",
+     "cols": [
+      "Deduction allowed?"
+     ],
+     "rows": [
+      {
+       "label": "Lease rentals from developed SEZ space",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Car-parking charges",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Interest on FDs kept as project collateral",
+       "v": [
+        "yes"
+       ]
+      },
+      {
+       "label": "Other treasury interest",
+       "v": [
+        "mid"
+       ]
+      },
+      {
+       "label": "Sale of food and beverages",
+       "v": [
+        "no"
+       ]
+      },
+      {
+       "label": "Only O&M of buildings taken on lease (not a developer)",
+       "v": [
+        "no"
+       ]
+      }
+     ],
+     "note": "From Coimbatore Hitech (ITAT Chennai 2012), Candor Gurgaon (ITAT Delhi 2023), Seaview Developers (ITAT Delhi 2023) and Hyderabad Infratech (ITAT Hyderabad 2025). Tribunal rulings, not binding; 'mid' means depends on nexus."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.80-IAB(1) (deduction; SEZ notified on/after 01.04.2005; 2017 sunset proviso)",
+     "new": "s.139(a)–(b)",
+     "note": "Allowed only where s.80-IAB would have allowed it"
+    },
+    {
+     "old": "s.80-IAB(2) (10 of 15 years; transferee developer)",
+     "new": "s.139(ii)",
+     "note": "Only the tax years s.80-IAB would have allowed"
+    },
+    {
+     "old": "s.80-IAB(3) (applies s.80-IA(5), (7)–(12)) and Explanation",
+     "new": "s.139(i)",
+     "note": "Amount computed under s.80-IAB by reference"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 18BBB (1962 Rules) / Income-tax Rules, 2026",
+     "title": "Audit report",
+     "gist": "Accountant's report in Form 10CCB required through s.80-IA(7); check the successor form under the 2026 Rules."
+    },
+    {
+     "ref": "SEZ Rules, 2006",
+     "title": "Developer approvals and restrictions",
+     "gist": "Letter of approval and the bar on sale of SEZ land, which supports treating long leases as leases, not sales."
+    },
+    {
+     "ref": "s.80-IA(8) and (10) applied",
+     "title": "Market value and anti-abuse",
+     "gist": "Inter-business transfers at market value; AO may cut profits inflated by close-connection arrangements."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Income-tax Act, 2025",
+     "date": "In force 01.04.2026",
+     "gist": "s.139 saves s.80-IAB deductions for SEZ developers already eligible.",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "ref": "Finance Act, 2016",
+     "date": "w.e.f. AY 2018-19",
+     "gist": "No s.80-IAB deduction where development of the SEZ begins on or after 01.04.2017."
+    },
+    {
+     "ref": "Finance Act, 2011",
+     "date": "w.e.f. AY 2012-13",
+     "gist": "MAT exemption for SEZ developers withdrawn."
+    },
+    {
+     "ref": "CBDT Circular No. 16/2017",
+     "date": "2017",
+     "gist": "Concerns s.80-IA; held by ITAT Hyderabad not to extend to s.80-IAB."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Hyderabad Infratech Pvt. Ltd. v. DCIT",
+     "court": "ITAT Hyderabad",
+     "date": "23.05.2025 (reported 05.12.2026)",
+     "cite": "2025 taxguru.in 13896 (AY 2015-16)",
+     "held": "IT-park rental and allied services are business income, but the s.80-IAB claim fails: the assessee leased built buildings and only operated them, so it was not a developer; Circular 16/2017 limited to s.80-IA.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Candor Gurgaon Two Developers and Projects Pvt. Ltd. v. CIT",
+     "court": "ITAT Delhi 'B'",
+     "date": "14.06.2023",
+     "cite": "ITA 7839/Del/2018 and connected appeals",
+     "held": "Car-parking rentals and interest on FDs kept as collateral are eligible for s.80-IAB.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Seaview Developers Pvt. Ltd. (Noida SEZ)",
+     "court": "ITAT Delhi",
+     "date": "reported 24.08.2023",
+     "cite": "Taxscan report, 24 Aug 2023",
+     "held": "Sale of food and beverages is not an eligible activity; deduction denied on that income.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Unitech Developers and Projects Ltd.",
+     "court": "ITAT Delhi",
+     "date": "30.09.2022",
+     "cite": "ITA 4032/Del/2015",
+     "held": "Car-parking rentals of an SEZ developer qualify for s.80-IAB.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Meghalaya Steels Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "2016",
+     "cite": "[2016] 67 taxmann.com 158",
+     "held": "Receipts inseparably linked to the business, such as cost-reimbursing subsidies, are 'derived from' it.",
+     "status": "Binding"
+    },
+    {
+     "name": "Chennai Properties & Investments Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "2015",
+     "cite": "(2015) 373 ITR 673",
+     "held": "Where letting of property is the business, rental income is business income.",
+     "status": "Binding"
+    },
+    {
+     "name": "Coimbatore Hitech Infrastructure (P.) Ltd. v. Addl. CIT",
+     "court": "ITAT Chennai",
+     "date": "12.06.2012",
+     "cite": "IT Appeal No. 937 (Mds) of 2012 (AY 2008-09)",
+     "held": "Lease rentals from developed SEZ land are profits of developing the SEZ; a 99-year lease is not a sale.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Liberty India v. CIT",
+     "court": "Supreme Court",
+     "date": "2009",
+     "cite": "(2009) 317 ITR 218",
+     "held": "'Derived from' requires a first-degree nexus with the eligible business.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 10CCB (1962 Rules) / successor under the 2026 Rules",
+     "use": "Accountant's audit report for the s.80-IAB computation."
+    },
+    {
+     "form": "ITR-6 / ITR-5, Chapter VIII deductions schedule",
+     "use": "Claim with the SEZ, year of notification and year of the ten-year window."
+    },
+    {
+     "form": "SEZ letter of approval and notification",
+     "use": "Proof of developer status and the notification date."
+    },
+    {
+     "form": "Form 3CEB",
+     "use": "Where inter-business transfers are specified domestic transactions."
+    }
+   ],
+   "articles": [
+    {
+     "title": "IT Park Rental and Allied Service Income Taxable as Business Income: ITAT Hyderabad",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "5 Dec 2026",
+     "url": "https://taxguru.in/income-tax/park-rental-allied-service-income-taxable-business-income.html",
+     "gist": "Reports Hyderabad Infratech: rentals are business income, but a lessee doing only O&M is not an SEZ developer."
+    },
+    {
+     "title": "SEZ Developer Not Entitled to Deduction on Sale of Food and Beverages u/s 80IAB of Income Tax Act: ITAT",
+     "author": "Killamsetty Rasmita",
+     "source": "Taxscan",
+     "date": "24 Aug 2023",
+     "url": "https://www.taxscan.in/sez-developer-not-entitled-to-deduction-on-sale-of-food-and-beverages-u-s-80iab-of-income-tax-act-itat/314682/",
+     "gist": "Notes that food sales by an SEZ developer are outside the eligible activities."
+    },
+    {
+     "title": "Income Tax Act 2025: Section 139 for Tax Year 2026-27",
+     "author": "Suresh Prasad",
+     "source": "AUBSP",
+     "date": "1 May 2025",
+     "url": "https://www.aubsp.com/income-tax-act-2025-section-139/",
+     "gist": "Explains that s.139 grandfathers s.80-IAB for developers of SEZs notified from April 2005."
+    },
+    {
+     "title": "Deduction u/s. 80-IAB to SEZ developer allowable on income by way of lease rentals of developed area",
+     "author": "editorial",
+     "source": "TaxGuru",
+     "date": "5 Jul 2012",
+     "url": "https://taxguru.in/income-tax/deduction-80iab-sez-developer-allowable-income-lease-rentals-developed-area.html",
+     "gist": "Summarises Coimbatore Hitech on lease rentals and the bar on selling SEZ land."
+    }
+   ],
+   "checklist": [
+    "Confirm developer approval under the SEZ Act and that the SEZ was notified on or after 01.04.2005.",
+    "Confirm development began before 01.04.2017.",
+    "Map the ten-year window: year of notification, year first claimed, and years still unexpired; for a transferee developer, the remaining period.",
+    "Show actual development activity — construction, infrastructure, approvals — not only leasing or maintenance.",
+    "Classify each receipt (rentals, parking, interest, food court, advertising) and document its nexus with SEZ development.",
+    "Keep separate accounts for SEZ and non-SEZ business and value inter-business transfers at market value.",
+    "File the audit report before the specified date and the return by the due date; confirm no concessional regime is opted.",
+    "Compute MAT/book-profit tax, which still applies despite the deduction."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, section 139",
+     "url": "https://www.incometaxindia.gov.in/w/section-139-92"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 1961, section 80-IAB",
+     "url": "https://www.incometaxindia.gov.in/w/section-80-iab"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "t": "CAclubindia — text of s.80-IAB, Income-tax Act, 1961",
+     "url": "https://www.caclubindia.com/acts/26866-section-80-iab-income-tax-act-1961.asp"
+    },
+    {
+     "t": "ITAT Delhi — Candor Gurgaon Two Developers (order PDF via TaxGuru)",
+     "url": "https://taxguru.in/wp-content/uploads/2023/07/Candor-Gurgaon-Two-Developers-And-Projects-Pvt.-Ltd-Vs-CIT-ITAT-Delhi.pdf"
+    },
+    {
+     "t": "TaxGuru — Hyderabad Infratech (ITAT Hyderabad)",
+     "url": "https://taxguru.in/income-tax/park-rental-allied-service-income-taxable-business-income.html"
+    }
+   ]
   }
  ],
  "updates": [
@@ -33865,11 +34835,24 @@
      "url": "https://psuwatch.com/newsupdates/lok-sabha-passes-three-gst-amendment-bills-tax-officers-arrest-powers-to-go-prosecution-threshold-raised-to-rs-5-crore"
     }
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "act": "GST",
+   "items": [
+    {
+     "t": "GSTAT Raipur (Steadfast Infratech v. Commissioner of State Tax, reported 21 Dec 2026): ITC cannot be denied under s.16(4) where returns were filed within the extended time in s.16(5); ₹22.06 lakh demand set aside.",
+     "url": "https://www.taxscan.in/gst/gstat-weekly-round-up-3"
+    },
+    {
+     "t": "GSTAT Raipur (Rahul Traders v. Joint Commissioner (Appeals), reported 21 Dec 2026): a State GST officer can examine a refund of amounts paid during a Central GST investigation and cannot reject it only because the Central authorities passed no order.",
+     "url": "https://www.taxscan.in/gst/gstat-weekly-round-up-3"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "112",
    "122",
    "125–127",
    "128A",
@@ -33882,7 +34865,6 @@
    "171"
   ],
   "IT": [
-   "139",
    "140",
    "147",
    "155",
