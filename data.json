@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-26",
+ "lastUpdated": "2026-12-27",
  "entries": [
   {
    "id": "gst-16",
@@ -33839,6 +33839,982 @@
      "url": "https://taxguru.in/income-tax/park-rental-allied-service-income-taxable-business-income.html"
     }
    ]
+  },
+  {
+   "id": "gst-122",
+   "date": "2026-12-27",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "122",
+   "title": "Penalty for certain offences",
+   "chapter": "Chapter XIX — Offences and Penalties",
+   "tags": [
+    "Penalty",
+    "s.122(1A) personal penalty",
+    "Directors and employees",
+    "Fake ITC",
+    "Circular trading",
+    "E-commerce operators",
+    "Retrospectivity",
+    "CGST (Amendment) Bill, 2026"
+   ],
+   "summary": "Section 122 is the main penalty code of the CGST Act. Sub-section (1) lists 21 offences by a taxable person, each attracting the higher of ₹10,000 or the tax evaded, ITC wrongly taken or passed on, or refund fraudulently claimed. Sub-section (1A), in force from 1 January 2021, reaches any person who retains the benefit of fake-invoice or wrongful-ITC transactions and at whose instance they were conducted. Sub-section (1B) covers e-commerce operators, (2) penalises short payment by registered persons, and (3) imposes up to ₹25,000 on abettors and others. The live issues in 2026 are whether directors, partners and employees can be personally penalised under s.122(1A) and whether it can reach periods before 2021. The High Courts are split and the Supreme Court has the question pending. The CGST (Amendment) Bill, 2026, passed by the Lok Sabha on 24 December 2026, would omit s.122(2).",
+   "glance": [
+    {
+     "k": "What it does",
+     "v": "Fixes penalties for 21 listed offences (s.122(1)), personal penalty on beneficiaries of fraud (1A), e-commerce operator lapses (1B), short payment (2) and abetment and allied lapses (3)"
+    },
+    {
+     "k": "Quantum, s.122(1)",
+     "v": "Higher of ₹10,000 or the tax evaded / not deducted or collected / ITC wrongly availed or passed on / refund fraudulently claimed"
+    },
+    {
+     "k": "s.122(1A)",
+     "v": "Any person who retains the benefit of a transaction under clauses (i), (ii), (vii) or (ix) and at whose instance it was conducted: penalty equal to the tax evaded or ITC availed or passed on (from 01.01.2021)"
+    },
+    {
+     "k": "s.122(2)",
+     "v": "Registered person: higher of ₹10,000 or 10% of tax (non-fraud) or 100% of tax (fraud, wilful misstatement, suppression). Clause 28 of the CGST (Amendment) Bill, 2026 would omit it"
+    },
+    {
+     "k": "s.122(3)",
+     "v": "Up to ₹25,000 on any person who abets, deals in goods liable to confiscation, deals in contravening services, ignores a summons or fails to issue or account for an invoice"
+    },
+    {
+     "k": "Procedure",
+     "v": "Notice and hearing under s.126(3) and s.75(4); no double penalty for the same act (s.75(13)); appeal under s.107 with pre-deposit"
+    }
+   ],
+   "text": [
+    {
+     "sub": "122(1) (opening)",
+     "t": "[Paraphrased] Where a taxable person commits any of the offences listed in clauses (i) to (xxi), he is liable to a penalty of ten thousand rupees or an amount equal to the tax evaded, the tax not deducted under s.51 or short deducted or not paid, the tax not collected under s.52 or short collected or not paid, the input tax credit availed or passed on or distributed irregularly, or the refund claimed fraudulently, whichever is higher."
+    },
+    {
+     "sub": "122(1)(i)–(xxi) (condensed)",
+     "t": "[Condensed] (i) supply without invoice or with a false invoice; (ii) invoice without supply; (iii)–(iv) tax collected but not paid within three months, or collected contrary to the Act; (v)–(vi) TDS/TCS failures under s.51/s.52; (vii) ITC without actual receipt of goods or services; (viii) fraudulent refund; (ix) ITC taken or distributed contrary to s.20; (x) falsified records or false information to evade tax; (xi) failure to register; (xii) false registration particulars; (xiii) obstructing an officer; (xiv) transporting taxable goods without the prescribed documents; (xv) suppressing turnover; (xvi) not keeping books; (xvii) not furnishing information or giving false information in proceedings; (xviii) dealing in goods liable to confiscation; (xix) using another person's GSTIN; (xx) tampering with or destroying evidence; (xxi) disposing of or tampering with detained, seized or attached goods."
+    },
+    {
+     "sub": "122(1A)",
+     "t": "[Paraphrased] Any person who retains the benefit of a transaction covered by clauses (i), (ii), (vii) or (ix) of sub-section (1) and at whose instance such transaction is conducted shall be liable to a penalty of an amount equivalent to the tax evaded or input tax credit availed of or passed on."
+    },
+    {
+     "sub": "122(1B) (condensed)",
+     "t": "[Condensed] An electronic commerce operator liable to collect tax under s.52 that (i) allows a supply through it by an unregistered person not exempt from registration, (ii) allows an inter-State supply by a person not eligible to make it, or (iii) fails to furnish correct details in its s.52(4) statement of outward supplies by persons exempt from registration, is liable to a penalty of ten thousand rupees or the tax involved had the supply been made by a registered person other than a composition taxpayer, whichever is higher."
+    },
+    {
+     "sub": "122(2)",
+     "t": "[Paraphrased] A registered person who supplies goods or services on which tax has not been paid or is short-paid or erroneously refunded, or where ITC has been wrongly availed or utilised, is liable (a) for a reason other than fraud, wilful misstatement or suppression of facts to evade tax, to a penalty of ten thousand rupees or ten per cent of the tax due, whichever is higher; and (b) for fraud, wilful misstatement or suppression, to a penalty of ten thousand rupees or the tax due, whichever is higher."
+    },
+    {
+     "sub": "122(3)",
+     "t": "[Paraphrased] Any person who (a) aids or abets any of the offences in clauses (i) to (xxi) of sub-section (1); (b) acquires, transports, stores or otherwise deals with goods he knows or has reason to believe are liable to confiscation; (c) receives or deals with a supply of services he knows or has reason to believe contravenes the Act; (d) fails to appear before the central tax officer when summoned to give evidence or produce a document; or (e) fails to issue an invoice or to account for an invoice in his books, is liable to a penalty which may extend to twenty-five thousand rupees."
+    }
+   ],
+   "textNote": "Paraphrased and condensed from the CBIC tax information portal. The list of 21 offences in s.122(1) is condensed into one paragraph, and the clauses of s.122(1B) are summarised. Sub-section (1A) was inserted by s.126 of the Finance Act, 2020 from 1 January 2021 (Notification No. 92/2020-CT); sub-section (1B) was inserted by the Finance Act, 2023 from 1 October 2023 (Notification No. 28/2023-CT) and its opening words were substituted retrospectively from that date by s.144 of the Finance (No. 2) Act, 2024. Clause 28 of the CGST (Amendment) Bill, 2026 would omit sub-section (2); it had passed the Lok Sabha but not the Rajya Sabha when this entry was written. Read the official text before relying on the wording.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a fixed-quantum penalty code",
+     "p": [
+      "Section 122 attaches a stated penalty to each listed wrong instead of leaving the amount to discretion. For the 21 offences in s.122(1) the penalty is the <b>higher</b> of ₹10,000 or the tax involved, so in any case of real money the penalty equals 100% of the tax evaded or credit misused.",
+      "The Madras High Court applied this literally in <i>Tvl. SAM Enterprises</i> (18 February 2026): in a circular-trading case the officer could not cap the penalty at ₹10,000, because 'whichever is higher' leaves no discretion. Proportionality arguments drawn from other statutes were rejected."
+     ]
+    },
+    {
+     "h": "2. Sub-section (1): offences by a taxable person",
+     "p": [
+      "The opening words limit s.122(1) to a <b>taxable person</b> as defined in s.2(107): a person registered or liable to be registered. Fake-invoice and fake-ITC offences sit in clauses (i), (ii), (vii) and (ix); transport without documents in (xiv); failure to register in (xi).",
+      "Several clauses need a mental element (fraudulently, to evade tax, knows or has reason to believe). Others are strict. Read each clause on its own terms before framing a reply; a show cause notice that recites clauses without linking facts to their ingredients is open to challenge.",
+      "Where the act also founds a demand under s.73, s.74 or s.74A, the penalty in those sections and s.122 cannot both be imposed for the same act: s.75(13) bars a penalty under any other provision on the same person for the same act or omission once a penalty is imposed under those sections."
+     ]
+    },
+    {
+     "h": "3. Sub-section (1A): who can be personally penalised",
+     "p": [
+      "Sub-section (1A) was added from 1 January 2021 to reach the people behind fake-invoice rackets. It has two cumulative tests: the person must have <b>retained the benefit</b> of a clause (i), (ii), (vii) or (ix) transaction, and the transaction must have been <b>conducted at his instance</b>.",
+      "<b>Who is 'any person'?</b> The Delhi High Court (<i>Parag Garg</i>, 29 September 2026) and the Gauhati High Court (<i>Mayank Bansal</i>, 8 June 2026) held that it is not limited to taxable persons, so directors, partners and managers can be reached, but only on proof of both tests; holding office is not enough. The Bombay High Court (<i>Amit Manilal Haria</i>, 25 February 2026) held that it applies only to a taxable person and quashed penalties of about ₹133.6 crore each on the CFO, CEO and Joint MD of a company, noting that no finding of retained benefit was recorded.",
+      "<b>Practical point:</b> the order must record specific findings on both tests for each individual. Many 2025–26 writs succeeded because the order treated the company's liability as the individual's."
+     ]
+    },
+    {
+     "h": "4. Can s.122(1A) reach periods before 1 January 2021?",
+     "p": [
+      "The Bombay, Delhi and Punjab and Haryana High Courts (<i>Haria</i>; <i>Parag Garg</i>; <i>Manoj Goyal</i>, reported November 2026) hold that s.122(1A) is <b>prospective</b>: it applies only to acts or transactions on or after 1 January 2021, whatever the date of the notice. Bombay grounded this partly in Article 20(1).",
+      "The Gauhati High Court took the opposite view in <i>Mayank Bansal</i>: it held that s.122(1A) creates no new offence and only identifies who is liable for wrongs already penalised by s.122(1), so it can apply to earlier transactions.",
+      "The Supreme Court in <i>Mukesh Kumar Garg v. Union of India</i> (SLP against a Delhi High Court judgment of 9 May 2025) stayed recovery of a s.122(1A) penalty on deposit of 25% of the demand. Both questions — non-taxable persons and pre-2021 periods — are argued there. Until it decides, outcomes depend on the jurisdiction; the Delhi High Court has also declined to decide the point while the SLP is pending (<i>Arun Kumar Jain</i>, reported August 2026)."
+     ]
+    },
+    {
+     "h": "5. Sub-sections (1B), (2) and (3)",
+     "p": [
+      "<b>(1B)</b> targets e-commerce operators that let unregistered or ineligible suppliers sell through them, or misreport exempt suppliers in the s.52(4) statement. It is in force from 1 October 2023, and the 2024 substitution of its opening words was made retrospective to that date.",
+      "<b>(2)</b> mirrors the penalty structure of s.73/s.74 for registered persons. Clause 28 of the CGST (Amendment) Bill, 2026 would omit it, which the notes on clauses explain as aligning penalties with the revised s.73, s.74 and s.74A. Watch the commencement date and any saving clause for pending notices once the Act is notified.",
+      "<b>(3)</b> is a residual penalty of up to ₹25,000. Clause (a) on abetment is often invoked against transporters, brokers and employees; clause (d) applies to persons who ignore a s.70 summons."
+     ]
+    },
+    {
+     "h": "6. Interaction with other sections",
+     "p": [
+      "<b>s.126</b>: no penalty for minor breaches or easily rectifiable procedural mistakes made without fraudulent intent; notice and hearing are mandatory; reasons must be recorded. <b>s.127</b>: the officer may impose penalty where it is not covered by s.73, s.74, s.74A, s.129 or s.130. <b>s.129</b> governs goods in transit, so a separate s.122(1)(xiv) penalty for the same movement should be resisted.",
+      "<b>s.132</b> prosecutes the more serious of the same acts. The 2026 Bill raises prosecution thresholds and decriminalises some offences, which shifts more weight onto the civil penalty in s.122. <b>s.137</b> extends liability for offences by companies to their officers, but it concerns prosecution under s.132; it is not a basis for a civil penalty on a director, which must stand on s.122(1A)."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Personal penalty notices on directors, partners, CFOs and employees in fake-ITC cases remain common, often for 2017–2020 periods. The first defence is the date of the transactions; the second is the absence of findings on retained benefit and instigation; the third is jurisdiction (taxable person) where the Bombay view applies.",
+      "Individuals who are not registered may struggle to file a GST appeal on the portal; courts have directed that a mechanism be made available. Preserve limitation by filing the s.107 appeal even while a writ is considered, unless a court protects the period."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can a director, partner or employee be penalised under s.122(1A)?",
+    "steps": [
+     {
+      "label": "Does the transaction fall under clause (i), (ii), (vii) or (ix) of s.122(1) — fake invoice, invoice without supply, ITC without receipt, or ITC contrary to s.20?",
+      "ref": "s.122(1A)",
+      "fail": "s.122(1A) not attracted; consider s.122(3) only"
+     },
+     {
+      "label": "Did the act or transaction take place on or after 1 January 2021?",
+      "ref": "Parag Garg (Del) · Haria (Bom) · Manoj Goyal (P&H)",
+      "fail": "Not leviable in Delhi, Bombay, P&H; Gauhati HC permits — SC pending"
+     },
+     {
+      "label": "Is the person within 'any person' as read by the jurisdictional High Court?",
+      "ref": "Haria (Bom): taxable person only · Parag Garg (Del), Mayank Bansal (Gau): any person",
+      "fail": "In Bombay, a non-taxable employee is outside s.122(1A)"
+     },
+     {
+      "label": "Does the order record that this person retained the benefit of the transaction?",
+      "ref": "Two cumulative tests",
+      "fail": "Penalty unsustainable"
+     },
+     {
+      "label": "Does the order record that the transaction was conducted at this person's instance?",
+      "ref": "Office alone not enough (Parag Garg)",
+      "fail": "Penalty unsustainable"
+     },
+     {
+      "label": "Was a notice given and a hearing held, with no second penalty for the same act?",
+      "ref": "s.126(3) · s.75(4) · s.75(13)",
+      "fail": "Procedural challenge in appeal or writ"
+     }
+    ],
+    "end": "Penalty equal to the tax evaded or ITC availed or passed on; appeal under s.107 with pre-deposit"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Section 122 — amendments and the 2025–26 split on personal penalties",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "Section 122 in force",
+       "tone": "key"
+      },
+      {
+       "date": "1 Jan 2021",
+       "label": "s.122(1A) inserted by Finance Act, 2020 (Notfn. 92/2020-CT)",
+       "tone": "key"
+      },
+      {
+       "date": "1 Oct 2023",
+       "label": "s.122(1B) for e-commerce operators (Notfn. 28/2023-CT)",
+       "tone": "key"
+      },
+      {
+       "date": "16 Aug 2024",
+       "label": "Finance (No. 2) Act, 2024 substitutes (1B) opening words from 01.10.2023",
+       "tone": "key"
+      },
+      {
+       "date": "2025",
+       "label": "SC stays recovery in Mukesh Kumar Garg on 25% deposit (reported 13 Aug 2025)",
+       "tone": "warn"
+      },
+      {
+       "date": "18 Feb 2026",
+       "label": "Madras HC, SAM Enterprises: penalty equals ITC passed on, not ₹10,000",
+       "tone": "bad"
+      },
+      {
+       "date": "25 Feb 2026",
+       "label": "Bombay HC, Haria: no s.122(1A) on employees; not before 2021",
+       "tone": "good"
+      },
+      {
+       "date": "8 Jun 2026",
+       "label": "Gauhati HC, Mayank Bansal: partners liable, even pre-2021",
+       "tone": "bad"
+      },
+      {
+       "date": "29 Sep 2026",
+       "label": "Delhi HC, Parag Garg: any person, two tests, prospective only",
+       "tone": "warn"
+      },
+      {
+       "date": "24 Dec 2026",
+       "label": "Lok Sabha passes CGST (Amendment) Bill, 2026 omitting s.122(2)",
+       "tone": "key"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For the taxpayer"
+      ],
+      [
+       "bad",
+       "For the Revenue"
+      ],
+      [
+       "warn",
+       "Mixed or interim"
+      ],
+      [
+       "key",
+       "Legislative change"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Section 122(1A) — where the courts stand",
+     "cols": [
+      "Non-taxable person can be penalised?",
+      "Applies to pre-2021 transactions?"
+     ],
+     "rows": [
+      {
+       "label": "Bombay HC — Amit Manilal Haria (25.02.2026)",
+       "v": [
+        "no",
+        "no"
+       ]
+      },
+      {
+       "label": "Gauhati HC — Mayank Bansal (08.06.2026)",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Delhi HC — Parag Garg (29.09.2026)",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "P&H HC — Manoj Goyal (reported 23.11.2026)",
+       "v": [
+        "—",
+        "no"
+       ]
+      },
+      {
+       "label": "Supreme Court — Mukesh Kumar Garg (SLP pending)",
+       "v": [
+        "mid",
+        "mid"
+       ]
+      }
+     ],
+     "note": "'yes' for Delhi and Gauhati is subject to proof that the person retained the benefit and the transaction was at his instance. 'mid' means pending; recovery stayed on a 25% deposit."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 142, CGST Rules",
+     "title": "Notice and order",
+     "gist": "Summary of show cause notice in DRC-01 and of the order in DRC-07; the penalty must be specified in both."
+    },
+    {
+     "ref": "Rule 142(1A)",
+     "title": "Pre-notice intimation",
+     "gist": "Intimation in DRC-01A before a notice where applicable; payment with DRC-03 can close the matter at a lower penalty under the demand sections."
+    },
+    {
+     "ref": "Rule 138 and 138A",
+     "title": "E-way bill and documents in transit",
+     "gist": "Basis for s.122(1)(xiv); movement cases are normally handled under s.129, not s.122."
+    },
+    {
+     "ref": "Rule 46",
+     "title": "Tax invoice",
+     "gist": "Contents of an invoice; relevant to clauses (i), (ii) and (xix) and to s.122(3)(e)."
+    },
+    {
+     "ref": "Rule 86A",
+     "title": "Blocking of electronic credit ledger",
+     "gist": "Used alongside fake-ITC proceedings that later found s.122(1)(vii) and (1A) penalties."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification No. 92/2020-Central Tax",
+     "date": "22.12.2020",
+     "gist": "Brought s.126 of the Finance Act, 2020 into force, inserting s.122(1A) from 01.01.2021.",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter19/section122_v1.00.html"
+    },
+    {
+     "ref": "Notification No. 28/2023-Central Tax",
+     "date": "31.07.2023",
+     "gist": "Brought s.122(1B) for e-commerce operators into force from 01.10.2023.",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter19/section122_v1.00.html"
+    },
+    {
+     "ref": "Finance (No. 2) Act, 2024, s.144",
+     "date": "16.08.2024",
+     "gist": "Substituted the opening words of s.122(1B) with retrospective effect from 01.10.2023."
+    },
+    {
+     "ref": "CGST (Amendment) Bill, 2026 (Bill No. 163 of 2026), clause 28",
+     "date": "Passed by Lok Sabha 24.12.2026",
+     "gist": "Would omit s.122(2); clause 30 would cut the s.125 general penalty cap from ₹25,000 to ₹10,000. Rajya Sabha passage, assent and commencement awaited.",
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/CGST_(A)_Bill_2026.pdf"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Manoj Goyal v. Union of India & Ors.",
+     "court": "Punjab and Haryana High Court",
+     "date": "Reported 23.11.2026",
+     "cite": "2026 taxguru.in 19427",
+     "held": "s.122(1A) is prospective from 01.01.2021; notice of 04.08.2024 and order of 29.08.2025 quashed as regards the petitioner. Follows Parag Garg and Haria.",
+     "status": "Binding"
+    },
+    {
+     "name": "Parag Garg v. Commissioner, Adjudication, CGST Delhi West & Anr.",
+     "court": "Delhi High Court (DB)",
+     "date": "29.09.2026",
+     "cite": "W.P.(C) 13883/2026 and connected matters",
+     "held": "'Any person' in s.122(1A) is not limited to taxable persons, but liability needs both retained benefit and conduct at the person's instance; applies only to acts on or after 01.01.2021. Remitted to s.107 appeals within four weeks, without limitation objection.",
+     "status": "Binding"
+    },
+    {
+     "name": "Arun Kumar Jain v. Additional Commissioner, CGST Delhi West & Ors.",
+     "court": "Delhi High Court",
+     "date": "Reported 15.08.2026",
+     "cite": "W.P.(C) 2704/2025",
+     "held": "Declined to decide whether s.122(1) penalties can be imposed on non-taxable persons as the question is before the Supreme Court; petitioners relegated to appeal.",
+     "status": "Related"
+    },
+    {
+     "name": "Mayank Bansal v. Union of India & Ors.",
+     "court": "Gauhati High Court",
+     "date": "08.06.2026",
+     "cite": "WP(C) No. 24 of 2026",
+     "held": "Partners personally liable under s.122(1A) though not taxable persons; provision may apply to pre-2021 transactions as it creates no new offence. Disagreed with Bombay.",
+     "status": "Binding"
+    },
+    {
+     "name": "Amit Manilal Haria & Ors. v. Joint Commissioner of CGST & Central Excise & Ors.",
+     "court": "Bombay High Court (DB)",
+     "date": "25.02.2026",
+     "cite": "Writ Petition No. 5001 of 2025",
+     "held": "s.122(1A) applies only to a taxable person who retained the benefit and at whose instance the transaction occurred; cannot apply to July 2017–December 2020. Personal penalties of about ₹133.6 crore each on three executives quashed.",
+     "status": "Binding"
+    },
+    {
+     "name": "Tvl. SAM Enterprises & Ors. v. Commercial Tax Officer & Anr.",
+     "court": "Madras High Court",
+     "date": "18.02.2026",
+     "cite": "W.P. Nos. 2628 of 2026 and connected matters",
+     "held": "In circular trading, s.122(1)(ii)/(vii) penalty equals the ITC availed or passed on; 'whichever is higher' leaves no room to impose ₹10,000. Pre-deposit dispensed with for appeal.",
+     "status": "Binding"
+    },
+    {
+     "name": "Mukesh Kumar Garg v. Union of India & Ors.",
+     "court": "Supreme Court",
+     "date": "2025 (reported 13.08.2025)",
+     "cite": "[2025] 177 taxmann.com 199 (SC); 2025 (8) TMI 469 (SC)",
+     "held": "SLP against Delhi HC judgment of 09.05.2025 upholding s.122(1A) proceedings. Recovery stayed on deposit of 25% of the demand; applicability to non-taxable persons and to pre-2021 periods under consideration. Verify current listing.",
+     "status": "Pending"
+    },
+    {
+     "name": "Shantanu Sanjay Hundekari v. Union of India",
+     "court": "Bombay High Court",
+     "date": "—",
+     "cite": "Relied on in Amit Manilal Haria (2026)",
+     "held": "Earlier Bombay ruling that an employee acting for the company is not a taxable person for a s.122 penalty; verify date and citation.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST DRC-01A",
+     "use": "Pre-notice intimation of tax, interest and penalty, where issued."
+    },
+    {
+     "form": "GST DRC-01 / DRC-06",
+     "use": "Summary of the show cause notice; reply to the notice."
+    },
+    {
+     "form": "GST DRC-07",
+     "use": "Summary of the order imposing the penalty; starts the appeal period."
+    },
+    {
+     "form": "GST DRC-03",
+     "use": "Voluntary payment, including penalty, before or after notice."
+    },
+    {
+     "form": "GST APL-01",
+     "use": "First appeal under s.107, with the pre-deposit."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Delhi High Court Clarifies Scope of Personal Penalties under Section 122(1A) of the CGST Act",
+     "author": "editorial (King Stubb & Kasiva)",
+     "source": "KSK newsletter",
+     "date": "11 Dec 2026",
+     "url": "https://ksandk.com/newsletter/delhi-hc-personal-penalty-section-122-1a-cgst/",
+     "gist": "Explains Parag Garg: directors can be reached, but only on proof of retained benefit and instigation, and only for post-2021 acts."
+    },
+    {
+     "title": "Section 122(1A) GST Penalty Applies Prospectively: Punjab and Haryana HC",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "23 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/section-122-1a-gst-penalty-applies-prospectively-punjab-haryana-hc.html",
+     "gist": "Reports Manoj Goyal, which joins Delhi and Bombay in refusing pre-2021 use of s.122(1A)."
+    },
+    {
+     "title": "Delhi High Court Holds Section 122(1A) CGST Act Applies Only to Post-1 January 2021 Transactions…",
+     "author": "Dr. Abhishek Gandhi",
+     "source": "advocategandhi.com",
+     "date": "29 Sep 2026",
+     "url": "https://advocategandhi.com/delhi-high-court-holds-section-1221a-cgst-act-applies-only-to-post-1-january-2021-transactions-while-permitting-penalty-against-non-taxable-persons-who-retain-fraudulent-itc-benefits/",
+     "gist": "Same-day note on the Delhi batch ruling, with the directions on appeals and limitation."
+    },
+    {
+     "title": "Partners Personally Liable to Penalty u/s 122(1A) of the CGST Act Even for Pre-2021 Transactions",
+     "author": "Bimal Jain",
+     "source": "CAclubindia",
+     "date": "22 Jun 2026",
+     "url": "https://www.caclubindia.com/judiciary/partners-personally-liable-to-penalty-u-s-122-1a-of-the-cgst-act-even-for-pre-2021-transactions-6016.asp",
+     "gist": "Summarises the Gauhati view that s.122(1A) only names the liable person, so earlier periods are covered."
+    },
+    {
+     "title": "Employees Cannot Be Penalised under Section 122(1A) of the CGST Act, Without Being 'Taxable Persons' and Retaining Transactional Benefit",
+     "author": "Bimal Jain",
+     "source": "CAclubindia",
+     "date": "2 May 2026",
+     "url": "https://www.caclubindia.com/judiciary/employees-cannot-be-penalised-under-section-122-1a-of-the-cgst-act-without-being-taxable-persons-and-retaining-transactional-benefit-5974.asp",
+     "gist": "Covers the Bombay Shemaroo-executives ruling and its two-test reading."
+    }
+   ],
+   "checklist": [
+    "List each clause of s.122(1) invoked and match the facts to every ingredient, including any mental element.",
+    "For a personal penalty under s.122(1A), check the dates of the transactions against 01.01.2021.",
+    "Check whether the order records, for each individual, retained benefit and conduct at his instance.",
+    "Identify the jurisdictional High Court view (Bombay, Delhi, Gauhati, P&H) and the status of Mukesh Kumar Garg in the Supreme Court.",
+    "Ensure no second penalty for the same act where a s.73/s.74/s.74A or s.129 penalty already applies (s.75(13)).",
+    "Plead s.126 for minor or procedural breaches without fraudulent intent.",
+    "File the s.107 appeal within time with the pre-deposit, even if a writ is contemplated.",
+    "Track the CGST (Amendment) Bill, 2026: omission of s.122(2) and its commencement and saving provisions."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — CGST Act, section 122",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter19/section122_v1.00.html"
+    },
+    {
+     "t": "PRS — CGST (Amendment) Bill, 2026 (Bill No. 163 of 2026)",
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/CGST_(A)_Bill_2026.pdf"
+    },
+    {
+     "t": "Delhi High Court — W.P.(C) 13883/2026 judgment text",
+     "url": "https://delhihighcourt.nic.in/app/showFileJudgment/75029092026CW138832026_150649.txt"
+    },
+    {
+     "t": "Business Standard — Bombay HC quashes ₹400-cr personal GST penalty on Shemaroo executives",
+     "url": "https://www.business-standard.com/companies/news/bombay-hc-quashes-400-cr-personal-gst-penalty-on-shemaroo-executives-126022500600_1.html"
+    },
+    {
+     "t": "Taxmann — SC stays GST recovery (Mukesh Kumar Garg)",
+     "url": "https://www.taxmann.com/post/blog/sc-stays-gst-recovery-sec-1221a-cant-apply-retrospectively"
+    },
+    {
+     "t": "TaxTMI — Supreme Court stays retrospective GST penalty under s.122(1A)",
+     "url": "https://www.taxtmi.com/tmi_blog_details?id=851370"
+    },
+    {
+     "t": "SAG Infotech — Delhi HC defers decision pending SC proceedings",
+     "url": "https://blog.saginfotech.com/delhi-hc-defers-decision-gst-penalty-non-taxable-persons-section-122-1-pending-sc-proceedings"
+    },
+    {
+     "t": "Online Tax Update — Madras HC on circular trading penalty",
+     "url": "https://onlinetaxupdate.com/gst-circular-trading-penalty-cannot-be-capped-at-rs-10k-but-levied-equivalent-to-full-itc-passed-on/"
+    }
+   ]
+  },
+  {
+   "id": "it-140",
+   "date": "2026-12-27",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "140",
+   "title": "Special provision in respect of specified business",
+   "chapter": "Chapter VIII — Deductions to be made in computing total income",
+   "old1961": "Section 80-IAC of the Income-tax Act, 1961 (start-up tax holiday). Unlike ss.138–139, s.140 is not a saving clause: it restates the start-up deduction as a live, self-contained provision, writing in the conditions that s.80-IAC(4) borrowed from s.80-IA(5) and (7)–(12). The structure, tests and sunset are the same, and the turnover ceiling now reads ₹300 crore. We have therefore carried over the leading s.80-IAC rulings below; we found no ruling under s.140 itself yet.",
+   "tags": [
+    "s.80-IAC",
+    "Start-ups",
+    "Tax holiday",
+    "IMB certificate",
+    "DPIIT",
+    "Turnover ₹300 crore",
+    "Sunset 01.04.2030",
+    "Audit report"
+   ],
+   "summary": "Section 140 gives an eligible start-up — a company or LLP incorporated on or after 1 April 2016 and before 1 April 2030, with turnover not above ₹300 crore and a certificate from the Inter-Ministerial Board of Certification — a deduction of 100% of the profits of its eligible business. The deduction runs for any three consecutive tax years the start-up chooses within ten years from incorporation. The business must not be formed by splitting up or reconstruction, or with previously used machinery above 20%. The accounts must be audited and the report filed in time. Disputes in 2025–26 have been mostly procedural: late or missing audit reports, hired assets treated as used machinery, and whether a claim can begin in the first year.",
+   "glance": [
+    {
+     "k": "What it does",
+     "v": "100% deduction of profits of an eligible business of an eligible start-up for 3 consecutive tax years (s.140(1))"
+    },
+    {
+     "k": "Window",
+     "v": "Any 3 consecutive tax years, at the assessee's option, out of 10 years from the year of incorporation (s.140(2))"
+    },
+    {
+     "k": "Who",
+     "v": "A company or LLP incorporated on or after 01.04.2016 but before 01.04.2030 (s.140(16)(b))"
+    },
+    {
+     "k": "Turnover",
+     "v": "Not more than ₹300 crore in the tax year of claim (s.140(16)(b)(ii)); the 1961 Act said ₹100 crore"
+    },
+    {
+     "k": "Certificate",
+     "v": "Certificate of eligible business from the Inter-Ministerial Board of Certification (s.140(16)(b)(iii)); DPIIT recognition alone is not enough"
+    },
+    {
+     "k": "Conditions",
+     "v": "No splitting up or reconstruction; used machinery within 20%; audit report before the specified date; market-value and anti-abuse rules (s.140(3)–(14))"
+    }
+   ],
+   "text": [
+    {
+     "sub": "140(1)–(2)",
+     "t": "[Paraphrased] Where the gross total income of an eligible start-up includes profits and gains derived from an eligible business, a deduction of 100% of those profits is allowed for three consecutive tax years. The three years may, at the option of the assessee, be any three consecutive tax years out of ten years beginning from the year in which the eligible start-up is incorporated."
+    },
+    {
+     "sub": "140(3)–(6)",
+     "t": "[Condensed] The section applies only if the business is not formed by splitting up or reconstruction of a business already in existence, and not formed by transfer to a new business of machinery or plant previously used for any purpose. Revival of a business discontinued because of natural calamity, riot, fire or enemy action within three years is protected (s.140(4)). Imported machinery used only abroad by others is not treated as previously used (s.140(5)), and used machinery not exceeding 20% of the total value of machinery or plant is ignored (s.140(6))."
+    },
+    {
+     "sub": "140(7)–(10)",
+     "t": "[Condensed] Profits are computed as if the eligible business were the only source of income (s.140(7)). The deduction requires audit of the accounts by an accountant and the audit report in the prescribed form filed before the specified date (s.140(8)). Goods or services transferred between the eligible business and any other business of the assessee are taken at market value (s.140(9)), and the Assessing Officer may compute profits on a reasonable basis where there are exceptional difficulties (s.140(10))."
+    },
+    {
+     "sub": "140(11)–(15)",
+     "t": "[Condensed] 'Market value' means the open-market price, or the arm's length price for a specified domestic transaction (s.140(11)). No other deduction under this Part is allowed on the same profits and the deduction cannot exceed those profits (s.140(12)). Where a close connection or arrangement produces more than ordinary profits, the Assessing Officer takes only reasonable profits, with arm's length price for specified domestic transactions (s.140(13)–(14)). The Central Government may exclude classes of undertakings by notification (s.140(15))."
+    },
+    {
+     "sub": "140(16) (definitions)",
+     "t": "[Paraphrased] 'Eligible business' means a business carried out by an eligible start-up engaged in innovation, development or improvement of products, processes or services, or a scalable business model with high potential of employment generation or wealth creation. 'Eligible start-up' means a company or LLP engaged in eligible business which (i) is incorporated on or after 1 April 2016 but before 1 April 2030; (ii) has total turnover not exceeding three hundred crore rupees in the tax year for which the deduction is claimed; and (iii) holds a certificate of eligible business from the Inter-Ministerial Board of Certification notified by the Central Government."
+    }
+   ],
+   "textNote": "Paraphrased and condensed from the Income Tax Department's section page; sub-section labels are as shown there. The page shows the turnover figure as a bracketed substitution ('[three] hundred crore') with an empty footnote; commentary attributes the change from ₹100 crore to the Finance Act, 2026 from 1 April 2026 — verify the amending provision. Check the audit-report form number under the Income-tax Rules, 2026.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a choosable three-year holiday for innovation",
+     "p": [
+      "The start-up deduction was introduced in 2016 under the Startup India action plan. Its design is unusual: the start-up picks <b>which</b> three consecutive years to claim within ten years of incorporation, so it can wait until it is profitable. Section 140 carries this over unchanged and adds a higher turnover ceiling of ₹300 crore.",
+      "<b>Old to new:</b> s.80-IAC borrowed audit, market-value and anti-abuse rules from s.80-IA by reference. Section 140 writes them in as sub-sections (7) to (15), so practitioners no longer need to read s.80-IA alongside it."
+     ]
+    },
+    {
+     "h": "2. Who qualifies: three cumulative tests",
+     "p": [
+      "An <b>eligible start-up</b> must (i) be a company or LLP incorporated in the window 01.04.2016 to 31.03.2030, (ii) have turnover of ₹300 crore or less in the tax year of claim, and (iii) hold an IMB certificate of eligible business. The turnover test is applied year by year, so a start-up that crosses ₹300 crore loses the deduction for that year even inside its chosen block.",
+      "<b>DPIIT recognition is not the IMB certificate.</b> DPIIT recognition (now governed by G.S.R. 108(E) of 4 February 2026, which raised the general turnover cap for recognition to ₹200 crore and allowed ₹300 crore for deep-tech start-ups) opens other benefits; the tax holiday needs the separate IMB certificate. Do not assume that the two thresholds match.",
+      "Partnership firms, proprietorships and companies formed by reconstruction are outside the section."
+     ]
+    },
+    {
+     "h": "3. 'Derived from' the eligible business",
+     "p": [
+      "Only profits <i>derived from</i> the eligible business qualify. The Supreme Court's reading of 'derived from' as needing a first-degree nexus (<i>Liberty India</i>, 2009) and its later allowance of operational subsidies that reimburse costs (<i>Meghalaya Steels</i>, 2016) apply equally here. Interest on surplus funds, treasury gains and other incidental receipts are at risk.",
+      "Section 140(7) requires profits to be computed as if the eligible business were the only source of income, and s.140(9) takes inter-business transfers at market value."
+     ]
+    },
+    {
+     "h": "4. Machinery and reconstruction tests",
+     "p": [
+      "The bar on previously used machinery is meant to stop old businesses being relabelled as start-ups. In <i>NHRS Soft Systems</i> (ITAT Delhi, 11 December 2026) the Tribunal held that <b>hiring</b> laptops is not acquiring previously used machinery by transfer, so it cannot defeat the claim; it also noted that disallowing rent instead would be revenue neutral, and remanded.",
+      "The 20% tolerance in s.140(6) and the foreign-machinery carve-out in s.140(5) should be documented with a fixed-asset register showing source and value."
+     ]
+    },
+    {
+     "h": "5. Procedure: audit report, timing and the first year",
+     "p": [
+      "Tribunals have treated the audit-report requirement as procedural where the audit was in fact done in time: <i>FIVD India Consulting</i> (ITAT Delhi, 28 November 2025) allowed the deduction where the form was uploaded late but before assessment, and rejected the argument that the 2020 amendment to s.80-IA(7) made the date mandatory. <i>Eradicatus Infectus</i> (ITAT Delhi, reported February 2026) remanded a case where the form was not attached with the return.",
+      "<b>Counterweight:</b> the Supreme Court in <i>Wipro</i> (2022) and the Constitution Bench in <i>Dilip Kumar</i> (2018) insist on strict compliance with conditions of exemptions and deductions. Do not rely on condonation: file the audit report before the specified date and claim in a return filed by the due date.",
+      "On timing, ITAT Pune (<i>Alifcloud IT Consulting</i>, reported June 2026) held that the claim can begin in the first year after recognition; there is no need to wait for three years to pass."
+     ]
+    },
+    {
+     "h": "6. Interaction with other provisions",
+     "p": [
+      "The deduction is <b>not available</b> to a company that opts for the concessional corporate tax regime that succeeds s.115BAA/115BAB, because Chapter VIII deductions are excluded there. Compare the two before opting.",
+      "A company claiming the deduction remains liable to minimum alternate tax on book profits, and an LLP to alternate minimum tax, as commentary points out; the credit of that tax can be used in later years. Section 140(12) bars a second deduction under any other provision on the same profits.",
+      "Related-party arrangements that inflate profits are open to adjustment under s.140(13)–(14) and, above the threshold, to specified domestic transaction rules with an accountant's report."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Most denials arise at processing: the audit report is missing or late, the certificate is not on record, or the turnover exceeds the ceiling in one year of the block. Keep the IMB certificate, the board resolution choosing the three years, and the fixed-asset register on file.",
+      "With the incorporation sunset at 1 April 2030, entities being set up now should confirm incorporation before that date and plan the block of three years against expected profits."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can the start-up claim the s.140 deduction this tax year?",
+    "steps": [
+     {
+      "label": "Is the assessee a company or LLP incorporated on or after 01.04.2016 and before 01.04.2030?",
+      "ref": "s.140(16)(b)(i)",
+      "fail": "Not an eligible start-up"
+     },
+     {
+      "label": "Does it hold an IMB certificate of eligible business (not only DPIIT recognition)?",
+      "ref": "s.140(16)(b)(iii)",
+      "fail": "Deduction not available"
+     },
+     {
+      "label": "Is turnover for this tax year ₹300 crore or less?",
+      "ref": "s.140(16)(b)(ii)",
+      "fail": "No deduction for this year"
+     },
+     {
+      "label": "Is this year within the chosen 3 consecutive years, inside 10 years from incorporation?",
+      "ref": "s.140(2)",
+      "fail": "Outside the block or window"
+     },
+     {
+      "label": "Was the business not formed by splitting up, reconstruction or used machinery above 20%?",
+      "ref": "s.140(3)–(6) · NHRS Soft Systems (hired assets)",
+      "fail": "Section does not apply"
+     },
+     {
+      "label": "Are the accounts audited and the report filed before the specified date, and the old (non-concessional) regime used?",
+      "ref": "s.140(8) · FIVD India Consulting",
+      "fail": "Procedural denial; relief uncertain"
+     }
+    ],
+    "end": "100% of profits derived from the eligible business deducted; MAT/AMT may still apply"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Start-up tax holiday — from s.80-IAC to s.140",
+     "events": [
+      {
+       "date": "1 Apr 2016",
+       "label": "s.80-IAC inserted by Finance Act, 2016; incorporation window opens",
+       "tone": "key"
+      },
+      {
+       "date": "2020",
+       "label": "Finance Act, 2020 (from AY 2021-22): 3 of 10 years; turnover ceiling ₹100 crore",
+       "tone": "good"
+      },
+      {
+       "date": "15 May 2025",
+       "label": "DPIIT approves 187 start-ups for the deduction",
+       "tone": "good"
+      },
+      {
+       "date": "2025",
+       "label": "Finance Act, 2025 extends incorporation window to 01.04.2030",
+       "tone": "key"
+      },
+      {
+       "date": "28 Nov 2025",
+       "label": "ITAT Delhi, FIVD India: late Form 10CCB is curable",
+       "tone": "good"
+      },
+      {
+       "date": "4 Feb 2026",
+       "label": "DPIIT G.S.R. 108(E): new start-up definition (₹200 crore; deep tech ₹300 crore)",
+       "tone": "key"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force; s.140 turnover ceiling ₹300 crore",
+       "tone": "key"
+      },
+      {
+       "date": "11 Dec 2026",
+       "label": "ITAT Delhi, NHRS Soft Systems: hired laptops not used machinery",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For the taxpayer"
+      ],
+      [
+       "bad",
+       "For the Revenue"
+      ],
+      [
+       "key",
+       "Legislative or policy change"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Turnover ceiling for the start-up deduction",
+     "unit": "₹ crore",
+     "data": [
+      {
+       "label": "s.80-IAC from Finance Act, 2020",
+       "value": 100
+      },
+      {
+       "label": "s.140, Income-tax Act, 2025 (as now shown)",
+       "value": 300
+      }
+     ],
+     "note": "From s.80-IAC as amended in 2020 and the Income Tax Department's s.140 page. The DPIIT recognition limits (₹200 crore general, ₹300 crore deep tech) are a separate test."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.80-IAC(1) (100% deduction, 3 consecutive years)",
+     "new": "s.140(1)",
+     "note": "Same"
+    },
+    {
+     "old": "s.80-IAC(2) (3 of 10 years from incorporation)",
+     "new": "s.140(2)",
+     "note": "Same; 'assessment years' become 'tax years'"
+    },
+    {
+     "old": "s.80-IAC(3) (no splitting up, reconstruction or used machinery)",
+     "new": "s.140(3)–(6)",
+     "note": "Explanations on foreign machinery and the 20% rule written in as sub-sections"
+    },
+    {
+     "old": "s.80-IAC(4) applying s.80-IA(5), (7)–(12)",
+     "new": "s.140(7)–(15)",
+     "note": "Self-contained; audit report in s.140(8)"
+    },
+    {
+     "old": "Explanation (i)–(ii) to s.80-IAC (definitions)",
+     "new": "s.140(16)",
+     "note": "Turnover ceiling ₹300 crore against ₹100 crore"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 18BBB (1962 Rules) / Income-tax Rules, 2026",
+     "title": "Audit report",
+     "gist": "Accountant's report in Form 10CCB under the 1962 Rules; check the successor form under the 2026 Rules."
+    },
+    {
+     "ref": "DPIIT G.S.R. 108(E), 04.02.2026",
+     "title": "Start-up recognition",
+     "gist": "Revised definition of start-up for DPIIT recognition; supersedes G.S.R. 127(E) of 19.02.2019. Separate from the IMB certificate."
+    },
+    {
+     "ref": "IMB certification process",
+     "title": "Certificate of eligible business",
+     "gist": "Application through the Startup India portal; the Board examines innovation and scalability before certifying."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "DPIIT G.S.R. 108(E)",
+     "date": "04.02.2026",
+     "gist": "New start-up definition: general turnover up to ₹200 crore and age up to 10 years; deep-tech up to ₹300 crore and 20 years.",
+     "url": "https://www.mondaq.com/india/maprivate-equity/1760206/indias-revised-startup-framework-key-reforms"
+    },
+    {
+     "ref": "CBDT Press Release",
+     "date": "22.08.2019",
+     "gist": "Clarifications on start-up issues (angel tax); background to the recognition framework.",
+     "url": "https://www.incometaxindia.gov.in/documents/20117/14628360/PressRelease_CBDT_issues_clarification_eligibility_22_8_19.pdf/847d6521-cd89-a0da-c851-0e01855755aa?t=1767813082558"
+    }
+   ],
+   "cases": [
+    {
+     "name": "NHRS Soft Systems Pvt. Ltd. v. Assessing Officer",
+     "court": "ITAT Delhi",
+     "date": "11.12.2026",
+     "cite": "ITA No. 8873/Del/2026 (AY 2023-24); 2026 taxguru.in 21349",
+     "held": "Hiring laptops is not acquiring previously used machinery by transfer; s.80-IAC claim cannot be denied on that ground. Remanded.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Alifcloud IT Consulting Pvt. Ltd. (assessee)",
+     "court": "ITAT Pune",
+     "date": "Reported 18.06.2026",
+     "cite": "Taxscan report; order details not visible — verify",
+     "held": "Deduction may be claimed from the first year of recognition; no need for three years to pass first.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Eradicatus Infectus Pvt. Ltd. v. DCIT",
+     "court": "ITAT Delhi",
+     "date": "Reported 14.02.2026",
+     "cite": "AY 2023-24",
+     "held": "Failure to attach Form 10CCB with the original return is a curable technical lapse; remanded to allow the deduction if conditions are met.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "FIVD India Consulting Pvt. Ltd. v. DCIT, Circle 1(1), Gurgaon",
+     "court": "ITAT Delhi",
+     "date": "28.11.2025",
+     "cite": "ITA No. 3877/Del/2025 (AY 2023-24)",
+     "held": "Audit done and Form 10CCB signed in time; late upload before assessment is procedural. The 2020 amendment to s.80-IA(7) does not make the date fatal.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Principal CIT v. Wipro Ltd.",
+     "court": "Supreme Court",
+     "date": "11.07.2022",
+     "cite": "(2022) 446 ITR 1 (SC)",
+     "held": "Conditions for claiming an exemption or deduction (there, a declaration under s.10B(8) with the return) must be strictly complied with. Used by the Revenue against procedural relaxation.",
+     "status": "Related"
+    },
+    {
+     "name": "Commissioner of Customs v. Dilip Kumar & Co.",
+     "court": "Supreme Court (Constitution Bench)",
+     "date": "30.07.2018",
+     "cite": "(2018) 9 SCC 1",
+     "held": "Exemption provisions are construed strictly; ambiguity goes to the Revenue. Relevant to the eligibility tests in s.140.",
+     "status": "Related"
+    },
+    {
+     "name": "CIT v. Meghalaya Steels Ltd.",
+     "court": "Supreme Court",
+     "date": "2016",
+     "cite": "(2016) 383 ITR 217 (SC)",
+     "held": "Subsidies reimbursing costs of the eligible business are 'derived from' it; applies to profit-linked deductions.",
+     "status": "Related"
+    },
+    {
+     "name": "Liberty India v. CIT",
+     "court": "Supreme Court",
+     "date": "2009",
+     "cite": "(2009) 317 ITR 218 (SC)",
+     "held": "'Derived from' needs a first-degree nexus with the eligible business; export incentives excluded.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 10CCB (1962 Rules) / successor under the 2026 Rules",
+     "use": "Accountant's audit report for the start-up deduction, before the specified date."
+    },
+    {
+     "form": "IMB certificate of eligible business",
+     "use": "Evidence of eligibility; keep with the return records."
+    },
+    {
+     "form": "ITR-6 / ITR-5, Chapter VIII deductions schedule",
+     "use": "Claim with the year of incorporation and the years chosen."
+    },
+    {
+     "form": "Form 3CEB",
+     "use": "Where transfers to or from the eligible business are specified domestic transactions."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Use of Hired Machinery Cannot Bar Section 80-IAC Deduction: ITAT Delhi",
+     "author": "CA Vijayakumar Shetty",
+     "source": "TaxGuru",
+     "date": "19 Dec 2026",
+     "url": "https://taxguru.in/income-tax/hired-machinery-cannot-bar-section-80-iac-deduction-itat-delhi.html",
+     "gist": "Reports NHRS Soft Systems: hired laptops are not transferred used machinery."
+    },
+    {
+     "title": "Section 140 of the Income-tax Act, 2025: tax incentive for India's start-up ecosystem",
+     "author": "CA Atul Singhal",
+     "source": "TaxGuru",
+     "date": "10 Dec 2026",
+     "url": "https://taxguru.in/income-tax/section-140-income-tax-act-2025-tax-incentive-indias-start-ecosystem.html",
+     "gist": "Walks through s.140, the ₹300 crore ceiling, the IMB certificate and continuing MAT/AMT exposure."
+    },
+    {
+     "title": "Startups Eligible for Deduction u/s 80IAC from First Year of DPIIT Recognition: ITAT",
+     "author": "Kalyani B. Nair",
+     "source": "Taxscan",
+     "date": "18 Jun 2026",
+     "url": "https://www.taxscan.in/top-stories/startups-eligible-for-deduction-us-80iac-from-first-year-of-dpiit-recognition-itat-1447692",
+     "gist": "Reports the Pune Tribunal view that the claim can start in the first year."
+    },
+    {
+     "title": "India's Revised Startup Framework: Key Reforms",
+     "author": "Akshat Mishra (Lakshmikumaran & Sridharan)",
+     "source": "Mondaq",
+     "date": "19 Mar 2026",
+     "url": "https://www.mondaq.com/india/maprivate-equity/1760206/indias-revised-startup-framework-key-reforms",
+     "gist": "Explains the February 2026 DPIIT definition and the deep-tech category."
+    },
+    {
+     "title": "Deduction u/s 80IAC — Whether Delay in Filing Form 10CCB is Fatal",
+     "author": "editorial",
+     "source": "The Tax Talk",
+     "date": "17 Dec 2025",
+     "url": "https://thetaxtalk.com/2025/12/deduction-u-s-80iac-whether-delay-in-filing-form-10ccb-is-fatal/",
+     "gist": "Reports FIVD India Consulting and treats the filing date as procedural."
+    }
+   ],
+   "checklist": [
+    "Confirm the entity is a company or LLP incorporated on or after 01.04.2016 and before 01.04.2030.",
+    "Obtain and file the IMB certificate of eligible business; DPIIT recognition alone is not enough.",
+    "Check turnover for each tax year of the chosen block against ₹300 crore.",
+    "Record the choice of three consecutive years inside ten years from incorporation.",
+    "Document machinery sources: hired assets, imported used machinery, and the 20% test.",
+    "Get the audit report signed and filed before the specified date; claim in a return filed by the due date.",
+    "Compare the old regime with the concessional corporate regime before opting; budget for MAT or AMT.",
+    "Separate eligible-business profits from interest and other incidental income."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025, section 140",
+     "url": "https://www.incometaxindia.gov.in/w/section-140-91"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 1961, section 80-IAC",
+     "url": "https://www.incometaxindia.gov.in/w/section-80-iac-1"
+    },
+    {
+     "t": "Income Tax Department — Taxation of start-ups",
+     "url": "https://www.incometaxindia.gov.in/en/income-from-business/profession-taxation-of-start-ups"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "t": "News On AIR — DPIIT approves 187 start-ups for the deduction (15 May 2025)",
+     "url": "https://www.newsonair.gov.in/dpiit-approves-187-startups-for-income-tax-exemption-under-new-section-80-iac"
+    },
+    {
+     "t": "TaxGuru — ITAT Delhi, NHRS Soft Systems",
+     "url": "https://taxguru.in/income-tax/hired-machinery-cannot-bar-section-80-iac-deduction-itat-delhi.html"
+    },
+    {
+     "t": "Faceless Compliance — ITAT Delhi, Eradicatus Infectus",
+     "url": "https://facelesscompliance.com/when-missing-form-10ccb-doesnt-kill-your-80iac-tax-break-itat-delhi-rules-technical-lapse-curable/"
+    }
+   ]
   }
  ],
  "updates": [
@@ -34849,11 +35825,34 @@
      "url": "https://www.taxscan.in/gst/gstat-weekly-round-up-3"
     }
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Calcutta HC (reported 26 Dec 2026; parties not named in the report — verify): GST demand and s.129 penalty quashed where the e-way bill lapsed because of Cyclone Fani; a bona fide lapse caused by a natural calamity is no ground for penalty.",
+     "url": "https://www.livelawbiz.com/gst/high-court/gst-authorities-cannot-impose-section-129-penalty-for-bona-fide-e-way-bill-lapse-564128"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "act": "IT",
+   "items": [
+    {
+     "t": "Delhi HC (PCIT (Central)-3 v. Urjaa Metalics Pvt. Ltd., ITA 1009/2026, reported 26 Dec 2026): limitation for a fresh assessment under s.153(3) runs from the date the Departmental Representative receives the ITAT order; later internal routing and TOLA cannot revive a lapsed period. Fresh assessment held time-barred.",
+     "url": "https://www.livelawbiz.com/income-tax/high-court/receipt-of-itat-order-by-departmental-representative-triggers-limitation-for-fresh-assessment-delhi-high-court-564118"
+    },
+    {
+     "t": "Punjab and Haryana HC (Rajesh Puri v. DCIT, Central Circle-2, Chandigarh, CWP-14273-2026, reported 26 Dec 2026): s.275 is only a limitation provision and does not bar a penalty order while the quantum appeal is pending; 24 writ petitions dismissed. Contrast the Delhi HC view noted on 24 Dec.",
+     "url": "https://www.livelawbiz.com/income-tax/high-court/section-275-does-not-bar-penalty-orders-during-pending-assessment-appeals-564141"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "122",
    "125–127",
    "128A",
    "129–130",
@@ -34865,7 +35864,6 @@
    "171"
   ],
   "IT": [
-   "140",
    "147",
    "155",
    "158",
