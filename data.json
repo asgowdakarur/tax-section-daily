@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-27",
+ "lastUpdated": "2026-12-28",
  "entries": [
   {
    "id": "gst-16",
@@ -34815,6 +34815,904 @@
      "url": "https://facelesscompliance.com/when-missing-form-10ccb-doesnt-kill-your-80iac-tax-break-itat-delhi-rules-technical-lapse-curable/"
     }
    ]
+  },
+  {
+   "id": "gst-125-127",
+   "date": "2026-12-28",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "125–127",
+   "title": "General penalty; general disciplines related to penalty; power to impose penalty in certain cases",
+   "chapter": "Chapter XIX — Offences and Penalties",
+   "tags": [
+    "General penalty ₹25,000",
+    "Residuary penalty",
+    "Minor breach below ₹5,000",
+    "s.126 safeguards",
+    "Natural justice",
+    "s.127 residual power",
+    "Late fee vs penalty",
+    "E-way bill errors"
+   ],
+   "summary": "Sections 125 to 127 are the framework that sits behind every specific penalty in the CGST Act. Section 125 is the residuary penalty: a contravention of the Act or Rules for which no penalty is separately provided attracts a penalty of up to ₹25,000. Section 126 lays down the disciplines every officer must follow — no penalty for minor or easily rectifiable breaches made without fraud or gross negligence (tax below ₹5,000 is 'minor'), proportionality, a notice and hearing, a reasoned order, and credit for voluntary disclosure — but it does not apply where the penalty is a fixed sum or a fixed percentage. Section 127 lets the proper officer levy a penalty, after a hearing, where it is not already covered by proceedings under ss.62, 63, 64, 73, 74, 74A, 129 or 130. In 2025–26 the courts have used s.126 to strike down mechanical penalties on small amounts, refused s.125 penalties where a specific late fee applies, and split on whether ₹25,000 is a cap per Act or in total; a challenge to the validity of s.127 is pending before the Allahabad High Court.",
+   "glance": [
+    {
+     "k": "s.125 trigger",
+     "v": "Contravention of the Act or Rules for which no penalty is separately provided"
+    },
+    {
+     "k": "s.125 amount",
+     "v": "Up to ₹25,000 (under the CGST Act; the SGST Acts have a parallel provision)"
+    },
+    {
+     "k": "s.126 shield",
+     "v": "No penalty for minor breaches (tax below ₹5,000) or easily rectifiable mistakes made without fraud or gross negligence"
+    },
+    {
+     "k": "s.126 procedure",
+     "v": "Proportionate penalty, notice and hearing, reasoned order naming the breach and the law; voluntary disclosure is a mitigating factor"
+    },
+    {
+     "k": "s.126(6) exception",
+     "v": "s.126 does not apply where the penalty is a fixed sum or a fixed percentage (e.g. s.73(9), s.74(9), s.122(1))"
+    },
+    {
+     "k": "s.127",
+     "v": "Residual power to levy a penalty, after a hearing, where not covered by ss.62, 63, 64, 73, 74, 74A, 129 or 130"
+    }
+   ],
+   "text": [
+    {
+     "sub": "125",
+     "t": "Any person, who contravenes any of the provisions of this Act or any rules made thereunder for which no penalty is separately provided for in this Act, shall be liable to a penalty which may extend to twenty-five thousand rupees."
+    },
+    {
+     "sub": "126(1) and Explanation",
+     "t": "[Close to text] No officer shall impose any penalty for minor breaches of tax regulations or procedural requirements and in particular, any omission or mistake in documentation which is easily rectifiable and made without fraudulent intent or gross negligence. Explanation: (a) a breach is 'minor' where the amount of tax involved is less than five thousand rupees; (b) an omission or mistake in documentation is 'easily rectifiable' if it is an error apparent on the face of the record."
+    },
+    {
+     "sub": "126(2)–(5)",
+     "t": "[Condensed] The penalty imposed shall depend on the facts and circumstances of each case and be commensurate with the degree and severity of the breach (s.126(2)). No penalty shall be imposed without issuing a notice and giving a hearing (s.126(3)). The officer shall, while imposing the penalty, specify the nature of the breach and the law, regulation or procedure breached (s.126(4)). Voluntary disclosure of a breach before its discovery by the officer may be considered a mitigating factor (s.126(5))."
+    },
+    {
+     "sub": "126(6)",
+     "t": "[Close to text] The section does not apply where the penalty specified under the Act is either a fixed sum or expressed as a fixed percentage."
+    },
+    {
+     "sub": "127",
+     "t": "[Close to text] Where the proper officer is of the view that a person is liable to a penalty and the same is not covered under any proceedings under section 62 or section 63 or section 64 or section 73 or section 74 or section 74A or section 129 or section 130, he may issue an order levying such penalty after giving a reasonable opportunity of being heard to such person."
+    }
+   ],
+   "textNote": "Section 125 is quoted from the CBIC tax information portal. Sections 126 and 127 are given close to the text and partly condensed; check the exact wording on the CBIC portal. The reference to s.74A in s.127 was inserted by s.145 of the Finance (No. 2) Act, 2024 (Act 15 of 2024, 16 Aug 2024). The parallel SGST/UTGST provisions apply alongside. We found nothing in the GST Amendment Bills, 2026 that changes these three sections — verify once the Bills are enacted.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a residuary penalty, a code of conduct and a gap-filler",
+     "p": [
+      "Chapter XIX lists specific penalties (s.122 offences, s.123 information returns, s.124 statistics, s.129 goods in transit, s.130 confiscation). Section 125 catches contraventions that none of them covers, so that every obligation in the Act and Rules has some sanction. Section 126 is the counterweight: it adopts internationally familiar 'penalty disciplines' so that the residuary power is not used to punish trivial or honest mistakes.",
+      "Section 127 is procedural. It gives the proper officer power to pass a penalty order where the penalty does not arise in a demand, assessment or detention proceeding that has its own machinery. Read together, <b>s.125 says what the penalty is, s.127 says who imposes it and how, and s.126 says when it must not be imposed or must be moderated</b>."
+     ]
+    },
+    {
+     "h": "2. Section 125: when is a penalty 'separately provided'?",
+     "p": [
+      "The key words are <i>for which no penalty is separately provided</i>. Where the Act prescribes a specific consequence, s.125 steps aside. The Madras High Court in <b>RPG Traders</b> (Dec 2025) held that failure to file the annual return is dealt with by the late fee in s.47, so a ₹25,000 + ₹25,000 general penalty on top was quashed. The same reasoning is commonly applied to late returns (s.47) and to detention cases (s.129).",
+      "Conversely, where a procedural lapse has no specific penalty — a defect in an e-way bill, a document irregularity — s.125 is the right provision, not s.129. CBIC's Circular 64/38/2018-GST told officers to levy ₹500 each under CGST and SGST under s.125, instead of detaining goods, for minor e-way bill errors such as spelling mistakes or a wrong PIN code. Karnataka High Court rulings in 2025 (BVM Transolution; Hysum Steel) apply the same idea: a curable or route-change lapse without intent to evade does not justify a s.129 penalty."
+     ]
+    },
+    {
+     "h": "3. The ₹25,000 ceiling: per contravention, and per Act or in total?",
+     "p": [
+      "₹25,000 is a <b>maximum</b>, not a fixed amount, so s.126(2) proportionality applies and the order must explain the figure. The Madras High Court in <b>Suvarna Fibrotech</b> (reported 2023) read s.125 as permitting up to ₹25,000 for each separate contravention.",
+      "On whether a CGST penalty and an SGST penalty of ₹25,000 each can be levied together, the Allahabad High Court in <b>Syed Shabbir Ahmad</b> (reported Apr 2026) held that the total cannot exceed ₹25,000 and set aside the excess. That view is in tension with s.6 of the CGST Act and the practice of parallel penalties under each Act; <i>verify</i> whether it has been appealed before relying on it outside Uttar Pradesh."
+     ]
+    },
+    {
+     "h": "4. Section 126: the minor-breach shield and the procedural safeguards",
+     "p": [
+      "Section 126(1) is mandatory — 'no officer shall impose'. Two tests are built in: tax involved below ₹5,000 (minor breach) or an error apparent on the face of the record (easily rectifiable), in both cases without fraudulent intent or gross negligence. In <b>Royal Engineering Corporation</b> (Madras HC, reported Dec 2026) penalties of ₹20,000 were set aside where the tax was ₹2,880 and ₹324; the State conceded the breaches were minor. The tax and interest remained payable.",
+      "Sub-sections (3) and (4) codify natural justice: notice, hearing and a speaking order naming the breach and the law. Many 2025–26 penalty orders under s.125 have been quashed on this ground alone, for example <b>Sriram Traders</b> (Allahabad HC, Apr 2025), where a ₹50,000 order passed without a hearing was remanded. Voluntary disclosure (s.126(5)) is a mitigating factor, not an immunity."
+     ]
+    },
+    {
+     "h": "5. Section 126(6): the fixed-penalty exception and the s.73(9) debate",
+     "p": [
+      "Section 126 does not apply where the penalty is a fixed sum or a fixed percentage. Penalties under s.73(9) (10% of tax or ₹10,000, whichever is higher), s.74 and s.122(1) are therefore usually said to fall outside it; Suvarna Fibrotech applied the exception to a s.122(1)(iii) penalty.",
+      "The Madras High Court in <b>Sri Sakthi Ganapathy Tex</b> (reported Sep 2026) nonetheless held that the ₹10,000 minimum under s.73(9) should not be imposed mechanically where the breach appears minor under s.126(1), and remanded the case. The interaction of s.126(1) with s.126(6) is now a live point; expect the Department to argue that s.126(6) excludes such cases altogether."
+     ]
+    },
+    {
+     "h": "6. Section 127: a residual power, and a pending constitutional challenge",
+     "p": [
+      "Section 127 applies only where the penalty is <i>not covered</i> by proceedings under ss.62, 63, 64, 73, 74, 74A, 129 or 130. If a demand notice is pending, the penalty belongs in that proceeding, and a separate s.127 order risks being without jurisdiction. Since 16 Aug 2024 the list includes s.74A, which governs demands for FY 2024-25 onwards.",
+      "In <b>Shree Balaji Aromatics</b> the Allahabad High Court issued notice (Sep 2025) on a plea that s.127 confers unguided power and overlaps with ss.62–74 and 129–130. The matter is pending — <i>verify</i> its status. Until it is decided, the practical safeguards are those in s.126 and s.75(4) (hearing where an adverse decision is contemplated); the Punjab and Haryana High Court in <b>Ankur Kampani</b> (Apr 2026) quashed a penalty passed without a show cause notice."
+     ]
+    },
+    {
+     "h": "7. Practical risk and how to respond",
+     "p": [
+      "Most s.125 orders arise from scrutiny of returns, e-way bill checks and audits, and are often issued in pairs (CGST + SGST). Check, in this order: (i) whether a specific penalty or late fee already covers the lapse; (ii) whether tax involved is below ₹5,000 or the error is apparent on the record; (iii) whether a notice and hearing were given and the order names the provision breached; (iv) whether the amount is reasoned and within ₹25,000; and (v) whether a s.127 order duplicates a pending demand.",
+      "An order under s.125/127 is appealable under s.107. Many petitioners have reached the High Court because their bank accounts were attached; courts have generally required the undisputed tax and interest to be paid while setting aside the penalty."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can a general penalty under s.125 be levied?",
+    "steps": [
+     {
+      "label": "Is there a contravention of the Act or Rules?",
+      "ref": "s.125",
+      "fail": "No penalty"
+     },
+     {
+      "label": "Is a penalty or late fee separately provided for this lapse (e.g. s.47, s.73/74/74A, s.122, s.129)?",
+      "ref": "s.125 · RPG Traders (Mad)",
+      "fail": "Use the specific provision; s.125 not attracted"
+     },
+     {
+      "label": "Is the tax involved ₹5,000 or more, or the mistake not apparent on the record, or made with fraud or gross negligence?",
+      "ref": "s.126(1) · Royal Engineering (Mad)",
+      "fail": "Minor or easily rectifiable breach: no penalty"
+     },
+     {
+      "label": "Was a notice issued and a hearing given?",
+      "ref": "s.126(3) · s.127 · s.75(4)",
+      "fail": "Order liable to be quashed (Sriram Traders; Ankur Kampani)"
+     },
+     {
+      "label": "Does the order specify the breach and the law, and justify the amount?",
+      "ref": "s.126(2), (4)",
+      "fail": "Liable to be set aside as unreasoned or disproportionate"
+     }
+    ],
+    "end": "Penalty up to ₹25,000 per contravention by order under s.127; appeal under s.107"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Sections 125–127 — key events",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "Sections 125, 126 and 127 in force",
+       "tone": "key"
+      },
+      {
+       "date": "14 Sep 2018",
+       "label": "Circular 64/38/2018-GST: ₹500 under s.125 for minor e-way bill errors instead of s.129",
+       "tone": "good"
+      },
+      {
+       "date": "16 Aug 2024",
+       "label": "Finance (No. 2) Act, 2024 adds s.74A to the s.127 exclusion list",
+       "tone": "key"
+      },
+      {
+       "date": "11 Apr 2025",
+       "label": "Allahabad HC, Sriram Traders: s.125 order without hearing remanded",
+       "tone": "good"
+      },
+      {
+       "date": "Sep 2025",
+       "label": "Allahabad HC issues notice on challenge to validity of s.127 (Shree Balaji Aromatics)",
+       "tone": "warn"
+      },
+      {
+       "date": "12 Dec 2025",
+       "label": "Madras HC, RPG Traders: no s.125 penalty where s.47 late fee applies",
+       "tone": "good"
+      },
+      {
+       "date": "Apr 2026",
+       "label": "Allahabad HC, Syed Shabbir Ahmad: total s.125 penalty capped at ₹25,000",
+       "tone": "good"
+      },
+      {
+       "date": "Sep 2026",
+       "label": "Madras HC, Sri Sakthi Ganapathy Tex: s.73(9) minimum not mechanical for minor breach",
+       "tone": "good"
+      },
+      {
+       "date": "Dec 2026",
+       "label": "Madras HC, Royal Engineering: penalties on tax below ₹5,000 set aside",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Statute"
+      ],
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "warn",
+       "Pending"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "The monetary thresholds that decide a small-penalty case",
+     "unit": "₹",
+     "data": [
+      {
+       "label": "s.126 minor-breach limit (tax involved below)",
+       "value": 5000
+      },
+      {
+       "label": "s.73(9) minimum penalty",
+       "value": 10000
+      },
+      {
+       "label": "s.125 maximum general penalty",
+       "value": 25000
+      }
+     ],
+     "note": "Statutory figures from the CGST Act. CBIC's Circular 64/38/2018-GST used ₹500 each under CGST and SGST for minor e-way bill errors."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 142, CGST Rules",
+     "title": "Notice and order",
+     "gist": "Summary of notice (DRC-01) and order (DRC-07); used for penalty orders, including under s.127."
+    },
+    {
+     "ref": "Rule 138 and 138A",
+     "title": "E-way bill and documents in transit",
+     "gist": "Most minor-error penalties under s.125 arise from e-way bill and invoice defects found during movement."
+    },
+    {
+     "ref": "Rule 80",
+     "title": "Annual return",
+     "gist": "Basis of the annual return obligation; late filing is met by the s.47 late fee, not s.125 (RPG Traders)."
+    },
+    {
+     "ref": "Rule 108–109",
+     "title": "First appeal",
+     "gist": "Appeal under s.107 against a penalty order, filed in APL-01."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Circular No. 64/38/2018-GST",
+     "date": "14.09.2018",
+     "gist": "Minor e-way bill discrepancies (e.g. spelling errors, wrong PIN code, one-digit errors in document numbers) should not lead to s.129 proceedings; a penalty of ₹500 each under s.125 of the CGST and SGST Acts is to be imposed."
+    },
+    {
+     "ref": "Finance (No. 2) Act, 2024, s.145",
+     "date": "16.08.2024",
+     "gist": "Inserted s.74A in the list of proceedings in s.127.",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter19/section127_v1.00.html"
+    },
+    {
+     "ref": "Section 125 (CBIC portal)",
+     "date": "01.07.2017",
+     "gist": "In force from 1 July 2017; no amendment to date.",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter19/section125_v1.00.html"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Royal Engineering Corporation v. Deputy State Tax Officer-2",
+     "court": "Madras High Court",
+     "date": "Reported 03.12.2026",
+     "cite": "W.P. Nos. 44255 and 44265 of 2026",
+     "held": "Tax involved ₹2,880 and ₹324 — minor breaches under the Explanation to s.126(1); no power to impose ₹20,000 penalties, which were set aside. Tax and interest to be paid; bank account to be de-frozen.",
+     "status": "Binding"
+    },
+    {
+     "name": "Sri Sakthi Ganapathy Tex v. Deputy State Tax Officer-1",
+     "court": "Madras High Court",
+     "date": "Reported 28.09.2026",
+     "cite": "W.P. No. 35549 of 2026",
+     "held": "The ₹10,000 minimum under s.73(9) cannot be imposed mechanically where the breach appears minor under s.126(1); remanded for fresh order and attachment lifted.",
+     "status": "Binding"
+    },
+    {
+     "name": "Ankur Kampani v. Union of India & Ors.",
+     "court": "Punjab and Haryana High Court",
+     "date": "20.04.2026",
+     "cite": "CWP No. 9100 of 2026",
+     "held": "A penalty order passed without a prior show cause notice and hearing violates natural justice and s.75(4); quashed.",
+     "status": "Related"
+    },
+    {
+     "name": "Syed Shabbir Ahmad v. State of U.P.",
+     "court": "Allahabad High Court",
+     "date": "Reported 02.04.2026",
+     "cite": "2026 taxguru.in 3801",
+     "held": "Penalty under s.125 of ₹25,000 CGST plus ₹25,000 SGST not justified; total penalty cannot exceed ₹25,000 and the excess was set aside. Verify whether appealed.",
+     "status": "Binding"
+    },
+    {
+     "name": "Hysum Steel v. Joint Commissioner of Commercial Taxes",
+     "court": "Karnataka High Court",
+     "date": "Reported 26.12.2025",
+     "cite": "2025 taxguru.in 13505",
+     "held": "A mere change of route without intent to evade tax does not attract a s.129 penalty; order quashed. Relevant to the boundary between s.129 and the general penalty.",
+     "status": "Related"
+    },
+    {
+     "name": "BVM Transolution Pvt. Ltd. v. Commercial Tax Officer & Ors.",
+     "court": "Karnataka High Court",
+     "date": "Reported 13.12.2025",
+     "cite": "2025 LiveLaw (Kar) 432",
+     "held": "Missing vehicle number in Part-B of the e-way bill is a curable defect; s.129 penalty set aside and the appellate order restricting liability to a ₹25,000 general penalty restored; excess refunded.",
+     "status": "Related"
+    },
+    {
+     "name": "Tvl RPG Traders v. State Tax Officer & Anr.",
+     "court": "Madras High Court",
+     "date": "12.12.2025",
+     "cite": "As reported by TaxO, 27.12.2025",
+     "held": "Failure to file the annual return is covered by the s.47 late fee; a s.125 general penalty (₹25,000 CGST + ₹25,000 SGST) is not leviable and was quashed. Late fee recomputed.",
+     "status": "Binding"
+    },
+    {
+     "name": "Shree Balaji Aromatics Pvt. Ltd. v. State of U.P. & Anr.",
+     "court": "Allahabad High Court (DB)",
+     "date": "Reported 24.09.2025",
+     "cite": "Notice issued; listed 08.10.2025",
+     "held": "Challenge to the validity of s.127 as conferring unguided power overlapping with ss.62–74 and 129–130; notice issued. Outcome not found — verify.",
+     "status": "Pending"
+    },
+    {
+     "name": "Sriram Traders v. State of U.P.",
+     "court": "Allahabad High Court",
+     "date": "11.04.2025",
+     "cite": "Writ Tax No. 327 of 2025",
+     "held": "₹50,000 penalty under s.125 quashed because no hearing was given; remanded for a fresh order after hearing.",
+     "status": "Binding"
+    },
+    {
+     "name": "Suvarna Fibrotech Pvt. Ltd. v. Assistant Commissioner (ST) (FAC)",
+     "court": "Madras High Court",
+     "date": "Reported 30.03.2023",
+     "cite": "As reported by TaxGuru",
+     "held": "s.125 is residuary and permits up to ₹25,000 for each separate contravention; s.126 does not apply to penalties fixed as a sum or percentage, so a s.122(1)(iii) penalty was upheld.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST DRC-01 / DRC-06",
+     "use": "Notice proposing the penalty; the taxpayer's reply."
+    },
+    {
+     "form": "GST DRC-07",
+     "use": "Summary of the order imposing the penalty; starts the appeal period."
+    },
+    {
+     "form": "GST DRC-03",
+     "use": "Voluntary payment of tax, interest or penalty (relevant to s.126(5) disclosure)."
+    },
+    {
+     "form": "GST MOV-01 to MOV-11",
+     "use": "Interception and detention forms; where a lapse is minor, argue for s.125 instead of s.129."
+    },
+    {
+     "form": "GST APL-01",
+     "use": "First appeal under s.107 against the penalty order."
+    }
+   ],
+   "articles": [
+    {
+     "title": "GST Penalty on Minor Breaches Below ₹5,000 Quashed: Madras High Court",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "3 Dec 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-penalty-minor-breaches-rs-5-000-quashed-madras-high-court.html",
+     "gist": "Reports Royal Engineering: with tax under ₹5,000 conceded as minor, the court found no power to levy the ₹20,000 penalties but kept tax and interest payable."
+    },
+    {
+     "title": "Madras High Court: ₹10,000 Minimum GST Penalty Cannot Be Automatically Imposed for Minor Breaches",
+     "author": "Adv Aditya Narayan",
+     "source": "AnpTaxCorp",
+     "date": "28 Sep 2026",
+     "url": "https://anptaxcorp.com/madras-high-court-%E2%82%B910000-minimum-gst-penalty-cannot-be-automatically-imposed-for-minor-breaches/",
+     "gist": "Discusses Sri Sakthi Ganapathy Tex and how s.126(1) can temper the s.73(9) minimum, with the constitutional point left open."
+    },
+    {
+     "title": "Separate SGST & CGST Penalty Invalid as It Exceeds Statutory Section 125 Limit",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "2 Apr 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/separate-sgst-cgst-penalty-invalid-exceeds-statutory-section-125-limit.html",
+     "gist": "Summarises Syed Shabbir Ahmad, where the Allahabad High Court limited the combined general penalty to ₹25,000."
+    },
+    {
+     "title": "Allahabad High Court Issues Notice On Plea Challenging S.127 CGST Act",
+     "author": "editorial (LiveLaw News Network)",
+     "source": "LiveLaw",
+     "date": "24 Sep 2025",
+     "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-issues-notice-on-plea-challenging-vires-of-s127-of-cgst-and-sgst-act-2017-304924",
+     "gist": "Explains the vires challenge to s.127 on grounds of unguided discretion and overlap with other penalty procedures."
+    },
+    {
+     "title": "Penalty U/s 125 GST Act Can't Be More Than Rs. 25K: Allahabad High Court",
+     "author": "Mariya Paliwala",
+     "source": "Juris Hour",
+     "date": "21 Apr 2025",
+     "url": "https://www.jurishour.in/gst/penalty-u-s-125-gst-act-cant-rs-25k/",
+     "gist": "Reports Sriram Traders; the order turned on the missing hearing, and the ₹25,000 cap was argued rather than decided."
+    }
+   ],
+   "checklist": [
+    "Identify the exact provision of the Act or Rules said to be contravened; insist that the order names it (s.126(4)).",
+    "Check whether a specific penalty or late fee already covers the lapse (s.47, s.73/74/74A, s.122, s.129); if so, s.125 is not attracted.",
+    "Compute the tax involved: below ₹5,000, or an error apparent on the record, without fraud or gross negligence, means no penalty (s.126(1)).",
+    "Confirm that a notice was issued and a hearing given before the order (s.126(3), s.127, s.75(4)).",
+    "Check that the amount is reasoned and within ₹25,000 per contravention; in Uttar Pradesh, rely on Syed Shabbir Ahmad against a combined ₹50,000.",
+    "For a s.127 order, check that no demand, assessment or detention proceeding is pending on the same facts.",
+    "Record any voluntary disclosure and payment made before detection as a mitigating factor (s.126(5)).",
+    "Appeal under s.107 within time; if the bank account is attached, pay undisputed tax and interest and seek release."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — Section 125, CGST Act",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter19/section125_v1.00.html"
+    },
+    {
+     "t": "CBIC — Section 127, CGST Act",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter19/section127_v1.00.html"
+    },
+    {
+     "t": "TaxGuru — Royal Engineering (Mad HC)",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-penalty-minor-breaches-rs-5-000-quashed-madras-high-court.html"
+    },
+    {
+     "t": "TaxGuru — Syed Shabbir Ahmad (All HC)",
+     "url": "https://taxguru.in/goods-and-service-tax/separate-sgst-cgst-penalty-invalid-exceeds-statutory-section-125-limit.html"
+    },
+    {
+     "t": "TaxO — RPG Traders (Mad HC)",
+     "url": "https://taxo.online/latest-news/27-12-2025-general-penalty-under-section-125-not-leviable-where-late-fee-is-imposed-under-section-47-for-non-filing-of-gst-annual-returns/"
+    },
+    {
+     "t": "TaxGuru — Suvarna Fibrotech (Mad HC)",
+     "url": "https://taxguru.in/goods-and-service-tax/penalty-u-s-125-cgst-act-invoked-separately-non-compliances.html"
+    },
+    {
+     "t": "TaxGuru — Hysum Steel (Kar HC)",
+     "url": "https://taxguru.in/goods-and-service-tax/mere-change-route-doesn-t-attract-penalty-u-s-129-gst-act.html"
+    },
+    {
+     "t": "LiveLaw — BVM Transolution (Kar HC)",
+     "url": "https://www.livelaw.in/amp/high-court/karnataka-high-court/gst-non-mentioning-vehicle-number-in-part-b-of-e-way-bill-is-a-curable-defect-karnataka-high-court-513147"
+    },
+    {
+     "t": "A2Z Taxcorp — Ankur Kampani (P&H HC)",
+     "url": "https://a2ztaxcorp.net/penalty-order-without-scn-violates-natural-justice-liable-to-be-quashed/"
+    }
+   ]
+  },
+  {
+   "id": "it-147",
+   "date": "2026-12-28",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "147",
+   "title": "Deductions for income of Offshore Banking Units and Units of International Financial Services Centre",
+   "chapter": "Chapter VIII — Deductions to be made in computing total income",
+   "old1961": "Section 80LA of the Income-tax Act, 1961 (with Rule 19AE and Form 10CCF). Section 147 restates the deduction and, after the Finance Act, 2026, lengthens it: s.147(2) opens by overriding s.80LA so that units whose holiday began under the 1961 Act get the longer period. Reported rulings under s.80LA are few; we found none under s.147 itself. We have carried over the s.80LA ruling we could verify and the leading Supreme Court rulings on profit-linked deductions that apply to it, saying so for each.",
+   "tags": [
+    "s.80LA",
+    "GIFT City",
+    "IFSC",
+    "Offshore Banking Unit",
+    "20 of 25 years",
+    "Form 35",
+    "Aircraft and ship leasing",
+    "Anti-splitting s.147(5)"
+   ],
+   "summary": "Section 147 gives a 100% deduction of specified income to two kinds of units: an Offshore Banking Unit (OBU) of a scheduled or foreign bank located in a Special Economic Zone, and a unit of an International Financial Services Centre (IFSC) such as GIFT City. The Finance Act, 2026 substituted s.147(2) from 1 April 2026: OBUs now get 20 consecutive tax years, and IFSC units any 20 consecutive years out of 25 at their option (earlier 10 out of 15). Qualifying income is defined in s.147(3) and includes gains from transfer of leased aircraft or ships by IFSC units that start by 31 March 2030. The claim needs an accountant's report (Form 35, formerly 10CCF) and a copy of the RBI or IFSCA permission or registration with the return. A new s.147(5) denies the deduction to units starting on or after 1 April 2026 that are formed by splitting up, reconstruction, reorganisation or transfer of an existing Indian business. The main audit risk, seen in the 2026 Yes Bank ruling, is the Assessing Officer reallocating costs to the head office where the unit's margin looks high.",
+   "glance": [
+    {
+     "k": "What it does",
+     "v": "100% deduction of specified income of an OBU in an SEZ or of an IFSC unit (s.147(1))"
+    },
+    {
+     "k": "Period — OBU",
+     "v": "20 consecutive tax years from the relevant tax year (s.147(2), as substituted by the Finance Act, 2026)"
+    },
+    {
+     "k": "Period — IFSC unit",
+     "v": "Any 20 consecutive tax years out of 25, at the assessee's option (earlier 10 out of 15)"
+    },
+    {
+     "k": "Qualifying income",
+     "v": "OBU income, specified SEZ banking business, approved IFSC activities, and leased aircraft or ship transfers by units starting by 31.03.2030 (s.147(3))"
+    },
+    {
+     "k": "Conditions",
+     "v": "Accountant's report in Form 35 and copy of RBI/IFSCA permission or registration with the return (s.147(4))"
+    },
+    {
+     "k": "Anti-abuse",
+     "v": "Units starting on or after 01.04.2026: no deduction if formed by splitting up, reconstruction, reorganisation or transfer of an existing Indian business (s.147(5))"
+    }
+   ],
+   "text": [
+    {
+     "sub": "147(1)",
+     "t": "[Paraphrased] Where the gross total income of (a) a scheduled bank, or a bank incorporated outside India, having an Offshore Banking Unit in a Special Economic Zone, or (b) a unit of an International Financial Services Centre, includes any income referred to in sub-section (3), a deduction equal to 100% of such income is allowed."
+    },
+    {
+     "sub": "147(2)",
+     "t": "[Paraphrased; substituted by the Finance Act, 2026 from 1 April 2026] Irrespective of anything in s.80LA of the Income-tax Act, 1961, the deduction is allowed (a) to a bank with an OBU, for twenty consecutive tax years beginning with the relevant tax year, with a further period in specified cases where the ten-year period under the 1961 Act ended; and (b) to an IFSC unit, for any twenty consecutive tax years, at the option of the assessee, out of twenty-five years beginning with the relevant tax year."
+    },
+    {
+     "sub": "147(3)",
+     "t": "[Condensed] The income covered is: income from an Offshore Banking Unit in an SEZ; income from the business referred to in s.6(1) of the Banking Regulation Act, 1949 with an undertaking in an SEZ or a developer of an SEZ; income from any unit of an IFSC from its business for which it has been approved under the relevant law; and income arising from the transfer of an asset, being an aircraft or ship, leased by a unit of an IFSC that has commenced operations on or before 31 March 2030."
+    },
+    {
+     "sub": "147(4)",
+     "t": "[Paraphrased] The deduction is allowed only if the assessee furnishes with the return of income a report in the prescribed form from an accountant certifying the deduction claimed, and a copy of the permission obtained under the Banking Regulation Act, 1949 or the registration under the IFSCA Act, 2019, as the case may be."
+    },
+    {
+     "sub": "147(5)",
+     "t": "[Paraphrased; substituted by the Finance Act, 2026] For a unit that begins operations on or after 1 April 2026, the deduction is allowed only if the unit is not formed by splitting up, reconstruction or reorganisation of a business already in existence in India, or by transfer to it of such a business."
+    },
+    {
+     "sub": "147(6)",
+     "t": "[Condensed] Definitions: 'relevant tax year' turns on the year in which the permission or registration was obtained; 'Unit' has the meaning in s.2(zc) of the SEZ Act, 2005; 'aircraft' and 'ship' have the meanings in Note 3 of Schedule VI."
+    }
+   ],
+   "textNote": "Paraphrased and condensed from the Income Tax Department's section page and published summaries; the sub-section labels are as shown there. The department page marks sub-sections (2) and (5) as amended without showing the footnote text. The amendments are attributed to the Finance Act, 2026 (Act 4 of 2026) from 1 April 2026; check the exact wording of s.147(2)(a) on the extension for OBUs whose ten-year period ended. Form 35 of the Income-tax Rules, 2026 replaces Form 10CCF.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a long tax holiday for India's international finance hub",
+     "p": [
+      "The deduction began as s.80LA (inserted by the Finance Act, 2003) to attract offshore banking into SEZs. It was later widened to IFSC units and to aircraft and ship leasing. Section 147 keeps the design: income earned by the IFSC or OBU unit from its approved business is fully deducted, and other income of the same entity is taxed normally.",
+      "The Finance Act, 2026 doubled the holiday. The Budget speech framing was competitiveness: several bank OBUs at GIFT City were nearing the end of their ten years. After the holiday, the Finance Act, 2026 also provides a concessional 15% rate on such income (reported as substituted ss.217–218); <i>verify</i> the operative section before advising."
+     ]
+    },
+    {
+     "h": "2. Who qualifies: two separate eligibility routes",
+     "p": [
+      "<b>Clause (a)</b> covers a scheduled bank, or a bank incorporated abroad, that has an OBU in an SEZ — in practice, the GIFT City IFSC Banking Units. <b>Clause (b)</b> covers any 'unit' of an IFSC as defined by the SEZ Act — fund managers, insurers, aircraft and ship lessors, finance companies, treasury centres and others registered with IFSCA.",
+      "The two routes carry different periods: 20 consecutive years for OBUs, and a choice of 20 consecutive years within 25 for IFSC units. An IFSC unit can thus defer the start of its holiday until it is profitable, as under s.140 for start-ups."
+     ]
+    },
+    {
+     "h": "3. What income is covered: the link to the unit's approved business",
+     "p": [
+      "Section 147(3) does not exempt all income of the entity. It is income <i>from</i> the OBU or <i>from</i> the IFSC unit's approved business, plus the specific aircraft and ship transfer gains. The Supreme Court's reasoning in <b>Liberty India</b> (2009) on 'derived from' — requiring a first-degree source — is often invoked by the Revenue against incidental receipts such as interest on surplus funds; the words in s.147 ('income from') are wider, and that difference is the usual counter-argument. This is case law carried over from other deduction sections, not a ruling on s.80LA.",
+      "For banks, the third limb covers business under s.6(1) of the Banking Regulation Act with SEZ undertakings and developers, so lending to an SEZ unit can also qualify."
+     ]
+    },
+    {
+     "h": "4. Computation: allocation of expenses and high margins",
+     "p": [
+      "The most frequent dispute is not eligibility but quantum. Assessing Officers have argued that a high OBU margin shows that head-office costs were not charged to the unit. In <b>DCIT v. Yes Bank Ltd.</b> (ITAT Mumbai, 29 Oct 2026, AY 2016-17), the OBU's margin was about 80% against the bank's 23%; the Tribunal upheld deletion of the disallowance of ₹54.43 crore because the AO had no evidence of profit shifting, and the bank had explained lower costs and no NPAs.",
+      "Practically, units should keep a documented cost-allocation policy (staff, technology, treasury, capital charge) and reconcile it with the RBI or IFSCA returns. Section 147 has no express market-value or reasonable-profit rule like s.140(9)–(14); the AO's tools are the general computation rules and transfer pricing for specified transactions — <i>verify</i> which apply to the entity."
+     ]
+    },
+    {
+     "h": "5. Conditions: Form 35, permission, and strict compliance",
+     "p": [
+      "The accountant's report (Form 35, formerly 10CCF) and the permission or registration must accompany the return. Courts have treated late audit reports for profit-linked deductions leniently where filed before the assessment is completed (the line of cases including <b>G.M. Knitting Industries</b>, SC, 2015), but the Supreme Court in <b>Wipro Ltd.</b> (2022) insisted on strict compliance with a condition that the statute requires to be met with the return. Since s.147(4) uses similar 'with the return' language, file Form 35 before the return.",
+      "The Constitution Bench in <b>Dilip Kumar & Co.</b> (2018) held that exemption provisions are construed strictly at the stage of eligibility, with ambiguity resolved in favour of the Revenue; once eligible, the provision is construed liberally. These rulings are carried over by analogy."
+     ]
+    },
+    {
+     "h": "6. The new anti-splitting rule and the transition",
+     "p": [
+      "Section 147(5) applies only to units starting on or after 1 April 2026. It mirrors familiar language from s.80-IA and s.140(3): a unit formed by splitting up, reconstruction, reorganisation or transfer of an existing Indian business does not qualify. The risk is greatest where an Indian group moves an existing treasury, leasing or fund-management activity to GIFT City; the test of a 'new business' in the s.80-IA case law will likely be applied.",
+      "For existing units, the opening words of s.147(2) override s.80LA, so a unit that started its ten years under the 1961 Act can run on to twenty (or twenty out of twenty-five) years. The years already used count towards the total. There is no ruling yet on how the extension in s.147(2)(a) works for OBUs whose earlier period had expired before 1 April 2026."
+     ]
+    },
+    {
+     "h": "7. Interaction with other provisions and practical risk",
+     "p": [
+      "IFSC units have other concessions that interact with s.147: TDS exemptions on specified payments, capital gains exemptions for non-residents on IFSC securities, and a lower MAT or AMT treatment in the 1961 Act's framework (old s.115JB(7)) — check how each is carried into the 2025 Act before relying on it.",
+      "Audit risk points: (i) income outside the approved activity (e.g. treasury surplus parked in India); (ii) cost allocation and margins; (iii) Form 35 filing and permission copy; (iv) for new units, evidence that the business is not a transfer from India; and (v) for aircraft and ship lessors, commencement before 31 March 2030."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Section 80LA (1961 Act) vs section 147 (2025 Act, after the Finance Act, 2026)",
+    "left": {
+     "h": "s.80LA, 1961 Act",
+     "items": [
+      "Deduction of specified income of OBUs and IFSC units",
+      "IFSC units: 100% for any 10 consecutive years out of 15",
+      "Accountant's report in Form 10CCF (Rule 19AE)",
+      "No general anti-splitting condition",
+      "Aircraft lease transfer gains for units starting by the specified date"
+     ]
+    },
+    "right": {
+     "h": "s.147, 2025 Act",
+     "items": [
+      "Same two categories of units; 100% deduction",
+      "OBUs: 20 consecutive tax years; IFSC units: any 20 out of 25",
+      "Overrides s.80LA so existing units get the longer period",
+      "Accountant's report in Form 35 with the return",
+      "Units starting on or after 01.04.2026: no splitting, reconstruction, reorganisation or transfer",
+      "Aircraft and ship lease transfer gains for units starting by 31.03.2030"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "OBU and IFSC deduction — key dates",
+     "events": [
+      {
+       "date": "2003",
+       "label": "s.80LA inserted by the Finance Act, 2003",
+       "tone": "key"
+      },
+      {
+       "date": "1 Feb 2026",
+       "label": "Budget 2026-27 proposes 20-year holiday for IFSC units and OBUs",
+       "tone": "good"
+      },
+      {
+       "date": "30 Mar 2026",
+       "label": "Finance Act, 2026 (Act 4 of 2026) receives assent",
+       "tone": "key"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force; s.147(2) and (5) substituted",
+       "tone": "key"
+      },
+      {
+       "date": "29 Oct 2026",
+       "label": "ITAT Mumbai, Yes Bank: high OBU margin alone no ground for disallowance",
+       "tone": "good"
+      },
+      {
+       "date": "31 Mar 2030",
+       "label": "Last date for IFSC lessors to commence operations for the aircraft/ship limb",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Statute"
+      ],
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "warn",
+       "Deadline"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "IFSC unit tax holiday: years of deduction and block length",
+     "unit": "years",
+     "data": [
+      {
+       "label": "Holiday years — before 1 Apr 2026",
+       "value": 10
+      },
+      {
+       "label": "Block — before 1 Apr 2026",
+       "value": 15
+      },
+      {
+       "label": "Holiday years — from 1 Apr 2026",
+       "value": 20
+      },
+      {
+       "label": "Block — from 1 Apr 2026",
+       "value": 25
+      }
+     ],
+     "note": "From the Finance Act, 2026 as reported by Business Standard (1 Feb 2026) and Bhatt & Joshi Associates. OBUs get 20 consecutive tax years."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.80LA(1), (1A)",
+     "new": "s.147(1)",
+     "note": "Eligible banks with OBUs and IFSC units; 100% deduction"
+    },
+    {
+     "old": "s.80LA(1), (1A) — periods",
+     "new": "s.147(2)",
+     "note": "Now 20 years (OBU) and 20 of 25 (IFSC), overriding s.80LA"
+    },
+    {
+     "old": "s.80LA(2)",
+     "new": "s.147(3)",
+     "note": "Qualifying income, including aircraft and ship transfer gains"
+    },
+    {
+     "old": "s.80LA(3); Rule 19AE; Form 10CCF",
+     "new": "s.147(4); Form 35",
+     "note": "Accountant's report and permission or registration with the return"
+    },
+    {
+     "old": "—",
+     "new": "s.147(5)",
+     "note": "New anti-splitting condition for units starting on or after 01.04.2026"
+    },
+    {
+     "old": "Explanation to s.80LA",
+     "new": "s.147(6)",
+     "note": "Definitions of relevant tax year, unit, aircraft and ship; mapping is our own reading"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Income-tax Rules, 2026 — Form 35",
+     "title": "Accountant's report for OBU and IFSC deduction",
+     "gist": "Replaces Form 10CCF under old Rule 19AE; certifies the s.147 deduction and is filed before the return."
+    },
+    {
+     "ref": "Old Rule 19AE (1962 Rules)",
+     "title": "Report under s.80LA",
+     "gist": "Governs claims for years under the 1961 Act."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Finance Act, 2026 (Act 4 of 2026)",
+     "date": "30.03.2026",
+     "gist": "Substituted s.147(2) (20 years for OBUs; 20 out of 25 for IFSC units) and s.147(5) (anti-splitting for new units) from 01.04.2026, as reported.",
+     "url": "https://bhattandjoshiassociates.com/twenty-years-not-ten-gift-city-tax-holiday-under-section-147-after-the-finance-act-2026/"
+    },
+    {
+     "ref": "Finance Bill, 2026",
+     "date": "01.02.2026",
+     "gist": "Proposed the extension and the 15% rate on such income after the holiday.",
+     "url": "https://incometaxindia.gov.in/Budgets%20and%20Bills/2026/Finance_Bill-2026.pdf"
+    },
+    {
+     "ref": "Income-tax Rules, 2026",
+     "date": "2026",
+     "gist": "Prescribe Form 35 for the accountant's report under s.147(4)(a).",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-rule-2026"
+    }
+   ],
+   "cases": [
+    {
+     "name": "DCIT v. Yes Bank Ltd.",
+     "court": "ITAT Mumbai",
+     "date": "29.10.2026",
+     "cite": "ITA No. 9358/MUM/2025 (AY 2016-17)",
+     "held": "Disallowance of ₹54.43 crore under s.80LA, based only on the OBU's higher profit margin, deleted; no evidence of expense diversion. Carried over from s.80LA.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Wipro Ltd. v. DCIT",
+     "court": "Supreme Court",
+     "date": "2022",
+     "cite": "(2022) 446 ITR 1 (SC)",
+     "held": "A declaration that the statute requires to be filed with the return is mandatory and must be strictly complied with (s.10B(8)). Carried over by analogy to the Form 35 condition.",
+     "status": "Related"
+    },
+    {
+     "name": "Commissioner of Customs v. Dilip Kumar & Co.",
+     "court": "Supreme Court (Constitution Bench)",
+     "date": "2018",
+     "cite": "(2018) 9 SCC 1",
+     "held": "Exemption provisions are construed strictly; the burden is on the claimant and ambiguity at the eligibility stage goes to the Revenue. Carried over by analogy.",
+     "status": "Related"
+    },
+    {
+     "name": "ACIT v. Ace Multi Axes Systems Ltd.",
+     "court": "Supreme Court",
+     "date": "2017",
+     "cite": "(2018) 400 ITR 141 (SC)",
+     "held": "Eligibility conditions for a profit-linked deduction must be met in every year of claim. Carried over by analogy to the continuing permission and registration conditions.",
+     "status": "Related"
+    },
+    {
+     "name": "CIT v. G.M. Knitting Industries (P) Ltd.",
+     "court": "Supreme Court",
+     "date": "2015",
+     "cite": "(2015) 376 ITR 456 (SC)",
+     "held": "An audit report required for a deduction, filed during assessment proceedings though not with the return, was accepted. Contrast Wipro; verify how far it survives for s.147.",
+     "status": "Related"
+    },
+    {
+     "name": "Liberty India v. CIT",
+     "court": "Supreme Court",
+     "date": "2009",
+     "cite": "(2009) 317 ITR 218 (SC)",
+     "held": "'Derived from' requires a first-degree nexus with the eligible undertaking; incentives such as DEPB are not so derived. Often cited on the scope of 'income from' in s.80LA; carried over by analogy.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 35 (Income-tax Rules, 2026)",
+     "use": "Accountant's report certifying the s.147 deduction; formerly Form 10CCF."
+    },
+    {
+     "form": "ITR-6",
+     "use": "Return of a company claiming the deduction in the Chapter VIII schedule."
+    },
+    {
+     "form": "Form 3CEB (or its 2026 equivalent)",
+     "use": "Transfer pricing report where specified transactions with associated enterprises affect the unit's profit."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Higher IFSC Profit Margins Alone Cannot Justify Section 80LA Disallowance: ITAT Mumbai",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "6 Dec 2026",
+     "url": "https://taxguru.in/income-tax/higher-ifsc-profit-margins-cannot-justify-section-80la-disallowance-itat-mumbai.html",
+     "gist": "Reports the Yes Bank OBU ruling: the AO's margin comparison was a presumption, and the bank's explanation of lower costs stood unrebutted."
+    },
+    {
+     "title": "Twenty Years, Not Ten: GIFT City Tax Holiday Under Section 147 After the Finance Act, 2026",
+     "author": "Adv Chandni Joshi",
+     "source": "Bhatt & Joshi Associates",
+     "date": "19 Oct 2026",
+     "url": "https://bhattandjoshiassociates.com/twenty-years-not-ten-gift-city-tax-holiday-under-section-147-after-the-finance-act-2026/",
+     "gist": "Walks through the substituted s.147(2) and (5), the override of s.80LA for existing units and the 15% rate after the holiday."
+    },
+    {
+     "title": "Clause 147 of the Income Tax Bill, 2025 vs. Section 80LA",
+     "author": "editorial",
+     "source": "TaxTMI",
+     "date": "18 Apr 2025",
+     "url": "https://www.taxtmi.com/tmi_notes?id=1605",
+     "gist": "Compares the Bill's clause with s.80LA as it stood before the Finance Act, 2026 extension."
+    }
+   ],
+   "checklist": [
+    "Confirm the category: OBU of a scheduled or foreign bank in an SEZ (s.147(1)(a)) or IFSC unit (s.147(1)(b)).",
+    "Identify the relevant tax year from the RBI permission or IFSCA registration and map years already used under s.80LA.",
+    "For IFSC units, record the choice of the 20 consecutive years within 25 and apply it consistently.",
+    "Ring-fence qualifying income under s.147(3); exclude income outside the approved activity.",
+    "Keep a documented cost-allocation policy between head office and the unit; reconcile with regulatory returns.",
+    "File Form 35 and attach the permission or registration before the return is filed (s.147(4)).",
+    "For units starting on or after 01.04.2026, keep evidence that the unit is not a split-up, reconstruction, reorganisation or transfer of an Indian business (s.147(5)).",
+    "For aircraft or ship lessors, confirm commencement on or before 31.03.2030."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 147, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-147-91"
+    },
+    {
+     "t": "Income Tax Department — Section 80LA, Income-tax Act, 1961",
+     "url": "https://www.incometaxindia.gov.in/w/section-80la-25"
+    },
+    {
+     "t": "Finance Bill, 2026",
+     "url": "https://incometaxindia.gov.in/Budgets%20and%20Bills/2026/Finance_Bill-2026.pdf"
+    },
+    {
+     "t": "Income-tax Rules, 2026",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-rule-2026"
+    },
+    {
+     "t": "TaxGuru — DCIT v. Yes Bank (ITAT Mumbai)",
+     "url": "https://taxguru.in/income-tax/higher-ifsc-profit-margins-cannot-justify-section-80la-disallowance-itat-mumbai.html"
+    },
+    {
+     "t": "Bhatt & Joshi — s.147 after the Finance Act, 2026",
+     "url": "https://bhattandjoshiassociates.com/twenty-years-not-ten-gift-city-tax-holiday-under-section-147-after-the-finance-act-2026/"
+    },
+    {
+     "t": "Business Standard — GIFT City holiday doubled",
+     "url": "https://www.business-standard.com/budget/news/centre-doubles-gift-city-tax-holiday-20-years-126020100926_1.html"
+    },
+    {
+     "t": "EIRC-ICAI — Navigator of Income-tax Forms 2026",
+     "url": "https://www.eirc-icai.org/uploads/background_materials/navigator-Income-tax-Forms-2026_1772714227.pdf"
+    }
+   ]
   }
  ],
  "updates": [
@@ -35849,11 +36747,24 @@
      "url": "https://www.livelawbiz.com/income-tax/high-court/section-275-does-not-bar-penalty-orders-during-pending-assessment-appeals-564141"
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Supreme Court (Jogmaya Cotton Industries v. Joint Commissioner (Commercial Taxes), reported 27 Dec 2026): SLP dismissed; the Court declined to interfere with the Rajasthan HC order relegating the taxpayer to the statutory appeal against a ₹23.81 crore demand under ss.74 and 74A.",
+     "url": "https://taxguru.in/goods-and-service-tax/rs-23-81-crore-gst-demand-sc-declines-interference-hc-order.html"
+    },
+    {
+     "t": "Allahabad HC (reported 27 Dec 2026; parties not named in the report — verify): criminal proceedings under the Bharatiya Nyaya Sanhita for alleged GST fraud quashed, since the UP GST Act provides a complete code for adjudication, penalty, prosecution and compounding.",
+     "url": "https://www.jurishour.in/gst/criminal-laws-gst-act-mechanism-bns-proceedings/"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "125–127",
    "128A",
    "129–130",
    "132",
@@ -35864,7 +36775,6 @@
    "171"
   ],
   "IT": [
-   "147",
    "155",
    "158",
    "159",
