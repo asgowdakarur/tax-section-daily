@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-28",
+ "lastUpdated": "2026-12-29",
  "entries": [
   {
    "id": "gst-16",
@@ -35713,6 +35713,968 @@
      "url": "https://www.eirc-icai.org/uploads/background_materials/navigator-Income-tax-Forms-2026_1772714227.pdf"
     }
    ]
+  },
+  {
+   "id": "gst-128A",
+   "date": "2026-12-29",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "128A",
+   "title": "Waiver of interest or penalty or both relating to demands raised under section 73, for certain tax periods",
+   "chapter": "Chapter XIX — Offences and Penalties",
+   "tags": [
+    "GST amnesty",
+    "FY 2017-18 to 2019-20",
+    "Rule 164",
+    "SPL-01 / SPL-02",
+    "DRC-03A",
+    "s.75(12) self-assessed tax",
+    "Circular 238/32/2024-GST",
+    "Time limit: directory or mandatory?"
+   ],
+   "summary": "Section 128A is the one-time GST amnesty. For tax demanded under s.73 (non-fraud cases) for 1 July 2017 to 31 March 2020, interest under s.50 and penalty are waived, and the proceedings are treated as concluded, if the taxpayer pays the full tax demanded by the notified date (31 March 2025, Notification 21/2024-CT). A s.74 notice that is re-determined as a s.73 case under s.75(2) also qualifies. Erroneous-refund demands are excluded, and a pending appeal or writ must be withdrawn. The procedure is in Rule 164: Form SPL-01 for notices and SPL-02 for orders, filed by 30 June 2025 (six months from a re-determination order). The 2026 litigation is about rejections. High Courts have set aside rejections based on Circular 238's exclusion of self-assessed tax (Madras), a missing DRC-03A (Madras, Gujarat) and a missing fresh application where intent was shown (Punjab and Haryana). They are split on whether the 30 June 2025 deadline is directory (Karnataka) or mandatory (Madras).",
+   "glance": [
+    {
+     "k": "What it does",
+     "v": "Waives interest (s.50) and penalty on s.73 demands for 01.07.2017–31.03.2020 when the full tax is paid; proceedings deemed concluded"
+    },
+    {
+     "k": "In force",
+     "v": "1 November 2024 (inserted by the Finance (No. 2) Act, 2024; Notification 17/2024-CT)"
+    },
+    {
+     "k": "Pay by",
+     "v": "31 March 2025 (Notification 21/2024-CT); six months from a s.75(2) re-determination order"
+    },
+    {
+     "k": "Apply by",
+     "v": "SPL-01 / SPL-02 within three months of 31.03.2025, i.e. 30 June 2025 (Rule 164)"
+    },
+    {
+     "k": "Excluded",
+     "v": "Erroneous refunds (s.128A(2)); pending appeal or writ not withdrawn (s.128A(3)); fraud cases under s.74; no refund of interest or penalty already paid"
+    },
+    {
+     "k": "Live issue",
+     "v": "Rejections in SPL-07: self-assessed tax, DRC-03A, late applications. Karnataka HC: time limit directory; Madras HC: mandatory"
+    }
+   ],
+   "text": [
+    {
+     "sub": "128A(1)",
+     "t": "[Paraphrased] Notwithstanding anything to the contrary in the Act, where any amount of tax is payable by a person for the period 1 July 2017 to 31 March 2020, or part of it, under (a) a notice under s.73(1) or a statement under s.73(3) where no order under s.73(9) has been passed; (b) an order under s.73(9) where no order under s.107(11) or s.108(1) has been passed; or (c) an order under s.107(11) or s.108(1) where no order under s.113(1) has been passed, and the person pays the full amount of tax payable under the notice, statement or order on or before the date notified on the Council's recommendation, no interest under s.50 and no penalty shall be payable, and all proceedings in respect of the notice, order or statement shall be deemed concluded, subject to the prescribed conditions."
+    },
+    {
+     "sub": "1st proviso",
+     "t": "[Paraphrased] Where a notice was issued under s.74(1) and an order is passed, or is required to be passed, under s.75(2) treating it as a s.73 case, the notice or order is treated as one referred to in clause (a) or (b)."
+    },
+    {
+     "sub": "2nd proviso",
+     "t": "[Condensed] Where the Department files an appeal or revision and additional tax is determined, the proceedings are concluded only if the person pays the additional tax within three months of that order."
+    },
+    {
+     "sub": "3rd proviso",
+     "t": "[Paraphrased] Where interest and penalty have already been paid, no refund of them is available."
+    },
+    {
+     "sub": "128A(2)",
+     "t": "[Paraphrased] Sub-section (1) does not apply to any amount payable on account of an erroneous refund."
+    },
+    {
+     "sub": "128A(3)",
+     "t": "[Paraphrased] Sub-section (1) does not apply where an appeal or writ petition filed by the person is pending before the Appellate Authority, Appellate Tribunal or a court, and has not been withdrawn by the notified date."
+    }
+   ],
+   "textNote": "Paraphrased and condensed from published reproductions of s.128A (the CBIC tax information portal has the authoritative text); provisos are summarised. The notified date of 31 March 2025 comes from Notification 21/2024-CT dated 8 October 2024. Rule 164 (inserted by Notification 20/2024-CT) and its amendment by Notification 11/2025-CT dated 27 March 2025 set out the procedure. We found no amendment to s.128A itself in the CGST (Amendment) Bill, 2026 as reported; verify against the final Act.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: clearing the early-GST backlog",
+     "p": [
+      "The first three years of GST produced a large volume of s.73 demands from return mismatches, transitional credit and late filings. The GST Council recommended a waiver of interest and penalty for these years in June 2024, and Parliament inserted s.128A through the Finance (No. 2) Act, 2024. The bargain is simple: <b>pay the tax in full, and interest and penalty go</b>. It is an amnesty, so revenue argues it must be read strictly; taxpayers argue it is a beneficial provision that should be read to achieve its object. That tension runs through every 2026 ruling."
+     ]
+    },
+    {
+     "h": "2. The three gateways in s.128A(1)",
+     "p": [
+      "Clause (a) covers a pending notice or statement with no order yet; clause (b) a s.73(9) order with no first-appeal order; clause (c) a first-appeal or revision order with no Tribunal order. The first proviso pulls in s.74 notices that are re-determined as s.73 cases under s.75(2), which matters because many fraud allegations fail on appeal. Clauses are read with Rule 164: <b>SPL-01</b> for notices and statements, <b>SPL-02</b> for orders, one application per notice or order.",
+      "A demand covering both the amnesty years and later years can still be applied for, but Circular 238/32/2024-GST requires full tax for all periods; only the interest and penalty for 2017-18 to 2019-20 are waived. Notification 11/2025-CT lets the applicant drop the appeal only for the amnesty years and continue it for the rest."
+     ]
+    },
+    {
+     "h": "3. 'Full amount of tax': what counts as payment",
+     "p": [
+      "Circular 238 says tax paid at any time up to 31 March 2025 counts, including amounts recovered by officers. Tax can be paid from the cash or credit ledger, except reverse-charge, s.9(5) and erroneous-refund amounts, which need cash. ITC denied only under s.16(4) that the retrospective s.16(5) and (6) now allow is deducted from the amount payable.",
+      "The procedural trap is linking: for orders, earlier DRC-03 payments must be adjusted against the demand through <b>DRC-03A</b>. In 2026 the courts have refused to let this become a ground for rejection. The Madras HC (<i>Sri Annamar Agencies</i>) treated a missing DRC-03A as a curable lapse where tax had been paid, and the Gujarat HC (<i>R.J. Technologies</i>, 28 Oct 2026) held that the officer had to consider an accepted DRC-03A showing a NIL balance."
+     ]
+    },
+    {
+     "h": "4. Self-assessed tax and Circular 238, Serial 4",
+     "p": [
+      "Circular 238 excludes interest on tax that was self-assessed in a return but paid late, on the view that it is recoverable directly under s.75(12) and is not a s.73 demand. The Madras HC, in <i>Incompressible Fluid Control System</i> (28 Jul 2026) and <i>Shanmugam Murugeshan</i> (30 Sep 2026), held that where the officer in fact proceeded under s.73, the waiver cannot be denied on this ground; a circular cannot cut down the statute. Expect the Department to test this further; verify whether an appeal has been filed."
+     ]
+    },
+    {
+     "h": "5. The deadlines: directory or mandatory?",
+     "p": [
+      "This is the main split. The Karnataka HC (<i>Sri Laxmi Borewell Agencies</i>, 17 Apr 2026) held that the three-month window for the application is directory, as the notification uses enabling language, and quashed a rejection for delay where the order had not been served. The Madras HC batch in <i>Incompressible Fluid Control System</i> upheld rejections for late applications and late payment, treating those conditions as mandatory. The Punjab and Haryana HC (<i>Arr Ess Bros</i>, 2 Dec 2026) took a middle path: a taxpayer who had paid and told the Department it wanted the benefit cannot be refused for not filing a fresh application.",
+      "Until the Supreme Court settles it, a late applicant's prospects depend heavily on the High Court and on facts such as non-service of the order or earlier written intent."
+     ]
+    },
+    {
+     "h": "6. Interaction with other sections",
+     "p": [
+      "<b>s.73 / s.74:</b> only s.73 demands, or s.74 demands re-determined as s.73, qualify; a fraud finding that survives appeal means no waiver. <b>s.50:</b> outside s.128A, interest arises by law and cannot be waived by an officer or court, as the Karnataka HC Division Bench reiterated in <i>Sadguru Infratech</i> (10 Jun 2026). <b>s.107 / s.112:</b> appeals must be withdrawn (APL-01W) or, for mixed periods, restricted; a rejection in SPL-07 is itself appealable under s.107 on eligibility. <b>s.76 / erroneous refunds:</b> outside the scheme. <b>Rule 164(14):</b> an application not decided within the time in Rule 164(13) is deemed approved, which the Madras HC applied in 2026."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Most live work is now defending or challenging SPL-07 rejections and void orders. Check the exact ground of rejection against the statute rather than the circular; collect proof of payment dates, ledger debit entries and DRC-03A filings; and check whether the original order was ever served, which drove the Karnataka relief. For late applications, look for any written intent sent before 30 June 2025. Where a waiver order (SPL-05) was later voided, Rule 164 allows that only in the cases in sub-rules (16) and (17)."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "s.128A eligibility — each gate must be passed",
+    "steps": [
+     {
+      "label": "Demand is for 01.07.2017–31.03.2020 (or part)",
+      "ref": "s.128A(1)",
+      "fail": "Later periods: no waiver (mixed-period demands: waiver for amnesty years only)"
+     },
+     {
+      "label": "Raised under s.73, or s.74 re-determined under s.75(2)",
+      "ref": "s.128A(1)(a)–(c) · 1st proviso",
+      "fail": "Fraud finding under s.74 stands → outside scheme"
+     },
+     {
+      "label": "Not an erroneous-refund demand",
+      "ref": "s.128A(2)",
+      "fail": "Refund amount must be paid with interest and penalty"
+     },
+     {
+      "label": "Full tax paid by 31.03.2025 (or within 6 months of re-determination)",
+      "ref": "Notfn 21/2024-CT · Rule 164",
+      "fail": "Part payment → no waiver (Circular 238, Sl. 5)"
+     },
+     {
+      "label": "Appeal / writ / SLP withdrawn or restricted",
+      "ref": "s.128A(3) · Rule 164(7)",
+      "fail": "Pending litigation → application rejected"
+     },
+     {
+      "label": "SPL-01 / SPL-02 filed by 30.06.2025, payments linked (DRC-03A)",
+      "ref": "Rule 164",
+      "fail": "Late or unlinked → SPL-07; HCs split on whether curable"
+     }
+    ],
+    "end": "SPL-05 order: interest and penalty waived, proceedings concluded"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "s.128A: from Council recommendation to the 2026 rulings",
+     "events": [
+      {
+       "date": "22 Jun 2024",
+       "label": "53rd GST Council recommends waiver of interest and penalty on s.73 demands for 2017-18 to 2019-20",
+       "tone": "key"
+      },
+      {
+       "date": "16 Aug 2024",
+       "label": "Finance (No. 2) Act, 2024 inserts s.128A",
+       "tone": "key"
+      },
+      {
+       "date": "8 Oct 2024",
+       "label": "Rule 164 inserted (Notfn 20/2024-CT); 31.03.2025 notified as payment date (Notfn 21/2024-CT)",
+       "tone": "key"
+      },
+      {
+       "date": "15 Oct 2024",
+       "label": "Circular 238/32/2024-GST: 16 clarifications, incl. exclusion of self-assessed tax",
+       "tone": "warn"
+      },
+      {
+       "date": "1 Nov 2024",
+       "label": "s.128A in force (Notfn 17/2024-CT)",
+       "tone": "key"
+      },
+      {
+       "date": "27 Mar 2025",
+       "label": "Notfn 11/2025-CT: mixed-period appeals; Circular 248/05/2025-GST",
+       "tone": "key"
+      },
+      {
+       "date": "30 Jun 2025",
+       "label": "Last date for SPL-01 / SPL-02 applications",
+       "tone": "warn"
+      },
+      {
+       "date": "17 Apr 2026",
+       "label": "Karnataka HC (Sri Laxmi Borewell): application time limit directory",
+       "tone": "good"
+      },
+      {
+       "date": "28 Jul 2026",
+       "label": "Madras HC (Incompressible Fluid): self-assessed tax covered; time limits mandatory",
+       "tone": "warn"
+      },
+      {
+       "date": "28 Oct 2026",
+       "label": "Gujarat HC (R.J. Technologies): accepted DRC-03A must be considered",
+       "tone": "good"
+      },
+      {
+       "date": "2 Dec 2026",
+       "label": "P&H HC (Arr Ess Bros): no fresh application needed where intent shown and tax paid",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For the taxpayer"
+      ],
+      [
+       "bad",
+       "For the Revenue"
+      ],
+      [
+       "warn",
+       "Mixed / conditions"
+      ],
+      [
+       "key",
+       "Legislation or notification"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "What s.128A covers — Circular 238 versus the 2026 High Court view",
+     "cols": [
+      "Act / Circular 238",
+      "2026 High Court view"
+     ],
+     "rows": [
+      {
+       "label": "s.73 demand, FY 2017-18 to 2019-20",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "s.74 notice re-determined as s.73 (s.75(2))",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "s.74 demand with fraud upheld",
+       "v": [
+        "no",
+        "—"
+       ]
+      },
+      {
+       "label": "Erroneous refund",
+       "v": [
+        "no",
+        "—"
+       ]
+      },
+      {
+       "label": "Interest on late-paid self-assessed tax (s.73 invoked)",
+       "v": [
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Missing DRC-03A where tax paid",
+       "v": [
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Application after 30.06.2025",
+       "v": [
+        "no",
+        "mid"
+       ]
+      },
+      {
+       "label": "Late fee, redemption fine, customs IGST",
+       "v": [
+        "no",
+        "—"
+       ]
+      }
+     ],
+     "note": "Our reading of s.128A, Circular 238/32/2024-GST and the rulings listed below. ‘Mid’: Karnataka HC treats the time limit as directory; Madras HC as mandatory; P&H HC relaxes it where intent was shown before the deadline. ‘—’: no 2026 ruling found."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 164(1)–(3)",
+     "title": "Application",
+     "gist": "SPL-01 for a notice or statement, SPL-02 for an order, with details of payment; one application per notice or order."
+    },
+    {
+     "ref": "Rule 164(4)",
+     "title": "No refund",
+     "gist": "No refund of tax, interest or penalty already paid; Notfn 11/2025-CT ties this to the amnesty period and adds an Explanation for mixed-period demands."
+    },
+    {
+     "ref": "Rule 164(7)",
+     "title": "Withdrawal of appeals",
+     "gist": "Appeal or writ must be withdrawn; for mixed periods, the applicant may tell the appellate authority it will not pursue the amnesty years (Notfn 11/2025-CT)."
+    },
+    {
+     "ref": "Rule 164(9)–(13)",
+     "title": "Processing",
+     "gist": "Proper officer issues SPL-03 before rejecting; reply in SPL-04 within one month; acceptance in SPL-05 or rejection in SPL-07 within the prescribed period."
+    },
+    {
+     "ref": "Rule 164(14)",
+     "title": "Deemed approval",
+     "gist": "If no order is issued within the period in sub-rule (13), the application is deemed approved."
+    },
+    {
+     "ref": "Rule 164(16)–(17)",
+     "title": "Voiding",
+     "gist": "Waiver can be declared void only in the specified cases, such as failure to pay additional tax determined on a Department appeal."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 17/2024-Central Tax",
+     "date": "27 Sep 2024",
+     "gist": "Brings s.128A into force from 1 November 2024."
+    },
+    {
+     "ref": "Notification 20/2024-Central Tax",
+     "date": "8 Oct 2024",
+     "gist": "Inserts Rule 164 and Forms SPL-01 to SPL-07."
+    },
+    {
+     "ref": "Notification 21/2024-Central Tax",
+     "date": "8 Oct 2024",
+     "gist": "Notifies 31 March 2025 as the date for paying full tax under s.128A(1)."
+    },
+    {
+     "ref": "Circular 238/32/2024-GST",
+     "date": "15 Oct 2024",
+     "gist": "Procedure and 16 clarifications: payment from ITC, mixed periods, erroneous refunds, self-assessed tax, s.16(5)/(6) adjustments, DRC-03A.",
+     "url": "https://navimumbai.icai.org/detail/52802.aspx"
+    },
+    {
+     "ref": "Notification 11/2025-Central Tax",
+     "date": "27 Mar 2025",
+     "gist": "Amends Rule 164(4) and (7) for demands covering both amnesty and later periods.",
+     "url": "https://cbic-gst.gov.in/pdf/gst-ct-11-2025.pdf"
+    },
+    {
+     "ref": "Circular 248/05/2025-GST",
+     "date": "27 Mar 2025",
+     "gist": "Further clarifications on payment and filing issues before the deadline (per published summaries — verify the text)."
+    }
+   ],
+   "cases": [
+    {
+     "name": "M/s Arr Ess Bros v. Union of India",
+     "court": "Punjab and Haryana HC (DB)",
+     "date": "2 Dec 2026",
+     "cite": "CWP-28533-2024; 2026 LLBiz HC(PNH) 76",
+     "held": "Taxpayer that had reversed the credit and asked in August 2024 for a year-wise computation to claim the waiver for FY 2019-20 could not be refused for not filing a fresh application; Department directed to compute and pass a reasoned order.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Shanmugam Murugeshan v. Deputy State Tax Officer, Avinashi",
+     "court": "Madras HC",
+     "date": "30 Sep 2026",
+     "cite": "WP No. 37698 of 2026",
+     "held": "Waiver available for non-payment of self-assessed tax where s.73 proceedings were in fact initiated; rejection set aside, remanded, bank attachment lifted.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "R.J. Technologies v. Union of India",
+     "court": "Gujarat HC",
+     "date": "28 Oct 2026",
+     "cite": "R/SCA No. 13116 of 2025",
+     "held": "Rejection of SPL-02 quashed for non-application of mind: the officer ignored an accepted DRC-03A that showed the FY 2017-18 liability as NIL; application to be processed within twelve weeks.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sri Annamar Agencies v. State Tax Officer (FAC)",
+     "court": "Madras HC (Madurai Bench)",
+     "date": "Reported 30 Sep 2026",
+     "cite": "W.P.(MD) No. 26152 of 2026",
+     "held": "Failure to file DRC-03A is a procedural lapse where tax was paid and available for adjustment; SPL-07 rejection set aside and remanded. Other conditions must still be met.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Incompressible Fluid Control System v. Assistant Commissioner",
+     "court": "Madras HC",
+     "date": "28 Jul 2026",
+     "cite": "2026 Taxo.online 2357 (batch)",
+     "held": "Serial 4 of Circular 238 cannot exclude self-assessed tax where s.73 was invoked; voiding of SPL-05 orders outside Rule 164(16)–(17) is without jurisdiction; deemed approval under Rule 164(14) applies; but late applications and late payment were rightly rejected.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Commissioner of Central Tax v. Sadguru Infratech Pvt. Ltd.",
+     "court": "Karnataka HC (DB)",
+     "date": "10 Jun 2026",
+     "cite": "Writ Appeal No. 1076 of 2023",
+     "held": "Interest on delayed GST payment arises by law and cannot be waived or reduced without statutory authority; shows why s.128A is the only route to waiver for these years.",
+     "status": "Related"
+    },
+    {
+     "name": "Sri Laxmi Borewell Agencies v. Assistant Commissioner of Central Tax",
+     "court": "Karnataka HC",
+     "date": "17 Apr 2026",
+     "cite": "WP No. 102773 of 2026 (T-Res)",
+     "held": "Time limit for the waiver application under Notification 21/2024-CT is directory; rejection for delay quashed where the order was not served; application to be considered on merits.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Bhavani Tractor (parties as reported — verify)",
+     "court": "Gujarat HC",
+     "date": "Reported 27 Nov 2026",
+     "cite": "Citation not verified",
+     "held": "Delayed set-off of FY 2019-20 liability despite enough credit was not wilful suppression; matter remitted for the s.128A waiver. Verify the full order before relying on it.",
+     "status": "Pending"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST SPL-01",
+     "use": "Application for waiver where a s.73 notice or statement is pending and no order has been passed."
+    },
+    {
+     "form": "GST SPL-02",
+     "use": "Application for waiver where an order under s.73(9), s.107(11) or s.108(1) has been passed."
+    },
+    {
+     "form": "GST SPL-03 / SPL-04",
+     "use": "Notice proposing rejection, and the taxpayer's reply within one month."
+    },
+    {
+     "form": "GST SPL-05",
+     "use": "Order accepting the application and concluding proceedings."
+    },
+    {
+     "form": "GST SPL-07",
+     "use": "Order rejecting the application; appealable under s.107 on eligibility."
+    },
+    {
+     "form": "GST DRC-03 / DRC-03A",
+     "use": "Voluntary payment, and its adjustment against the demand in the liability register (Rule 142(2B))."
+    },
+    {
+     "form": "GST APL-01W",
+     "use": "Withdrawal of a pending first appeal to become eligible under s.128A(3)."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Department cannot deny GST waiver for want of fresh application: Punjab & Haryana High Court",
+     "author": "Mehak Dhiman",
+     "source": "LiveLaw Business",
+     "date": "9 Dec 2026",
+     "url": "https://www.livelawbiz.com/gst/high-court/taxpayer-cannot-be-denied-section-128a-benefit-after-expressing-intent-to-avail-scheme-561797",
+     "gist": "Reports the Arr Ess Bros ruling: written intent and a deposit made before the deadline were enough; the Department could not rely on the missing form."
+    },
+    {
+     "title": "GST interest on delayed tax payment cannot be waived without statutory authority: Karnataka HC",
+     "author": "Bimal Jain",
+     "source": "TaxGuru",
+     "date": "28 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-interest-delayed-tax-payment-cannot-waived-without-statutory-authority-karnataka-hc.html",
+     "gist": "Explains Sadguru Infratech and the author's view that s.128A with Rule 164 is the only lawful route to an interest waiver."
+    },
+    {
+     "title": "Madras High Court: GST waiver under Section 128A cannot be denied merely because DRC-03A was not filed",
+     "author": "Adv Aditya Narayan",
+     "source": "AnpTaxCorp",
+     "date": "30 Sep 2026",
+     "url": "https://anptaxcorp.com/madras-high-court-gst-waiver-under-section-128a-cannot-be-denied-merely-because-drc-03a-was-not-filed/",
+     "gist": "Discusses Sri Annamar Agencies and cautions that the relief is a remand, not an automatic waiver."
+    },
+    {
+     "title": "GST Section 128A waiver scheme: full retrospective",
+     "author": "Reddy Sri Harsha",
+     "source": "Tax Garden",
+     "date": "19 Aug 2026",
+     "url": "https://taxgarden.in/blog/gst-section-128a-interest-penalty-waiver-scheme-india-2026",
+     "gist": "Walks through the notifications, forms and deadlines and lists the open disputes, including reclassified s.74 cases."
+    },
+    {
+     "title": "Time-limit for filing waiver application of interest and penalty under Section 128A is directory, not mandatory",
+     "author": "Bimal Jain",
+     "source": "CAclubindia",
+     "date": "25 Jun 2026",
+     "url": "https://www.caclubindia.com/judiciary/time-limit-for-filing-waiver-application-of-interest-and-penalty-under-section-128a-is-directory-not-mandatory-6021.asp",
+     "gist": "Summarises the Karnataka HC reasoning that the notification's enabling wording makes the deadline directory."
+    }
+   ],
+   "checklist": [
+    "Confirm the demand is under s.73 (or a s.74 notice re-determined under s.75(2)) and relates to 01.07.2017–31.03.2020",
+    "Check whether any part is an erroneous refund, reverse-charge or s.9(5) amount that needed cash payment",
+    "Collect proof that the full tax was paid by 31.03.2025 (or within six months of a re-determination order)",
+    "Verify DRC-03 payments were linked through DRC-03A; if not, rely on Sri Annamar and R.J. Technologies",
+    "Confirm appeals, writs and SLPs were withdrawn, or restricted for mixed periods under Notfn 11/2025-CT",
+    "For a late application, look for non-service of the order or written intent sent before 30.06.2025 (Karnataka, P&H)",
+    "If rejected on the self-assessed-tax ground, challenge the SPL-07 citing the Madras HC rulings",
+    "Check whether the SPL-07 issued within the Rule 164(13) period; if not, claim deemed approval under Rule 164(14)"
+   ],
+   "sources": [
+    {
+     "t": "CBIC Tax Information portal (CGST Act and Rules)",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "Notification 11/2025-Central Tax (CBIC)",
+     "url": "https://cbic-gst.gov.in/pdf/gst-ct-11-2025.pdf"
+    },
+    {
+     "t": "Circular 238/32/2024-GST (ICAI Navi Mumbai reproduction)",
+     "url": "https://navimumbai.icai.org/detail/52802.aspx"
+    },
+    {
+     "t": "LiveLaw Business — Arr Ess Bros",
+     "url": "https://www.livelawbiz.com/gst/high-court/taxpayer-cannot-be-denied-section-128a-benefit-after-expressing-intent-to-avail-scheme-561797"
+    },
+    {
+     "t": "CAclubindia — Shanmugam Murugeshan",
+     "url": "https://www.caclubindia.com/judiciary/gst-waiver-under-section-128a-maintainable-for-non-payment-of-self-assessed-tax-where-section-73-proceedings-were-initiated-madras-hc-13339.asp"
+    },
+    {
+     "t": "TaxHeal — R.J. Technologies",
+     "url": "https://www.taxheal.com/a-s-supehia-and-ms-vaibhavi-d-nanavati-jj-77.html"
+    },
+    {
+     "t": "TaxO — Incompressible Fluid Control System",
+     "url": "https://taxo.online/latest-news/13-08-2026-madras-high-court-extends-relief-to-taxpayers-in-landmark-gst-amnesty-u-s-128a-self-assessed-tax-cases-eligible-for-waiver-circular-cannot-override-statute/"
+    }
+   ]
+  },
+  {
+   "id": "it-155",
+   "date": "2026-12-29",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "155",
+   "title": "Rebate to be allowed in computing income-tax",
+   "chapter": "Chapter IX — Rebates and Reliefs (Part A: Rebate of income-tax)",
+   "old1961": "Section 87 of the Income-tax Act, 1961. Section 155 is the gateway to the rebate in s.156 (formerly s.87A). The 1961 s.87 also referred to s.88E (rebate for securities transaction tax); s.155 refers only to s.156. We found no ruling under s.155 or s.87 itself, so we have carried over the leading rulings under s.87A, which s.155 operates, and said so for each.",
+   "tags": [
+    "s.87",
+    "s.87A → s.156",
+    "Rebate ₹60,000",
+    "₹12 lakh",
+    "Special-rate income",
+    "STCG s.111A / s.196",
+    "New regime s.202(1)",
+    "Marginal relief"
+   ],
+   "summary": "Section 155 is a short machinery provision. In computing income-tax on total income for a tax year, it allows the deductions in s.156 from the tax computed before those deductions, and caps the total so the rebate can never exceed the tax. Section 156 then gives the substance: under the old regime a resident individual with total income up to ₹5 lakh gets a rebate of up to ₹12,500; under the new regime (s.202(1)) the rebate is up to ₹60,000 where total income does not exceed ₹12 lakh, with marginal relief just above that and a cap at tax computed at the s.202(1) rates. The live dispute, carried over from s.87A, is whether the rebate covers tax on special-rate income such as short-term gains on listed shares. For AY 2024-25 and 2025-26 the Bombay HC and a string of ITAT benches said yes; the Finance Act, 2025 closed it from AY 2026-27, and s.156(3) of the 2025 Act carries the restriction forward.",
+   "glance": [
+    {
+     "k": "What it does",
+     "v": "Allows the s.156 deductions (rebate) from income-tax computed on total income (s.155(1))"
+    },
+    {
+     "k": "Cap",
+     "v": "Rebate can never exceed the income-tax computed before it (s.155(2))"
+    },
+    {
+     "k": "Old regime (s.156(1))",
+     "v": "Resident individual, total income up to ₹5,00,000: 100% of tax or ₹12,500, whichever is less"
+    },
+    {
+     "k": "New regime (s.156(2))",
+     "v": "Resident individual taxed under s.202(1), total income up to ₹12,00,000: tax or ₹60,000, whichever is less; marginal relief above ₹12 lakh"
+    },
+    {
+     "k": "Special-rate income",
+     "v": "s.156(3): new-regime rebate cannot exceed tax at s.202(1) rates, so tax on s.196–198 gains is not absorbed"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "s.87 (gateway) with s.87A (substance); s.115BAC(1A) → s.202(1)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "155(1)",
+     "t": "[Paraphrased] In computing the amount of income-tax on the total income of an assessee for a tax year, there shall be allowed from the income-tax (as computed before allowing the deductions under this Part) the deductions specified in section 156, in accordance with and subject to that section."
+    },
+    {
+     "sub": "155(2)",
+     "t": "[Paraphrased] The deduction under section 156 shall not, in any case, exceed the amount of income-tax (as computed before allowing that deduction) on the total income of the assessee for the tax year."
+    },
+    {
+     "sub": "156 (for reference)",
+     "t": "[Condensed] (1) A resident individual whose total income does not exceed ₹5,00,000 gets a deduction of 100% of the income-tax or ₹12,500, whichever is less. (2) A resident individual whose income is chargeable under s.202(1) gets (a) where total income does not exceed ₹12,00,000, 100% of the tax or ₹60,000, whichever is less; and (b) where total income exceeds ₹12,00,000 and the tax exceeds the excess of income over ₹12,00,000, the amount by which the tax exceeds that excess (marginal relief). (3) The deduction under (2) shall not exceed the income-tax payable at the rates in s.202(1)."
+    }
+   ],
+   "textNote": "Paraphrased from the Income Tax Department's section pages for s.155 and s.156 of the Income-tax Act, 2025; the department pages show no amendment footnotes. Section 156 is included in condensed form because s.155 has no content without it. Check the exact wording of s.156(3) against the official text.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a gateway and a ceiling",
+     "p": [
+      "Section 155 does two things. It tells you <i>where</i> in the computation the rebate sits: after income-tax is computed on total income at the applicable rates, and before surcharge and cess are added in practice. And it imposes a ceiling: the rebate can reduce the tax to nil but never below nil, so it can never create a refund on its own. The amounts and conditions live in s.156."
+     ]
+    },
+    {
+     "h": "2. What changed from s.87",
+     "p": [
+      "The 1961 s.87 referred to s.87A and s.88E. Section 88E (a rebate for securities transaction tax on business income) had long ceased to matter after STT became deductible as a business expense, and s.155 refers only to s.156. Otherwise s.155 is a near-verbatim carry-over with 'tax year' in place of 'assessment year'. Rulings under s.87 and s.87A therefore remain the guide; we found none under s.155 itself."
+     ]
+    },
+    {
+     "h": "3. The special-rate income controversy (carried over from s.87A)",
+     "p": [
+      "For AY 2024-25, the e-filing utility was changed on 5 July 2024 so that the new-regime rebate could not be set against tax on income taxed at special rates, mainly short-term gains on listed shares under s.111A. In <i>Chamber of Tax Consultants v. DGIT (Systems)</i> (24 Jan 2025) the Bombay HC held that blocking the claim at the filing stage was contrary to the Act; whether the claim is valid is for the authorities to decide in processing. CBDT had already extended the time for belated and revised returns for AY 2024-25 to 15 January 2025 (Circular 21/2024).",
+      "ITAT benches have since allowed the rebate against s.111A tax for AY 2024-25: Ahmedabad (<i>Jayshreeben Jayantibhai Palsana</i>, 12 Aug 2025), Chennai (<i>Venkatachalam Venkatraman</i>, 20 Aug 2025; <i>Pranay M Kothari</i>), Jaipur (<i>Aman Dani</i>) and Jodhpur (<i>Shanti Jain</i>, reported 24 Dec 2026). The reasoning is the same each time: before the 2025 amendment the Act contained no express bar, and s.115BAC(1A) does not override s.87A."
+     ]
+    },
+    {
+     "h": "4. The legislative answer: Finance Act, 2025 and s.156(3)",
+     "p": [
+      "The Finance Act, 2025 raised the new-regime rebate to ₹60,000 for income up to ₹12 lakh from AY 2026-27 and, at the same time, restricted it to tax at the normal new-regime rates, so tax on special-rate income stays payable. The ITAT rulings above treat this as prospective, which is why they help only for AY 2024-25 and 2025-26. Under the 2025 Act, s.156(3) caps the new-regime rebate at tax computed at the s.202(1) rates, and long-term gains under s.198 (formerly s.112A) carry their own bar. For tax year 2026-27 onwards, therefore, a resident with ₹11 lakh of income including short-term equity gains will pay tax on those gains despite the rebate."
+     ]
+    },
+    {
+     "h": "5. Interaction with other sections",
+     "p": [
+      "<b>s.202 (new regime):</b> the s.156(2) rebate applies only to income chargeable under s.202(1); opting out of the new regime moves the taxpayer to s.156(1). <b>s.196–198 (special-rate capital gains):</b> tax on these is outside the new-regime rebate. <b>Surcharge and cess:</b> where the rebate wipes out tax there is nothing for cess to attach to; where special-rate tax remains, cess applies to it. <b>Advance tax and TDS:</b> the rebate affects whether advance tax is payable at all for small taxpayers. <b>Non-residents:</b> the rebate is for residents only."
+     ]
+    },
+    {
+     "h": "6. Practical risk",
+     "p": [
+      "Three risks recur. First, CPC adjustments: claims that the utility does not support are often denied in processing, and rectification or appeal is then needed. Second, the year matters: the ITAT line helps only for years before AY 2026-27, so check the year before relying on it. Third, marginal relief just above ₹12 lakh is computed mechanically and is easy to get wrong when income is increased in assessment; recompute it whenever income changes."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Rebate under s.156 read with s.155",
+    "left": {
+     "h": "Old regime — s.156(1)",
+     "items": [
+      "Resident individual only",
+      "Total income up to ₹5,00,000",
+      "Rebate: 100% of tax or ₹12,500, whichever is less",
+      "No marginal relief above ₹5 lakh",
+      "Long-term gains taxed under s.198 not covered (per published commentary)",
+      "Capped by s.155(2) at the tax computed"
+     ]
+    },
+    "right": {
+     "h": "New regime — s.156(2)–(3)",
+     "items": [
+      "Resident individual taxed under s.202(1)",
+      "Total income up to ₹12,00,000",
+      "Rebate: 100% of tax or ₹60,000, whichever is less",
+      "Marginal relief where income slightly exceeds ₹12 lakh (s.156(2)(b))",
+      "Capped at tax at s.202(1) rates (s.156(3)): special-rate tax stays payable",
+      "Capped by s.155(2) at the tax computed"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Maximum rebate under s.87A / s.156 over the years (₹)",
+     "unit": "₹",
+     "data": [
+      {
+       "label": "AY 2014-15 (income ≤ ₹5 lakh)",
+       "value": 2000
+      },
+      {
+       "label": "AY 2017-18 (≤ ₹5 lakh)",
+       "value": 5000
+      },
+      {
+       "label": "AY 2018-19 (≤ ₹3.5 lakh)",
+       "value": 2500
+      },
+      {
+       "label": "AY 2020-21 onwards, old regime (≤ ₹5 lakh)",
+       "value": 12500
+      },
+      {
+       "label": "AY 2024-25, new regime (≤ ₹7 lakh)",
+       "value": 25000
+      },
+      {
+       "label": "AY 2026-27 / TY 2026-27 onwards, new regime (≤ ₹12 lakh)",
+       "value": 60000
+      }
+     ],
+     "note": "Statutory limits as enacted by the Finance Acts of 2013, 2016, 2017, 2019, 2023 and 2025, carried into s.156 of the 2025 Act. Income ceilings in brackets."
+    },
+    {
+     "type": "timeline",
+     "title": "Rebate on special-rate income: the AY 2024-25 dispute and its closure",
+     "events": [
+      {
+       "date": "5 Jul 2024",
+       "label": "E-filing utility changed: new-regime rebate blocked against special-rate tax",
+       "tone": "bad"
+      },
+      {
+       "date": "31 Dec 2024",
+       "label": "CBDT Circular 21/2024: belated / revised returns for AY 2024-25 allowed till 15 Jan 2025",
+       "tone": "key"
+      },
+      {
+       "date": "24 Jan 2025",
+       "label": "Bombay HC (Chamber of Tax Consultants): blocking the claim at filing stage contrary to the Act",
+       "tone": "good"
+      },
+      {
+       "date": "1 Feb 2025",
+       "label": "Budget 2025: rebate raised to ₹60,000 (≤ ₹12 lakh) and restricted to normal-rate tax from AY 2026-27",
+       "tone": "key"
+      },
+      {
+       "date": "12 Aug 2025",
+       "label": "ITAT Ahmedabad (Jayshreeben Palsana): rebate allowed against s.111A tax for AY 2024-25",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force: s.155 and s.156(3) carry the restriction forward",
+       "tone": "key"
+      },
+      {
+       "date": "24 Dec 2026",
+       "label": "ITAT Jodhpur (Shanti Jain, reported): rebate allowed for AY 2024-25; 2025 amendment not retrospective",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For the taxpayer"
+      ],
+      [
+       "bad",
+       "For the Revenue"
+      ],
+      [
+       "warn",
+       "Mixed"
+      ],
+      [
+       "key",
+       "Legislation or CBDT action"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.87(1)",
+     "new": "s.155(1)",
+     "note": "Same rule; 'tax year' replaces 'assessment year'; reference only to s.156"
+    },
+    {
+     "old": "s.87(2)",
+     "new": "s.155(2)",
+     "note": "Same ceiling: rebate cannot exceed the tax"
+    },
+    {
+     "old": "s.87A (old-regime limb)",
+     "new": "s.156(1)",
+     "note": "₹12,500 / ₹5 lakh"
+    },
+    {
+     "old": "s.87A provisos (new regime)",
+     "new": "s.156(2)–(3)",
+     "note": "₹60,000 / ₹12 lakh, marginal relief, cap at s.202(1) tax"
+    },
+    {
+     "old": "s.115BAC(1A)",
+     "new": "s.202(1)",
+     "note": "New-regime rates"
+    },
+    {
+     "old": "s.111A / s.112 / s.112A",
+     "new": "s.196 / s.197 / s.198",
+     "note": "Special-rate capital gains outside the new-regime rebate"
+    },
+    {
+     "old": "s.88E (STT rebate)",
+     "new": "No counterpart in s.155",
+     "note": "Reference dropped"
+    }
+   ],
+   "rules": [
+    {
+     "ref": "No rule prescribed",
+     "title": "Rebate is computed in the return",
+     "gist": "Neither s.155 nor s.156 prescribes a rule or form; the rebate is claimed in the tax computation of the return and allowed in processing."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "CBDT Circular No. 21/2024",
+     "date": "31 Dec 2024",
+     "gist": "Extended the due date for belated and revised returns for AY 2024-25 to 15 January 2025 for resident individuals, after the Bombay HC's directions on the rebate claim.",
+     "url": "https://www.incometaxindia.gov.in/w/circular-no.-21/2024-extension-of-due-date-for-furnishing-belated/revised-return-of-income-for-the-assessment-year-2024-25-in-certain-cases"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Shanti Jain v. ITO",
+     "court": "ITAT Jodhpur",
+     "date": "Reported 24 Dec 2026",
+     "cite": "AY 2024-25 (order number not public in report)",
+     "held": "Rebate of ₹25,000 allowed against tax on s.111A gains; s.115BAC(1A) does not override s.87A; the Finance Act, 2025 restriction is not retrospective. Carried over from s.87A.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Aman Dani v. ITO",
+     "court": "ITAT Jaipur",
+     "date": "Reported 16 Sep 2026",
+     "cite": "2026 taxguru.in 13187; AY 2024-25",
+     "held": "Rebate available on s.111A tax where total income was within ₹7 lakh; no express bar in the law for that year. Carried over from s.87A.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Pranay M Kothari v. DCIT",
+     "court": "ITAT Chennai",
+     "date": "Reported 2 Sep 2026",
+     "cite": "AY 2024-25",
+     "held": "No provision excludes the rebate merely because total income includes special-rate income; AO directed to allow ₹25,000 and recompute. Carried over from s.87A.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Venkatachalam Venkatraman v. ITO",
+     "court": "ITAT Chennai",
+     "date": "20 Aug 2025",
+     "cite": "ITA No. 1431/Chny/2025",
+     "held": "Rebate allowed against tax on special-rate income for AY 2024-25 (as relied on in Pranay M Kothari). Carried over from s.87A.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Jayshreeben Jayantibhai Palsana v. ITO",
+     "court": "ITAT Ahmedabad",
+     "date": "12 Aug 2025",
+     "cite": "ITA No. 1014/Ahd/2025",
+     "held": "Rebate allowed against tax on s.111A gains for AY 2024-25 (as relied on by later benches). Carried over from s.87A.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Chamber of Tax Consultants v. DGIT (Systems)",
+     "court": "Bombay HC",
+     "date": "24 Jan 2025",
+     "cite": "(2025) 473 ITR 85 (Bom); 303 Taxman 451",
+     "held": "Utility change blocking s.87A claims at the filing stage was contrary to the Act; utility to be modified and eligibility left to the authorities in processing. Carried over from s.87A.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Return of income (ITR-1 to ITR-4, as applicable)",
+     "use": "Rebate is claimed in the tax computation schedule; no separate form."
+    },
+    {
+     "form": "Rectification request / appeal",
+     "use": "Remedy where CPC disallows the rebate in processing."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Section 87A rebate available on STCG under Section 111A: ITAT Jodhpur",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "24 Dec 2026",
+     "url": "https://taxguru.in/income-tax/section-87a-rebate-available-on-stcg-under-section-111a-itat-jodhpur.html",
+     "gist": "Reports Shanti Jain and the coordinate-bench rulings it followed, including the view that the 2025 restriction is prospective."
+    },
+    {
+     "title": "Rebate under section 87A / section 156",
+     "author": "Taxmann Research & Editorial Team",
+     "source": "Taxmann",
+     "date": "4 Dec 2026",
+     "url": "https://www.taxmann.com/post/blog/rebate-under-section-87a-section-156",
+     "gist": "Maps s.87A to s.156 and explains which special-rate incomes the rebate cannot absorb under each regime."
+    },
+    {
+     "title": "ITAT Jaipur allows Section 87A rebate on STCG under Section 111A for AY 2024-25",
+     "author": "CA Vijayakumar Shetty",
+     "source": "TaxGuru",
+     "date": "16 Sep 2026",
+     "url": "https://taxguru.in/income-tax/itat-jaipur-section-87a-rebate-stcg-section-111a-ay-2024-25-2.html",
+     "gist": "Sets out the facts of Aman Dani and how CPC's denial and the rejected rectification were reversed."
+    },
+    {
+     "title": "Section 87A / Section 156 rebate on tax payable up to ₹12 lakh",
+     "author": "CA Varun Gupta",
+     "source": "TaxGuru",
+     "date": "1 Jun 2026",
+     "url": "https://taxguru.in/income-tax/section-87a-section-156-rebate-tax-payable-rs-12-lakh.html",
+     "gist": "Worked examples showing that special-rate capital gains tax can remain payable even within the ₹12 lakh limit."
+    },
+    {
+     "title": "S.87A rebate update: Bombay HC rules rebate applies to total tax including special rates unless explicitly excluded",
+     "author": "Kavi Priya",
+     "source": "Taxscan",
+     "date": "25 Jan 2025",
+     "url": "https://www.taxscan.in/s-87a-rebate-update-bombay-hc-rules-rebate-applies-to-total-tax-including-special-rates-unless-explicitly-excluded/482712",
+     "gist": "Reports the Bombay HC's final order in the Chamber of Tax Consultants PIL."
+    }
+   ],
+   "checklist": [
+    "Confirm the assessee is a resident individual for the tax year",
+    "Identify the regime: s.202(1) (new) or the old regime, and apply the right limb of s.156",
+    "Compute total income and check the ₹5 lakh or ₹12 lakh ceiling",
+    "Separate tax on special-rate income (s.196–198) and keep it outside the new-regime rebate",
+    "Work out marginal relief under s.156(2)(b) if income is just above ₹12 lakh",
+    "For AY 2024-25 or 2025-26 disputes on s.111A tax, cite the ITAT line and the Bombay HC; not for later years",
+    "Recheck the rebate whenever income is increased in processing or assessment"
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 155, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-155-88"
+    },
+    {
+     "t": "Income Tax Department — Section 156, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-156-88"
+    },
+    {
+     "t": "Income Tax Department — Section 87, Income-tax Act, 1961",
+     "url": "https://www.incometaxindia.gov.in/w/section-87-43"
+    },
+    {
+     "t": "CBDT Circular No. 21/2024",
+     "url": "https://www.incometaxindia.gov.in/w/circular-no.-21/2024-extension-of-due-date-for-furnishing-belated/revised-return-of-income-for-the-assessment-year-2024-25-in-certain-cases"
+    },
+    {
+     "t": "itatonline — Chamber of Tax Consultants v. DGIT (Systems)",
+     "url": "https://itatonline.org/digest/chamber-of-tax-consultant-v-dgit-systems-2025-473-itr-85-bom-hc/"
+    },
+    {
+     "t": "TaxGuru — ITAT Chennai, Pranay M Kothari",
+     "url": "https://taxguru.in/income-tax/itat-chennai-section-87a-rebate-capital-gains-taxed-special-rates-ay-2024-25.html"
+    }
+   ]
   }
  ],
  "updates": [
@@ -36761,11 +37723,34 @@
      "url": "https://www.jurishour.in/gst/criminal-laws-gst-act-mechanism-bns-proceedings/"
     }
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "act": "GST",
+   "items": [
+    {
+     "t": "Parliament cleared the CGST, IGST and UTGST (Amendment) Bills, 2026: the Rajya Sabha returned them on 28 Dec 2026 after Lok Sabha passage on 24 Dec. Arrest powers of tax officers removed, prosecution threshold raised to ₹5 crore, ₹10,000 minimum for show cause notices; CGST/UTGST changes from 1 Apr 2027. Presidential assent awaited.",
+     "url": "https://www.dtnext.in/news/business/parliament-approves-3-gst-amendment-bills"
+    },
+    {
+     "t": "Madras HC (Shanmugam Murugeshan v. Deputy State Tax Officer, Avinashi, WP 37698/2026, order 30 Sep 2026, reported 23 Dec 2026): s.128A waiver available for non-payment of self-assessed tax where s.73 proceedings were initiated; rejection set aside and bank attachment lifted.",
+     "url": "https://www.caclubindia.com/judiciary/gst-waiver-under-section-128a-maintainable-for-non-payment-of-self-assessed-tax-where-section-73-proceedings-were-initiated-madras-hc-13339.asp"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "act": "IT",
+   "items": [
+    {
+     "t": "ITAT Jodhpur (Shanti Jain v. ITO, AY 2024-25, reported 24 Dec 2026): s.87A rebate allowed against tax on s.111A short-term gains; the Finance Act, 2025 restriction applies only from AY 2026-27.",
+     "url": "https://taxguru.in/income-tax/section-87a-rebate-available-on-stcg-under-section-111a-itat-jodhpur.html"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "128A",
    "129–130",
    "132",
    "140",
@@ -36775,7 +37760,6 @@
    "171"
   ],
   "IT": [
-   "155",
    "158",
    "159",
    "160",
