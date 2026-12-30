@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-29",
+ "lastUpdated": "2026-12-30",
  "entries": [
   {
    "id": "gst-16",
@@ -36675,6 +36675,1005 @@
      "url": "https://taxguru.in/income-tax/itat-chennai-section-87a-rebate-capital-gains-taxed-special-rates-ay-2024-25.html"
     }
    ]
+  },
+  {
+   "id": "gst-129-130",
+   "date": "2026-12-30",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "129–130",
+   "title": "Detention, seizure and release of goods and conveyances in transit (s.129); Confiscation of goods or conveyances and levy of penalty (s.130)",
+   "chapter": "Chapter XIX — Offences and Penalties",
+   "tags": [
+    "E-way bill",
+    "Detention",
+    "MOV forms",
+    "200% penalty",
+    "Confiscation",
+    "Intent to evade",
+    "Transit state",
+    "Finance Act 2021 delinking",
+    "CGST Amendment Bill 2026"
+   ],
+   "summary": "Section 129 is the road-side power: goods moved or stored in transit in breach of the Act or rules (typically a missing or defective e-way bill or invoice) can be detained or seized with the vehicle, and are released only on payment of a fixed penalty — 200% of tax if the owner comes forward, the higher of 50% of value or 200% of tax if not — or on furnishing security. A notice must issue within 7 days and an order within 7 days of service; unpaid penalty after 15 days lets the officer sell the goods. Section 130 is the heavier remedy: confiscation, with title vesting in the Government, where there is intent to evade tax, unaccounted goods, unregistered supply or misuse of a conveyance, with an option to pay a fine in lieu. Since 1 January 2022 the two are delinked: s.129 no longer needs tax quantification, and s.130 needs its own grounds. The 2026 case law polices the boundary between them — transit-state jurisdiction, no confiscation without a s.73/74 tax finding in stock cases, no provisional release under s.130 — and the CGST (Amendment) Bill, 2026 would confine s.130 to cases other than those in transit.",
+   "glance": [
+    {
+     "k": "Trigger (s.129)",
+     "v": "Goods transported, or stored while in transit, in contravention of the Act or rules"
+    },
+    {
+     "k": "Release — owner comes forward",
+     "v": "Penalty of 200% of tax; exempt goods: 2% of value or ₹25,000, whichever is less"
+    },
+    {
+     "k": "Release — owner does not come forward",
+     "v": "Higher of 50% of value or 200% of tax; exempt goods: 5% of value or ₹25,000, whichever is less"
+    },
+    {
+     "k": "Timelines (s.129(3),(6))",
+     "v": "Notice within 7 days of detention; order within 7 days of service; sale if unpaid in 15 days (shorter for perishables)"
+    },
+    {
+     "k": "Confiscation (s.130)",
+     "v": "Intent to evade, unaccounted goods, unregistered supply, or conveyance misuse; title vests in Government; fine in lieu capped at market value less tax"
+    },
+    {
+     "k": "Appeal",
+     "v": "s.107; pre-deposit for s.129(3) orders cut from 25% to 10% of penalty from 1 Oct 2025 (Finance Act, 2025), plus 10% more before GSTAT"
+    }
+   ],
+   "text": [
+    {
+     "sub": "129(1)",
+     "t": "[Condensed] Notwithstanding anything in the Act, where any person transports any goods or stores any goods while they are in transit in contravention of the Act or the rules, the goods, the conveyance and the related documents are liable to detention or seizure, and shall be released (a) on payment of penalty equal to 200% of the tax payable (exempt goods: 2% of value or ₹25,000, whichever is less) where the owner comes forward; (b) on payment of penalty equal to 50% of the value of the goods or 200% of the tax payable, whichever is higher (exempt goods: 5% of value or ₹25,000, whichever is less) where the owner does not come forward; or (c) on furnishing security equal to the amount under (a) or (b). Proviso: no goods or conveyance shall be detained or seized without serving an order of detention or seizure on the person transporting the goods."
+    },
+    {
+     "sub": "129(2)",
+     "t": "[Omitted from 1 January 2022.] It had applied s.67(6) (provisional release) to detained goods."
+    },
+    {
+     "sub": "129(3)–(5)",
+     "t": "[Condensed] The proper officer shall issue a notice within seven days of detention or seizure specifying the penalty, and pass an order within seven days of service of that notice. No penalty without an opportunity of being heard. On payment of the amount under (1), all proceedings in respect of the notice are deemed concluded."
+    },
+    {
+     "sub": "129(6)",
+     "t": "[Condensed] If the penalty is not paid within fifteen days of receipt of the order, the goods or conveyance may be sold or otherwise disposed of to recover it. The conveyance shall be released on payment by the transporter of the penalty or ₹1 lakh, whichever is less. For perishable or hazardous goods, or goods likely to depreciate, the officer may shorten the fifteen days."
+    },
+    {
+     "sub": "130(1)",
+     "t": "[Condensed] Where any person (i) supplies or receives goods in contravention of the Act or rules with intent to evade payment of tax; (ii) does not account for goods on which he is liable to pay tax; (iii) supplies taxable goods without applying for registration; (iv) contravenes the Act or rules with intent to evade payment of tax; or (v) uses a conveyance to carry goods in contravention of the Act or rules (unless the owner proves it was used without his knowledge or connivance or that of his agent and the person in charge), the goods or conveyances are liable to confiscation and the person is liable to penalty under s.122."
+    },
+    {
+     "sub": "130(2)",
+     "t": "[Condensed] Whenever confiscation is authorised, the adjudicating officer shall give the owner an option to pay, in lieu of confiscation, such fine as the officer thinks fit. Provisos: the fine shall not exceed the market value of the goods less the tax chargeable; the aggregate of fine and penalty shall not be less than 100% of the tax payable; and where the conveyance carries goods or passengers for hire, its owner may pay, in lieu of confiscation of the conveyance, a fine equal to the tax payable on the goods transported."
+    },
+    {
+     "sub": "130(3)–(7)",
+     "t": "[Condensed] (3) omitted from 1 January 2022. (4) No confiscation or penalty order without an opportunity of being heard. (5) On confiscation, title vests in the Government. (6) The proper officer takes and holds possession, with police assistance on requisition. (7) After satisfying himself the goods are not needed in other proceedings, and after allowing up to three months to pay the fine in lieu, the officer may dispose of them and credit the proceeds to the Government."
+    }
+   ],
+   "textNote": "Condensed from the CBIC tax information portal text of ss.129 and 130 as amended by s.117 and s.118 of the Finance Act, 2021 (in force from 1 January 2022, Notification 39/2021-Central Tax). Long clauses and provisos are condensed and not verbatim. The CGST (Amendment) Bill, 2026 (clauses 31 and 32) would make s.129 subject to s.68 and limit s.130(1) to 'cases other than those in transit', with general commencement on 1 April 2027; Parliament has passed it but presidential assent was awaited at the time of writing — check the gazetted Act before relying on the new text.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: two different tools for two different wrongs",
+     "p": [
+      "Section 129 is a <b>compliance-enforcement</b> tool for goods on the move: it secures the paperwork (invoice, e-way bill under Rule 138) by holding the goods until a fixed penalty is paid. Section 130 is a <b>deterrent-forfeiture</b> tool aimed at evasion: it takes title away from the owner. The Finance Act, 2021 (from 1 January 2022) deliberately separated them. Before that, s.129 penalty was linked to tax plus penalty and s.130 could be triggered by default under s.129; now s.129 is a self-contained penalty with no tax demand, and s.130 must stand on its own grounds. The Gujarat HC in <i>Panchhi Traders</i> described the two sections as independent and mutually exclusive, while allowing confiscation to follow a release if fresh incriminating material appears."
+     ]
+    },
+    {
+     "h": "2. Section 129: what counts as a contravention",
+     "p": [
+      "The trigger is any contravention of the Act or rules in transport or in-transit storage, so it covers a missing e-way bill, a Part B not filled, an expired e-way bill or mismatched invoice. Two lines of authority pull in opposite directions. On one side, the Supreme Court in <i>Gurunanak Arecanut Traders</i> (14 Aug 2026) declined to interfere where goods moved with no e-way bill and one was generated only after interception — the obligation arises when the goods are put in transit. On the other, <i>Satyam Shivam Papers</i> (SC, 2022) dismissed the Revenue's SLP with costs where an e-way bill expired because of a road blockade and nothing suggested evasion. GSTAT benches in 2026 have quashed penalties for technical lapses, such as a missing Part B for intra-State movement under 50 km covered by the third proviso to Rule 138(3) (<i>Jubilant Agri</i>, GSTAT Ghaziabad). Circular 64/38/2018-GST still steers minor discrepancies — a spelling error, a one-digit PIN or HSN slip — to a s.125 general penalty rather than s.129.",
+      "For pre-1 January 2022 detentions, Allahabad-line authority and GSTAT Prayagraj (<i>Saraswati Motors</i>, 2026) require some evidence of intent to evade; after the amendment, the text of s.129 does not mention intent, and the debate has shifted to whether the lapse is a real contravention or a technical one."
+     ]
+    },
+    {
+     "h": "3. Procedure, timelines and release",
+     "p": [
+      "The detention order (MOV-06) must be served on the transporter; notice in MOV-07 within 7 days; order in MOV-09 within 7 days of service; a hearing is mandatory (s.129(4)). Payment concludes the proceedings (s.129(5)). Rule 138C requires the Part A inspection report within 24 hours and the final report within 3 days, and delays are often raised as a ground — though the Karnataka HC in <i>Sreekrishna Traders</i> (7 May 2026) did not let a 45-day delay unwind a completed confiscation. The Calcutta HC in <i>Ranjeet Kumar Poddar</i> (14 May 2026) held that once the s.129 conditions are met there is no lien on the goods and they must be released, here within three days of deposit, for perishable areca nuts. Since s.129(2) was omitted, provisional release under s.67(6) is not available for goods held under s.129 (<i>Panchhi Traders</i>); the route is payment, security under s.129(1)(c), or a writ."
+     ]
+    },
+    {
+     "h": "4. Section 130: grounds, fine in lieu and vesting",
+     "p": [
+      "Clauses (i) and (iv) expressly require <b>intent to evade</b>; clauses (ii) and (iii) (unaccounted goods, unregistered supply) do not, which is why stock-discrepancy cases are the battleground. The Allahabad HC in <i>KVN FMCG</i> (18 May 2026) quashed a s.130 notice and confiscation order based on stock discrepancies and s.35 lapses because no tax had first been determined under s.73 or s.74. The fine in lieu cannot exceed market value less tax, but fine plus penalty must reach at least 100% of tax. Once a confiscation order is passed, title vests in the Government under s.130(5) and the s.129 release mechanism falls away (<i>Sreekrishna Traders</i>). The Kerala HC in <i>Authentic Metals</i> (2026) added that s.130 has no provisional-release power, though goods cannot be held without a valid s.129 detention order in the meantime."
+     ]
+    },
+    {
+     "h": "5. Transit-state jurisdiction",
+     "p": [
+      "Goods passing through a State on an inter-State journey can be stopped there under s.68 and Rules 138A–138C. The Allahabad HC (Division Bench) in <i>Maruti Enterprises</i> (WT 1423 of 2026) held that transit-State officers may intercept, inspect and briefly detain, but may not proceed to seizure, confiscation or s.129 penalty where the goods neither originate in nor are destined for that State and no tax arises there; discrepancies should be referred to the originating or destination State. Expect the Revenue to test this; the Bill's change making s.129 subject to s.68 may bear on it once in force."
+     ]
+    },
+    {
+     "h": "6. Interaction with other sections",
+     "p": [
+      "<b>s.68</b> and Rules 138–138C supply the documents and the inspection power; <b>s.122</b> supplies the penalty attached to confiscation; <b>s.125</b> covers minor lapses; <b>s.67</b> governs search and seizure at premises (different from transit seizure); <b>s.107(6)</b> fixes the appeal pre-deposit — 10% of the s.129(3) penalty from 1 October 2025 (earlier 25%), plus another 10% before the GSTAT under s.112. Whether the reduced or added pre-deposit applies to proceedings begun before 1 October 2025 is disputed in the High Courts and before the Supreme Court; check the status before advising."
+     ]
+    },
+    {
+     "h": "7. The pending amendment and practical risk",
+     "p": [
+      "Clause 32 of the CGST (Amendment) Bill, 2026 would add 'in respect of cases other than those in transit' to s.130(1), so transit cases would be handled only under s.129, and confiscation would be reserved for stock and premises cases. Commentators read it as narrowing transit confiscation but not settling whether stock discrepancies alone justify confiscation (TaxGuru, 28 Dec 2026). Until it is in force, the practical risks remain: Part B gaps on short movements, expired e-way bills, valuation disputes (which the Andhra Pradesh HC has said cannot be examined in detention proceedings — verify), and confiscation used as a shortcut instead of a s.73/74 assessment."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "s.129 detention vs s.130 confiscation (post-1 January 2022)",
+    "left": {
+     "h": "Section 129 — detention and release",
+     "items": [
+      "Any contravention in transport or in-transit storage",
+      "No need to prove intent to evade (post-2022 text)",
+      "Fixed penalty: 200% of tax, or higher of 50% of value / 200% of tax",
+      "No tax demand; payment concludes proceedings",
+      "Notice in 7 days, order in 7 days, sale after 15 days",
+      "Owner keeps title; release on payment or security",
+      "Forms MOV-06, MOV-07, MOV-09; appeal with 10% pre-deposit"
+     ]
+    },
+    "right": {
+     "h": "Section 130 — confiscation",
+     "items": [
+      "Specific grounds: intent to evade, unaccounted goods, unregistered supply, conveyance misuse",
+      "Intent to evade expressly needed for clauses (i) and (iv)",
+      "Fine in lieu ≤ market value less tax; fine + penalty ≥ 100% of tax",
+      "Penalty under s.122",
+      "Title vests in Government on confiscation",
+      "No provisional release (Kerala HC, 2026)",
+      "Forms MOV-10, MOV-11; Bill 2026 would exclude cases in transit"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "ss.129–130: amendments and the 2026 rulings",
+     "events": [
+      {
+       "date": "13 Apr 2018",
+       "label": "Circular 41/15/2018-GST: procedure for interception, detention, release and confiscation (MOV forms)",
+       "tone": "key"
+      },
+      {
+       "date": "14 Sep 2018",
+       "label": "Circular 64/38/2018-GST: minor discrepancies to attract s.125 penalty, not s.129",
+       "tone": "good"
+      },
+      {
+       "date": "1 Jan 2022",
+       "label": "Finance Act, 2021 amendments in force (Notfn 39/2021-CT): ss.129 and 130 delinked; s.129(2) omitted",
+       "tone": "key"
+      },
+      {
+       "date": "12 Jan 2022",
+       "label": "SC dismisses Revenue SLP in Satyam Shivam Papers with costs",
+       "tone": "good"
+      },
+      {
+       "date": "1 Oct 2025",
+       "label": "Finance Act, 2025: pre-deposit for s.129(3) appeals cut to 10%",
+       "tone": "good"
+      },
+      {
+       "date": "7 May 2026",
+       "label": "Karnataka HC (Sreekrishna Traders): after confiscation, s.129 release route closed",
+       "tone": "bad"
+      },
+      {
+       "date": "14 May 2026",
+       "label": "Calcutta HC (Ranjeet Kumar Poddar): release mandatory once s.129 conditions met",
+       "tone": "good"
+      },
+      {
+       "date": "18 May 2026",
+       "label": "Allahabad HC (KVN FMCG): no s.130 for stock discrepancy without s.73/74 determination",
+       "tone": "good"
+      },
+      {
+       "date": "14 Aug 2026",
+       "label": "SC (Gurunanak Arecanut Traders): SLP dismissed; later e-way bill does not cure",
+       "tone": "bad"
+      },
+      {
+       "date": "24 Dec 2026",
+       "label": "Lok Sabha passes CGST (Amendment) Bill 2026: s.130 limited to non-transit cases (assent awaited)",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Statute / CBIC"
+      ],
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "bad",
+       "Pro-Revenue"
+      ],
+      [
+       "warn",
+       "Pending"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Which remedy fits which situation (current law)",
+     "cols": [
+      "s.129 detention",
+      "s.130 confiscation",
+      "s.125 general penalty"
+     ],
+     "rows": [
+      {
+       "label": "No e-way bill for taxable goods in transit",
+       "v": [
+        "yes",
+        "mid",
+        "no"
+       ]
+      },
+      {
+       "label": "Minor clerical error in e-way bill (Circular 64/38/2018)",
+       "v": [
+        "no",
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Goods found unaccounted at premises",
+       "v": [
+        "no",
+        "mid",
+        "—"
+       ]
+      },
+      {
+       "label": "Supply without registration",
+       "v": [
+        "mid",
+        "yes",
+        "—"
+       ]
+      },
+      {
+       "label": "Transit-State officer, no tax due in that State (Allahabad HC)",
+       "v": [
+        "no",
+        "no",
+        "—"
+       ]
+      },
+      {
+       "label": "Intent to evade proved",
+       "v": [
+        "yes",
+        "yes",
+        "—"
+       ]
+      }
+     ],
+     "note": "'mid' = contested or depends on facts. Based on the statute, Circular 64/38/2018-GST, Maruti Enterprises and KVN FMCG (Allahabad HC, 2026). Not legal advice."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 138",
+     "title": "E-way bill",
+     "gist": "Generation before movement of goods above the value threshold; Part B vehicle details, with exemptions in the provisos, including intra-State movement under 50 km to or from a transporter."
+    },
+    {
+     "ref": "Rule 138A",
+     "title": "Documents to be carried",
+     "gist": "Invoice, bill of supply or delivery challan and a copy or number of the e-way bill must accompany the goods."
+    },
+    {
+     "ref": "Rule 138B",
+     "title": "Verification",
+     "gist": "Commissioner may authorise officers to intercept conveyances and verify documents physically or electronically."
+    },
+    {
+     "ref": "Rule 138C",
+     "title": "Inspection reports",
+     "gist": "Summary report in Part A of MOV-04 within 24 hours and the final report within 3 days of inspection (extendable by 3 more days); no repeat physical verification in a State once done, without specific information."
+    },
+    {
+     "ref": "Rule 144A",
+     "title": "Recovery of s.129 penalty by sale",
+     "gist": "Procedure for selling detained goods or conveyance where the s.129 penalty is unpaid; inserted with the 2022 amendments."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Circular 41/15/2018-GST",
+     "date": "13 Apr 2018",
+     "gist": "Procedure for interception, inspection, detention, release and confiscation of goods and conveyances, and the MOV-01 to MOV-11 forms."
+    },
+    {
+     "ref": "Circular 64/38/2018-GST",
+     "date": "14 Sep 2018",
+     "gist": "Lists minor discrepancies (spelling, PIN code, one-digit HSN or document number errors) where s.129 should not be invoked; a s.125 penalty applies instead."
+    },
+    {
+     "ref": "Notification 39/2021-Central Tax",
+     "date": "21 Dec 2021",
+     "gist": "Brings into force from 1 January 2022 the Finance Act, 2021 amendments to ss.129 and 130 (and s.151–152, s.168 among others)."
+    },
+    {
+     "ref": "CGST (Amendment) Bill, 2026 — clauses 31 and 32",
+     "date": "Passed Lok Sabha 24 Dec 2026",
+     "gist": "s.129 made subject to s.68; s.130 confined to cases other than those in transit; general commencement 1 April 2027; assent awaited — verify.",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-confiscation-excess-stock-clause-32-cgst-amendment-bill-2026-expand-section-130.html"
+    }
+   ],
+   "cases": [
+    {
+     "name": "M/s Gurunanak Arecanut Traders v. State of U.P.",
+     "court": "Supreme Court (Manoj Misra and Vijay Bishnoi JJ.)",
+     "date": "14 Aug 2026",
+     "cite": "SLP dismissed; arising from Allahabad HC order of 5 Mar 2025",
+     "held": "Declined to interfere with the Allahabad HC confirming a ₹90.62 lakh demand and s.129 penalty: an e-way bill must exist when goods are put in transit, and generating it after interception does not absolve liability. Respondent's name as reported — verify.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M/s Maruti Enterprises v. State of U.P.",
+     "court": "Allahabad HC (DB: Saumitra Dayal Singh and Swarupama Chaturvedi JJ.)",
+     "date": "2026 (reported 29 Jun 2026)",
+     "cite": "Writ Tax No. 1423 of 2026 (batch of five)",
+     "held": "Transit-State officers may intercept, inspect and briefly detain, but cannot seize, confiscate or impose s.129 penalty where goods neither originate in nor are destined for that State and no tax arises there; penalty orders quashed, goods released.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Kvn Fmcg (P.) Ltd. v. State of U.P.",
+     "court": "Allahabad HC",
+     "date": "18 May 2026",
+     "cite": "Writ Tax No. 720 of 2026",
+     "held": "s.130 proceedings cannot start directly on stock discrepancies or s.35 lapses without first determining tax under s.73 or s.74; notice, confiscation order and DRC-07 quashed, with liberty to proceed afresh.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Ranjeet Kumar Poddar v. Commissioner, CGST",
+     "court": "Calcutta HC (Aniruddha Roy J.)",
+     "date": "14 May 2026",
+     "cite": "2026 SCC OnLine Cal 5291",
+     "held": "Once s.129 conditions are met no lien survives and the goods must be released to the owner who pays; release ordered within three days of deposit for perishable areca nuts.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Sreekrishna Traders v. State of Karnataka",
+     "court": "Karnataka HC (writ appeal)",
+     "date": "7 May 2026",
+     "cite": "Writ appeals dismissed",
+     "held": "After a final s.130 confiscation order, title vests in the Government under s.130(5) and the s.129 release route is closed; interim release on 25% deposit plus bank guarantee upheld.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M/s Authentic Metals v. Enforcement Officer",
+     "court": "Kerala HC",
+     "date": "2026 (reported 24 Feb 2026)",
+     "cite": "WP(C) No. 881 of 2026; 2026 TAXSCAN (HC) 380",
+     "held": "s.130 does not allow provisional release while confiscation is pending, but the Department cannot retain goods without a valid s.129 detention order.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Saraswati Motors v. Mohammad Yahiya Ansari (Additional Commissioner)",
+     "court": "GSTAT Prayagraj",
+     "date": "2026 (reported Oct 2026)",
+     "cite": "APL/6/ALB/2026",
+     "held": "For pre-1 January 2022 detentions, intent to evade is needed; a missing e-way bill alone did not justify the penalty, and an order 57 minutes after the notice breached s.75(4).",
+     "status": "Persuasive"
+    },
+    {
+     "name": "M/s Panchhi Traders v. State of Gujarat",
+     "court": "Gujarat HC (DB: A.S. Supehia and Pranav Trivedi JJ.)",
+     "date": "2025 (reported 15 Dec 2025)",
+     "cite": "R/SCA No. 9250 of 2020 and connected",
+     "held": "ss.129 and 130 are independent and mutually exclusive; confiscation may follow a s.129 release on fresh material and may begin at the transit stage with recorded reasons; s.67(6) provisional release is unavailable for s.129 goods after 2022.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Revenue's SLPs in Dinesh Kumar Pradeep Kumar and Vijay Trading Company",
+     "court": "Supreme Court",
+     "date": "Apr 2025",
+     "cite": "Diary Nos. 5879/2025 and 5881/2025",
+     "held": "Revenue challenges to Allahabad HC rulings in ss.129–130 matters are reported as pending; current status not confirmed — verify.",
+     "status": "Pending"
+    },
+    {
+     "name": "Assistant Commissioner (ST) v. Satyam Shivam Papers Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "12 Jan 2022",
+     "cite": "SLP dismissed with costs of ₹69,000",
+     "held": "Evasion cannot be presumed where goods were delivered after expiry of the e-way bill because of a road blockade; the Telangana HC order setting aside the tax and penalty was upheld.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST MOV-01 / MOV-02",
+     "use": "Statement of the owner or driver, and order for physical verification."
+    },
+    {
+     "form": "GST MOV-04",
+     "use": "Physical verification report."
+    },
+    {
+     "form": "GST MOV-05",
+     "use": "Release order after payment or security."
+    },
+    {
+     "form": "GST MOV-06 / MOV-07",
+     "use": "Detention order, and notice under s.129(3) specifying the penalty."
+    },
+    {
+     "form": "GST MOV-09",
+     "use": "Order of demand of penalty under s.129(3)."
+    },
+    {
+     "form": "GST MOV-10 / MOV-11",
+     "use": "Notice proposing confiscation under s.130, and confiscation order with option of fine in lieu."
+    },
+    {
+     "form": "GST APL-01",
+     "use": "Appeal under s.107 against the s.129(3) or s.130 order, with the pre-deposit."
+    }
+   ],
+   "articles": [
+    {
+     "title": "GST Confiscation of Excess Stock: Does Clause 32 of CGST Amendment Bill 2026 Expand Section 130?",
+     "author": "Ravindra Kumar Rastogi",
+     "source": "TaxGuru",
+     "date": "28 Dec 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-confiscation-excess-stock-clause-32-cgst-amendment-bill-2026-expand-section-130.html",
+     "gist": "Reads clause 32 as limiting s.130 to non-transit cases, and reviews the Allahabad HC and GSTAT line that stock discrepancies alone should go to s.73/74."
+    },
+    {
+     "title": "Allahabad High Court on GST Transit-State Powers: Limits on Section 129 Penalties, Cross-Empowerment, and Interstate Goods Detention",
+     "author": "Aparna Shukla",
+     "source": "Kings & Alliance LLP",
+     "date": "29 Jun 2026",
+     "url": "https://knallp.com/allahabad-high-court-on-gst-transit-state-powers-limits-on-section-129-penalties-cross-empowerment-and-interstate-goods-detention/",
+     "gist": "Explains the Maruti Enterprises batch: transit States can check documents but cannot penalise where no tax arises in that State."
+    },
+    {
+     "title": "Once Section 129 CGST conditions are met, Revenue must release detained goods: Calcutta HC",
+     "author": "editorial",
+     "source": "SCC Online Blog",
+     "date": "25 May 2026",
+     "url": "https://www.scconline.com/blog/post/2026/05/25/calcutta-hc-detained-goods-release-129-cgst-act/",
+     "gist": "Case note on Ranjeet Kumar Poddar: strict reading of s.129 and release within three days of deposit."
+    },
+    {
+     "title": "S. 130 CGST Act does not permit provisional release pending confiscation",
+     "author": "Kavi Priya",
+     "source": "Taxscan",
+     "date": "24 Feb 2026",
+     "url": "https://www.taxscan.in/top-stories/s-130-cgst-act-does-not-permit-provisional-release-pending-confiscation-goods-cannot-be-retained-without-detention-order-kerala-hc-1443364",
+     "gist": "Reports the Kerala HC in Authentic Metals on the gap between detention and confiscation for copper scrap with a valid e-way bill."
+    },
+    {
+     "title": "Gujarat High Court upholds power to confiscate goods during transit for tax evasion",
+     "author": "Rajnandini Dutta",
+     "source": "LiveLaw Business",
+     "date": "15 Dec 2025",
+     "url": "https://www.livelawbiz.com/high-court/gujarat-high-court/cgst-gujarat-high-court-upholds-power-to-confiscate-goods-during-transit-for-tax-evasion-clarifies-scope-of-sections-129-130-513256",
+     "gist": "Panchhi Traders: the two sections are separate, and confiscation in transit needs recorded reasons to believe."
+    }
+   ],
+   "checklist": [
+    "At interception, record in MOV-01 the reasons for any lapse and keep proof (traffic, breakdown, portal outage) — intent and good faith still matter.",
+    "Check that a MOV-06 detention order was actually served; goods held without it can be challenged (Kerala HC, Authentic Metals).",
+    "Track the 24-hour / 3-day Rule 138C reports and the 7-day notice and order limits in s.129(3); note any breach in the reply.",
+    "For minor discrepancies, cite Circular 64/38/2018-GST and press for a s.125 penalty instead of s.129.",
+    "In an inter-State movement stopped in a transit State, examine the Maruti Enterprises line on jurisdiction.",
+    "If s.130 is invoked for stock differences at premises, ask whether tax has been determined under s.73/74 (KVN FMCG).",
+    "For perishable goods, seek release on payment or security quickly; writ courts have ordered release within days.",
+    "File the appeal in APL-01 with the 10% pre-deposit (post-1 Oct 2025) and watch the CGST (Amendment) Act, 2026 commencement."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — Section 130, CGST Act (tax information portal)",
+     "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter19/section130_v1.00.html"
+    },
+    {
+     "t": "CBIC tax information portal",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "GST Council — Finance Act, 2021",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-04/finance_act_2021.pdf"
+    },
+    {
+     "t": "Taxscan — SC upholds ₹90.62 lakh demand (Gurunanak Arecanut Traders)",
+     "url": "https://www.taxscan.in/top-stories/gst-e-way-bill-mandatory-for-transit-goods-subsequent-generation-cannot-absolve-liability-sc-upholds-rs-9062l-demand-read-order-1450330"
+    },
+    {
+     "t": "TaxO — Allahabad HC, KVN FMCG",
+     "url": "https://taxo.online/latest-news/30-05-2026-allahabad-high-court-quashes-confiscation-proceedings-initiated-without-prior-tax-determination-under-sections-73-74/"
+    },
+    {
+     "t": "TaxO — Karnataka HC, Sreekrishna Traders",
+     "url": "https://taxo.online/latest-news/19-05-2026-post-confiscation-release-under-gst-cannot-be-claimed-under-section-129-once-goods-vest-in-government-under-section-130-karnataka-high-court/"
+    },
+    {
+     "t": "A2Z Taxcorp — GSTAT rulings on s.129 (23 Oct 2026)",
+     "url": "https://a2ztaxcorp.net/latest-case-laws-under-gst-23-10-2026-a2z-taxcorp-llp/"
+    },
+    {
+     "t": "Grant Thornton Bharat — Pre-deposit in penalty-only GST appeals",
+     "url": "https://www.grantthornton.in/en/insights/articles/the-cost-of-appellate-access/"
+    },
+    {
+     "t": "LiveLaw — SC in Satyam Shivam Papers",
+     "url": "https://www.livelaw.in/top-stories/gst-evasion-cant-be-presumed-merely-because-goods-were-delivered-after-expiry-of-e-way-bill-due-to-external-factors-like-traffic-block-supreme-court-190405"
+    }
+   ]
+  },
+  {
+   "id": "it-158",
+   "date": "2026-12-30",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "158",
+   "title": "Relief from taxation in income from retirement benefit account maintained in a notified country",
+   "chapter": "Chapter IX — Rebates and Reliefs",
+   "old1961": "Section 89A of the Income-tax Act, 1961 (inserted by the Finance Act, 2021 from AY 2022-23), with Rule 21AAA and Form 10-EE. Under the 2025 Act the rule is Rule 74 of the Income-tax Rules, 2026 and the form is Form 40. There is little case law on s.89A itself; we have carried over the one reported ITAT ruling under s.89A and, for the procedural point on late forms, the leading rulings on Form 67 (foreign tax credit) and Form 10E (s.89 relief), saying so for each.",
+   "tags": [
+    "s.89A → s.158",
+    "Rule 21AAA → Rule 74",
+    "Form 10-EE → Form 40",
+    "401(k) / IRA",
+    "UK pension",
+    "RRSP",
+    "Returning NRI",
+    "Notified country",
+    "Timing mismatch",
+    "Foreign tax credit"
+   ],
+   "summary": "Section 158 solves a timing mismatch for people who return to India with a foreign retirement account. India taxes a resident on world income as it accrues, but countries such as the USA tax income in a 401(k)-type account only when it is withdrawn, so the person would pay Indian tax years before the foreign tax, with no matching foreign tax credit. Section 158 lets the Government prescribe the tax year in which such income is taxed, and Rule 74 (formerly Rule 21AAA) moves it to the year of withdrawal or redemption. It applies only to a resident who opened the account while non-resident in India and resident in a notified country (USA, UK and Canada under Notification 25/2022; the CBDT Form 40 FAQ also lists Australia — verify). The option is exercised by filing Form 40 (formerly 10-EE) by the return due date; it is irrevocable for that year and continues for later years. The ITAT Mumbai in Jariwala (2025) held that the form need not be refiled every year.",
+   "glance": [
+    {
+     "k": "What it does",
+     "v": "Income accruing in a 'specified account' is taxed in the manner and in the tax year prescribed (s.158(1))"
+    },
+    {
+     "k": "Who qualifies",
+     "v": "A resident in India who opened the account while non-resident in India and resident in the notified country (s.158(2)(c))"
+    },
+    {
+     "k": "Specified account",
+     "v": "Retirement benefit account in a notified country whose income is taxed there on withdrawal or redemption, not on accrual"
+    },
+    {
+     "k": "Notified countries",
+     "v": "Canada, UK, USA (Notfn 25/2022); Form 40 FAQ lists Australia too — verify"
+    },
+    {
+     "k": "Rule and form",
+     "v": "Rule 74, Income-tax Rules 2026 (ex-Rule 21AAA); Form 40 (ex-10-EE), filed online by the s.263(1)(c) due date"
+    },
+    {
+     "k": "Effect",
+     "v": "Income taxed in India in the year of withdrawal; option irrevocable and continues for later years"
+    }
+   ],
+   "text": [
+    {
+     "sub": "158(1)",
+     "t": "[Paraphrased] The income of a specified person from a specified account shall be taxed in such manner and in such tax year as may be prescribed."
+    },
+    {
+     "sub": "158(2)(a)",
+     "t": "[Paraphrased] 'Notified country' means a country notified by the Central Government in the Official Gazette for this section."
+    },
+    {
+     "sub": "158(2)(b)",
+     "t": "[Paraphrased] 'Specified account' means an account maintained in a notified country by the specified person in respect of retirement benefits, where the income from the account is not taxable on accrual but is taxed by that country at the time of withdrawal or redemption."
+    },
+    {
+     "sub": "158(2)(c)",
+     "t": "[Paraphrased] 'Specified person' means a person resident in India who opened a specified account in a notified country while being non-resident in India and resident in that country."
+    }
+   ],
+   "textNote": "Paraphrased from the Income Tax Department's page for s.158 of the Income-tax Act, 2025; the page shows no amendment footnotes. The detail (year of taxation, irrevocability, effect of becoming non-resident) is in Rule 74 of the Income-tax Rules, 2026 and was in Rule 21AAA under the 1961 Act; check the exact wording of Rule 74.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: aligning the year of tax with the foreign country",
+     "p": [
+      "A resident and ordinarily resident individual is taxed in India on accruals in a foreign retirement account each year, while the foreign country taxes only on withdrawal. The result is Indian tax paid early with no foreign tax yet paid against which a credit can be claimed, and foreign tax paid later on income India has already taxed. Section 158 (like s.89A before it) does not exempt anything: it <b>defers</b> Indian tax to the year in which the foreign country taxes the income, so that the foreign tax credit under s.159 can line up in the same year."
+     ]
+    },
+    {
+     "h": "2. The three gates",
+     "p": [
+      "All three must be met. <b>Country</b>: the account must be in a notified country — Canada, the UK and the USA under Notification 25/2022 (4 Apr 2022); the CBDT FAQ on Form 40 lists Australia as well, which we could not trace to a gazette notification, so check before relying on it. <b>Account</b>: it must be a retirement benefit account taxed on withdrawal, not on accrual — a Roth-type account taxed on neither is a poor fit, because the foreign country does not tax the withdrawal either. <b>Person</b>: the account must have been opened while the person was non-resident in India and resident in that country; an account opened after returning to India does not qualify."
+     ]
+    },
+    {
+     "h": "3. Rule 74 (ex-Rule 21AAA): how the deferral works",
+     "p": [
+      "Under Rule 21AAA, carried into Rule 74, income accrued in the account is included in total income for the year in which it is taxed in the notified country on withdrawal or redemption. The option is exercised by Form 40 (previously Form 10-EE), filed electronically on or before the due date for the return under s.263(1)(c); it covers all specified accounts in that country, cannot be revoked for that year, and applies to all later years. Under Rule 21AAA, if the person later becomes non-resident the option was treated as never exercised and the deferred income became taxable for the earlier years — check whether Rule 74 keeps this, as it is the main planning risk for people who may leave India again."
+     ]
+    },
+    {
+     "h": "4. Must Form 40 be filed every year?",
+     "p": [
+      "No, on the one reported ruling. In <i>Jignesh Naresh Jariwala v. DDIT (CPC)</i> (ITAT Mumbai, 4 Sep 2025, AY 2023-24) the CPC had refused s.89A relief because Form 10-EE was filed for AY 2022-23 but not again. The Tribunal held that once exercised the option applies to all later years, relying on the wording of Rule 21AAA. The same language is in the Form 40 FAQ under the 2025 Act, so the reasoning should carry over (carried over from s.89A)."
+     ]
+    },
+    {
+     "h": "5. Late filing of the form (by analogy)",
+     "p": [
+      "There is no reported ruling on a late Form 10-EE. The closest analogies are Form 67 for foreign tax credit and Form 10E for s.89 relief, where courts have treated time limits for the form as directory: <i>Duraiswamy Kumaraswamy</i> (Madras HC, 2023), <i>Venkatanarayanan Somayaji Lakshminarasimha</i> (Madras HC, 2025), <i>Nandita Giri</i> (ITAT Delhi, 23 Dec 2026), <i>Shashank Shekhar</i> (ITAT Bangalore, 17 Aug 2026) and, for Form 10E, <i>Dinesh Singh</i> (ITAT Delhi, 22 Dec 2026). Rule 74 uses the return due date as the deadline, so a late Form 40 is likely to be resisted at CPC level; the analogies help on appeal but are not binding on this provision."
+     ]
+    },
+    {
+     "h": "6. Interaction with other provisions",
+     "p": [
+      "<b>s.159</b> (double taxation relief, ex-s.90/91) and the foreign tax credit rules give credit for the foreign tax in the year of withdrawal. <b>Residential status</b> under s.6 matters: a 'resident but not ordinarily resident' individual is not taxed on foreign accruals in any case, so s.158 becomes relevant once the person is ordinarily resident. Schedule FA in the return still requires disclosure of the foreign account, and the Black Money Act, 2015 penalties for non-disclosure are separate from s.158. FEMA s.6(4) allows a returning resident to keep assets acquired while non-resident."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Most disputes are mechanical: CPC denying relief when the form is missing for the year, a mismatch between the account statement and the income computed in Annexures A1–A3 of Form 40, or the claim being made for accounts in a country not notified. Keep year-wise statements, foreign tax computations on withdrawal, and proof of residence abroad when the account was opened. For accounts opened in a non-notified country, s.158 does not help, and the person must rely on treaty relief alone."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can a returning resident defer tax on a foreign retirement account under s.158?",
+    "steps": [
+     {
+      "label": "Is the account in a notified country?",
+      "ref": "s.158(2)(a) · Notfn 25/2022",
+      "fail": "Not notified → taxed on accrual; treaty relief only"
+     },
+     {
+      "label": "Is it a retirement benefit account taxed there only on withdrawal?",
+      "ref": "s.158(2)(b)",
+      "fail": "Taxed on accrual abroad, or not taxed at all → s.158 does not fit"
+     },
+     {
+      "label": "Was it opened while non-resident in India and resident in that country?",
+      "ref": "s.158(2)(c)",
+      "fail": "Opened after return to India → not a specified person"
+     },
+     {
+      "label": "Is the person now resident (and ordinarily resident) in India?",
+      "ref": "s.6 · s.158(2)(c)",
+      "fail": "RNOR or non-resident → foreign accruals not taxed anyway"
+     },
+     {
+      "label": "Form 40 filed online by the s.263(1)(c) due date?",
+      "ref": "Rule 74 · Form 40",
+      "fail": "No valid form → relief denied at CPC; argue directory nature on appeal"
+     }
+    ],
+    "end": "Accrued income taxed in India in the year of withdrawal; claim foreign tax credit under s.159 that year"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "From s.89A to s.158",
+     "events": [
+      {
+       "date": "1 Feb 2021",
+       "label": "Finance Bill 2021 proposes s.89A for income from foreign retirement accounts",
+       "tone": "key"
+      },
+      {
+       "date": "AY 2022-23",
+       "label": "s.89A applies (Finance Act, 2021)",
+       "tone": "key"
+      },
+      {
+       "date": "4 Apr 2022",
+       "label": "Rule 21AAA and Form 10-EE (Notfn 24/2022); Canada, UK and USA notified (Notfn 25/2022)",
+       "tone": "key"
+      },
+      {
+       "date": "4 Sep 2025",
+       "label": "ITAT Mumbai (Jariwala): Form 10-EE need not be refiled each year",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force: s.158, Rule 74, Form 40",
+       "tone": "key"
+      },
+      {
+       "date": "23 Dec 2026",
+       "label": "ITAT Delhi (Nandita Giri): late Form 67 does not defeat foreign tax credit",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Statute / CBDT"
+      ],
+      [
+       "good",
+       "Pro-taxpayer"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "Does s.158 help? Common account situations",
+     "cols": [
+      "Notified country",
+      "Taxed abroad on withdrawal",
+      "Opened while NR in India",
+      "s.158 available"
+     ],
+     "rows": [
+      {
+       "label": "US 401(k) / traditional IRA opened while working in the US",
+       "v": [
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "UK workplace pension opened while resident in the UK",
+       "v": [
+        "yes",
+        "mid",
+        "yes",
+        "mid"
+       ]
+      },
+      {
+       "label": "Canadian RRSP opened while resident in Canada",
+       "v": [
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "US Roth IRA (qualified withdrawals not taxed in the US)",
+       "v": [
+        "yes",
+        "no",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Retirement account in a non-notified country (e.g. Singapore CPF)",
+       "v": [
+        "no",
+        "—",
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "US account opened after returning to India",
+       "v": [
+        "yes",
+        "yes",
+        "no",
+        "no"
+       ]
+      }
+     ],
+     "note": "Applies the three statutory tests; 'mid' = depends on how the specific plan is taxed. Australia's status should be checked on the e-filing portal. Not tax advice."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.89A(1)",
+     "new": "s.158(1)",
+     "note": "Same: income of a specified person from a specified account taxed in the manner and year prescribed; 'previous year' becomes 'tax year'."
+    },
+    {
+     "old": "s.89A Explanation (definitions)",
+     "new": "s.158(2)(a)–(c)",
+     "note": "Notified country, specified account and specified person carried over unchanged in substance."
+    },
+    {
+     "old": "Rule 21AAA, IT Rules 1962",
+     "new": "Rule 74, IT Rules 2026",
+     "note": "Mechanism for the year of taxation, irrevocable option and its continuation."
+    },
+    {
+     "old": "Form 10-EE",
+     "new": "Form 40",
+     "note": "Online form with Annexures A1–A3; due by the return due date under s.263(1)(c) (formerly s.139(1))."
+    },
+    {
+     "old": "Notification 25/2022 (countries)",
+     "new": "Continues — check for any fresh notification under s.158",
+     "note": "Canada, UK and USA; the Form 40 FAQ also names Australia."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 74, Income-tax Rules 2026",
+     "title": "Taxation of income from a specified account",
+     "gist": "Income included in the tax year in which it is taxed in the notified country on withdrawal or redemption; option by Form 40, irrevocable and continuing (ex-Rule 21AAA)."
+    },
+    {
+     "ref": "Form 40 FAQ (CBDT)",
+     "title": "Filing mechanics",
+     "gist": "Online with PAN; cannot be edited after acknowledgment; annexures for account statement, proof of foreign taxation and income reconciliation."
+    },
+    {
+     "ref": "Rule 21AAA (1962 Rules)",
+     "title": "Legacy rule",
+     "gist": "Applies for years up to tax year 2025-26 under the 1961 Act; inserted by Notification 24/2022."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 24/2022-Income Tax",
+     "date": "4 Apr 2022",
+     "gist": "Inserts Rule 21AAA and Form 10-EE for s.89A."
+    },
+    {
+     "ref": "Notification 25/2022-Income Tax (S.O. 1568(E))",
+     "date": "4 Apr 2022",
+     "gist": "Notifies Canada, the United Kingdom of Great Britain and Northern Ireland, and the USA under s.89A.",
+     "url": "https://taxguru.in/income-tax/cbdt-notifies-4-countries-section-89a-income-tax-act-1961.html"
+    },
+    {
+     "ref": "CBDT — Form 40 FAQs",
+     "date": "2026",
+     "gist": "Explains Rule 74 and Form 40 under s.158; lists USA, UK, Canada and Australia as notified at present.",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-40-faqs"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Nandita Giri v. ITO",
+     "court": "ITAT Delhi",
+     "date": "23 Dec 2026",
+     "cite": "ITA 4934/Del/2026 (AY 2020-21)",
+     "held": "Foreign tax credit of ₹2.68 lakh cannot be denied merely because Form 67 was filed late; the filing deadline is directory. Related (Form 67 analogy, not s.89A).",
+     "status": "Related"
+    },
+    {
+     "name": "Dinesh Singh v. ITO",
+     "court": "ITAT Delhi",
+     "date": "22 Dec 2026",
+     "cite": "ITA 1906/Del/2026 (AY 2014-15)",
+     "held": "s.89 relief cannot be denied only because Form 10E was filed late where the delay was not deliberate and the Revenue suffered no prejudice. Related (relief-form analogy).",
+     "status": "Related"
+    },
+    {
+     "name": "Shashank Shekhar v. ITO",
+     "court": "ITAT Bangalore",
+     "date": "17 Aug 2026",
+     "cite": "ITA 2613/Bang/2025 (AY 2017-18)",
+     "held": "Delay in filing Form 67 under Rule 128(9) does not by itself take away foreign tax credit; remanded to decide on merits. Related.",
+     "status": "Related"
+    },
+    {
+     "name": "Jignesh Naresh Jariwala v. DDIT (CPC), Bengaluru",
+     "court": "ITAT Mumbai",
+     "date": "4 Sep 2025",
+     "cite": "ITA 4673/Mum/2025 (AY 2023-24)",
+     "held": "Once Form 10-EE is filed (here for AY 2022-23), the s.89A option continues for later years; CPC's denial of relief of ₹4.35 lakh for not refiling reversed. Carried over from s.89A.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Venkatanarayanan Somayaji Lakshminarasimha (petitioner)",
+     "court": "Madras HC",
+     "date": "2025 (reported 24 Aug 2025)",
+     "cite": "2025 TAXSCAN (HC) 1719",
+     "held": "Filing Form 67 before the assessment is completed is sufficient; Rule 128 is directory. Related; respondent not stated in the report.",
+     "status": "Related"
+    },
+    {
+     "name": "Duraiswamy Kumaraswamy (petitioner)",
+     "court": "Madras HC",
+     "date": "6 Oct 2023",
+     "cite": "(2024) 460 ITR 615 (Mad)",
+     "held": "Form 67 filed before the final assessment is sufficient compliance; the Rule 128 time limit is directory; matter remitted to allow credit. Related.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 40 (ex-Form 10-EE)",
+     "use": "Exercise of the option under s.158 / Rule 74, filed online by the return due date."
+    },
+    {
+     "form": "ITR-2 / ITR-3 (Schedule FA, Schedule FSI)",
+     "use": "Disclosure of the foreign account, and foreign-source income in the year of withdrawal."
+    },
+    {
+     "form": "Foreign tax credit statement (ex-Form 67)",
+     "use": "Claim credit for foreign tax paid on withdrawal; check the corresponding form under the Income-tax Rules, 2026."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Moved back with a 401(k) or foreign pension account? How Section 158 of the Income-tax Act 2025 avoids taxing it twice",
+     "author": "Oquilia Research Desk",
+     "source": "Oquilia",
+     "date": "13 Nov 2026",
+     "url": "https://www.oquilia.com/news/oquilia-research-returning-nri-401k-foreign-retirement-account-section-158",
+     "gist": "Walks through the three tests, Rule 74 and Form 40, and flags that Australia's inclusion should be checked against an official notification."
+    },
+    {
+     "title": "No need to file Form 10EE every year once it has been filed for a year: ITAT Mumbai",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "20 Sep 2025",
+     "url": "https://taxguru.in/income-tax/file-form-10ee-year-filed-year-itat-mumbai.html",
+     "gist": "Case note on Jariwala with the US account details and the CPC disallowance that was reversed."
+    },
+    {
+     "title": "Once Income Tax Form 10EE furnished, it applies automatically to subsequent years: ITAT allows Section 89A benefit",
+     "author": "Navasree A.M.",
+     "source": "Taxscan",
+     "date": "18 Sep 2025",
+     "url": "https://www.taxscan.in/top-stories/once-income-tax-form-10ee-furnished-it-applies-automatically-to-subsequent-years-itat-allows-section-89a-benefit-1432925",
+     "gist": "Reports the same ruling and notes that the option lapses only on becoming non-resident."
+    },
+    {
+     "title": "Rule 21AAA: Tax relief on income arising from foreign retirement funds",
+     "author": "editorial",
+     "source": "Taxmann",
+     "date": "Apr 2022",
+     "url": "https://www.taxmann.com/post/blog/rule-21aaa-tax-relief-on-income-arising-from-foreign-retirement-funds-cbdt/",
+     "gist": "Explains the 2022 rule: year of taxation, irrevocability and the consequence of ceasing to be resident."
+    }
+   ],
+   "checklist": [
+    "Confirm the account is in a notified country (Canada, UK, USA; check Australia on the e-filing portal).",
+    "Confirm the account was opened while non-resident in India and resident in that country — keep the opening documents.",
+    "Check how the foreign country taxes the plan: deferral fits accounts taxed on withdrawal, not Roth-type accounts.",
+    "File Form 40 online before the return due date under s.263(1)(c) for the first year the option is used.",
+    "Keep annual account statements and reconcile accruals with Annexures A1–A3 of Form 40.",
+    "In the year of withdrawal, include the income and claim foreign tax credit under s.159 with the FTC form.",
+    "Before advising a client who may leave India again, check Rule 74 for the effect of becoming non-resident.",
+    "If CPC denies relief for not refiling the form, cite Jariwala (ITAT Mumbai, 2025) in rectification or appeal."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 158, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-158-85"
+    },
+    {
+     "t": "CBDT — Form 40 FAQs",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-40-faqs"
+    },
+    {
+     "t": "Income Tax Department — Rule 21AAA",
+     "url": "https://www.incometaxindia.gov.in/w/rule-21aaa"
+    },
+    {
+     "t": "TaxGuru — Notification 25/2022 (notified countries)",
+     "url": "https://taxguru.in/income-tax/cbdt-notifies-4-countries-section-89a-income-tax-act-1961.html"
+    },
+    {
+     "t": "Indian Kanoon — Jariwala v. DCIT CPC (ITAT Mumbai, 4 Sep 2025)",
+     "url": "https://indiankanoon.org/doc/177762226/"
+    },
+    {
+     "t": "CAclubindia — Nandita Giri (ITAT Delhi, 23 Dec 2026)",
+     "url": "https://www.caclubindia.com/judiciary/income-tax-foreign-tax-credit-cannot-be-denied-for-belated-filing-of-form-67-as-the-requirement-is-directory-itat-delhi-13350.asp"
+    },
+    {
+     "t": "EY — Madras HC in Duraiswamy Kumaraswamy",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2024/03/madras-high-court-grants-foreign-tax-credit-on-delayed-filing-of-form-67"
+    }
+   ]
   }
  ],
  "updates": [
@@ -37747,11 +38746,28 @@
      "url": "https://taxguru.in/income-tax/section-87a-rebate-available-on-stcg-under-section-111a-itat-jodhpur.html"
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "act": "IT",
+   "items": [
+    {
+     "t": "ITAT Delhi (Nandita Giri v. ITO, ITA 4934/Del/2026, AY 2020-21, order 23 Dec 2026): foreign tax credit of ₹2.68 lakh allowed despite late Form 67; the filing deadline is directory (following Duraiswamy Kumaraswamy, Madras HC).",
+     "url": "https://www.caclubindia.com/judiciary/income-tax-foreign-tax-credit-cannot-be-denied-for-belated-filing-of-form-67-as-the-requirement-is-directory-itat-delhi-13350.asp"
+    },
+    {
+     "t": "ITAT Delhi (Dinesh Singh v. ITO, ITA 1906/Del/2026, AY 2014-15, pronounced 22 Dec 2026): s.89 relief cannot be denied only because Form 10E was filed late, absent deliberate delay or prejudice to Revenue.",
+     "url": "https://taxguru.in/income-tax/belated-form-10e-filing-cannot-deny-section-89-relief-itat-delhi.html"
+    },
+    {
+     "t": "CBDT / DIT (Systems) Notification 4/2026 (24 Dec 2026): procedure for registration (ITDREIN) and filing Form 166, the statement of reportable account under s.508 of the Income-tax Act, 2025 and Rule 239; CY 2026 statements due by 31 May 2027; Form 61B continues for CY 2025 and earlier.",
+     "url": "https://blog.saginfotech.com/cbdt-notifies-form-166-filing-guidelines-reporting-financial-institutions-section-508-it-act-2025"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "129–130",
    "132",
    "140",
    "155",
@@ -37760,7 +38776,6 @@
    "171"
   ],
   "IT": [
-   "158",
    "159",
    "160",
    "161",
