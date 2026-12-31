@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-30",
+ "lastUpdated": "2026-12-31",
  "entries": [
   {
    "id": "gst-16",
@@ -37674,6 +37674,1058 @@
      "url": "https://www.ey.com/en_in/technical/alerts-hub/2024/03/madras-high-court-grants-foreign-tax-credit-on-delayed-filing-of-form-67"
     }
    ]
+  },
+  {
+   "id": "gst-132",
+   "date": "2026-12-31",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "132",
+   "title": "Punishment for certain offences",
+   "chapter": "Chapter XIX — Offences and Penalties",
+   "tags": [
+    "Prosecution",
+    "Fake invoices",
+    "Fraudulent ITC",
+    "Tax collected not paid",
+    "Bail",
+    "Arrest (s.69)",
+    "Cognizable offences",
+    "Commissioner's sanction",
+    "Company liability (s.137)",
+    "Compounding (s.138)",
+    "CGST (Amendment) Bill, 2026"
+   ],
+   "summary": "Section 132 is the criminal provision of the CGST Act. It lists the offences (supply without invoice to evade tax, invoices without supply, ITC taken on such invoices or without any invoice, tax collected but not paid within three months, other evasion or fraudulent refunds, falsified records, dealing in goods liable to confiscation, and attempts or abetment) and grades punishment by the amount of tax evaded, ITC wrongly availed or refund wrongly taken: above ₹5 crore, up to five years with fine; ₹2–5 crore, up to three years; ₹1–2 crore for fake invoicing, up to one year; falsifying records, up to six months. Offences in clauses (a) to (d) above ₹5 crore are cognizable and non-bailable; the rest are non-cognizable and bailable. Prosecution needs the Commissioner's prior sanction. The provision is now in transition: Parliament passed the CGST (Amendment) Bill, 2026 on 28 December 2026, which omits the arrest power in s.69, makes all offences non-cognizable, raises the prosecution threshold to ₹5 crore and removes the minimum sentence, proposed from 1 April 2027. Until then CBIC Instruction 02/2026-GST (30 October 2026) stops further arrests by central officers.",
+   "glance": [
+    {
+     "k": "Offences (s.132(1))",
+     "v": "(a) supply without invoice, (b) invoice without supply, (c) ITC on such invoices or without invoice, (d) tax collected not paid for 3 months, (e) other evasion / fraudulent refund, (f) false records, (h)–(i) dealing in goods or services liable to confiscation, (l) attempt or abetment"
+    },
+    {
+     "k": "Punishment slabs",
+     "v": "> ₹5 crore: up to 5 years + fine; ₹2–5 crore: up to 3 years + fine; ₹1–2 crore (clause (b) only): up to 1 year + fine; clause (f): up to 6 months or fine or both"
+    },
+    {
+     "k": "Minimum sentence",
+     "v": "6 months for slabs (i)–(iii) unless the court records special reasons (s.132(3)); Bill 2026 removes it"
+    },
+    {
+     "k": "Cognizable / bailable",
+     "v": "Clauses (a)–(d) above ₹5 crore cognizable and non-bailable (s.132(5)); all others non-cognizable and bailable (s.132(4))"
+    },
+    {
+     "k": "Sanction",
+     "v": "No prosecution without the Commissioner's previous sanction (s.132(6)); 'tax' covers CGST, SGST, IGST, UTGST and cess"
+    },
+    {
+     "k": "Status today",
+     "v": "Amendment Bill passed by Parliament 28 Dec 2026, assent awaited, proposed from 1 Apr 2027; CBIC Instruction 02/2026-GST halts central arrests meanwhile"
+    }
+   ],
+   "text": [
+    {
+     "sub": "132(1)",
+     "t": "[Condensed] Whoever commits, or causes to commit and retains the benefits arising out of, any of the following offences, namely: (a) supplies goods or services without issue of any invoice, in violation of the Act or rules, with the intention to evade tax; (b) issues any invoice or bill without supply of goods or services, in violation of the Act or rules, leading to wrongful availment or utilisation of input tax credit or refund of tax; (c) avails input tax credit using the invoice or bill referred to in clause (b) or fraudulently avails input tax credit without any invoice or bill; (d) collects any amount as tax but fails to pay the same to the Government beyond a period of three months from the date on which such payment becomes due; (e) evades tax or fraudulently obtains refund, where such offence is not covered under clauses (a) to (d); (f) falsifies or substitutes financial records or produces fake accounts or documents or furnishes any false information with an intention to evade payment of tax; (g) [omitted w.e.f. 1 Oct 2023]; (h) acquires possession of, or in any way concerns himself in transporting, removing, depositing, keeping, concealing, supplying, or purchasing or in any other manner deals with, any goods which he knows or has reasons to believe are liable to confiscation; (i) receives or is in any way concerned with the supply of, or in any other manner deals with, any supply of services which he knows or has reasons to believe are in contravention of the Act or rules; (j), (k) [omitted w.e.f. 1 Oct 2023]; (l) attempts to commit, or abets the commission of, any of the offences mentioned in clauses (a) to (f) and clauses (h) and (i)."
+    },
+    {
+     "sub": "132(1)(i)–(iv)",
+     "t": "[Condensed] shall be punishable— (i) where the amount of tax evaded or the amount of input tax credit wrongly availed or utilised or the amount of refund wrongly taken exceeds five hundred lakh rupees, with imprisonment for a term which may extend to five years and with fine; (ii) where such amount exceeds two hundred lakh rupees but does not exceed five hundred lakh rupees, with imprisonment up to three years and with fine; (iii) in the case of an offence specified in clause (b), where such amount exceeds one hundred lakh rupees but does not exceed two hundred lakh rupees, with imprisonment up to one year and with fine; (iv) in cases where he commits or abets the commission of an offence specified in clause (f), with imprisonment up to six months or with fine or with both."
+    },
+    {
+     "sub": "132(2)",
+     "t": "Where any person convicted of an offence under this section is again convicted of an offence under this section, then, he shall be punishable for the second and for every subsequent offence with imprisonment for a term which may extend to five years and with fine."
+    },
+    {
+     "sub": "132(3)",
+     "t": "The imprisonment referred to in clauses (i), (ii) and (iii) of sub-section (1) and sub-section (2) shall, in the absence of special and adequate reasons to the contrary to be recorded in the judgment of the Court, be for a term not less than six months."
+    },
+    {
+     "sub": "132(4)",
+     "t": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973, all offences under this Act, except the offences referred to in sub-section (5) shall be non-cognizable and bailable."
+    },
+    {
+     "sub": "132(5)",
+     "t": "The offences specified in clause (a) or clause (b) or clause (c) or clause (d) of sub-section (1) and punishable under clause (i) of that sub-section shall be cognizable and non-bailable."
+    },
+    {
+     "sub": "132(6)",
+     "t": "A person shall not be prosecuted for any offence under this section except with the previous sanction of the Commissioner."
+    },
+    {
+     "sub": "Explanation",
+     "t": "[Condensed] For this section, 'tax' includes the amount of tax evaded or input tax credit wrongly availed or utilised or refund wrongly taken under this Act, the SGST Act, the IGST Act or the UTGST Act and cess levied under the GST (Compensation to States) Act."
+    }
+   ],
+   "textNote": "Text as amended by the Finance Act, 2020 ('causes to commit and retains the benefits', from 1 Jan 2021) and the Finance Act, 2023 (clauses (g), (j) and (k) omitted, the ₹1–2 crore slab confined to clause (b) and clause (iv) confined to clause (f), from 1 Oct 2023). Sub-section (1) is condensed into two blocks; check the bare Act on CBIC's tax information portal for exact punctuation. 'CrPC' references are now read as the Bharatiya Nagarik Suraksha Sanhita, 2023. The CGST (Amendment) Bill, 2026, passed by Parliament on 28 Dec 2026, is not yet law: as reported, clause 33 omits s.132(5) and makes all offences non-cognizable, and the 57th GST Council (8 Oct 2026) recommended omitting clause (i), deleting 'evades tax' from clause (e), narrowing clause (c), a ₹5 crore threshold, two-year and five-year maximums for the ₹5–10 crore and above-₹10 crore bands, and no minimum sentence. Verify against the Act as assented.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a criminal backstop, not a recovery tool",
+     "p": [
+      "Section 132 sits on top of the civil machinery of ss.73, 74, 74A and 122. Tax and penalty are recovered through adjudication; prosecution is meant for deliberate fraud of a size that justifies criminal law. CBIC's own guidelines (Instruction 04/2022-23 [GST-Investigation], 1 Sep 2022) say prosecution should normally be launched only where there is strong evidence of <i>mens rea</i> and the evasion is above ₹5 crore, except for habitual offenders and fake-invoice syndicates.",
+      "Section 135 presumes a culpable mental state once a prosecution is launched for an offence that needs one, and the accused must disprove it <i>beyond reasonable doubt</i>. That reverse burden is why the threshold and the sanction filter in s.132(6) matter so much in practice."
+     ]
+    },
+    {
+     "h": "2. The offence clauses",
+     "p": [
+      "<b>Clauses (b) and (c)</b> — invoices without supply and credit taken on them — are the core of GST prosecutions and the only offences that carry a slab from ₹1 crore. <b>Clause (d)</b> catches tax collected from customers but not deposited within three months of the due date; a trader who is merely in default without having collected tax is outside it.",
+      "<b>Clause (e)</b> is residual: 'evades tax or fraudulently obtains refund' where (a)–(d) do not apply. Because 'evades' is not defined, it can catch almost any short payment, which is why the 57th GST Council recommended deleting those words. <b>Clause (f)</b> (false records, fake documents) carries only six months and cannot be cognizable.",
+      "The opening words 'causes to commit and retains the benefits' (from 1 Jan 2021) reach the beneficiary who arranges fake invoicing through others, not only the person who issues the paper."
+     ]
+    },
+    {
+     "h": "3. Grading, bail and arrest",
+     "p": [
+      "Punishment turns on the <i>amount</i>, aggregated across CGST, SGST, IGST, UTGST and cess under the Explanation. Only clauses (a)–(d) above ₹5 crore are cognizable and non-bailable; everything else is bailable as of right. Section 69 links arrest to these offences: arrest for a non-cognizable offence needs the Commissioner's 'reasons to believe', and the person must be released on bail by the officer or produced before a Magistrate.",
+      "In <i>Radhika Agarwal v. Union of India</i> (SC, 27 Feb 2025) a three-judge bench upheld the arrest power but required the 'reasons to believe' to rest on material, be recorded and be supplied to the arrestee, and held that anticipatory bail is available even before an FIR or complaint. Bail courts since then, especially the Punjab and Haryana HC, routinely release accused once the complaint is filed, because the maximum is five years, the trial is before a Magistrate and the evidence is documentary (<i>Ratnambar Kaushik</i>, SC 2022, applied)."
+     ]
+    },
+    {
+     "h": "4. Company cases and the link with adjudication",
+     "p": [
+      "Where the offender is a company, s.137 makes every person in charge of and responsible for its business liable, but the company must ordinarily be arraigned. The Punjab and Haryana HC in <i>Manoj Bansal</i> (1 Aug 2026) quashed a complaint against a director alone where the company that took ₹15.44 crore of credit was not made an accused, leaving the department free to proceed properly.",
+      "Prosecution and adjudication run independently, but they are not sealed off. The Allahabad HC in <i>Javed Akhtar</i> (11 Aug 2026) said findings in assessment may bear on a related prosecution. If adjudication finds no evasion, the basis for a complaint weakens sharply; if a s.74 demand is upheld, it supports the complaint but does not prove <i>mens rea</i> by itself. Late in December 2026 the Allahabad HC also quashed parallel BNS proceedings for GST fraud because the GST law is a complete code (report; parties not named — verify)."
+     ]
+    },
+    {
+     "h": "5. The 2026 reform and pending cases",
+     "p": [
+      "The CGST (Amendment) Bill, 2026 follows the 57th GST Council's recommendations of 8 Oct 2026. As reported, it omits s.69 (arrest), deletes s.132(5) so that all offences become non-cognizable, raises the threshold for prosecution to ₹5 crore and removes the minimum sentence; CGST changes are proposed from 1 Apr 2027. Parliament passed it on 28 Dec 2026; assent is awaited.",
+      "Pending matters are the open question. The Bill has no specific saving clause for prosecutions already launched, so s.6 of the General Clauses Act may keep them alive; the accused may still claim the lighter punishment under the <i>T. Barai</i> principle. Commentators also note that deleting 'and bailable' from s.132(4) leaves bailability unclear. Until the change takes effect, CBIC Instruction 02/2026-GST (30 Oct 2026) stops further arrests by central officers, and the Punjab and Haryana HC has held the department to it (<i>Parmod Kumar</i>, reported 25 Nov 2026). The instruction does not bind State officers, who were only asked to consider similar directions."
+     ]
+    },
+    {
+     "h": "6. Compounding and practical risk",
+     "p": [
+      "Section 138 allows compounding of offences on payment of the tax, interest and penalty and a compounding amount (rates cut by the Finance Act, 2023), through Form GST CPD-01 under Rule 162, before or after prosecution starts. It is not available to a person who has already compounded certain offences or for some repeat or large fake-invoice cases; check s.138(1) provisos. Compounding ends the criminal case but not the civil demand.",
+      "<b>Practical risk.</b> The biggest exposure in 2027 is not new arrests but legacy complaints for 2019–2025 fake-ITC cases. Keep summons responses, s.70 statements and payments under protest documented; insist on the s.69 grounds and the sanction order; arraign the company issue early under s.137; and weigh compounding where the facts are weak."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can a person be prosecuted under s.132 today (before the 2026 amendment takes effect)?",
+    "steps": [
+     {
+      "label": "Does the conduct fall within a clause of s.132(1)?",
+      "ref": "s.132(1)(a)–(l)",
+      "fail": "No offence → civil demand under s.73/74/74A and penalty only"
+     },
+     {
+      "label": "Is the amount above the slab for that clause (₹2 crore; ₹1 crore for fake invoices)?",
+      "ref": "s.132(1)(i)–(iii) · Explanation",
+      "fail": "Below threshold → no imprisonment slab (clause (f): up to 6 months only)"
+     },
+     {
+      "label": "Is there evidence of mens rea and has the Commissioner sanctioned prosecution?",
+      "ref": "s.132(6) · s.135 · Instr. 04/2022-23",
+      "fail": "No sanction → complaint not maintainable"
+     },
+     {
+      "label": "Is the company arraigned where a company is involved?",
+      "ref": "s.137 · Manoj Bansal (P&H HC, 2026)",
+      "fail": "Director alone → complaint liable to be quashed"
+     },
+     {
+      "label": "Is it a clause (a)–(d) offence above ₹5 crore?",
+      "ref": "s.132(4), (5)",
+      "fail": "Non-cognizable and bailable → bail as of right"
+     },
+     {
+      "label": "Can arrest still be made?",
+      "ref": "s.69 · Radhika Agarwal (SC 2025) · Instr. 02/2026-GST",
+      "fail": "Central officers: no further arrests under the instruction; State officers: check State directions"
+     }
+    ],
+    "end": "Complaint before the Magistrate (s.134); bail, compounding under s.138, or trial — and watch the amended Act from 1 Apr 2027"
+   },
+   "charts": [
+    {
+     "type": "bar",
+     "title": "Maximum imprisonment under s.132(1) by slab (current law)",
+     "unit": "years",
+     "data": [
+      {
+       "label": "Above ₹5 crore",
+       "value": 5
+      },
+      {
+       "label": "₹2–5 crore",
+       "value": 3
+      },
+      {
+       "label": "₹1–2 crore (fake invoices, cl. (b))",
+       "value": 1
+      },
+      {
+       "label": "False records (cl. (f))",
+       "value": 0.5
+      },
+      {
+       "label": "Repeat conviction (s.132(2))",
+       "value": 5
+      }
+     ],
+     "note": "From the text of s.132(1)(i)–(iv) and (2) as amended to 1 Oct 2023. Each slab also carries a fine. The Bill passed on 28 Dec 2026 would change these bands from the date notified."
+    },
+    {
+     "type": "timeline",
+     "title": "s.132 and arrest: amendments, guidelines and rulings",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "CGST Act in force; s.132 with ₹1 crore entry threshold",
+       "tone": "key"
+      },
+      {
+       "date": "1 Jan 2021",
+       "label": "Finance Act, 2020: 'causes to commit and retains the benefits' added",
+       "tone": "bad"
+      },
+      {
+       "date": "17 Aug 2022",
+       "label": "CBIC arrest guidelines (Instruction 02/2022-23 [GST-Investigation])",
+       "tone": "good"
+      },
+      {
+       "date": "1 Sep 2022",
+       "label": "CBIC prosecution guidelines (Instruction 04/2022-23): normally above ₹5 crore",
+       "tone": "good"
+      },
+      {
+       "date": "1 Oct 2023",
+       "label": "Finance Act, 2023: clauses (g), (j), (k) omitted; ₹2 crore threshold except fake invoices",
+       "tone": "good"
+      },
+      {
+       "date": "27 Feb 2025",
+       "label": "SC, Radhika Agarwal: arrest safeguards; anticipatory bail available",
+       "tone": "key"
+      },
+      {
+       "date": "8 Oct 2026",
+       "label": "57th GST Council: withdraw arrest, ₹5 crore threshold, no minimum sentence",
+       "tone": "key"
+      },
+      {
+       "date": "30 Oct 2026",
+       "label": "CBIC Instruction 02/2026-GST: no further arrests by central officers",
+       "tone": "good"
+      },
+      {
+       "date": "28 Dec 2026",
+       "label": "Parliament passes CGST (Amendment) Bill, 2026; assent awaited",
+       "tone": "warn"
+      },
+      {
+       "date": "1 Apr 2027",
+       "label": "Proposed commencement of the CGST amendments",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Statute or Council"
+      ],
+      [
+       "good",
+       "Relief for taxpayers"
+      ],
+      [
+       "bad",
+       "Wider exposure"
+      ],
+      [
+       "warn",
+       "Pending"
+      ]
+     ]
+    }
+   ],
+   "rules": [
+    {
+     "ref": "s.69 CGST Act",
+     "title": "Power to arrest",
+     "gist": "Commissioner may authorise arrest on reasons to believe a s.132 offence of the specified class is committed; to be omitted by the 2026 Bill."
+    },
+    {
+     "ref": "s.134",
+     "title": "Cognizance of offences",
+     "gist": "No court takes cognizance without the Commissioner's sanction; trial by a court not inferior to a Magistrate of the first class."
+    },
+    {
+     "ref": "s.135",
+     "title": "Presumption of culpable mental state",
+     "gist": "Court presumes mens rea; the accused must prove its absence beyond reasonable doubt."
+    },
+    {
+     "ref": "s.137",
+     "title": "Offences by companies",
+     "gist": "Persons in charge of the company's business are also liable; due diligence and lack of knowledge are defences."
+    },
+    {
+     "ref": "s.138 · Rule 162",
+     "title": "Compounding of offences",
+     "gist": "Application in Form GST CPD-01 on payment of tax, interest, penalty and the compounding amount; order in CPD-02; ends prosecution."
+    },
+    {
+     "ref": "s.70",
+     "title": "Summons",
+     "gist": "Statements recorded under s.70 are judicial proceedings and are often the main evidence in s.132 complaints."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "CGST (Amendment) Bill, 2026",
+     "date": "Passed by Parliament 28 Dec 2026",
+     "gist": "As reported: omits s.69 arrest power, makes all offences non-cognizable (s.132(5) omitted), ₹5 crore prosecution threshold, no minimum sentence; CGST changes proposed from 1 Apr 2027. Not yet law.",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-amendment-bills-2026-clause-wise-analysis-cgst-igst-utgst.html"
+    },
+    {
+     "ref": "CBIC Instruction 02/2026-GST",
+     "date": "30 Oct 2026",
+     "gist": "No further arrests under GST by CGST field formations until the amendments take effect; States asked to consider similar directions.",
+     "url": "https://www.jurishour.in/columns/gst-arrests-instruction-covers-bill-pending/"
+    },
+    {
+     "ref": "Notification 28/2023-Central Tax",
+     "date": "31 Jul 2023",
+     "gist": "Brought Finance Act, 2023 amendments, including those to ss.132 and 138, into force from 1 Oct 2023."
+    },
+    {
+     "ref": "Instruction 04/2022-23 [GST-Investigation]",
+     "date": "1 Sep 2022",
+     "gist": "Guidelines for launching prosecution: strong evidence of mens rea, normally evasion above ₹5 crore, exceptions for habitual offenders and fake-invoice cases."
+    },
+    {
+     "ref": "Instruction 02/2022-23 [GST-Investigation]",
+     "date": "17 Aug 2022",
+     "gist": "Guidelines for arrest and bail: conditions, approval, arrest memo with grounds, informing a nominated person, medical examination."
+    },
+    {
+     "ref": "Notification 92/2020-Central Tax",
+     "date": "22 Dec 2020",
+     "gist": "Brought the Finance Act, 2020 amendment to s.132(1) ('causes to commit and retains the benefits') into force from 1 Jan 2021."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Kewal Krishan Garg v. Union of India",
+     "court": "Punjab and Haryana HC (Manisha Batra J.)",
+     "date": "08.12.2026",
+     "cite": "CRM-M-62701-2026; 2026 LLBiz HC(PNH) 79",
+     "held": "Regular bail to father and son in a ₹22.74 crore fake-ITC case once the complaint was filed; legality of arrest left open; Instruction 02/2026-GST does not by itself decide the legality of an earlier arrest.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Parmod Kumar v. Union of India",
+     "court": "Punjab and Haryana HC",
+     "date": "reported 25.11.2026",
+     "cite": "2026 taxguru.in 19682",
+     "held": "Central GST authorities directed not to arrest the petitioners while Instruction 02/2026-GST remains operative; Revenue accepted the instruction binds it.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Navinder Singh Saiidev v. DGGI (name spelling varies in report — verify)",
+     "court": "Punjab and Haryana HC",
+     "date": "reported 25.09.2026",
+     "cite": "—",
+     "held": "Bail in an alleged ₹156 crore evasion through online-gaming receipts: four months in custody, maximum five years, investigation complete, documentary evidence.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Javed Akhtar v. Union of India",
+     "court": "Allahabad HC (Vikram D. Chauhan J.)",
+     "date": "11.08.2026",
+     "cite": "Crl. Misc. Bail Application No. 15340 of 2026",
+     "held": "Bail granted; antecedents alone do not defeat bail; assessment and prosecution are independent, but assessment findings may bear on the prosecution.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Manoj Bansal v. Deputy Director, DGGI, Gurugram",
+     "court": "Punjab and Haryana HC",
+     "date": "01.08.2026",
+     "cite": "CRM-M-45265-2025 (O&M)",
+     "held": "Complaint against a director quashed because the company that availed ₹15.44 crore of ITC was not arraigned; s.137 read like s.141 NI Act; department free to proceed afresh.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Narinder Kumar Joshi v. DGGI",
+     "court": "Punjab and Haryana HC",
+     "date": "26.05.2025 (verify)",
+     "cite": "2025 taxguru.in 14022",
+     "held": "Regular bail in a s.132(1)(b) case; economic offences are not a class apart for bail; weigh punishment, custody period and progress of investigation.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Radhika Agarwal v. Union of India",
+     "court": "Supreme Court (three judges)",
+     "date": "27.02.2025",
+     "cite": "W.P.(Crl.) 336/2018; 2025 INSC 272",
+     "held": "Arrest power under s.69 upheld; reasons to believe must be based on material, recorded and supplied; anticipatory bail available; coerced payments during search to be refunded.",
+     "status": "Binding"
+    },
+    {
+     "name": "Ratnambar Kaushik v. Union of India",
+     "court": "Supreme Court",
+     "date": "05.12.2022",
+     "cite": "(2023) 2 SCC 621",
+     "held": "Bail granted in a GST evasion case where the investigation was complete, the offence carried at most five years and the trial would take time.",
+     "status": "Binding"
+    },
+    {
+     "name": "Allahabad HC — BNS proceedings for GST fraud (parties not named in report — verify)",
+     "court": "Allahabad HC",
+     "date": "reported 27.12.2026",
+     "cite": "—",
+     "held": "Proceedings under the Bharatiya Nyaya Sanhita quashed because the GST law is a complete code for adjudication, penalty, prosecution and compounding.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST CPD-01",
+     "use": "Application for compounding of an offence under s.138 (Rule 162)."
+    },
+    {
+     "form": "GST CPD-02",
+     "use": "Order allowing or rejecting compounding."
+    },
+    {
+     "form": "Arrest memo / grounds of arrest",
+     "use": "Under the CBIC arrest guidelines; to be supplied to the arrested person (Radhika Agarwal)."
+    },
+    {
+     "form": "Summons under s.70 (DIN-bearing)",
+     "use": "Basis for recording statements used in prosecution."
+    }
+   ],
+   "articles": [
+    {
+     "title": "GST Amendment Bills 2026: Clause-Wise Analysis of CGST, IGST and UTGST Changes",
+     "author": "Bimal Jain",
+     "source": "TaxGuru",
+     "date": "25 Dec 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-amendment-bills-2026-clause-wise-analysis-cgst-igst-utgst.html",
+     "gist": "Goes through the Bills clause by clause; notes the omission of s.69 and of s.132(5), the ₹5 crore threshold and the commencement dates."
+    },
+    {
+     "title": "GST Arrests Before 1 April 2027: What the October Instruction Covers, and What the Bill Leaves Open in Pending Cases",
+     "author": "Kanisth Manuja (byline shows Mariya Paliwala — verify)",
+     "source": "Jurishour",
+     "date": "25 Dec 2026",
+     "url": "https://www.jurishour.in/columns/gst-arrests-instruction-covers-bill-pending/",
+     "gist": "Explains that Instruction 02/2026-GST binds only central officers and discusses saving of pending prosecutions, lighter punishment and bailability after the amendment."
+    },
+    {
+     "title": "57th GST Council Meeting: Arrest, Notices, ITC, Refunds",
+     "author": "KSMG Knowledge Desk",
+     "source": "KSMG & Co",
+     "date": "9 Oct 2026 (updated 25 Dec 2026)",
+     "url": "https://ksmg.co/insights/goods-services-tax/57th-gst-council-meeting-oct-2026-update",
+     "gist": "Lists the Council's recommendations on s.69 and s.132, including the narrowed offence clauses and the new punishment bands."
+    },
+    {
+     "title": "GST Assessment Findings May Influence Criminal Prosecution: Allahabad High Court on Bail and Section 132 CGST Act",
+     "author": "Aditya Narayan",
+     "source": "AnpTaxCorp",
+     "date": "24 Aug 2026",
+     "url": "https://anptaxcorp.com/gst-assessment-findings-may-influence-criminal-prosecution-allahabad-high-court-on-bail-and-section-132-cgst-act/",
+     "gist": "Discusses the Javed Akhtar bail order and the interplay between adjudication outcomes and prosecution."
+    },
+    {
+     "title": "P&H HC Quashes GST Case Against Director, Company Not Made Accused",
+     "author": "Gagandeep Saluja",
+     "source": "TaxGuru",
+     "date": "8 Aug 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/hc-quashes-gst-case-against-director-company-not-accused.html",
+     "gist": "Analyses Manoj Bansal and why s.137 requires the company to be prosecuted first."
+    }
+   ],
+   "checklist": [
+    "Map the allegation to the exact clause of s.132(1); clause (e) and (f) allegations carry very different consequences from (b) and (c).",
+    "Compute the amount across CGST, SGST, IGST and cess and check which slab, if any, applies.",
+    "Ask for the Commissioner's sanction under s.132(6) and the recorded reasons to believe under s.69.",
+    "Where a company is involved, check whether it is arraigned (s.137, Manoj Bansal).",
+    "For central cases, rely on Instruction 02/2026-GST against arrest; for State cases, check State directions.",
+    "Seek anticipatory or regular bail early; cite Radhika Agarwal and Ratnambar Kaushik.",
+    "Track the adjudication under s.73/74/74A in parallel; a favourable order is strong material in the criminal case.",
+    "Evaluate compounding under s.138 (Form CPD-01) and watch the amended Act from 1 Apr 2027 for pending cases."
+   ],
+   "sources": [
+    {
+     "t": "CBIC tax information portal — CGST Act, 2017",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "CBIC — GST",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "TaxGuru — clause-wise analysis of the GST Amendment Bills 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-amendment-bills-2026-clause-wise-analysis-cgst-igst-utgst.html"
+    },
+    {
+     "t": "Jurishour — Instruction 02/2026-GST and pending cases",
+     "url": "https://www.jurishour.in/columns/gst-arrests-instruction-covers-bill-pending/"
+    },
+    {
+     "t": "LiveLaw Biz — Kewal Krishan Garg (P&H HC)",
+     "url": "https://www.livelawbiz.com/gst/high-court/punjab-haryana-high-court-flags-questions-over-non-supply-of-arrest-authorisation-while-granting-bail-562448"
+    },
+    {
+     "t": "TaxGuru — Parmod Kumar (P&H HC)",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-arrest-barred-cbic-instruction-no-02-2026-gst-remains-operative-punjab-haryana-high-court.html"
+    },
+    {
+     "t": "Supreme Court — Ratnambar Kaushik judgment",
+     "url": "https://api.sci.gov.in/supremecourt/2022/34378/34378_2022_4_1501_40288_Judgement_05-Dec-2022.pdf"
+    }
+   ]
+  },
+  {
+   "id": "it-159",
+   "date": "2026-12-31",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "159",
+   "title": "Agreement with foreign countries or specified territories and adoption by Central Government of agreement between specified associations for double taxation relief",
+   "chapter": "Chapter IX — Rebates and Reliefs (Part B — Double taxation relief)",
+   "old1961": "Sections 90 and 90A of the Income-tax Act, 1961. Section 90 (treaties with countries and specified territories) and s.90A (agreements between specified associations, such as the India–Taiwan arrangement) are merged into one section. The leading case law under s.90 — Azadi Bachao Andolan, Engineering Analysis, Nestle SA and Tiger Global — has been carried over below, and each is marked as a 1961-Act ruling.",
+   "tags": [
+    "s.90 / 90A → s.159",
+    "DTAA",
+    "Treaty override",
+    "Beneficial provision",
+    "TRC",
+    "Form 41 / 41A (ex-10F)",
+    "Rule 75",
+    "GAAR (Chapter XI)",
+    "PPT / MLI",
+    "MFN clause",
+    "Tiger Global"
+   ],
+   "summary": "Section 159 is the gateway for India's tax treaties. The Central Government may enter into agreements with other countries or specified territories (and adopt agreements between specified associations) to relieve double taxation, avoid double taxation without creating non-taxation, exchange information and recover tax, and must notify them to give effect in India. Where a treaty applies, the Act applies only to the extent it is more beneficial to the assessee (s.159(4)), but Chapter XI (GAAR) applies whether or not it is beneficial (s.159(6)). A non-resident can claim treaty relief only with a tax residency certificate and the prescribed documents (s.159(8)): under the substituted Rule 75 (4 Dec 2026), that is Form 41, or Form 41A for gains on investments made before 1 April 2017. The big shift came from the Supreme Court in Tiger Global (15 Jan 2026): a TRC is necessary but not conclusive, and substance can be examined. In 2026 India also notified Principal Purpose Test protocols with Sri Lanka and Mauritius under s.159(1).",
+   "glance": [
+    {
+     "k": "Power",
+     "v": "Central Government may enter into treaties with countries or specified territories and notify them (s.159(1)); adopt agreements of specified associations (s.159(2))"
+    },
+    {
+     "k": "Purposes",
+     "v": "Relief from double taxation; avoiding double taxation without creating non-taxation or reduced taxation through evasion or avoidance; exchange of information; recovery of tax (s.159(3))"
+    },
+    {
+     "k": "Beneficial rule",
+     "v": "Act applies only to the extent more beneficial than the treaty (s.159(4)); higher rate for foreign companies is not less favourable treatment (s.159(5))"
+    },
+    {
+     "k": "GAAR",
+     "v": "Chapter XI applies even if not beneficial (s.159(6)); Tiger Global applied GAAR to a pre-2017 investment exit"
+    },
+    {
+     "k": "Documents",
+     "v": "TRC plus Form 41 (or Form 41A for pre-1 Apr 2017 investments) under substituted Rule 75 (s.159(8)); residents apply for a TRC in Form 42, issued in Form 43"
+    },
+    {
+     "k": "Interpretation",
+     "v": "Treaty definitions first, then the Act, then notified meanings, then other central tax laws (s.159(7))"
+    }
+   ],
+   "text": [
+    {
+     "sub": "159(1)",
+     "t": "[Paraphrased] The Central Government may enter into an agreement with the Government of any country outside India or any specified territory for the purposes in sub-section (3), and may, by notification, make provisions necessary for implementing the agreement."
+    },
+    {
+     "sub": "159(2)",
+     "t": "[Paraphrased] Any specified association in India may enter into an agreement with a specified association in a specified territory for those purposes, and the Central Government may, by notification, adopt that agreement and make provisions to implement it."
+    },
+    {
+     "sub": "159(3)",
+     "t": "[Paraphrased] The purposes are: granting relief of tax on income on which tax has been paid both in India and in the other country or territory; avoiding double taxation of income without creating opportunities for non-taxation or reduced taxation through evasion or avoidance (including treaty-shopping arrangements for the indirect benefit of residents of third jurisdictions); exchange of information for preventing evasion or avoidance of tax, or investigating cases of such evasion or avoidance; and recovery of income-tax."
+    },
+    {
+     "sub": "159(4)",
+     "t": "[Paraphrased] Where an agreement has been entered into or adopted, the provisions of this Act shall apply to the assessee to whom the agreement applies only to the extent they are more beneficial to that assessee."
+    },
+    {
+     "sub": "159(5)",
+     "t": "[Paraphrased] Charging a foreign company, or a company of a specified territory, at a rate higher than the rate for a domestic company is not regarded as less favourable charge or levy of tax in respect of such company."
+    },
+    {
+     "sub": "159(6)",
+     "t": "[Paraphrased] Notwithstanding sub-section (4), the provisions of Chapter XI (general anti-avoidance rule) shall apply to the assessee even if they are not beneficial to the assessee."
+    },
+    {
+     "sub": "159(7)",
+     "t": "[Paraphrased] A term used in an agreement shall have the meaning given in the agreement; where it is not defined there but is defined in this Act, the meaning in this Act; failing that, the meaning notified by the Central Government; and failing that, the meaning under other Central tax laws."
+    },
+    {
+     "sub": "159(8)",
+     "t": "[Paraphrased] A non-resident to whom an agreement applies shall be entitled to claim relief only if a certificate of his being a resident of the other country or territory is obtained from its Government, and he provides such other documents and information as may be prescribed."
+    },
+    {
+     "sub": "159(9)",
+     "t": "[Paraphrased] 'Specified association' means any institution, association or body, by whatever name called, notified by the Central Government; 'specified territory' means any area outside India notified by the Central Government."
+    }
+   ],
+   "textNote": "Paraphrased from the Income Tax Department's section page for s.159 of the Income-tax Act, 2025 and secondary summaries; the official page could not be reproduced verbatim. Sub-section numbering follows the department page; check the exact wording of s.159(3) and (7) in the bare Act. The documents under s.159(8) are in Rule 75 of the Income-tax Rules, 2026, substituted by Notification 161/2026 (G.S.R. 1032(E), 4 Dec 2026).",
+   "interpretation": [
+    {
+     "h": "1. Purpose: treaties as part of domestic law",
+     "p": [
+      "Treaties do not apply by themselves; s.159(1) lets the Government notify them, and the notification makes them enforceable in India. That is why the Supreme Court in <i>AO v. Nestle SA</i> (19 Oct 2023, under s.90 of the 1961 Act, carried over) held that a Most Favoured Nation clause benefits a taxpayer only after a separate notification importing the better terms. The same logic applies to protocols: the 2026 Principal Purpose Test protocols with Sri Lanka (Notification 88/2026) and Mauritius (S.O. 5611(E), 13 Oct 2026) took effect in India through s.159(1) notifications.",
+      "Withdrawal also needs a notification. On 8 Dec 2026 CBDT rescinded the 2009 notification for the India–Montenegro DTAA (Notification 165/2026), saving actions already taken. Check the notification, not just the treaty text, before relying on any provision."
+     ]
+    },
+    {
+     "h": "2. The beneficial-provision rule and its limits",
+     "p": [
+      "Under s.159(4) the Act yields where the treaty is more favourable, and the taxpayer may pick the treaty or the Act head by head. <i>Union of India v. Azadi Bachao Andolan</i> (SC, 2003, carried over) settled that treaty shopping by itself does not defeat a valid treaty claim. <i>Engineering Analysis</i> (SC, 2 Mar 2021, carried over) held that a retrospective widening of 'royalty' in domestic law does not change the treaty meaning.",
+      "Treaty rates also override domestic withholding penalties: the Supreme Court in <i>CIT v. Manthan Software Services</i> (24 Nov 2025, dismissing Revenue's appeals) accepted that the 20% rate for a missing PAN does not apply where the treaty caps the rate. The Bombay HC in <i>Colorcon Asia</i> (2025) applied the India–UK cap of 10% even to dividend distribution tax, departing from the ITAT Special Bench in <i>Total Oil</i>; the issue may reach the Supreme Court — verify.",
+      "Two express limits: a higher rate for foreign companies is not discrimination (s.159(5)), and GAAR in Chapter XI applies regardless (s.159(6))."
+     ]
+    },
+    {
+     "h": "3. Tiger Global: TRC necessary but not sufficient",
+     "p": [
+      "In <i>AAR v. Tiger Global International II Holdings</i> (SC, 15 Jan 2026, Pardiwala and Mahadevan JJ., under the 1961 Act, carried over), Mauritian entities sold shares of Flipkart's Singapore holding company in 2018. The Court held the AAR rightly rejected the applications: the arrangement was prima facie for tax avoidance, a TRC does not prevent the authorities from examining substance and control, India–Mauritius grandfathering covers only direct transfers of Indian shares, and GAAR applies to tax benefits obtained after 1 April 2017 even on older investments.",
+      "Commentators read the judgment as limiting Circular 789 and <i>Azadi Bachao</i> in GAAR and abuse cases. Its effect is visible in s.159(8) and Rule 75: the TRC is now the first, not the last, document."
+     ]
+    },
+    {
+     "h": "4. Rule 75, Form 41 and Form 41A",
+     "p": [
+      "The substituted Rule 75 (4 Dec 2026) splits treaty claims in two. Gains on transfer of investments made <b>before 1 April 2017</b> are claimed with the TRC and Form 41A, with proof of the investment date; other claims use the TRC and the revised Form 41. Both forms carry annexures on substance: residence of directors, place of management, bank accounts, financial statements, foreign returns, employees, commercial rationale.",
+      "Once the documents are furnished, the officer is to accept treaty residence for the year; going further, to examine avoidance or treaty conditions, needs written reasons and Commissioner or Principal Commissioner approval. A companion removal-of-difficulties order (Notification 162/2026) applies the new Rule 75 to pending 1961-Act assessments with s.90 claims and requires time to be given to file missing documents. Before the substitution, commentators (Taxmann, June 2026) had warned that the old exemption from filing Form 10F where the TRC contained all particulars was gone; Form 41 is now mandatory in every case."
+     ]
+    },
+    {
+     "h": "5. Principal Purpose Test and the MLI",
+     "p": [
+      "The Principal Purpose Test denies a treaty benefit where obtaining it was one of the principal purposes of an arrangement, unless granting it is in line with the object of the treaty. It reaches India's treaties through the MLI for covered agreements and through bilateral protocols. In 2026 the Sri Lanka protocol (in force 19 Jun 2026; India applies it from fiscal years beginning on or after 1 Apr 2027) and the Mauritius protocol inserting Article 27B (in force 10 Aug 2026, applying from that date) were notified under s.159(1).",
+      "PPT and GAAR overlap but differ: GAAR in Chapter XI has a ₹3 crore tax-benefit threshold, needs an approving panel and applies through s.159(6); PPT is a treaty test applied by the officer. Check both for any holding-company or conduit structure."
+     ]
+    },
+    {
+     "h": "6. Interaction with other sections and practical risk",
+     "p": [
+      "Section 159 works with s.9 (source rules, including indirect transfers), the withholding provisions on payments to non-residents, s.160 (unilateral relief where there is no treaty) and the foreign tax credit rules for residents who claim credit under a treaty. Residents claim treaty credit by filing the prescribed statement before the return due date; the ITAT has treated late filing as directory (see the 30 Dec 2026 update).",
+      "<b>Practical risk.</b> For a payer: collect the TRC and Form 41 or 41A before applying a treaty rate, and keep the substance annexures. For an investor: test structures against Tiger Global, GAAR and the PPT, especially Mauritius and Singapore holding companies. For pending 1961-Act cases: file any missing Rule 75 documents within the time allowed."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can a non-resident claim treaty relief under s.159?",
+    "steps": [
+     {
+      "label": "Is there a treaty with that country or territory, notified under s.159(1) or (2) and not rescinded?",
+      "ref": "s.159(1), (2) · Notfn 165/2026 (Montenegro)",
+      "fail": "No notified treaty → tax under the Act; unilateral relief under s.160 only for residents"
+     },
+     {
+      "label": "Is the claimant a resident of that country, with a TRC from its Government?",
+      "ref": "s.159(8)",
+      "fail": "No TRC → relief not available"
+     },
+     {
+      "label": "Has Form 41 (or Form 41A for pre-1 Apr 2017 investments) been filed with the annexures?",
+      "ref": "Rule 75 (subst. 4 Dec 2026)",
+      "fail": "Documents missing → claim denied until filed"
+     },
+     {
+      "label": "Is the treaty provision more beneficial than the Act?",
+      "ref": "s.159(4), (5)",
+      "fail": "Act more beneficial → apply the Act"
+     },
+     {
+      "label": "Does the arrangement pass PPT, LOB and GAAR?",
+      "ref": "s.159(6) · Chapter XI · Art. 27B (Mauritius) · Tiger Global",
+      "fail": "Principal purpose is the tax benefit → treaty benefit denied"
+     }
+    ],
+    "end": "Treaty rate or exemption applies; officer accepts residence unless Commissioner-approved reasons justify further enquiry"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Treaty relief: leading rulings and the 2026 changes",
+     "events": [
+      {
+       "date": "7 Oct 2003",
+       "label": "SC, Azadi Bachao Andolan: TRC and Circular 789 upheld; treaty shopping not illegal by itself",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2017",
+       "label": "GAAR in force; Mauritius and Singapore grandfathering cut-off",
+       "tone": "key"
+      },
+      {
+       "date": "2 Mar 2021",
+       "label": "SC, Engineering Analysis: software payments not royalty under treaties",
+       "tone": "good"
+      },
+      {
+       "date": "19 Oct 2023",
+       "label": "SC, Nestle SA: MFN clause needs a s.90(1) notification",
+       "tone": "bad"
+      },
+      {
+       "date": "24 Nov 2025",
+       "label": "SC, Manthan Software: treaty rate prevails over the no-PAN rate",
+       "tone": "good"
+      },
+      {
+       "date": "15 Jan 2026",
+       "label": "SC, Tiger Global: TRC not conclusive; GAAR applied to a pre-2017 investment exit",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force: ss.90 and 90A become s.159",
+       "tone": "key"
+      },
+      {
+       "date": "16 Jul 2026",
+       "label": "Notification 88/2026: India–Sri Lanka PPT protocol",
+       "tone": "warn"
+      },
+      {
+       "date": "13 Oct 2026",
+       "label": "S.O. 5611(E): India–Mauritius protocol with Article 27B (PPT)",
+       "tone": "warn"
+      },
+      {
+       "date": "4 Dec 2026",
+       "label": "Rule 75 substituted: Form 41 and new Form 41A; Commissioner approval for further enquiry",
+       "tone": "key"
+      },
+      {
+       "date": "8 Dec 2026",
+       "label": "Notification 165/2026: India–Montenegro DTAA notification rescinded",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Statute or rule"
+      ],
+      [
+       "good",
+       "Pro-taxpayer"
+      ],
+      [
+       "bad",
+       "Pro-Revenue"
+      ],
+      [
+       "warn",
+       "Treaty change"
+      ]
+     ]
+    },
+    {
+     "type": "matrix",
+     "title": "What Rule 75 asks for, by type of claim (from 4 Dec 2026)",
+     "cols": [
+      "Form 41 (other claims)",
+      "Form 41A (pre-1 Apr 2017 investments)"
+     ],
+     "rows": [
+      {
+       "label": "Copy of TRC",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Particulars: status, TIN, residence period, address",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Substance annexures (management, bank, staff, rationale)",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Proof of date of investment",
+       "v": [
+        "no",
+        "yes"
+       ]
+      },
+      {
+       "label": "Further enquiry needs written reasons and Commissioner approval",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      }
+     ],
+     "note": "Based on reports of Notification 161/2026 (G.S.R. 1032(E)); check the notified forms for the exact annexures."
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.90(1)",
+     "new": "s.159(1), (3)",
+     "note": "Power to enter into treaties and their purposes, including the 2020 wording against non-taxation and treaty shopping."
+    },
+    {
+     "old": "s.90A(1)",
+     "new": "s.159(2)",
+     "note": "Agreements between specified associations (for example, India–Taiwan) adopted by notification."
+    },
+    {
+     "old": "s.90(2)",
+     "new": "s.159(4)",
+     "note": "Act applies only to the extent more beneficial."
+    },
+    {
+     "old": "s.90(2A)",
+     "new": "s.159(6)",
+     "note": "GAAR (Chapter X-A of 1961, now Chapter XI) applies even if not beneficial."
+    },
+    {
+     "old": "s.90 Explanation 1",
+     "new": "s.159(5)",
+     "note": "Higher rate for foreign companies not less favourable treatment."
+    },
+    {
+     "old": "s.90(3) and Explanation 3",
+     "new": "s.159(7)",
+     "note": "Undefined treaty terms: Act meaning, then notified meaning, then other central tax laws."
+    },
+    {
+     "old": "s.90(4), (5) · Rule 21AB · Form 10F",
+     "new": "s.159(8) · Rule 75 · Forms 41 / 41A",
+     "note": "TRC plus prescribed documents; Form 41A is new for pre-2017 investment exits."
+    },
+    {
+     "old": "s.90A Explanation",
+     "new": "s.159(9)",
+     "note": "Definitions of specified association and specified territory."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 75, Income-tax Rules 2026 (subst. 4 Dec 2026)",
+     "title": "Documents for treaty relief",
+     "gist": "TRC plus Form 41, or Form 41A for gains on pre-1 April 2017 investments; officer to accept residence once filed; further enquiry needs written reasons and Commissioner approval."
+    },
+    {
+     "ref": "Forms 42 and 43",
+     "title": "TRC for Indian residents",
+     "gist": "Application by a resident for a certificate of residence (Form 42) and the certificate (Form 43), the successors of Forms 10FA and 10FB."
+    },
+    {
+     "ref": "Notification 162/2026",
+     "title": "Removal of difficulties — pending 1961-Act cases",
+     "gist": "Pending s.90 claims for AY 2026-27 and earlier verified under the new Rule 75; time to be given for missing documents."
+    },
+    {
+     "ref": "Chapter XI (GAAR)",
+     "title": "General anti-avoidance rule",
+     "gist": "Applies over treaty benefits through s.159(6); arrangements whose main purpose is a tax benefit."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Notification 165/2026 (S.O. 6663(E))",
+     "date": "8 Dec 2026",
+     "gist": "India–Montenegro DTAA notification of 2009 rescinded under s.159(1); prior actions saved.",
+     "url": "https://studycafe.in/cbdt-rescinds-2009-notification-notifying-india-montenegro-dtaa-effective-december-2026-428010.html"
+    },
+    {
+     "ref": "Notifications 161/2026 and 162/2026 (G.S.R. 1032(E))",
+     "date": "4 Dec 2026",
+     "gist": "Rule 75 substituted with Form 41 and new Form 41A; removal-of-difficulties order for pending 1961-Act treaty claims.",
+     "url": "https://www.corplawupdates.in/updates/cbdt-notification-161-2026-rule-75-dtaa-form-41a"
+    },
+    {
+     "ref": "S.O. 5611(E)",
+     "date": "13 Oct 2026",
+     "gist": "India–Mauritius protocol (signed 7 Mar 2024) notified under s.159(1): new preamble and Article 27B (PPT); in force from 10 Aug 2026.",
+     "url": "https://a2ztaxcorp.net/india-mauritius-dtaa-amended-government-notifies-principal-purpose-test-to-prevent-treaty-shopping-and-tax-avoidance/"
+    },
+    {
+     "ref": "Notification 88/2026",
+     "date": "16 Jul 2026",
+     "gist": "India–Sri Lanka protocol (signed 16 Dec 2024) with PPT; in force 19 Jun 2026; applies in India from fiscal years beginning on or after 1 Apr 2027.",
+     "url": "https://a2ztaxcorp.net/india-sri-lanka-protocol-to-strengthen-double-taxation-avoidance-agreement-comes-into-force/"
+    },
+    {
+     "ref": "Circular 3/2022 (1961 Act)",
+     "date": "3 Feb 2022",
+     "gist": "CBDT view that an MFN clause applies only after a notification under s.90(1); later upheld in Nestle SA."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Authority for Advance Rulings (Income Tax) v. Tiger Global International II Holdings",
+     "court": "Supreme Court (Pardiwala and Mahadevan JJ.)",
+     "date": "15.01.2026",
+     "cite": "Civil Appeal Nos. 262–264 of 2026",
+     "held": "1961 Act, carried over. TRC not conclusive; Mauritius grandfathering covers only direct transfers; prima facie avoidance; GAAR applies to post-2017 benefits on older investments; AAR rightly rejected the applications.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. Manthan Software Services Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "24.11.2025",
+     "cite": "SLP (C) No. 21435/2023",
+     "held": "1961 Act, carried over. Revenue's challenge dismissed; tax on payments to treaty residents capped at the treaty rate even without a PAN. Check whether the order is a reasoned precedent.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Colorcon Asia Pvt. Ltd. (DDT under India–UK DTAA)",
+     "court": "Bombay HC",
+     "date": "2025",
+     "cite": "TS-1623-HC-2025 (Bom)",
+     "held": "1961 Act, carried over. Dividend distribution tax on dividends to a UK shareholder limited to the 10% treaty rate; ITAT Special Bench in Total Oil not followed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Assessing Officer v. Nestle SA",
+     "court": "Supreme Court",
+     "date": "19.10.2023",
+     "cite": "[2023] 155 taxmann.com 384 (SC)",
+     "held": "1961 Act, carried over. An MFN clause needs a separate s.90(1) notification; the third state must be an OECD member when it signs its treaty with India.",
+     "status": "Binding"
+    },
+    {
+     "name": "Engineering Analysis Centre of Excellence Pvt. Ltd. v. CIT",
+     "court": "Supreme Court",
+     "date": "02.03.2021",
+     "cite": "(2021) 432 ITR 471",
+     "held": "1961 Act, carried over. Software licence payments are not royalty under the treaties; retrospective domestic widening does not alter treaty terms.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. P.V.A.L. Kulandagan Chettiar",
+     "court": "Supreme Court",
+     "date": "2004",
+     "cite": "(2004) 267 ITR 654",
+     "held": "1961 Act, carried over. Where a treaty allocates taxing rights to the other state, India cannot tax that income. Later read with the s.90(3) notification on 'may be taxed' (verify current position).",
+     "status": "Related"
+    },
+    {
+     "name": "Union of India v. Azadi Bachao Andolan",
+     "court": "Supreme Court",
+     "date": "07.10.2003",
+     "cite": "(2003) 263 ITR 706",
+     "held": "1961 Act, carried over. Circular 789 on TRCs upheld; treaty shopping not illegal by itself. Now to be read with GAAR and Tiger Global.",
+     "status": "Binding"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 41 (ex-Form 10F)",
+     "use": "Particulars and substance annexures filed by a non-resident with the TRC for treaty relief (other than pre-2017 investment exits)."
+    },
+    {
+     "form": "Form 41A (new, 4 Dec 2026)",
+     "use": "Treaty claim on gains from transfer of investments made before 1 April 2017, with proof of investment date."
+    },
+    {
+     "form": "Form 42 (ex-Form 10FA)",
+     "use": "Application by an Indian resident for a certificate of residence."
+    },
+    {
+     "form": "Form 43 (ex-Form 10FB)",
+     "use": "Certificate of residence issued to an Indian resident."
+    }
+   ],
+   "articles": [
+    {
+     "title": "[Opinion] Old vs. New Tax Rules – The Mandatory Filing of Form 41 for DTAA Benefits",
+     "author": "Manish Harchandani",
+     "source": "Taxmann",
+     "date": "3 Jun 2026",
+     "url": "https://www.taxmann.com/post/blog/opinion-old-vs-new-tax-rules-the-mandatory-filing-of-form-41-for-dtaa-benefits/",
+     "gist": "Argues that s.159(8) makes Form 41 a strict precondition even where the TRC has all particulars, as the old Rule 21AB(2) relaxation was not carried over."
+    },
+    {
+     "title": "Supreme Court Ruling on Tiger Global Tax Treaty Eligibility and Indirect Share Transfers",
+     "author": "Barbara Voskamp and Victor Sanlorien Cobo",
+     "source": "DLA Piper",
+     "date": "4 Feb 2026",
+     "url": "https://www.dlapiper.com/en/insights/publications/2026/02/supreme-court-ruling-on-tiger-global-tax-treaty-eligibility-and-indirect-share-transfers",
+     "gist": "Explains why a TRC is now necessary but not conclusive and what investors should review in governance and substance."
+    },
+    {
+     "title": "What did the Supreme Court hold on Tiger Global?",
+     "author": "Shalom Gauri",
+     "source": "Supreme Court Observer",
+     "date": "26 Feb 2026",
+     "url": "https://www.scobserver.in/journal/what-did-the-supreme-court-hold-on-tiger-global/",
+     "gist": "Summarises the holdings on conduits, substance over form and the limits of grandfathering for indirect transfers."
+    },
+    {
+     "title": "Bombay High Court Resolves The DDT-DTAA Controversy",
+     "author": "Siddhesh Khandalkar, Shubham Sankhala and Isha Chauhan",
+     "source": "Lakshmikumaran & Sridharan",
+     "date": "22 Jan 2026",
+     "url": "https://lkslaw.com/insights/articles/bombay-high-court-resolves-the-ddt-dtaa-controversy-treaty-rate-held-applicable-notwithstanding-domestic-levy-mechanism",
+     "gist": "Discusses Colorcon and the High Court's departure from the ITAT Special Bench on treaty rates for DDT."
+    },
+    {
+     "title": "CBDT Revises DTAA Documentation Rules, Substitutes Form 41 and Introduces Form 41A",
+     "author": "editorial",
+     "source": "TaxGuru",
+     "date": "4 Dec 2026",
+     "url": "https://taxguru.in/income-tax/cbdt-revises-dtaa-documentation-rules-substitutes-form-41-introduces-form-41a.html",
+     "gist": "Describes the new Rule 75, the contents of Forms 41 and 41A and the Commissioner-approval safeguard."
+    }
+   ],
+   "checklist": [
+    "Confirm the treaty and any protocol are notified under s.159(1) and not rescinded (Montenegro, Dec 2026).",
+    "Obtain a valid TRC covering the tax year and file Form 41, or Form 41A for pre-1 April 2017 investment exits.",
+    "Keep the substance documents behind the Form 41 annexures: board minutes, bank accounts, staff, foreign returns.",
+    "Compare the treaty and the Act head by head and apply whichever is more beneficial (s.159(4)).",
+    "Test holding and conduit structures against GAAR (s.159(6)), the PPT (Mauritius Article 27B, Sri Lanka) and Tiger Global.",
+    "Do not rely on an MFN clause without a notification (Nestle SA).",
+    "For pending 1961-Act assessments, file missing Rule 75 documents within the time allowed under Notification 162/2026.",
+    "If the officer wants to go beyond the documents, ask for the written reasons and the Commissioner's approval."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 159, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-159-85"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "t": "EY — Supreme Court rules on tax treaty eligibility (Tiger Global)",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2026/01/supreme-court-of-india-rules-on-tax-treaty-eligibility-and-taxation-of-an-indirect-transfer-of-shares"
+    },
+    {
+     "t": "TaxGuru — Rule 75, Forms 41 and 41A",
+     "url": "https://taxguru.in/income-tax/cbdt-revises-dtaa-documentation-rules-substitutes-form-41-introduces-form-41a.html"
+    },
+    {
+     "t": "A2Z Taxcorp — India–Mauritius protocol notified",
+     "url": "https://a2ztaxcorp.net/india-mauritius-dtaa-amended-government-notifies-principal-purpose-test-to-prevent-treaty-shopping-and-tax-avoidance/"
+    },
+    {
+     "t": "Taxmann — Nestle SA (MFN clause)",
+     "url": "https://taxmann.com/post/blog/notification-is-needed-to-apply-mfn-clause-no-benefit-if-country-joins-oecd-post-signing-of-first-treaty-sc"
+    }
+   ]
   }
  ],
  "updates": [
@@ -38764,11 +39816,30 @@
      "url": "https://blog.saginfotech.com/cbdt-notifies-form-166-filing-guidelines-reporting-financial-institutions-section-508-it-act-2025"
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "act": "GST",
+   "items": [
+    {
+     "t": "GSTAT Mumbai (Boulevard 3 & 4 Co-operative Housing Society Ltd., APL/19/MMB/2026, order 23 Dec 2026): ₹2.74 crore demand on members' maintenance contributions set aside; supply between society and members not established (relying on the Kerala HC ruling on s.7(1)(aa)); the ₹7,500 exemption read as applying to the first ₹7,500 per member per month, with GST only on the excess, not following Circular 109/28/2019-GST; electricity and water at actual cost excluded.",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-housing-society-maintenance-gstat-mumbai-quashes-rs-2-74-crore-demand.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "act": "IT",
+   "items": [
+    {
+     "t": "FAST-DS 2026 (foreign assets disclosure scheme for small taxpayers, Finance Act, 2026; rules in Notification 114/2026): the window for filing the Form 1 declaration closes today, 31 Dec 2026; no extension had been announced as of this morning, and CBDT's supplementary FAQs (20 Nov 2026) are reported to rule one out — check the e-filing portal.",
+     "url": "https://www.pgaca.in/blogs/fast-ds-2026-foreign-assets-disclosure-cbdt-supplementary-faqs"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "132",
    "140",
    "155",
    "161",
@@ -38776,7 +39847,6 @@
    "171"
   ],
   "IT": [
-   "159",
    "160",
    "161",
    "162",
