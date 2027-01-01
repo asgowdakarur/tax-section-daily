@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-31",
+ "lastUpdated": "2027-01-01",
  "entries": [
   {
    "id": "gst-16",
@@ -38726,6 +38726,935 @@
      "url": "https://taxmann.com/post/blog/notification-is-needed-to-apply-mfn-clause-no-benefit-if-country-joins-oecd-post-signing-of-first-treaty-sc"
     }
    ]
+  },
+  {
+   "id": "gst-140",
+   "date": "2027-01-01",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "140",
+   "title": "Transitional arrangements for input tax credit",
+   "chapter": "Chapter XX — Transitional Provisions",
+   "tags": [
+    "Transitional credit",
+    "TRAN-1",
+    "TRAN-2",
+    "CENVAT carry-forward",
+    "Rule 117",
+    "Filco (SC)",
+    "Vested right",
+    "Retrospective amendment",
+    "Capital goods",
+    "Refund of transitional credit"
+   ],
+   "summary": "Section 140 carried pre-GST credits into the GST electronic credit ledger on the appointed day, 1 July 2017: CENVAT credit shown in the last excise or service tax return (s.140(1)), unavailed credit on capital goods (s.140(2)), duty on stock held by persons who could not take CENVAT credit earlier (s.140(3), (4), (6)), duty on goods and services in transit (s.140(5)), ISD and centralised-registration credit (s.140(7), (8)) and reversed input-service credit (s.140(9)). The claim had to be made in Form GST TRAN-1 under Rule 117. Parliament first added 'eligible duties' and the cess exclusion (CGST (Amendment) Act, 2018) and then, through the Finance Act, 2020, inserted 'within such time and in such manner as may be prescribed', both with effect from 1 July 2017. After years of writ litigation over portal failures, the Supreme Court in Filco Trade Centre (22 Jul 2022) ordered a one-time window in late 2022. Courts still decide residual disputes: in 2026 the Bombay, Calcutta and Delhi High Courts held that a wrong column, a wrong table or a portal defect cannot defeat a credit that is otherwise admissible, while refund of transitional credit remains contested.",
+   "glance": [
+    {
+     "k": "Who",
+     "v": "Registered persons other than composition taxpayers (s.10); separate limbs for manufacturers, service providers, dealers, importers, depots, ISDs and centralised registrants"
+    },
+    {
+     "k": "What carries over",
+     "v": "CENVAT credit in the last pre-GST return, unavailed capital goods credit, duty on stock, duty on goods and services in transit, and reversed input-service credit"
+    },
+    {
+     "k": "Bars in s.140(1)",
+     "v": "Credit not admissible as ITC under GST; returns for the six months before 1 July 2017 not filed; goods cleared under notified exemptions"
+    },
+    {
+     "k": "Time limit",
+     "v": "TRAN-1 by 27 Dec 2017 (as extended); Finance Act, 2020 made the prescribed time part of the section retrospectively; one-time Filco window in Oct–Nov 2022"
+    },
+    {
+     "k": "Excluded",
+     "v": "Cesses not listed in Explanations 1 and 2 (education cess, SHE cess, KKC) and cess levied as additional customs duty (Explanation 3)"
+    },
+    {
+     "k": "Recovery",
+     "v": "Wrongly transitioned credit is recovered under ss.73/74 with interest; GSTAT Thane (Jul 2026) barred reopening undisputed credit under s.74"
+    }
+   ],
+   "text": [
+    {
+     "sub": "140(1)",
+     "t": "[Paraphrased] A registered person, other than one opting to pay tax under section 10, is entitled to take in his electronic credit ledger the CENVAT credit of eligible duties carried forward in the return for the period ending the day before the appointed day, furnished under the existing law, within such time and in such manner as may be prescribed. Proviso: no credit (i) where it is not admissible as input tax credit under this Act; (ii) where the person has not furnished all returns required under the existing law for the six months immediately preceding the appointed date; or (iii) where it relates to goods manufactured and cleared under notified exemption notifications."
+    },
+    {
+     "sub": "140(2)",
+     "t": "[Paraphrased] A registered person (other than a composition taxpayer) may take credit of unavailed CENVAT credit on capital goods not carried forward in the return for the period before the appointed day, within the prescribed time and manner, provided the credit was admissible under the existing law and is admissible under this Act. Explanation: 'unavailed' credit is the aggregate credit entitled under the existing law less the credit already availed."
+    },
+    {
+     "sub": "140(3)",
+     "t": "[Condensed] A person who was not liable to be registered, was making exempt supplies, was a works-contract provider under notification 26/2012-ST, a first or second stage dealer, a registered importer or a depot may take credit of eligible duties on inputs held in stock and contained in semi-finished or finished goods on the appointed day, if the inputs are used for taxable supplies, he is eligible for ITC, he holds a duty-paying document issued within twelve months before the appointed day, and a service provider is not availing abatement. A proviso allows a trader without such documents to take credit at a prescribed rate if the benefit is passed on through reduced prices."
+    },
+    {
+     "sub": "140(4)",
+     "t": "[Paraphrased] A person who dealt in both taxable and exempt goods or services may take the CENVAT credit carried forward under sub-section (1) and the eligible duties on stock relating to exempt goods or services under sub-section (3)."
+    },
+    {
+     "sub": "140(5)",
+     "t": "[Paraphrased] A registered person may take credit of eligible duties and taxes on inputs or input services received on or after the appointed day where the duty or tax was paid by the supplier under the existing law, provided the invoice is recorded in the books within thirty days of the appointed day (extendable by the Commissioner by thirty days for sufficient cause), and a prescribed statement is furnished."
+    },
+    {
+     "sub": "140(6)",
+     "t": "[Condensed] A person who paid tax at a fixed rate or fixed amount under the existing law may take credit of eligible duties on stock on the appointed day, subject to conditions like those in sub-section (3), including a duty-paying document issued within twelve months before the appointed day."
+    },
+    {
+     "sub": "140(7)–(9)",
+     "t": "[Condensed] (7) An Input Service Distributor may distribute credit on services received before the appointed day even if invoices arrive later. (8) A person with centralised registration may take the CENVAT credit carried forward in its return and transfer it to units with the same PAN, subject to provisos on original or revised returns. (9) Input-service credit reversed under the existing law for non-payment within three months may be reclaimed if payment is made within three months of the appointed day."
+    },
+    {
+     "sub": "140(10) and Explanations",
+     "t": "[Paraphrased] Credit under sub-sections (3), (4) and (6) is calculated in the prescribed manner. Explanations 1 and 2 list the 'eligible duties' (and, for sub-section (5), 'eligible duties and taxes', including service tax). Explanation 3 excludes any cess not specified in Explanations 1 or 2 and any cess collected as additional duty of customs under section 3(1) of the Customs Tariff Act, 1975."
+    }
+   ],
+   "textNote": "Paraphrased and condensed from the CBIC updated CGST Act and the Chhattisgarh GST department's section text. The words 'of eligible duties', Explanation 3 and the omission of clause (iv) of Explanations 1 and 2 came from the CGST (Amendment) Act, 2018 (in force 1 Feb 2019, effective 1 Jul 2017). The words 'within such time and in such manner as may be prescribed' in sub-sections (1), (2), (3), (5), (6), (7), (8) and (9) came from the Finance Act, 2020 (in force 18 May 2020, effective 1 Jul 2017). Sub-sections (3), (6) and (8) are condensed; check the full provisos in the bare Act.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a bridge, not a fresh entitlement",
+     "p": [
+      "Section 140 is the only route by which credit earned under the excise, service tax and VAT laws could move into GST. It does not create new credit: each limb requires that the credit was admissible under the old law and is admissible as ITC under the CGST Act. That double test drives most disputes, for example whether old credit on items now blocked by s.17(5) can move (the first proviso to s.140(1) says no).",
+      "Because TRAN-1 was a one-time declaration, errors in it had unusual consequences: there was no later return in which to correct them, which explains the volume of writ petitions and the courts' willingness to order reopening of the portal."
+     ]
+    },
+    {
+     "h": "2. The time limit: from Rule 117 to the 2020 amendment",
+     "p": [
+      "Rule 117 required TRAN-1 within 90 days, extended to 27 Dec 2017. Taxpayers argued that the section itself gave no time limit and that credit was a vested right, relying on the Supreme Court's MODVAT ruling in <i>Eicher Motors</i>. The Delhi HC in <i>Brand Equity Treaties</i> (5 May 2020) held the 90-day limit arbitrary and directed the portal to be opened for all; the Gujarat HC in <i>Siddharth Enterprises</i> (2019) had taken a similar view.",
+      "Parliament answered through the Finance Act, 2020, inserting 'within such time and in such manner as may be prescribed' in most limbs with effect from 1 July 2017. The amendment makes the Rule 117 deadline a statutory condition. It has not settled the fairness question where the portal itself failed, which is why the Supreme Court stepped in."
+     ]
+    },
+    {
+     "h": "3. Filco Trade Centre and the 2022 window",
+     "p": [
+      "In <i>Union of India v. Filco Trade Centre</i> (SC, 22 Jul 2022) the Supreme Court directed GSTN to open the portal so that all aggrieved registered persons could file or revise TRAN-1 and TRAN-2, whether or not they had sued, and left verification to officers. The portal was open from 1 Oct to 30 Nov 2022, and Circular 180/12/2022-GST (9 Sep 2022) set the procedure: Annexure A declaration, a copy to the jurisdictional officer within seven days, verification and an order after hearing.",
+      "After the window, the courts have generally refused fresh filings by those who did not use it, but they continue to correct errors in filings that were made, and to enforce the verification process. The Andhra Pradesh HC, for example, set aside rejections that did not follow the Supreme Court's directions (reported by Taxscan)."
+     ]
+    },
+    {
+     "h": "4. 2026 position: substance over form in TRAN-1",
+     "p": [
+      "Three 2026 High Court rulings push in the same direction. The Bombay HC in <i>Laxmi Organic Industries</i> (30 Oct 2026) quashed denial of ₹6.29 crore claimed under s.140(5) instead of s.140(1), calling unutilised credit a vested right. The Calcutta HC in <i>Sevoke Motors</i> (reported 22 Nov 2026) allowed about ₹11.78 lakh entered in Table 7(d) instead of 7(b), subject to verification. The Delhi HC in <i>Dell International Services</i> (reported 30 Nov 2026) held that a portal not operational in time cannot defeat ₹3.00 crore of credit and allowed refund of GST paid in cash, subject to adjustment.",
+      "In <i>Vision Distribution</i>, the Revenue withdrew its SLP in the Supreme Court against a Delhi HC order on cash refund where TRAN-1 was unavailable until 25 Aug 2017 (reported 1 Dec 2026). The withdrawal leaves the HC order standing but sets no precedent of the Supreme Court."
+     ]
+    },
+    {
+     "h": "5. Capital goods, cess and the limbs of s.140",
+     "p": [
+      "Under s.140(2), GSTAT Chandigarh in <i>Deltron</i> (reported 24 Oct 2026) held that transitional credit on capital goods is not limited to the 50% already taken under the CENVAT rules; it allowed CVD on capital goods imported on 27 Jun 2017 and received on 8 Jul 2017. Note the tension with s.140(5), which covers goods in transit: choose the limb carefully and, after <i>Laxmi Organic</i>, a wrong choice should not be fatal.",
+      "Explanation 3, inserted retrospectively, excludes education cess, SHE cess and Krishi Kalyan Cess. Courts have generally applied the exclusion as written. Even so, GSTAT Thane in <i>Tata Unistore</i> (31 Jul 2026) set aside a s.74 demand that reopened KKC and VAT credit, because the transitioned credit had not been disputed and no suppression was shown."
+     ]
+    },
+    {
+     "h": "6. Interaction with refund, s.73/74 and s.142",
+     "p": [
+      "Transitional credit sits in the electronic credit ledger and is used like ordinary ITC, but refund is harder. The Kerala HC in <i>AVT McCormick Ingredients</i> (2026) dismissed a writ as time-barred where the opening balance behind a refund was not proved. A Gujarat HC ruling reported on 7 Jul 2026 is said to hold that transitional VAT/CENVAT credit is not refundable under s.54(3) merely because it appears in the ledger — verify the case name and citation before relying on it.",
+      "Recovery of wrongly transitioned credit is through ss.73/74, and the limitation period runs from the annual return date for FY 2017-18. Section 142 deals with pending refunds, appeals and revisions under the old law, which are paid in cash, not credited under s.140."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "The live risks today are in verification orders and old demands: officers rejecting Filco-window claims without a hearing, demands under s.74 alleging excess transition, and refund claims resting on transitional balances. Keep the old-law returns (ER-1, ST-3, VAT returns), the duty-paying documents and the TRAN-1 and Annexure A trail together.",
+      "Where a claim was rejected for a form-filling mistake, the 2026 rulings support a writ or appeal on the ground that the credit is otherwise admissible. Where the credit was never declared in TRAN-1 or the Filco window, the chances are much lower."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Can a pre-GST credit be carried forward under s.140(1)?",
+    "steps": [
+     {
+      "label": "Is the claimant registered under GST and not a composition taxpayer?",
+      "ref": "s.140(1)",
+      "fail": "Composition taxpayers cannot transition CENVAT credit"
+     },
+     {
+      "label": "Was the credit carried forward in the last return under the existing law (ER-1/ST-3) for the period up to 30 Jun 2017?",
+      "ref": "s.140(1)",
+      "fail": "Not in the return → consider s.140(2) (capital goods) or s.140(5) (goods in transit)"
+     },
+     {
+      "label": "Is it admissible as ITC under the CGST Act (not blocked by s.17(5), not a cess under Explanation 3)?",
+      "ref": "First proviso (i); Expl. 3",
+      "fail": "Inadmissible credit cannot move"
+     },
+     {
+      "label": "Were all old-law returns for the six months before 1 Jul 2017 filed?",
+      "ref": "First proviso (ii)",
+      "fail": "Credit barred"
+     },
+     {
+      "label": "Was TRAN-1 filed by 27 Dec 2017, or in the Filco window (1 Oct–30 Nov 2022)?",
+      "ref": "Rule 117 · Filco (SC) · Circular 180/12/2022",
+      "fail": "Late claims generally refused; portal-failure cases go to the High Court"
+     },
+     {
+      "label": "Has the officer verified the claim after a hearing?",
+      "ref": "Circular 180/12/2022",
+      "fail": "Rejection without hearing can be challenged; a wrong column or table is not fatal (Laxmi Organic, Sevoke Motors)"
+     }
+    ],
+    "end": "Credit is posted to the electronic credit ledger and used like ordinary ITC; wrongly transitioned credit is recoverable under ss.73/74"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Transitional credit: key dates",
+     "events": [
+      {
+       "date": "1 Jul 2017",
+       "label": "Appointed day; s.140 in force",
+       "tone": "key"
+      },
+      {
+       "date": "27 Dec 2017",
+       "label": "Extended last date for TRAN-1 under Rule 117",
+       "tone": "warn"
+      },
+      {
+       "date": "1 Feb 2019",
+       "label": "CGST (Amendment) Act, 2018 in force: 'eligible duties' and cess exclusion, retrospective",
+       "tone": "bad"
+      },
+      {
+       "date": "5 May 2020",
+       "label": "Delhi HC, Brand Equity Treaties: 90-day limit arbitrary",
+       "tone": "good"
+      },
+      {
+       "date": "18 May 2020",
+       "label": "Finance Act, 2020 amendment in force: 'within such time' retrospective from 1 Jul 2017",
+       "tone": "bad"
+      },
+      {
+       "date": "22 Jul 2022",
+       "label": "SC, Filco Trade Centre: portal to be reopened for all",
+       "tone": "good"
+      },
+      {
+       "date": "1 Oct–30 Nov 2022",
+       "label": "One-time window for TRAN-1 and TRAN-2 (Circular 180/12/2022)",
+       "tone": "key"
+      },
+      {
+       "date": "30 Oct 2026",
+       "label": "Bombay HC, Laxmi Organic: wrong sub-section in TRAN-1 not fatal",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For taxpayers"
+      ],
+      [
+       "bad",
+       "For Revenue"
+      ],
+      [
+       "warn",
+       "Deadline"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Transitional credit at stake in rulings reported in 2026",
+     "unit": "₹ crore",
+     "data": [
+      {
+       "label": "Laxmi Organic (Bom HC)",
+       "value": 6.29
+      },
+      {
+       "label": "Vision Distribution (Del HC; ITC)",
+       "value": 3.13
+      },
+      {
+       "label": "Dell International (Del HC)",
+       "value": 3
+      },
+      {
+       "label": "Sevoke Motors (Cal HC)",
+       "value": 0.12
+      },
+      {
+       "label": "Deltron (GSTAT Chd)",
+       "value": 0.03
+      }
+     ],
+     "note": "Amounts as reported by LiveLaw, TaxGuru and Taxscan: ₹6.29 crore; about ₹3.13 crore; ₹3,00,46,015; about ₹11.78 lakh; ₹2,90,845. Rounded to two decimals."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 117, CGST Rules",
+     "title": "Transitional credit under s.140 — Form GST TRAN-1",
+     "gist": "Declaration of credit in TRAN-1 within 90 days of the appointed day (extended to 27 Dec 2017); sub-rule (1A) allowed later filing where technical glitches were recognised by the GST Council's IT Grievance Redressal Committee."
+    },
+    {
+     "ref": "Rule 117(4), CGST Rules",
+     "title": "Credit without duty-paying documents — TRAN-2",
+     "gist": "Traders claiming deemed credit on stock under the proviso to s.140(3) file TRAN-2 for the tax periods concerned."
+    },
+    {
+     "ref": "Rules 118–120A, CGST Rules",
+     "title": "Related declarations and revision",
+     "gist": "Declarations for goods with job workers and agents and goods sent on approval (ss.141–142), and a one-time revision of TRAN-1 under Rule 120A."
+    },
+    {
+     "ref": "Circular 180/12/2022-GST",
+     "title": "Procedure for the Filco window",
+     "gist": "One consolidated TRAN-2, Annexure A declaration, copy to the officer within seven days, verification and order after hearing; no fresh claim where an appeal is pending."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Circular 180/12/2022-GST",
+     "date": "9 Sep 2022",
+     "gist": "Guidelines for filing or revising TRAN-1 and TRAN-2 in the window ordered by the Supreme Court in Filco Trade Centre.",
+     "url": "https://ey.com/content/dam/ey-unified-site/ey-com/en-in/technical/alerts-hub/documents/cbic-issues-guidelines-for-claim-of-transitional-credit-pursuant-to-sc-ruling.pdf"
+    },
+    {
+     "ref": "Finance Act, 2020 (No. 12 of 2020)",
+     "date": "18 May 2020 (in force)",
+     "gist": "Inserted 'within such time and in such manner as may be prescribed' in s.140, effective 1 Jul 2017."
+    },
+    {
+     "ref": "CGST (Amendment) Act, 2018 (No. 31 of 2018)",
+     "date": "1 Feb 2019 (in force)",
+     "gist": "Inserted 'of eligible duties' in s.140(1) and Explanation 3 excluding cesses, effective 1 Jul 2017."
+    }
+   ],
+   "cases": [
+    {
+     "name": "Commissioner, State GST v. Vision Distribution Pvt. Ltd.",
+     "court": "Supreme Court (SLP withdrawn)",
+     "date": "Reported 1 Dec 2026",
+     "cite": "SLP withdrawn on the ASG's instructions; Delhi HC order under challenge",
+     "held": "Revenue withdrew its challenge to a Delhi HC order allowing refund of about ₹1.37 crore paid in cash because TRAN-1 was unavailable until 25 Aug 2017, although about ₹3.13 crore credit was carried forward under s.140.",
+     "status": "Related"
+    },
+    {
+     "name": "Dell International Services India Pvt. Ltd. v. Union of India",
+     "court": "Delhi HC",
+     "date": "Reported 30 Nov 2026",
+     "cite": "Taxscan report; verify case number",
+     "held": "Transitional credit of ₹3,00,46,015 under s.140 cannot be lost because TRAN-1 was not operational on the portal in time; refund of GST paid in cash allowed, subject to adjustment against the credit.",
+     "status": "Binding"
+    },
+    {
+     "name": "Sevoke Motors v. State of West Bengal",
+     "court": "Calcutta HC (Hiranmay Bhattacharyya J.)",
+     "date": "Reported 22 Nov 2026",
+     "cite": "2026 taxguru.in 19287",
+     "held": "Eligible transitional credit of about ₹11.78 lakh cannot be denied because it was entered in Table 7(d) instead of 7(b) of TRAN-1; subject to verification; follows Das Auto Centre (Cal HC, Dec 2021).",
+     "status": "Binding"
+    },
+    {
+     "name": "Laxmi Organic Industries Ltd. v. Union of India",
+     "court": "Bombay HC (M.S. Karnik and Sandesh D. Patil JJ.)",
+     "date": "30 Oct 2026",
+     "cite": "WP 5508 of 2024; 2026 LLBiz HC(BOM) 645",
+     "held": "Denial of ₹6.29 crore claimed under s.140(5) instead of s.140(1) quashed; a wrong column cannot defeat otherwise admissible credit, which is a vested right; follows Heritage Lifestyles.",
+     "status": "Binding"
+    },
+    {
+     "name": "Deltron v. Commissioner, CGST Ludhiana",
+     "court": "GSTAT, Chandigarh State Bench",
+     "date": "Reported 24 Oct 2026",
+     "cite": "2026 taxguru.in 16730",
+     "held": "Section 140(2) does not confine capital goods credit to cases where 50% was already availed; ₹2,90,845 CVD on capital goods imported 27 Jun 2017 and received 8 Jul 2017 allowed.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Tata Unistore Ltd. v. Commissioner CGST, Navi Mumbai",
+     "court": "GSTAT Thane",
+     "date": "31 Jul 2026",
+     "cite": "2026 Taxo.online 2189",
+     "held": "Section 74 cannot be used to reopen undisputed pre-GST CENVAT credit transitioned through TRAN-1; denial of KKC and VAT credit and the 100% penalty set aside.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "AVT McCormick Ingredients Pvt. Ltd. v. Union of India",
+     "court": "Kerala HC",
+     "date": "2026",
+     "cite": "2026 (8) TMI 1388",
+     "held": "Refund resting on a transitional opening balance denied where the balance was not proved; writ dismissed as time-barred.",
+     "status": "Binding"
+    },
+    {
+     "name": "Union of India v. Filco Trade Centre Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "22 Jul 2022",
+     "cite": "SLP (C) arising from Filco and connected matters",
+     "held": "GSTN directed to open the portal for filing or revising TRAN-1 and TRAN-2 for all aggrieved registered persons; officers to verify and pass orders.",
+     "status": "Binding"
+    },
+    {
+     "name": "Brand Equity Treaties Ltd. v. Union of India",
+     "court": "Delhi HC",
+     "date": "5 May 2020",
+     "cite": "Delhi HC; verify citation",
+     "held": "The 90-day limit in Rule 117 was arbitrary for a vested credit; all taxpayers allowed to file TRAN-1. Effectively superseded by the 2020 retrospective amendment and Filco.",
+     "status": "Overridden"
+    },
+    {
+     "name": "Siddharth Enterprises v. Nodal Officer",
+     "court": "Gujarat HC",
+     "date": "2019",
+     "cite": "verify citation",
+     "held": "Rule 117 time limit treated as procedural and not fatal to a substantive right to transitional credit.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GST TRAN-1",
+     "use": "Declaration of transitional credit under s.140(1)–(9) and stock details (Rule 117)."
+    },
+    {
+     "form": "GST TRAN-2",
+     "use": "Deemed credit on stock without duty-paying documents under the proviso to s.140(3) (Rule 117(4))."
+    },
+    {
+     "form": "Annexure A (Circular 180/12/2022)",
+     "use": "Declaration uploaded when filing or revising TRAN-1/TRAN-2 in the Filco window."
+    },
+    {
+     "form": "ER-1 / ST-3 / VAT returns (old law)",
+     "use": "Source of the closing CENVAT or VAT balance that s.140(1) allows to be carried forward."
+    }
+   ],
+   "articles": [
+    {
+     "title": "GST credit is a vested right, cannot be denied for mentioning wrong column in TRAN-1 form: Bombay High Court",
+     "author": "Rajnandini Dutta",
+     "source": "LiveLaw Biz",
+     "date": "9 Nov 2026",
+     "url": "https://www.livelawbiz.com/gst/high-court/gst-credit-is-a-vested-right-cannot-be-denied-for-mentioning-wrong-column-in-tran-1-form-bombay-high-court-557897",
+     "gist": "Reports the Laxmi Organic ruling and the court's reliance on Heritage Lifestyles to treat unutilised credit as vested."
+    },
+    {
+     "title": "Wrong GST TRAN-1 Table Cannot Deny ₹11.78 Lakh Transitional ITC: Calcutta HC",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "22 Nov 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/wrong-gst-tran-1-table-cannot-deny-rs-11-78-lakh-transitional-itc-calcutta-hc.html",
+     "gist": "Explains the Sevoke Motors facts and how the court applied Das Auto Centre to a table error."
+    },
+    {
+     "title": "GST transitional credit cannot be denied due to delay in operationalisation of Form GST TRAN-1 on portal: Delhi HC",
+     "author": "Kavi Priya",
+     "source": "Taxscan",
+     "date": "30 Nov 2026",
+     "url": "https://www.taxscan.in/gst/gst-transitional-credit-cannot-be-denied-due-to-delay-in-operationalisation-of-form-gst-tran-1-on-portal-delhi-hc-read-order",
+     "gist": "Covers the Dell ruling, including refund of cash paid while the credit could not be used."
+    },
+    {
+     "title": "GST Refund Due to Transitional ITC Portal Failure: Revenue Withdraws SLP Before Supreme Court",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "1 Dec 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gst-refund-due-transitional-itc-portal-failure-revenue-withdraws-slp.html",
+     "gist": "Notes that the Revenue abandoned its challenge in Vision Distribution, leaving the Delhi HC refund order in place."
+    },
+    {
+     "title": "Transitional Credit and Refund under GST — When the Credit Exists but the Refund Still Fails",
+     "author": "Raj Jaggi",
+     "source": "TaxTMI",
+     "date": "26 Aug 2026",
+     "url": "https://www.taxtmi.com/article/detailed?id=17284",
+     "gist": "Uses the Kerala HC's AVT McCormick ruling to show how proof of the opening balance and delay can sink a refund of transitional credit."
+    }
+   ],
+   "checklist": [
+    "Reconcile the TRAN-1 figures with the closing balances in the last ER-1, ST-3 and VAT returns, and keep those returns on file.",
+    "Check each claim against the right limb of s.140 (sub-sections (1), (2), (3), (5)) and record why it fits.",
+    "Confirm no cess (education, SHE, KKC) or s.17(5)-blocked credit was transitioned (Explanation 3; first proviso (i)).",
+    "For Filco-window claims, keep the Annexure A, the acknowledgement of the copy sent to the officer and any verification order.",
+    "If credit was rejected for a wrong column, table or portal defect, consider a writ or appeal relying on Laxmi Organic, Sevoke Motors and Dell.",
+    "For s.73/74 notices on transitioned credit, test limitation and whether suppression is really alleged (Tata Unistore).",
+    "Do not build a refund claim on a transitional balance without documentary proof of the opening balance (AVT McCormick).",
+    "Watch for any Supreme Court appeal in the 2026 High Court rulings before relying on them outside their states."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — CGST Act updated (section 140 and amendment footnotes)",
+     "url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-01082021.pdf"
+    },
+    {
+     "t": "CBIC — GST entities portal",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "Chhattisgarh Commercial Tax (GST) — Section 140 text",
+     "url": "https://www.cggst.com/uploads/document/1755082869-section-140.pdf"
+    },
+    {
+     "t": "EY — CBIC guidelines for transitional credit after the SC ruling (Circular 180/12/2022)",
+     "url": "https://ey.com/content/dam/ey-unified-site/ey-com/en-in/technical/alerts-hub/documents/cbic-issues-guidelines-for-claim-of-transitional-credit-pursuant-to-sc-ruling.pdf"
+    },
+    {
+     "t": "LiveLaw Biz — Laxmi Organic (Bombay HC)",
+     "url": "https://www.livelawbiz.com/gst/high-court/gst-credit-is-a-vested-right-cannot-be-denied-for-mentioning-wrong-column-in-tran-1-form-bombay-high-court-557897"
+    },
+    {
+     "t": "TaxGuru — Deltron (GSTAT Chandigarh)",
+     "url": "https://taxguru.in/goods-and-service-tax/capital-goods-received-gst-eligible-transitional-credit-gstat-chandigarh.html"
+    },
+    {
+     "t": "Taxo — Tata Unistore (GSTAT Thane)",
+     "url": "https://taxo.online/latest-news/03-08-2026-gst-authorities-cannot-revisit-undisputed-pre-gst-credits-through-section-74-proceedings-gstat-thane/"
+    },
+    {
+     "t": "Taxscan — Andhra Pradesh HC sets aside TRAN rejections contrary to SC directions",
+     "url": "https://www.taxscan.in/top-stories/andhra-pradesh-hc-sets-aside-rejection-of-gst-tran-forms-contrary-to-supreme-court-directions-1436151"
+    }
+   ]
+  },
+  {
+   "id": "it-160",
+   "date": "2027-01-01",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "160",
+   "title": "Countries with which no agreement exists",
+   "chapter": "Chapter IX — Rebates and Reliefs (Part B — Double taxation relief)",
+   "old1961": "Section 91 of the Income-tax Act, 1961 (unilateral relief). Sub-sections (1) and (3) and the Explanation of s.91 are carried over as s.160(1), (2) and (3); the special relief for agricultural income taxed in Pakistan, s.91(2), does not appear in s.160 as shown on the department's page — verify in the bare Act. We found no ruling under s.160 itself yet; the case law below was decided under s.91 (and, where marked, s.90 and s.37) of the 1961 Act and is carried over on that basis.",
+   "tags": [
+    "s.91 → s.160",
+    "Unilateral relief",
+    "Foreign tax credit",
+    "No-DTAA countries",
+    "US state taxes",
+    "Form 44 (ex-Form 67)",
+    "Rule 76",
+    "Indian rate of tax",
+    "Non-resident partner"
+   ],
+   "summary": "Section 160 gives relief where income is taxed both abroad and in India and there is no treaty with that country under s.159. A person resident in India in the tax year who proves that he paid income-tax (by deduction or otherwise) in such a country on income that accrued or arose outside India, and is not deemed to accrue in India, gets a deduction from Indian tax on that doubly taxed income at the Indian rate or the foreign rate, whichever is lower (s.160(1)). A non-resident partner of a resident firm gets the same relief on his share of the firm's foreign income (s.160(2)). The rates are average effective rates defined in s.160(3). Under the 1961 Act, courts and the ITAT used s.91 to allow credit for US and Canadian state and provincial taxes that the treaties do not cover (Wipro, Karnataka HC; Tata Sons, ITAT Mumbai). The claim is made through Form 44 under Rule 76 of the Income-tax Rules, 2026, which replaced Form 67 and Rule 128.",
+   "glance": [
+    {
+     "k": "Who",
+     "v": "A person resident in India in the tax year (s.160(1)); a non-resident partner of a resident firm for his share of foreign income (s.160(2))"
+    },
+    {
+     "k": "Which income",
+     "v": "Income that accrued or arose outside India and is not deemed to accrue or arise in India, taxed in a country with no s.159 agreement"
+    },
+    {
+     "k": "Relief",
+     "v": "Deduction from Indian income-tax on the doubly taxed income at the lower of the Indian rate and the foreign rate (Indian rate if equal)"
+    },
+    {
+     "k": "Rates",
+     "v": "Average rates: Indian tax after reliefs (before this relief) ÷ total income; foreign tax actually paid after reliefs (before double taxation relief) ÷ income assessed there (s.160(3))"
+    },
+    {
+     "k": "Taxes covered",
+     "v": "'Income-tax' includes excess profits or business profits tax, whether charged by the national government or a local authority"
+    },
+    {
+     "k": "Procedure",
+     "v": "Form 44 under Rule 76 (ex-Form 67, Rule 128); accountant's verification for companies or foreign tax of ₹1 lakh or more; Form 45 after a foreign dispute is settled"
+    }
+   ],
+   "text": [
+    {
+     "sub": "160(1)",
+     "t": "[Paraphrased] If a person resident in India in any tax year proves that, in respect of his income which accrued or arose to him during that tax year outside India (and which is not deemed to accrue or arise in India), he has paid in any country with which there is no agreement under section 159 for relief or avoidance of double taxation, income-tax, by deduction or otherwise, under the law in force in that country, he shall be entitled to a deduction from the Indian income-tax payable by him of a sum calculated on such doubly taxed income at the Indian rate of tax or the rate of tax of the said country, whichever is lower, or at the Indian rate of tax if both rates are equal."
+    },
+    {
+     "sub": "160(2)",
+     "t": "[Paraphrased] If a non-resident person is assessed on his share in the income of a registered firm assessed as resident in India in any tax year, and such share includes income accruing or arising outside India during that tax year (and not deemed to accrue or arise in India) in a country with which there is no agreement under section 159, and he proves that he has paid income-tax on it by deduction or otherwise under the law of that country, he shall be entitled to a deduction from the Indian income-tax payable by him, calculated on such doubly taxed income at the lower of the Indian rate and the foreign rate, or at the Indian rate if both are equal."
+    },
+    {
+     "sub": "160(3)",
+     "t": "[Paraphrased] For this section: (a) 'income-tax', in relation to any country, includes any excess profits tax or business profits tax charged on the profits by the Government of any part of that country or a local authority in it; (b) 'Indian income-tax' means income-tax charged under this Act; (c) 'Indian rate of tax' means the rate found by dividing the Indian income-tax (after deduction of any relief due under this Act but before deduction of any relief due under this Part) by the total income; (d) 'rate of tax of the said country' means income-tax and super-tax actually paid in that country under its law, after deduction of all relief due but before deduction of relief due there in respect of double taxation, divided by the whole amount of the income as assessed in that country."
+    }
+   ],
+   "textNote": "Paraphrased from the Income Tax Department's section page for s.160 of the Income-tax Act, 2025 and the caclubindia and aubsp reproductions; the department page is a summary and directs readers to its app for the full text. Check the exact wording of s.160(3)(c) — in particular the reference to reliefs 'under this Part' or 'this Chapter' — in the bare Act. The Pakistan agricultural-income relief of 1961-Act s.91(2) is not shown in s.160.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: unilateral relief where no treaty exists",
+     "p": [
+      "India taxes residents on worldwide income, so income earned in a country without a treaty would otherwise be taxed twice. Section 160 grants relief on India's own initiative, by a deduction from Indian tax rather than an exclusion of the income. It is narrower than treaty relief: it is limited by an average-rate cap and covers only income that genuinely arises outside India.",
+      "The section is the second part of the scheme that begins with s.159. If a treaty exists, relief is claimed under the treaty; s.160 applies only where there is 'no agreement under section 159'. The 1961-Act rulings below show that this phrase was read by reference to the taxes a treaty covers, not merely to whether a treaty exists with that country."
+     ]
+    },
+    {
+     "h": "2. Each condition in s.160(1)",
+     "p": [
+      "<b>Resident in the tax year.</b> A non-resident gets relief only through s.160(2), for a share in a resident firm. <b>Income accruing outside India and not deemed to accrue in India.</b> Where the source rules in s.9 treat the income as Indian (for example, fees for technical services paid by an Indian payer), no relief is due under s.160 even if the other country also taxed it.",
+      "<b>Tax paid in that country.</b> The foreign tax must actually be paid, by deduction or otherwise; a tax merely assessed or in dispute is dealt with through Form 45 once settled. <b>Proof.</b> The claimant must prove payment, which Rule 76 turns into Form 44 with certificates and, for companies or foreign tax of ₹1 lakh or more, an accountant's verification."
+     ]
+    },
+    {
+     "h": "3. Computing the relief: two average rates",
+     "p": [
+      "The relief equals the doubly taxed income multiplied by the lower of two average rates. The Indian rate is total Indian tax (after other reliefs under the Act, before this relief) divided by total income; the foreign rate is foreign tax actually paid (after that country's reliefs, before its own double tax relief) divided by the whole income assessed there. Because both are averages, a high marginal foreign rate does not give full credit if the Indian effective rate is lower.",
+      "Check how surcharge and cess enter the Indian rate in the e-filing utility before finalising the claim. Where the foreign income is exempt or deductible in India, the 1961-Act rulings in Wipro and TCS allowed credit despite the exemption, but see point 4."
+     ]
+    },
+    {
+     "h": "4. Leading rulings carried over from s.91",
+     "p": [
+      "In <i>Wipro Ltd. v. DCIT</i> (Karnataka HC, 25 Mar 2015, under ss.90 and 91 of the 1961 Act, carried over) the court held that s.91 relief is available even where the foreign levy is a state or provincial tax, and that income exempt under s.10A is still 'chargeable' so that treaty credit can be claimed. The ITAT Mumbai in <i>Tata Sons</i> (2011, carried over) allowed credit under s.91 for US state taxes although the India–USA treaty gives credit only for federal taxes, reading the more beneficial provision in the taxpayer's favour.",
+      "The ITAT Mumbai in <i>TCS</i> (AYs 2016-17 to 2018-19, reported 3 Jan 2026, carried over) allowed FTC on income exempt under s.10AA and held that overseas state taxes not creditable under a treaty are deductible. The ITAT Chennai in <i>Zoho Corporation</i> (2025, carried over) took the opposite view on deduction: foreign taxes not eligible for relief under ss.90 or 91 cannot be claimed under s.37(1). This conflict on deduction of uncreditable foreign tax is unresolved — verify for any High Court ruling."
+     ]
+    },
+    {
+     "h": "5. Interaction with s.159, Rule 76 and the late-form cases",
+     "p": [
+      "Rule 76 of the Income-tax Rules, 2026 applies to credit under both s.159 and s.160. Form 44 is due within twelve months from the end of the tax year in which the foreign income was offered to tax, where the return was filed on time, and by the filing date where an updated return is filed. Form 45 is new and is used once a foreign tax dispute is settled.",
+      "On late forms, the ITAT Delhi in <i>Nandita Giri v. ITO</i> (23 Dec 2026, under Rule 128 of the 1962 Rules) held the Form 67 deadline directory, following the Madras HC in <i>Duraiswamy Kumaraswamy</i>. Whether that reasoning survives the new Rule 76 wording is untested — verify before relying on it for tax year 2026-27 onwards."
+     ]
+    },
+    {
+     "h": "6. Practical risk",
+     "p": [
+      "The most common disputes are procedural (late or missing Form 44), computational (average rates applied to the wrong income, or relief higher than the Indian tax on that income) and source-based (income that India treats as Indian-source). Keep the foreign return, the assessment and the payment or withholding certificate for each country, and compute the relief income by income and country by country.",
+      "For groups with US or Canadian operations, state and provincial taxes are the main exposure: claim them under s.160 on the Wipro and Tata Sons reasoning, and keep a fallback position on deduction, recognising the ITAT conflict."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Is unilateral relief available under s.160(1)?",
+    "steps": [
+     {
+      "label": "Was the person resident in India in the tax year?",
+      "ref": "s.160(1)",
+      "fail": "Non-resident → relief only as a partner of a resident firm (s.160(2))"
+     },
+     {
+      "label": "Did the income accrue or arise outside India, and is it not deemed to accrue in India under s.9?",
+      "ref": "s.160(1)",
+      "fail": "Indian-source income → no relief under s.160"
+     },
+     {
+      "label": "Is there no agreement under s.159 with that country covering the tax paid?",
+      "ref": "s.160(1) · Wipro; Tata Sons (state taxes)",
+      "fail": "Treaty applies → claim under s.159 and the treaty"
+     },
+     {
+      "label": "Was income-tax actually paid there, by deduction or otherwise?",
+      "ref": "s.160(1), (3)(a)",
+      "fail": "Tax in dispute → claim later through Form 45 after settlement"
+     },
+     {
+      "label": "Has Form 44 been filed with proof (and accountant's verification where required)?",
+      "ref": "Rule 76, Income-tax Rules 2026",
+      "fail": "Claim at risk; late-form cases under Rule 128 held the deadline directory"
+     }
+    ],
+    "end": "Deduction from Indian tax = doubly taxed income × lower of the Indian rate and the foreign rate (Indian rate if equal)"
+   },
+   "charts": [
+    {
+     "type": "matrix",
+     "title": "Treaty relief (s.159) and unilateral relief (s.160) compared",
+     "cols": [
+      "s.159 (treaty)",
+      "s.160 (unilateral)"
+     ],
+     "rows": [
+      {
+       "label": "Needs a notified agreement with the country",
+       "v": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "label": "Available to residents",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "label": "Available to non-residents",
+       "v": [
+        "yes",
+        "mid"
+       ]
+      },
+      {
+       "label": "Covers state or provincial taxes",
+       "v": [
+        "mid",
+        "yes"
+       ]
+      },
+      {
+       "label": "Tax residency certificate required",
+       "v": [
+        "mid",
+        "no"
+       ]
+      },
+      {
+       "label": "Form 44 and Rule 76 apply to a resident's credit claim",
+       "v": [
+        "yes",
+        "yes"
+       ]
+      }
+     ],
+     "note": "'mid': under s.160 only a non-resident partner of a resident firm qualifies; under s.159 the taxes covered depend on each treaty (the India–USA treaty covers federal taxes only); a TRC is required under s.159(8) for non-residents claiming treaty relief in India."
+    },
+    {
+     "type": "timeline",
+     "title": "Unilateral relief: rulings and procedure",
+     "events": [
+      {
+       "date": "2011",
+       "label": "ITAT Mumbai, Tata Sons: US state taxes creditable under s.91",
+       "tone": "good"
+      },
+      {
+       "date": "25 Mar 2015",
+       "label": "Karnataka HC, Wipro: s.91 relief for state levies; credit despite s.10A",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2017",
+       "label": "Rule 128 and Form 67 apply (1962 Rules)",
+       "tone": "key"
+      },
+      {
+       "date": "2025",
+       "label": "ITAT Chennai, Zoho: uncreditable foreign tax not deductible under s.37",
+       "tone": "bad"
+      },
+      {
+       "date": "3 Jan 2026",
+       "label": "ITAT Mumbai, TCS: FTC on s.10AA income; state taxes deductible (reported)",
+       "tone": "good"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force; s.91 becomes s.160; Rule 76 and Form 44",
+       "tone": "key"
+      },
+      {
+       "date": "23 Dec 2026",
+       "label": "ITAT Delhi, Nandita Giri: late Form 67 not fatal",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "For taxpayers"
+      ],
+      [
+       "bad",
+       "For Revenue"
+      ],
+      [
+       "key",
+       "Milestone"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.91(1)",
+     "new": "s.160(1)",
+     "note": "Residents; 'previous year' becomes 'tax year' and the s.90 reference becomes s.159."
+    },
+    {
+     "old": "s.91(2)",
+     "new": "—",
+     "note": "Relief for agricultural income taxed in Pakistan not shown in s.160 — verify in the bare Act."
+    },
+    {
+     "old": "s.91(3)",
+     "new": "s.160(2)",
+     "note": "Non-resident partner of a resident registered firm."
+    },
+    {
+     "old": "s.91 Explanation (i)–(iv)",
+     "new": "s.160(3)",
+     "note": "Definitions of Indian income-tax, Indian rate of tax, rate of tax of the said country and income-tax."
+    },
+    {
+     "old": "Rule 128 and Form 67 (1962 Rules)",
+     "new": "Rule 76, Forms 44 and 45 (2026 Rules)",
+     "note": "Form 45 is new, for disputes settled later; accountant's verification for companies or foreign tax of ₹1 lakh or more."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 76, Income-tax Rules 2026",
+     "title": "Foreign tax credit",
+     "gist": "Conditions and procedure for credit under ss.159 and 160, including Form 44 within twelve months from the end of the tax year and Form 45 after settlement of a foreign dispute."
+    },
+    {
+     "ref": "Rule 76(16)–(17)",
+     "title": "Accountant's verification",
+     "gist": "Form 44 must be verified where the assessee is a company or the foreign tax paid is ₹1 lakh or more; Form 45 where the related Form 44 needed verification."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Income-tax Rules, 2026 — Forms 44 and 45 FAQs",
+     "date": "2026",
+     "gist": "Department FAQs explaining that Form 44 replaces Form 67 and Form 45 is new, both under Rule 76.",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-44-45-faqs"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Nandita Giri v. ITO",
+     "court": "ITAT Delhi",
+     "date": "23 Dec 2026",
+     "cite": "ITA 4934/Del/2026, AY 2020-21",
+     "held": "Foreign tax credit of ₹2.68 lakh allowed despite late Form 67; the time limit in Rule 128 is directory. Decided under the 1961 Act and 1962 Rules; carried over for Form 44.",
+     "status": "Related"
+    },
+    {
+     "name": "Tata Consultancy Services Ltd. v. DCIT (cross-appeals)",
+     "court": "ITAT Mumbai",
+     "date": "Reported 3 Jan 2026",
+     "cite": "AYs 2016-17 to 2018-19; verify ITA numbers",
+     "held": "FTC available even where the income is exempt under s.10AA; tax sparing under the India–Singapore treaty allowed; US and Canadian state taxes not creditable under the treaty allowed as a deduction. Under the 1961 Act, carried over.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Zoho Corporation Pvt. Ltd. v. DCIT",
+     "court": "ITAT Chennai",
+     "date": "2025",
+     "cite": "TS-105-ITAT-2025(CHNY)",
+     "held": "Foreign taxes not eligible for relief under ss.90 or 91 cannot be deducted under s.37(1); s.40(a)(ii) covers foreign taxes. Under the 1961 Act, carried over; conflicts with the TCS view on deduction.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Wipro Ltd. v. DCIT",
+     "court": "Karnataka HC (N. Kumar and B. Sreenivase Gowda JJ.)",
+     "date": "25 Mar 2015",
+     "cite": "ITA 879, 882, 907 and 909 of 2008; 334 and 363 of 2009",
+     "held": "Section 91 relief is available even where the foreign tax is levied under state or provincial law; s.10A income remains chargeable, so treaty credit is allowed. Under ss.90 and 91 of the 1961 Act, carried over; check for any further appeal.",
+     "status": "Binding"
+    },
+    {
+     "name": "Tata Sons Ltd. v. DCIT",
+     "court": "ITAT Mumbai",
+     "date": "2011",
+     "cite": "Reported by itatonline, 9 Mar 2011",
+     "held": "US state taxes are eligible for credit under s.91 although the India–USA treaty limits credit to federal taxes; the more beneficial provision applies. Under the 1961 Act, carried over.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "DCIT v. Tata Sons Ltd.",
+     "court": "ITAT Mumbai",
+     "date": "2010–11 (verify)",
+     "cite": "43 SOT 27",
+     "held": "Foreign income taxes not deductible under s.37(1); credit for state taxes to be given under s.91 in addition to federal taxes. Under the 1961 Act, carried over.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 44 (ex-Form 67)",
+     "use": "Statement of foreign income and claim of foreign tax credit under ss.159 and 160 (Rule 76)."
+    },
+    {
+     "form": "Form 45 (new)",
+     "use": "Intimation of settlement of a foreign tax dispute for which credit was not claimed earlier, within six months of settlement."
+    },
+    {
+     "form": "ITR schedules FSI and TR",
+     "use": "Report foreign-source income and the relief claimed, country by country, in the return."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Foreign taxes cannot be allowed as tax deductible expenditure: Chennai ITAT",
+     "author": "S.R. Patnaik, Thangadurai V.P and Bhawna Lakhina",
+     "source": "Cyril Amarchand Mangaldas Tax Blog",
+     "date": "30 Jul 2025",
+     "url": "https://tax.cyrilamarchandblogs.com/2025/07/foreign-taxes-cannot-be-allowed-as-tax-deductible-expenditure-chennai-itat/",
+     "gist": "Analyses the Zoho ruling and argues that taxes outside ss.90/91 relief should not be caught by the s.40(a)(ii) bar."
+    },
+    {
+     "title": "ITAT Allows Tax Sparing Credit to TCS; Grants Relief on SEZ FTC and Overseas State Taxes",
+     "author": "Meetu Kumari",
+     "source": "StudyCafe",
+     "date": "3 Jan 2026",
+     "url": "https://studycafe.in/itat-allows-tax-sparing-credit-to-tcs-grants-relief-on-sez-ftc-and-overseas-state-taxes-404809.html",
+     "gist": "Summarises the TCS cross-appeals on tax sparing, credit for SEZ income and deduction of state taxes."
+    },
+    {
+     "title": "Foreign Tax Credit Forms 44 and 45 (replacing Form 67)",
+     "author": "editorial",
+     "source": "TaxGuru",
+     "date": "11 Aug 2026",
+     "url": "https://taxguru.in/income-tax/foreign-tax-credit-forms-44-45-form-67.html",
+     "gist": "Explains the new forms under Rule 76, their due dates and when an accountant's verification is needed."
+    },
+    {
+     "title": "Income Tax Act 2025: Section 160",
+     "author": "Suresh Prasad",
+     "source": "AUBSP",
+     "date": "1 May 2025 (updated 28 Sep 2025)",
+     "url": "https://www.aubsp.com/income-tax-act-2025-section-160/",
+     "gist": "Walks through the conditions and the two-rate computation in s.160, with FAQs on when the relief is available."
+    },
+    {
+     "title": "Tata Sons Limited vs. DCIT (ITAT Mumbai): foreign state taxes eligible for credit u/s 91",
+     "author": "editorial",
+     "source": "itatonline",
+     "date": "9 Mar 2011",
+     "url": "https://itatonline.org/archives/tata-sons-limited-vs-dcit-itat-mumbai-foreign-state-taxes-eligible-for-credit-us-91-despite-the-dtaa-restricting-credit-to-federal-taxes/",
+     "gist": "Case note on the ruling that allowed unilateral credit for US state taxes alongside treaty credit."
+    }
+   ],
+   "checklist": [
+    "Confirm residence for the tax year; non-residents qualify only as partners of a resident firm (s.160(2)).",
+    "Check the source rules in s.9: no relief for income deemed to accrue in India.",
+    "Confirm whether a treaty exists and which taxes it covers; claim uncovered state or provincial taxes under s.160.",
+    "Collect proof of foreign tax actually paid: return, assessment, withholding certificate, payment challan.",
+    "Compute the Indian rate and the foreign rate as average rates and apply the lower one, income by income and country by country.",
+    "File Form 44 within twelve months from the end of the tax year, with an accountant's verification for companies or foreign tax of ₹1 lakh or more.",
+    "Track foreign disputes and file Form 45 within six months of settlement.",
+    "Decide the fallback position on deducting uncreditable foreign tax, given the TCS and Zoho conflict."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 160, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-160-88"
+    },
+    {
+     "t": "Income Tax Department — Section 91, Income-tax Act, 1961",
+     "url": "https://www.incometaxindia.gov.in/w/section-91-64"
+    },
+    {
+     "t": "Income Tax Department — Forms 44 and 45 FAQs",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-44-45-faqs"
+    },
+    {
+     "t": "Income Tax Department — Rule 128 (1962 Rules)",
+     "url": "https://www.incometaxindia.gov.in/w/rule-128-1"
+    },
+    {
+     "t": "caclubindia — Section 160 text",
+     "url": "https://www.caclubindia.com/acts/33563-countries-with-which-no-agreement-exists-income-tax-act-2025.asp"
+    },
+    {
+     "t": "TaxHeal — Wipro (Karnataka HC) summary",
+     "url": "https://www.taxheal.com/foreign-tax-credit-would-be-allowed-even-if-income-is-exempt-in-india.html"
+    }
+   ]
   }
  ],
  "updates": [
@@ -39836,18 +40765,26 @@
      "url": "https://www.pgaca.in/blogs/fast-ds-2026-foreign-assets-disclosure-cbdt-supplementary-faqs"
     }
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "act": "IT",
+   "items": [
+    {
+     "t": "CBDT Notification 169/2026 (G.S.R. 1123(E), 30 Dec 2026): last date for filing the Form 1 declaration under FAST-DS 2026 extended from 31 Dec 2026 to 31 Jan 2027; tax, fee and eligibility unchanged. This replaces yesterday's note that no extension had been announced.",
+     "url": "https://www.corplawupdates.in/updates/cbdt-fast-ds-deadline-extension-form-1"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "140",
    "155",
    "161",
    "168A",
    "171"
   ],
   "IT": [
-   "160",
    "161",
    "162",
    "163",
