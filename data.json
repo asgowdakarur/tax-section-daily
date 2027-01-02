@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2027-01-01",
+ "lastUpdated": "2027-01-02",
  "entries": [
   {
    "id": "gst-16",
@@ -39655,6 +39655,892 @@
      "url": "https://www.taxheal.com/foreign-tax-credit-would-be-allowed-even-if-income-is-exempt-in-india.html"
     }
    ]
+  },
+  {
+   "id": "gst-155",
+   "date": "2027-01-02",
+   "act": "GST",
+   "actName": "CGST Act, 2017",
+   "section": "155",
+   "title": "Burden of proof",
+   "chapter": "Chapter XXI — Miscellaneous",
+   "tags": [
+    "Burden of proof",
+    "Input tax credit",
+    "Ecom Gill (SC)",
+    "s.16(2)(c)",
+    "Bona fide purchaser",
+    "Shaurya Alloys (P&H)",
+    "GSTR-2A/2B mismatch",
+    "Fake invoices",
+    "Evidence Act ss.101–106"
+   ],
+   "summary": "Section 155 is a one-sentence rule: a person who claims that he is eligible for input tax credit must prove that claim. It does not create any condition of its own; it decides who must prove that the conditions of sections 16 to 18 and the rules are met. Courts have relied on it to deny credit where the recipient could not show a genuine supply (State of Karnataka v. Ecom Gill Coffee Trading, SC, 2023, under the Karnataka VAT Act), and the Gujarat HC used it in May 2026 when upholding s.16(2)(c), a ruling the Supreme Court declined to disturb in July 2026. The opposite line holds that the burden is discharged by invoices, payment, transport records and proof of receipt, and that the department cannot then reverse credit mechanically for the supplier's default without examining that evidence and pursuing the supplier (Shaurya Alloys, P&H HC, 1 Oct 2026; Suncraft Energy, Calcutta HC, SLP dismissed 2023). The practical question is therefore not who bears the burden but what evidence discharges it.",
+   "glance": [
+    {
+     "k": "Who bears it",
+     "v": "Any person who claims to be eligible for input tax credit under the CGST Act"
+    },
+    {
+     "k": "What must be proved",
+     "v": "Every condition of eligibility: tax invoice, receipt of goods or services, tax paid by the supplier, return filed, time limit, no block under s.17(5)"
+    },
+    {
+     "k": "Scope",
+     "v": "Limited to ITC claims; the Revenue still bears the burden of proving suppression, fraud and other jurisdictional facts for s.74 and penalties"
+    },
+    {
+     "k": "Leading SC view",
+     "v": "Ecom Gill Coffee (2023): invoices and cheque payment alone are not enough; genuineness and physical movement must be shown (VAT case, applied to GST)"
+    },
+    {
+     "k": "Limit on the department",
+     "v": "Shaurya Alloys (P&H HC, Oct 2026): evidence produced must be examined; no mechanical reversal for supplier default"
+    },
+    {
+     "k": "Amendments",
+     "v": "None since enactment; the CGST (Amendment) Act, 2026 as reproduced does not appear to touch s.155 (verify)"
+    }
+   ],
+   "text": [
+    {
+     "sub": "155",
+     "t": "Where any person claims that he is eligible for input tax credit under this Act, the burden of proving such claim shall lie on such person."
+    }
+   ],
+   "textNote": "Section 155 is a single sentence and is given in full, as published in the CBIC updated CGST Act and reproduced in commentaries. The corresponding provisions in the IGST, UTGST and State GST Acts apply the same rule.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: placing the onus on the person who holds the evidence",
+     "p": [
+      "Input tax credit is a benefit the recipient claims against its own output tax. The facts that decide eligibility — whether goods actually arrived, whether they were used in business, whether the supplier was paid — are mostly within the recipient's knowledge. Section 155 writes into the GST law the general evidence principle that the party asserting a fact must prove it, and that facts especially within a person's knowledge are for him to prove (ss.101 and 106 of the Evidence Act, now the corresponding sections of the Bharatiya Sakshya Adhiniyam, 2023).",
+      "The section does not add a fresh condition. It operates on the conditions in s.16(2) (invoice, receipt, tax paid, return), s.16(4) (time limit), s.17 (apportionment and blocked credits) and Rule 36 (documents). Its effect is procedural but decisive: where the record is incomplete, doubt is resolved against the claimant."
+     ]
+    },
+    {
+     "h": "2. Where the burden comes from: the VAT case law",
+     "p": [
+      "The leading authority is <b>State of Karnataka v. Ecom Gill Coffee Trading</b> (SC, 13 Mar 2023), decided under s.70 of the Karnataka VAT Act, which is worded like s.155. The Court held that a purchasing dealer must prove the actual transaction and the physical movement of goods; producing tax invoices and showing payment by cheque is not by itself enough. GST tribunals and High Courts now routinely cite it for s.155.",
+      "The earlier Delhi line, <i>Arise India</i> (Delhi HC, 2017, VAT), had protected bona fide purchasers from losing credit for the seller's default. The two lines are reconciled in practice by treating Ecom Gill as a rule about <i>genuineness of the purchase</i> and Arise India as a rule about <i>the seller's later default</i>."
+     ]
+    },
+    {
+     "h": "3. Section 155 and s.16(2)(c): the 2026 rulings",
+     "p": [
+      "In <b>Maruti Enterprise v. Union of India</b> (Gujarat HC, 1 May 2026) the Court upheld s.16(2)(c), which makes credit depend on the supplier actually paying the tax, and refused to read it down. It relied on s.155 to hold that eligibility is for the purchaser to establish, and treated ITC as a statutory concession. The Supreme Court dismissed the SLPs (<i>Bhandari Scrap Traders</i>, 24 Jul 2026). Earlier, the Kerala HC in <i>M. Trade Links</i> (4 Jun 2024) had likewise rejected the challenge to ss.16(2)(c) and 16(4).",
+      "Five months later the Punjab and Haryana HC in <b>Shaurya Alloys v. State of Punjab</b> (1 Oct 2026, batch of over 400 petitions) held that s.16(2)(c) read with s.155 cannot be applied mechanically. The officer must hear the purchaser, examine its invoices, e-way bills, stock records and payment trail, consider the nature of the supplier's default and what was done to recover from the supplier, and may deny credit outright only for collusion, fraud or non-receipt. The Court framed its guidelines as explaining how the s.155 burden is discharged, not as shifting it."
+     ]
+    },
+    {
+     "h": "4. What discharges the burden",
+     "p": [
+      "Reading the cases together, a recipient usually discharges the burden by producing: the tax invoice with the Rule 46 particulars; proof of receipt (e-way bill, lorry receipt, weighbridge slip, goods receipt note, stock register entry); payment to the supplier through banking channels; the credit in GSTR-2B or, for older periods, a reconciliation and the supplier's certificate; and evidence of use in the business. The GSTAT Bengaluru in <i>Gajanan Nagesh Pai</i> (reported 13 Nov 2026) put it neatly: a GSTR-2A/3B difference is where the enquiry begins, not where it ends; the burden stays on the taxpayer, but the officer must examine invoice-wise evidence.",
+      "For FY 2017-18 to 2021 the CBIC itself accepted supplier certificates and CA certificates as evidence in mismatch cases (Circulars 183/15/2022-GST and 193/05/2023-GST). Those circulars are a useful benchmark of what the department treats as sufficient proof."
+     ]
+    },
+    {
+     "h": "5. What s.155 does not do",
+     "p": [
+      "It does not relieve the department of proving the facts that give it jurisdiction. In a s.74 notice the Revenue must still show fraud, wilful misstatement or suppression; in a penalty under s.122 it must show the contravention. Section 155 cannot be used to presume that a purchaser participated in a fake-invoice racket merely because the supplier later turned out to be non-existent: courts require the adverse material (statements, investigation reports) to be disclosed and an opportunity to rebut it.",
+      "Nor does it reach matters other than ITC: classification, valuation, place of supply and refund of output tax are governed by the ordinary rule that the person who asserts a taxable event must prove it, subject to specific provisions such as s.54 for refunds."
+     ]
+    },
+    {
+     "h": "6. Interaction with other provisions",
+     "p": [
+      "<b>s.16(2)(aa) and Rule 36(4)</b>: from 1 Jan 2022 credit is tied to GSTR-2B, which narrows the evidential fight for later periods. <b>Rule 37A</b>: credit must be reversed where the supplier has not filed GSTR-3B by 30 September of the next year, and re-availed when it does. <b>s.17(5)</b> and <b>s.16(4)</b> are substantive limits that no evidence can cure. <b>s.75(4)</b> and natural justice require a hearing before an adverse order, which is where the burden is actually tested.",
+      "The CGST (Amendment) Act, 2026 (as reproduced, in force mostly from 1 Apr 2027) changes arrest, prosecution and several ITC provisions; we have not found any change to s.155 itself — verify against the Gazette text."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Most ITC disputes are lost on records, not on law. The risk is highest for traders in scrap, metals, textiles and commodities where fake-invoice investigations are common, and for older years where suppliers have since been cancelled with retrospective effect. Build the evidence file at the time of purchase, not when the notice arrives: once the supplier has vanished, transport and payment records are the only proof left.",
+      "Where a demand rests only on a portal mismatch or on the supplier's cancellation, the Shaurya Alloys, Suncraft Energy and GSTAT Bengaluru rulings support a challenge; where the department has statements or investigation material showing no movement of goods, Ecom Gill and s.155 make the recipient's task much harder."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "flow",
+    "title": "Has the recipient discharged the s.155 burden for a disputed credit?",
+    "steps": [
+     {
+      "label": "Is there a tax invoice or debit note with the Rule 46 particulars?",
+      "ref": "s.16(2)(a); Rule 36",
+      "fail": "No valid document → credit fails at the threshold"
+     },
+     {
+      "label": "Can receipt of the goods or services be shown (e-way bill, LR, GRN, stock entry, service evidence)?",
+      "ref": "s.16(2)(b); Ecom Gill",
+      "fail": "No proof of movement or receipt → burden not discharged"
+     },
+     {
+      "label": "Was the supplier paid through traceable channels, and within 180 days?",
+      "ref": "Second proviso to s.16(2); Rule 37",
+      "fail": "Unpaid or cash → reversal with interest"
+     },
+     {
+      "label": "Is the credit in GSTR-2B (from 1 Jan 2022), or is a reconciliation and supplier or CA certificate available for earlier periods?",
+      "ref": "s.16(2)(aa); Circulars 183/15/2022 and 193/05/2023",
+      "fail": "Mismatch → produce invoice-wise evidence; officer must examine it (GSTAT Bengaluru)"
+     },
+     {
+      "label": "Has the supplier paid the tax, or has the department examined the default and pursued the supplier?",
+      "ref": "s.16(2)(c); Shaurya Alloys",
+      "fail": "Supplier default → liability possible (Maruti Enterprise) but not by mechanical reversal"
+     },
+     {
+      "label": "Was the return filed in time and is the item outside s.17(5)?",
+      "ref": "s.16(4); s.17(5)",
+      "fail": "Time-barred or blocked → no evidence can save it"
+     }
+    ],
+    "end": "Burden discharged; adverse material must now be disclosed and rebutted before any reversal"
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Burden of proof on ITC: key rulings",
+     "events": [
+      {
+       "date": "26 Oct 2017",
+       "label": "Delhi HC, Arise India (VAT): bona fide purchaser protected",
+       "tone": "good"
+      },
+      {
+       "date": "13 Mar 2023",
+       "label": "SC, Ecom Gill Coffee (VAT): purchaser must prove genuineness and movement",
+       "tone": "key"
+      },
+      {
+       "date": "Dec 2023",
+       "label": "SC dismisses SLP in Suncraft Energy (GSTR-2A mismatch demand quashed)",
+       "tone": "good"
+      },
+      {
+       "date": "4 Jun 2024",
+       "label": "Kerala HC, M. Trade Links: ss.16(2)(c) and 16(4) upheld",
+       "tone": "bad"
+      },
+      {
+       "date": "1 May 2026",
+       "label": "Gujarat HC, Maruti Enterprise: s.16(2)(c) upheld, relying on s.155",
+       "tone": "bad"
+      },
+      {
+       "date": "24 Jul 2026",
+       "label": "SC dismisses SLPs (Bhandari Scrap Traders)",
+       "tone": "bad"
+      },
+      {
+       "date": "1 Oct 2026",
+       "label": "P&H HC, Shaurya Alloys: guidelines against mechanical reversal",
+       "tone": "good"
+      },
+      {
+       "date": "Nov 2026",
+       "label": "GSTAT Bengaluru, Gajanan Nagesh Pai: mismatch starts the enquiry",
+       "tone": "warn"
+      }
+     ],
+     "legend": [
+      [
+       "good",
+       "Favours the recipient"
+      ],
+      [
+       "bad",
+       "Favours the Revenue"
+      ],
+      [
+       "key",
+       "Leading authority"
+      ],
+      [
+       "warn",
+       "Balanced / remand"
+      ]
+     ]
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rule 36, CGST Rules",
+     "title": "Documentary requirements for claiming ITC",
+     "gist": "Credit only on an invoice, debit note, bill of entry or ISD document carrying the prescribed particulars; from 1 Jan 2022 only where the details appear in GSTR-2B."
+    },
+    {
+     "ref": "Rule 37, CGST Rules",
+     "title": "Reversal for non-payment within 180 days",
+     "gist": "Credit reversed where the supplier is not paid within 180 days, and re-availed on payment."
+    },
+    {
+     "ref": "Rule 37A, CGST Rules",
+     "title": "Reversal where the supplier has not filed GSTR-3B",
+     "gist": "Credit in GSTR-2B must be reversed by 30 November of the next year if the supplier has not filed GSTR-3B for the period by 30 September; re-availed once the supplier files."
+    },
+    {
+     "ref": "Rule 46, CGST Rules",
+     "title": "Tax invoice particulars",
+     "gist": "The invoice particulars against which a claim is tested."
+    },
+    {
+     "ref": "Rule 56, CGST Rules",
+     "title": "Books and records",
+     "gist": "Stock, inward supply and ITC records that the recipient must keep — the core evidence for s.155."
+    },
+    {
+     "ref": "Rule 138, CGST Rules",
+     "title": "E-way bill",
+     "gist": "E-way bills and their movement data are the usual proof of physical receipt of goods."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Circular 193/05/2023-GST",
+     "date": "17 Jul 2023",
+     "gist": "Extends the Circular 183 mismatch procedure to 1 Apr 2019 – 31 Dec 2021."
+    },
+    {
+     "ref": "Circular 183/15/2022-GST",
+     "date": "27 Dec 2022",
+     "gist": "Procedure for GSTR-2A/3B mismatches for FY 2017-18 and 2018-19; supplier and CA certificates accepted as evidence of the supplier's payment."
+    },
+    {
+     "ref": "Circular 171/03/2022-GST",
+     "date": "6 Jul 2022",
+     "gist": "Tax treatment where invoices are issued without any supply: credit on such invoices is not admissible, with penalty under s.122."
+    },
+    {
+     "ref": "CGST (Amendment) Act, 2026 (No. 26 of 2026, as reproduced)",
+     "date": "Assent shown as 31 Dec 2026",
+     "gist": "Mostly in force from 1 Apr 2027; no change to s.155 seen in the reproduced text — verify against the Gazette.",
+     "url": "https://taxguru.in/goods-and-service-tax/central-goods-services-tax-amendment-act-2026-key-gst-amendments.html"
+    }
+   ],
+   "cases": [
+    {
+     "name": "Gajanan Nagesh Pai v. Commissioner of Commercial Taxes, Karnataka",
+     "court": "GSTAT Bengaluru (Prabhakaran P.M., JM; Ravi Jesuraj S., TM)",
+     "date": "Reported 13 Nov 2026",
+     "cite": "APL/103/BUR/2026; 2026 LLBiz GSTAT(BLR) 87",
+     "held": "Burden under s.155 stays with the taxpayer, but a reversal cannot be confirmed only because 3B credit exceeds 2A; invoice-wise examination required. ₹18.27 lakh demand set aside and remitted; s.50(3) interest not sustained without proof of utilisation.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Shaurya Alloys Pvt. Ltd. v. State of Punjab",
+     "court": "Punjab & Haryana HC",
+     "date": "1 Oct 2026",
+     "cite": "[2026] 191 taxmann.com 66 (batch of over 400 writ petitions)",
+     "held": "Section 16(2)(c) read with s.155 is not to be applied mechanically; the officer must hear the purchaser, examine its evidence, the supplier's default and recovery steps against the supplier; credit may be denied for collusion, fraud or non-receipt. Guidelines laid down.",
+     "status": "Binding"
+    },
+    {
+     "name": "Maruti Enterprise v. Union of India; SLP: Bhandari Scrap Traders v. Union of India",
+     "court": "Gujarat HC; Supreme Court",
+     "date": "1 May 2026 (HC); 24 Jul 2026 (SC)",
+     "cite": "R/SCA 18080 of 2023 (HC); SLP(C) 23931/2026 dismissed",
+     "held": "Section 16(2)(c) upheld and not read down; ITC is a statutory concession and s.155 puts the burden of eligibility on the purchaser. SC dismissed the SLPs.",
+     "status": "Binding"
+    },
+    {
+     "name": "M. Trade Links v. Union of India",
+     "court": "Kerala HC (Dinesh Kumar Singh J.)",
+     "date": "4 Jun 2024",
+     "cite": "WP(C) 31559/2019; 2024:KER:37752",
+     "held": "Constitutional challenge to ss.16(2)(c) and 16(4) rejected; petitioners allowed to seek the benefit of Circulars 183/2022 and 193/2023 for pre-2022 periods.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Commissioner v. Suncraft Energy Pvt. Ltd.",
+     "court": "Supreme Court (SLP dismissed); Calcutta HC below",
+     "date": "Reported 14 Dec 2023 (SC); 2023 (HC)",
+     "cite": "2023-VIL-99-SC; TS-367-HC(CAL)-2023-GST",
+     "held": "HC quashed a demand on the recipient for invoices missing from GSTR-2A where no action was taken against the supplier; SC declined to interfere given the facts and small amount.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Nahasshukoor v. Assistant Commissioner, Second Circle",
+     "court": "Kerala HC (Division Bench)",
+     "date": "Reported 19 Nov 2023",
+     "cite": "2023 TAXSCAN (HC) 1632",
+     "held": "Writ appeal dismissed: the claimant did not produce the supplier's invoices or attend the hearing and so failed to discharge the s.155 burden; alternative remedy also available.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "State of Karnataka v. Ecom Gill Coffee Trading Pvt. Ltd.",
+     "court": "Supreme Court",
+     "date": "13 Mar 2023",
+     "cite": "Civil Appeal 230 of 2023; (2023) 18 SCC 809",
+     "held": "Under s.70 of the Karnataka VAT Act (worded like s.155) the purchasing dealer must prove the genuineness of the transaction and physical movement of goods; invoices and cheque payments alone are not enough. Widely applied to GST.",
+     "status": "Binding"
+    },
+    {
+     "name": "Arise India Ltd. v. Commissioner of Trade and Taxes",
+     "court": "Delhi HC (VAT)",
+     "date": "26 Oct 2017",
+     "cite": "Delhi VAT Act s.9(2)(g) read down; Revenue's SLP later dismissed",
+     "held": "A bona fide purchaser who paid tax to a registered seller cannot be denied credit only because the seller did not deposit it. Distinguished by the Gujarat HC for GST.",
+     "status": "Related"
+    }
+   ],
+   "forms": [
+    {
+     "form": "GSTR-2B",
+     "use": "Auto-drafted ITC statement; the main evidence of eligibility from 1 Jan 2022."
+    },
+    {
+     "form": "GSTR-3B",
+     "use": "Return in which credit is claimed and reversed (Table 4)."
+    },
+    {
+     "form": "GSTR-2A",
+     "use": "Supplier-reported inward supplies; used in mismatch reconciliations for older periods."
+    },
+    {
+     "form": "E-way bill (EWB-01)",
+     "use": "Proof of movement of goods supporting receipt under s.16(2)(b)."
+    },
+    {
+     "form": "DRC-01A / DRC-01",
+     "use": "Pre-notice intimation and show cause notice summary in which the credit is challenged; reply is the stage to produce evidence."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Punjab and Haryana High Court lays down guidelines against mechanical reversal of input tax credit",
+     "author": "Kaustav Chowdhury",
+     "source": "Sansa Legal",
+     "date": "6 Oct 2026",
+     "url": "https://www.sansalegal.com/post/punjab-and-haryana-high-court-lays-down-guidelines-against-mechanical-reversal-of-input-tax-credit",
+     "gist": "Explains the Shaurya Alloys checklist and argues it defines how the s.155 burden is met rather than moving it to the department."
+    },
+    {
+     "title": "GST Demand Over Mere Mismatch Between ITC Claimed And Supplier-Reported Credit Unsustainable: GSTAT Bengaluru",
+     "author": "Arvind Kumar Tiwari",
+     "source": "LiveLaw Biz",
+     "date": "13 Nov 2026",
+     "url": "https://www.livelawbiz.com/gst-vat-cst/gst-demand-over-mere-mismatch-between-itc-claimed-and-supplier-reported-credit-unsustainable-gstat-bengaluru-558387",
+     "gist": "Reports the tribunal keeping the burden on the taxpayer while requiring invoice-wise verification before reversal."
+    },
+    {
+     "title": "Section 16(2)(c) CGST held constitutional — buyer denied ITC when supplier fails to pay tax",
+     "author": "Narula Law Firm (editorial)",
+     "source": "NLF Tax and Legal Advisory",
+     "date": "14 Aug 2026",
+     "url": "https://www.nlftaxlex.com/post/section-16-2-c-cgst-held-constitutional-buyer-denied-itc-when-supplier-fails-to-pay-tax-gujarat",
+     "gist": "Walks through the Gujarat HC ruling, its use of s.155 and the Supreme Court's dismissal of the SLPs."
+    },
+    {
+     "title": "Burden of Proof on Recipient under GST: How Far Must a Bona Fide Buyer Go?",
+     "author": "S Prasad",
+     "source": "TaxGuru",
+     "date": "14 Feb 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/burden-proof-recipient-gst-bona-fide-buyer-go.html",
+     "gist": "Compares s.155 with the Evidence Act rules on burden and discusses how far due diligence on suppliers can reasonably be expected."
+    },
+    {
+     "title": "Failure to discharge burden u/s 155 of CGST Act to prove eligibility on ITC claim: Kerala HC dismisses writ petition",
+     "author": "Yogitha S. Yogesh",
+     "source": "Taxscan",
+     "date": "19 Nov 2023",
+     "url": "https://www.taxscan.in/failure-to-discharge-burden-u-s-155-of-cgst-act-to-prove-eligibility-on-itc-claim-kerala-hc-dismisses-writ-petition/344304",
+     "gist": "Reports a Kerala HC writ appeal lost because supplier invoices were never produced."
+    }
+   ],
+   "checklist": [
+    "Keep, for each significant purchase, the invoice, e-way bill or transport document, goods receipt or stock entry and bank payment proof in one file.",
+    "Reconcile GSTR-2B with the purchase register monthly and follow up suppliers whose invoices are missing.",
+    "Check supplier registration status and GSTR-3B filing before paying large bills; record the check.",
+    "Track Rule 37A reversals and re-availment when suppliers file late.",
+    "For pre-2022 mismatch notices, obtain supplier or CA certificates under Circulars 183/2022 and 193/2023.",
+    "On a notice based on supplier cancellation or a portal mismatch, demand the adverse material and cite Shaurya Alloys and GSTAT Bengaluru.",
+    "Attend every hearing and file evidence with the reply; Nahasshukoor shows the cost of not doing so.",
+    "Do not rely on s.155 arguments for blocked (s.17(5)) or time-barred (s.16(4)) credit."
+   ],
+   "sources": [
+    {
+     "t": "CBIC — GST entities portal (CGST Act)",
+     "url": "https://www.cbic.gov.in/entities/gst"
+    },
+    {
+     "t": "CBIC — Tax information portal",
+     "url": "https://taxinformation.cbic.gov.in/"
+    },
+    {
+     "t": "Vertari Legal — s.155 commentary (Ecom Gill and Shaurya Alloys)",
+     "url": "https://www.vertarilegal.com/commentary/central-goods-and-services-tax-act/section-155/"
+    },
+    {
+     "t": "Sansa Legal — Shaurya Alloys guidelines",
+     "url": "https://www.sansalegal.com/post/punjab-and-haryana-high-court-lays-down-guidelines-against-mechanical-reversal-of-input-tax-credit"
+    },
+    {
+     "t": "LiveLaw Biz — GSTAT Bengaluru, Gajanan Nagesh Pai",
+     "url": "https://www.livelawbiz.com/gst-vat-cst/gst-demand-over-mere-mismatch-between-itc-claimed-and-supplier-reported-credit-unsustainable-gstat-bengaluru-558387"
+    },
+    {
+     "t": "NLF Tax — Maruti Enterprise (Gujarat HC) and SC",
+     "url": "https://www.nlftaxlex.com/post/section-16-2-c-cgst-held-constitutional-buyer-denied-itc-when-supplier-fails-to-pay-tax-gujarat"
+    },
+    {
+     "t": "Kerala HC — M. Trade Links judgment (LiveLaw PDF)",
+     "url": "https://livelaw.in/pdf_upload/judgment-04062024-khc-16-2-c-and-16-4240607122954-543592.pdf"
+    },
+    {
+     "t": "EY — SC dismisses SLP in GSTR-2A/3B mismatch case (Suncraft)",
+     "url": "https://www.ey.com/en_in/technical/alerts-hub/2023/12/sc-dismisses-slp-regarding-itc-mismatch-in-gstr-2a-and-gstr-3b"
+    },
+    {
+     "t": "PwC Tax Insights — burden to prove ITC eligibility (Ecom Gill)",
+     "url": "https://www.pwc.in/assets/pdfs/news-alert/tax-insights/2024/pwc_tax_insights_20_august_2024_burden_to_prove_itc_eligibility_under_the_gst_law_is_on_taxpayer.pdf"
+    },
+    {
+     "t": "Taxscan — Nahasshukoor (Kerala HC)",
+     "url": "https://www.taxscan.in/failure-to-discharge-burden-u-s-155-of-cgst-act-to-prove-eligibility-on-itc-claim-kerala-hc-dismisses-writ-petition/344304"
+    }
+   ]
+  },
+  {
+   "id": "it-161",
+   "date": "2027-01-02",
+   "act": "IT",
+   "actName": "Income-tax Act, 2025",
+   "section": "161",
+   "title": "Computation of income from international transaction and specified domestic transaction having regard to arm's length price",
+   "chapter": "Chapter X — Special Provisions Relating to Avoidance of Tax",
+   "old1961": "Section 92 of the Income-tax Act, 1961 (sub-sections (1), (2), (2A) and (3) and the Explanation to sub-section (1)). The rule is carried over in substance, with the specified domestic transaction limb of s.92(2A) folded into sub-section (1); the renumbered chapter runs from s.161 to s.173. We found no ruling under s.161 itself yet; the case law below was decided under ss.92 and 92C of the 1961 Act and is carried over on that basis.",
+   "tags": [
+    "s.92 → s.161",
+    "Transfer pricing",
+    "Arm's length price",
+    "International transaction",
+    "Specified domestic transaction",
+    "Cost contribution arrangement",
+    "No downward adjustment",
+    "SAP Labs (SC)",
+    "Vodafone (Bom)",
+    "AMP expenses"
+   ],
+   "summary": "Section 161 is the charging rule of the transfer pricing code. Income from an international transaction or a specified domestic transaction, and any expense or interest arising from one, must be computed having regard to the arm's length price (s.161(1)–(2)). Where associated enterprises share the cost of a benefit, service or facility, each one's share is also tested at arm's length (s.161(3)). The section cannot be used to reduce income or increase a loss as shown in the books (s.161(4)). It replaces s.92 of the 1961 Act with no change of substance; the definitions and method rules that it works with now sit in ss.162–173. The 1961-Act case law carries over: there must first be an international transaction and income arising from it (Vodafone, Bombay HC, 2014), the TPO cannot second-guess commercial expediency (EKL Appliances, Delhi HC, 2012), and High Courts can examine ALP findings that are perverse or misapply the provisions (SAP Labs, SC, 2023). In 2026 courts applied these to bar benchmarking against controlled transactions (L&T Valves, SLP dismissed) and nil ALPs without a prescribed method (Aptive Components, Delhi HC).",
+   "glance": [
+    {
+     "k": "Applies to",
+     "v": "International transactions and specified domestic transactions between associated enterprises (definitions in the following sections of Chapter X)"
+    },
+    {
+     "k": "Rule",
+     "v": "Income, and any expense or interest allowance, computed having regard to the arm's length price"
+    },
+    {
+     "k": "Cost sharing",
+     "v": "Each associated enterprise's share of a shared benefit, service or facility tested at arm's length (s.161(3))"
+    },
+    {
+     "k": "One-way rule",
+     "v": "No application if it would reduce income or increase loss compared with the books (s.161(4))"
+    },
+    {
+     "k": "1961 equivalent",
+     "v": "Section 92; ALP methods in s.92C and TPO reference in s.92CA now renumbered within ss.162–173"
+    },
+    {
+     "k": "Compliance",
+     "v": "Accountant's report (Form 3CEB under the 1961 Rules — check the form number under the Income-tax Rules, 2026) and contemporaneous documentation"
+    }
+   ],
+   "text": [
+    {
+     "sub": "161(1)",
+     "t": "[Paraphrased] Any income arising from an international transaction or a specified domestic transaction shall be computed having regard to the arm's length price."
+    },
+    {
+     "sub": "161(2)",
+     "t": "[Paraphrased] The allowance for any expense or interest arising from an international transaction or a specified domestic transaction shall also be determined having regard to the arm's length price."
+    },
+    {
+     "sub": "161(3)",
+     "t": "[Paraphrased] Where, in an international transaction or a specified domestic transaction, two or more associated enterprises enter into a mutual agreement or arrangement for the allocation or apportionment of, or contribution to, any cost or expense incurred in connection with a benefit, service or facility provided or to be provided to one or more of them, the cost or expense allocated or apportioned to, or contributed by, any such enterprise shall be determined having regard to the arm's length price of such benefit, service or facility."
+    },
+    {
+     "sub": "161(4)",
+     "t": "[Paraphrased] This section shall not apply where the computation of income or the determination of the allowance for any expense or interest, or of the cost or expense allocated, apportioned or contributed, has the effect of reducing the income chargeable to tax or increasing the loss, as computed on the basis of entries made in the books of account for the tax year in which the international transaction or specified domestic transaction was entered into."
+    }
+   ],
+   "textNote": "Paraphrased from the Income Tax Department's section page for s.161 of the Income-tax Act, 2025, which summarises the four sub-sections, and from practitioners' comparison tables. Check the exact wording, in particular whether the s.92(1) Explanation and s.92(2A) are reproduced word for word, in the bare Act.",
+   "interpretation": [
+    {
+     "h": "1. Purpose: a computation rule, not a separate charge",
+     "p": [
+      "Section 161 does not tax anything new. It tells the assessing officer how to compute income that is already chargeable under the heads of income when it arises from a controlled transaction: at the price unrelated parties would have agreed. The aim is to stop profits being shifted out of India, or between domestic units with different tax positions, through non-market pricing.",
+      "Because it is a computation rule, it presupposes two things: an <i>international transaction</i> or <i>specified domestic transaction</i> as defined, and <i>income arising</i> from it. The Bombay HC in <b>Vodafone India Services</b> (2014) held that shares issued by an Indian subsidiary to its parent at a premium produced no income on capital account, so the TP provisions could not bring the alleged shortfall to tax; the Government accepted the ruling."
+     ]
+    },
+    {
+     "h": "2. Each limb",
+     "p": [
+      "<b>Sub-section (1)</b> applies the ALP to income; <b>sub-section (2)</b> (formerly the Explanation to s.92(1)) extends it to allowances for expenses and interest, so a deduction claimed for royalty, management fees or interest paid to an AE is tested as well. <b>Sub-section (3)</b> covers cost contribution and cost-sharing arrangements. <b>Sub-section (4)</b> is the one-way ratchet: TP cannot lower the book income or raise the book loss.",
+      "Specified domestic transactions (formerly s.92BA, above a value threshold) are now listed in sub-section (1) itself instead of a separate sub-section. The exact scope — for example the omission of s.40A(2)(b) payments from SDT in 2017 — should be checked in the definition section that replaces s.92BA."
+     ]
+    },
+    {
+     "h": "3. What the TPO may and may not do",
+     "p": [
+      "The ALP must be determined by one of the prescribed methods; a TPO cannot simply set a price at nil. The Delhi HC in <b>PCIT v. Aptive Components India</b> (reported 29 Dec 2026) dismissed the Revenue's appeal where the TPO had not applied a prescribed method. The TPO also cannot benchmark using prices charged between associated enterprises themselves: the Bombay HC's ruling to that effect in <i>Audco India / L&T Valves</i> stood after the Supreme Court dismissed the Revenue's SLP (reported 6 Nov 2026).",
+      "Nor may the TPO question the business need for a transaction or substitute a different transaction except in exceptional cases: <b>CIT v. EKL Appliances</b> (Delhi HC, 2012), following the OECD guidelines. Procedure matters too: the Bombay HC (reported 3 Sep 2026) quashed a ₹20.16 crore adjustment because the mandatory show-cause notice had not been served (verify party name)."
+     ]
+    },
+    {
+     "h": "4. The recurring controversy: AMP and 'bright line'",
+     "p": [
+      "Whether advertising, marketing and promotion spend by an Indian distributor creates marketing intangibles for the foreign brand owner has been litigated for a decade. The Delhi HC in <b>Sony Ericsson</b> (2015) rejected the bright-line test; in <b>Maruti Suzuki</b> (2015) it held that AMP spend is not an international transaction without evidence of an arrangement with the AE. The Revenue's challenge to that line in the Supreme Court has been reported as pending — verify the current status before relying on it."
+     ]
+    },
+    {
+     "h": "5. Latest judicial position on review of ALP findings",
+     "p": [
+      "In <b>SAP Labs India v. ITO</b> (SC, 19 Apr 2023) the Supreme Court held that ALP determinations by the ITAT are not beyond High Court scrutiny under the appeal provision: the High Court can examine whether the TP provisions and rules were followed and whether comparables were properly selected or the finding is perverse. On remand, the Karnataka HC (reported 9 Sep 2026) held that the ±5% tolerance band is not a standard deduction, upheld turnover and related-party filters, and treated forex gains as operating only where linked to the international transaction.",
+      "The effect is that comparable-selection disputes, once thought to end at the ITAT, now regularly reach High Courts, and the s.161 regime will inherit that appellate pattern."
+     ]
+    },
+    {
+     "h": "6. Interaction with other sections",
+     "p": [
+      "Section 161 works with the definitions of associated enterprise and international transaction, the ALP methods and tolerance range, the reference to the TPO, advance pricing agreements, secondary adjustments and the penalty provisions — all renumbered within Chapter X (ss.162–173 as we read the renumbering; verify each). Treaty relief under s.159 and the mutual agreement procedure remain available where an adjustment causes double taxation. The Finance Act, 2025 introduced block transfer pricing assessment, allowing an ALP determined for one year to be applied to similar transactions for the next two years on the taxpayer's option."
+     ]
+    },
+    {
+     "h": "7. Practical risk",
+     "p": [
+      "Citation risk is immediate: TP reports, Form 3CEB-type certifications and appeal grounds for tax years from 2026-27 must refer to s.161 and the new rule numbers, while earlier years stay under s.92. The substantive risk is unchanged: intra-group services, royalties, guarantees, interest on AE loans and AMP spend remain the main adjustment areas, and documentation must be contemporaneous."
+     ]
+    }
+   ],
+   "diagram": {
+    "type": "compare",
+    "title": "Section 92 (1961 Act) and section 161 (2025 Act)",
+    "left": {
+     "h": "Section 92, Income-tax Act, 1961",
+     "items": [
+      "92(1): income from an international transaction computed at ALP",
+      "Explanation to 92(1): expense and interest allowances at ALP",
+      "92(2): cost contribution arrangements",
+      "92(2A): specified domestic transactions, separate sub-section",
+      "92(3): no reduction of book income or increase in loss",
+      "Definitions in s.92F; methods in s.92C; TPO in s.92CA",
+      "Applies to previous years up to 2025-26"
+     ]
+    },
+    "right": {
+     "h": "Section 161, Income-tax Act, 2025",
+     "items": [
+      "161(1): income from an international or specified domestic transaction at ALP",
+      "161(2): expense and interest allowances at ALP",
+      "161(3): cost contribution arrangements",
+      "SDT folded into 161(1)",
+      "161(4): same one-way rule, by reference to the tax year",
+      "Definitions and methods in the following sections of Chapter X (to s.173)",
+      "Applies from tax year 2026-27"
+     ]
+    }
+   },
+   "charts": [
+    {
+     "type": "timeline",
+     "title": "Transfer pricing: legislative and judicial milestones",
+     "events": [
+      {
+       "date": "1 Apr 2001",
+       "label": "TP code (ss.92–92F) introduced by the Finance Act, 2001",
+       "tone": "key"
+      },
+      {
+       "date": "30 Mar 2012",
+       "label": "Delhi HC, EKL Appliances: TPO cannot question commercial expediency",
+       "tone": "good"
+      },
+      {
+       "date": "10 Oct 2014",
+       "label": "Bombay HC, Vodafone India: share premium not income; TP cannot apply",
+       "tone": "good"
+      },
+      {
+       "date": "16 Mar 2015",
+       "label": "Delhi HC, Sony Ericsson: bright-line test for AMP rejected",
+       "tone": "good"
+      },
+      {
+       "date": "19 Apr 2023",
+       "label": "SC, SAP Labs: HCs may examine ALP findings",
+       "tone": "key"
+      },
+      {
+       "date": "1 Apr 2026",
+       "label": "Income-tax Act, 2025 in force; s.92 becomes s.161",
+       "tone": "key"
+      },
+      {
+       "date": "Nov 2026",
+       "label": "SC dismisses SLP in L&T Valves: no benchmarking on controlled transactions",
+       "tone": "good"
+      },
+      {
+       "date": "Dec 2026",
+       "label": "Delhi HC, Aptive Components: nil ALP without a prescribed method deleted",
+       "tone": "good"
+      }
+     ],
+     "legend": [
+      [
+       "key",
+       "Legislative or leading ruling"
+      ],
+      [
+       "good",
+       "Favours the taxpayer"
+      ]
+     ]
+    }
+   ],
+   "mapping": [
+    {
+     "old": "s.92(1)",
+     "new": "s.161(1)",
+     "note": "Income from an international transaction at ALP; now also names specified domestic transactions."
+    },
+    {
+     "old": "Explanation to s.92(1)",
+     "new": "s.161(2)",
+     "note": "Expense and interest allowances at ALP."
+    },
+    {
+     "old": "s.92(2)",
+     "new": "s.161(3)",
+     "note": "Cost contribution and cost-sharing arrangements."
+    },
+    {
+     "old": "s.92(2A)",
+     "new": "s.161(1)",
+     "note": "Specified domestic transactions folded into the main rule (our reading)."
+    },
+    {
+     "old": "s.92(3)",
+     "new": "s.161(4)",
+     "note": "No reduction of book income or increase in loss; 'previous year' becomes 'tax year'."
+    },
+    {
+     "old": "ss.92A–92F",
+     "new": "ss.162–173",
+     "note": "Renumbered within Chapter X; check each section's new number."
+    }
+   ],
+   "rules": [
+    {
+     "ref": "Rules 10A–10E, Income-tax Rules, 1962",
+     "title": "Definitions, ALP methods, comparability, documentation and accountant's report",
+     "gist": "Prescribed methods (CUP, RPM, CPM, PSM, TNMM, other method), comparability factors, the range concept and Form 3CEB; carried into the Income-tax Rules, 2026 under new numbers — verify."
+    },
+    {
+     "ref": "Rules 10F–10T (APA) and 10TA–10TG (safe harbour), 1962 Rules",
+     "title": "Advance pricing agreements and safe harbour",
+     "gist": "Procedures that let taxpayers fix ALP in advance or accept safe-harbour margins; carried forward under the 2026 Rules."
+    },
+    {
+     "ref": "Finance Act, 2025",
+     "title": "Block transfer pricing assessment",
+     "gist": "Option to apply an ALP determined for one year to similar transactions in the next two years, subject to TPO validation."
+    }
+   ],
+   "notifications": [
+    {
+     "ref": "Income-tax Act, 2025",
+     "date": "In force 1 Apr 2026",
+     "gist": "Repeals the 1961 Act; s.92 is re-enacted as s.161 within Chapter X (ss.161–173).",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    }
+   ],
+   "cases": [
+    {
+     "name": "PCIT v. Aptive Components India Pvt. Ltd.",
+     "court": "Delhi HC",
+     "date": "Reported 29 Dec 2026",
+     "cite": "2026 taxguru.in 21917; verify ITA number",
+     "held": "Revenue's appeal dismissed for AY 2010-11: functionally dissimilar comparables excluded and a nil ALP adjustment deleted because the TPO applied no prescribed method.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "PCIT-2 v. L&T Valves Ltd. (earlier Audco India Ltd.)",
+     "court": "Supreme Court (SLP dismissed); Bombay HC below",
+     "date": "Reported 6 Nov 2026",
+     "cite": "2026 taxguru.in 18234; verify SLP number",
+     "held": "SLP against the Bombay HC dismissed without reasons; the HC view that ALP cannot be determined by comparing prices in transactions between associated enterprises stands.",
+     "status": "Related"
+    },
+    {
+     "name": "SAP Labs India Pvt. Ltd. and connected appeals (on remand)",
+     "court": "Karnataka HC (S.G. Pandit and K.V. Aravind JJ.)",
+     "date": "Reported 9 Sep 2026",
+     "cite": "Juris Hour report; verify case numbers",
+     "held": "The ±5% tolerance in s.92C is not a standard deduction; ₹200 crore turnover and 15% RPT filters upheld; forex gain or loss operating only with a direct nexus to the international transaction; some issues remitted.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Bombay HC — TP adjustment quashed for want of show-cause notice",
+     "court": "Bombay HC (B.P. Colabawalla and Farhan P. Dubash JJ.)",
+     "date": "Reported 3 Sep 2026",
+     "cite": "Juris Hour report; assessee not named — verify",
+     "held": "The SCN required by the proviso to s.92C(3) is mandatory and cannot be replaced by s.92CA(2) information notices; ₹20.16 crore adjustment set aside and remanded.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "SAP Labs India Pvt. Ltd. v. ITO",
+     "court": "Supreme Court",
+     "date": "19 Apr 2023",
+     "cite": "TS-225-SC-2023-TP",
+     "held": "No absolute rule that ITAT's ALP determination is final; High Courts may examine whether the TP provisions were followed, comparables properly selected and whether the finding is perverse. Matters remitted.",
+     "status": "Binding"
+    },
+    {
+     "name": "Maruti Suzuki India Ltd. v. CIT",
+     "court": "Delhi HC",
+     "date": "2015",
+     "cite": "(2015) 381 ITR 117 (Del)",
+     "held": "AMP expenditure is not an international transaction without tangible evidence of an arrangement with the AE. Revenue's appeal reported as pending in the Supreme Court — verify.",
+     "status": "Pending"
+    },
+    {
+     "name": "Sony Ericsson Mobile Communications India Pvt. Ltd. v. CIT",
+     "court": "Delhi HC",
+     "date": "16 Mar 2015",
+     "cite": "(2015) 374 ITR 118 (Del)",
+     "held": "Bright-line test for AMP rejected; aggregation of closely linked transactions permitted; segmentation required where functions differ.",
+     "status": "Persuasive"
+    },
+    {
+     "name": "Vodafone India Services Pvt. Ltd. v. Union of India",
+     "court": "Bombay HC",
+     "date": "10 Oct 2014",
+     "cite": "(2014) 368 ITR 1 (Bom)",
+     "held": "Issue of shares to the parent at a premium is a capital account transaction yielding no income; Chapter X applies only to income arising from an international transaction. Government accepted the ruling.",
+     "status": "Binding"
+    },
+    {
+     "name": "CIT v. EKL Appliances Ltd.",
+     "court": "Delhi HC",
+     "date": "2012",
+     "cite": "(2012) 345 ITR 241 (Del)",
+     "held": "The TPO determines the price, not whether the expense was commercially necessary; a transaction may be disregarded only in exceptional circumstances recognised by the OECD guidelines.",
+     "status": "Persuasive"
+    }
+   ],
+   "forms": [
+    {
+     "form": "Form 3CEB (1961 Rules) / successor form under the Income-tax Rules, 2026",
+     "use": "Accountant's report on international and specified domestic transactions; check the new form number."
+    },
+    {
+     "form": "Form 3CEAA / 3CEAD (1961 Rules) and successors",
+     "use": "Master file and country-by-country reporting for multinational groups."
+    },
+    {
+     "form": "APA application forms",
+     "use": "Advance pricing agreement applications and annual compliance reports."
+    }
+   ],
+   "articles": [
+    {
+     "title": "Transfer pricing under Income Tax Act: key changes every tax professional must know",
+     "author": "Kavi Priya",
+     "source": "Taxscan",
+     "date": "3 Jun 2026",
+     "url": "https://www.taxscan.in/top-stories/transfer-pricing-under-income-tax-act-key-changes-every-tax-professional-must-know-1446811",
+     "gist": "Section-by-section table of the old and new TP provisions; treats s.161 as the old charging principle carried forward."
+    },
+    {
+     "title": "Transfer pricing under the Income-tax Act, 2025: what has changed",
+     "author": "CA Neha Vora",
+     "source": "TaxGuru",
+     "date": "25 Jul 2026",
+     "url": "https://taxguru.in/income-tax/transfer-pricing-income-tax-act-2025-changed.html",
+     "gist": "Describes the renumbering to ss.161–173 as drafting change rather than new policy, and explains block TP assessment."
+    },
+    {
+     "title": "±5% transfer pricing range is not standard deduction; Karnataka High Court orders fresh ALP determination",
+     "author": "Mariya Paliwala",
+     "source": "Juris Hour",
+     "date": "9 Sep 2026",
+     "url": "https://www.jurishour.in/direct-tax/transfer-pricing-range-standard-deduction/",
+     "gist": "Reports the SAP Labs remand ruling on the tolerance band, filters and forex."
+    },
+    {
+     "title": "Controlled transactions cannot determine arm's length price: SC declines interference",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "6 Nov 2026",
+     "url": "https://taxguru.in/income-tax/controlled-transactions-cannot-determine-arms-length-price-sc-declines-interference.html",
+     "gist": "Reports the dismissal of the Revenue's SLP in L&T Valves and the Bombay HC reasoning left standing."
+    },
+    {
+     "title": "TPO cannot determine arm's length price at nil without prescribed method: Delhi HC",
+     "author": "CA Sandeep Kanoi",
+     "source": "TaxGuru",
+     "date": "29 Dec 2026",
+     "url": "https://taxguru.in/income-tax/tpo-cannot-determine-arms-length-price-nil-without-prescribed-method-delhi-hc.html",
+     "gist": "Reports Aptive Components: prescribed methods are mandatory and functional dissimilarity excludes comparables."
+    }
+   ],
+   "checklist": [
+    "Update TP reports, accountant's reports and appeal grounds to cite s.161 and the new Chapter X numbers for tax year 2026-27 onwards; keep s.92 for earlier years.",
+    "Confirm there is an international or specified domestic transaction and income arising from it before accepting a reference (Vodafone).",
+    "Check that the TPO has used a prescribed method and uncontrolled comparables (Aptive, L&T Valves).",
+    "Insist on the show-cause notice before any adjustment and reply to it on the record.",
+    "Test comparables for functional similarity, turnover and related-party filters (SAP Labs remand).",
+    "Document the business need and benefit for intra-group services and cost-sharing arrangements (s.161(3)).",
+    "Consider block TP assessment or an APA for recurring transactions.",
+    "Where an adjustment causes double taxation, evaluate MAP under the treaty alongside domestic appeal."
+   ],
+   "sources": [
+    {
+     "t": "Income Tax Department — Section 161, Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/w/section-161-87"
+    },
+    {
+     "t": "Income Tax Department — Income-tax Act, 2025",
+     "url": "https://www.incometaxindia.gov.in/en/income-tax-act-2025"
+    },
+    {
+     "t": "Income Tax Department — Section 92, Income-tax Act, 1961",
+     "url": "https://www.incometaxindia.gov.in/w/section-92-61"
+    },
+    {
+     "t": "EY — Supreme Court on admissibility of TP appeals (SAP Labs)",
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/technical/alerts-hub/documents/supreme-court-of-india-rules-on-the-admissibility-of-transfer-pricing-appeals-by-high-courts.pdf"
+    },
+    {
+     "t": "Taxscan — TP key changes under the 2025 Act",
+     "url": "https://www.taxscan.in/top-stories/transfer-pricing-under-income-tax-act-key-changes-every-tax-professional-must-know-1446811"
+    },
+    {
+     "t": "TaxGuru — TP under the Income-tax Act, 2025",
+     "url": "https://taxguru.in/income-tax/transfer-pricing-income-tax-act-2025-changed.html"
+    },
+    {
+     "t": "Juris Hour — Karnataka HC on ±5% range",
+     "url": "https://www.jurishour.in/direct-tax/transfer-pricing-range-standard-deduction/"
+    },
+    {
+     "t": "Juris Hour — Bombay HC on mandatory SCN",
+     "url": "https://www.jurishour.in/direct-tax/tp-adjustment-mandatory-scn-was-not-served/"
+    },
+    {
+     "t": "TaxGuru — L&T Valves SLP dismissed",
+     "url": "https://taxguru.in/income-tax/controlled-transactions-cannot-determine-arms-length-price-sc-declines-interference.html"
+    },
+    {
+     "t": "TaxGuru — Aptive Components (Delhi HC)",
+     "url": "https://taxguru.in/income-tax/tpo-cannot-determine-arms-length-price-nil-without-prescribed-method-delhi-hc.html"
+    }
+   ]
   }
  ],
  "updates": [
@@ -40775,17 +41661,39 @@
      "url": "https://www.corplawupdates.in/updates/cbdt-fast-ds-deadline-extension-form-1"
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "act": "GST",
+   "items": [
+    {
+     "t": "CGST (Amendment) Act, 2026 (No. 26 of 2026), as reproduced by TaxGuru on 1 Jan 2027, shows assent dated 31 Dec 2026: most provisions come into force on 1 Apr 2027; the s.75 validation is deemed effective from 1 Jul 2017 and the s.54(16) change applies to invoices from 1 Oct 2026. Follows Parliament's passage reported on 29 Dec. Verify against the Gazette and watch for IGST and UTGST companion Acts.",
+     "url": "https://taxguru.in/goods-and-service-tax/central-goods-services-tax-amendment-act-2026-key-gst-amendments.html"
+    },
+    {
+     "t": "From 1 Jan 2027 e-way bill numbers run to 14 digits (from 12) and consolidated e-way bill numbers to 11 digits (from 10), under the GST advisory of 4 Nov 2026; update ERP and transporter integrations.",
+     "url": "https://gstsafar.com/revision-in-e-way-bill-numbering-format/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "act": "IT",
+   "items": [
+    {
+     "t": "DIT (Systems) Notification 5 of 2026 (29 Dec 2026): registration and filing procedure for the crypto-asset transaction statement in Form 167 under s.509 of the Income-tax Act, 2025; statement due annually by 31 May.",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-5-of-2026-procedure-for-registration-pdf"
+    }
+   ]
   }
  ],
  "queue": {
   "GST": [
-   "155",
    "161",
    "168A",
    "171"
   ],
   "IT": [
-   "161",
    "162",
    "163",
    "165",
